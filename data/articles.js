@@ -1,6 +1,828 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-11-28T08:19:37.555226+00:00",
+ "updated": "2026-11-29T07:47:12.820750+00:00",
  "days": [
+  {
+   "date": "2026-11-29",
+   "articles": [
+    {
+     "id": "2026-11-29-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Why Spain's upcoming election matters to the world",
+     "dek": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+     "byline": "Miguel Macias",
+     "dateLabel": "2026-11-29",
+     "words": 330,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+       "zh": "西班牙人将于周日投票，这是近年来最具争议和分裂的选举之一。"
+      },
+      {
+       "en": "Spaniards go to the polls tomorrow in one of the tightest elections there in recent memory. Immigration issues and affordable housing have been at the core of the contest as they have been elsewhere around the world this year. This election is being seen as a test of not just whether a far-right party can win in Spain for the first time since dictator Francisco Franco, but also what it might signal for other European countries with increasingly popular nationalist movements like France, Italy and Germany.",
+       "zh": "西班牙人明天将前往投票站，参加近年来最激烈的选举之一。移民问题和可负担住房一直是这场竞选的核心议题，就像今年世界其他地方的情况一样。这次选举被视为不仅是对极右翼政党自独裁者弗朗西斯科·佛朗哥以来在西班牙能否首次获胜的考验，同时也可能预示着对于法国、意大利和德国等拥有日益受欢迎的民族主义运动的其他欧洲国家的影响。"
+      },
+      {
+       "en": "PRIME MINISTER PEDRO SANCHEZ: (Non-English language spoken).",
+       "zh": "首相佩德罗·桑切斯：（讲非英语语言）。"
+      },
+      {
+       "en": "CONTRERAS: \"These elections are about you, your rights and your freedoms.\" That's what Prime Minister Pedro Sanchez told supporters on Friday, as he promised them that he would secure a majority for his left-wing party in the Snap election, despite polls showing his opposition with the advantage. Sanchez has clashed repeatedly with President Trump over the war in Iran, Gaza and defense spending, and a political reset could move Spain closer to Washington. NPR's Miguel Macias reports.",
+       "zh": "孔特雷拉斯：“这些选举关乎你们，你们的权利和自由。”这是首相佩德罗·桑切斯周五对支持者说的话，他向他们承诺，尽管民调显示他的反对派占优势，他仍将确保他的左翼政党在突发选举中获得多数。桑切斯在伊朗战争、加沙局势和国防开支问题上与特朗普总统多次发生冲突，而政治重置可能会使西班牙更接近华盛顿。NPR的米格尔·马西亚斯报道。"
+      },
+      {
+       "en": "MIGUEL MACIAS, BYLINE: Let's start with the main players. On one side, Prime Minister Pedro Sanchez, leader of the Spanish Socialist Party, is fighting for his reelection.",
+       "zh": "米格尔·马西亚斯，署名：让我们从主要参与者开始。一方面，西班牙社会党领导人、首相佩德罗·桑切斯正在为连任而奋斗。"
+      },
+      {
+       "en": "MACIAS: On the other side, the opposition leader, Alberto Nunez Feijoo of the conservative Partido Popular, who's best positioned to become the next prime minister.",
+       "zh": "马西亚斯：另一方面，反对派领导人、保守党人民党成员阿尔贝托·努涅斯·费伊霍最有可能成为下一任首相。"
+      },
+      {
+       "en": "MACIAS: Santiago Abascal, of the rising far-right Vox Party, has emerged as a potential kingmaker. That's because neither of the two main parties is expected to secure a majority to form a government.",
+       "zh": "MACIAS：新兴的极右翼政党Vox的圣地亚哥·阿巴斯卡尔已成为潜在的关键人物。这是因为预计两大主要政党都无法获得组建政府的多数席位。"
+      },
+      {
+       "en": "MARIA RAMIREZ: What seems more likely is a coalition between the conservative Partido Popular and the far-right party, Vox.",
+       "zh": "玛丽亚·拉米雷斯：看起来更有可能的是保守的人民党与极右翼政党Vox之间的联盟。"
+      },
+      {
+       "en": "MACIAS: That is Maria Ramirez, deputy managing editor of the online news site eldiario.es. She says that with polls signaling a win for the right, Prime Minister Sanchez took a gamble when he called snap elections.",
+       "zh": "MACIAS：那是Maria Ramirez，在线新闻网站eldiario.es的副主编。她说，由于民意调查显示右翼可能获胜，桑切斯总理在宣布提前大选时是一次赌博。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "poll",
+       "pos": "n.",
+       "zh": "民意调查",
+       "ex": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+       "forms": [
+        "polls"
+       ]
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+       "forms": [
+        "elections"
+       ]
+      },
+      {
+       "w": "immigration",
+       "pos": "n.",
+       "zh": "移民（入境）",
+       "ex": "Immigration issues and affordable housing have been at the core of the contest as they have been elsewhere around the world this year.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "Immigration issues and affordable housing have been at the core of the contest as they have been elsewhere around the world this year.",
+       "forms": [
+        "issues"
+       ]
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "This election is being seen as a test of not just whether a far-right party can win in Spain for the first time since dictator Francisco Franco, but also what it might signal for other European countries with increasingly popular nationalist movements like France, Italy and Germany.",
+       "forms": [
+        "parties"
+       ]
+      },
+      {
+       "w": "minister",
+       "pos": "n.",
+       "zh": "部长；大臣",
+       "ex": "PRIME MINISTER PEDRO SANCHEZ: (Non-English language spoken).",
+       "forms": []
+      },
+      {
+       "w": "majority",
+       "pos": "n.",
+       "zh": "多数；大多数",
+       "ex": "CONTRERAS: \"These elections are about you, your rights and your freedoms.\" That's what Prime Minister Pedro Sanchez told supporters on Friday, as he promised them that he would secure a majority for his left-wing party in the Snap election, despite polls showing his opposition with the advantage.",
+       "forms": []
+      },
+      {
+       "w": "opposition",
+       "pos": "n.",
+       "zh": "反对派；反对",
+       "ex": "CONTRERAS: \"These elections are about you, your rights and your freedoms.\" That's what Prime Minister Pedro Sanchez told supporters on Friday, as he promised them that he would secure a majority for his left-wing party in the Snap election, despite polls showing his opposition with the advantage.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Sanchez has clashed repeatedly with President Trump over the war in Iran, Gaza and defense spending, and a political reset could move Spain closer to Washington.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "NPR's Miguel Macias reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "On one side, Prime Minister Pedro Sanchez, leader of the Spanish Socialist Party, is fighting for his reelection.",
+       "forms": []
+      },
+      {
+       "w": "rise",
+       "pos": "n.",
+       "zh": "上升；上涨",
+       "ex": "MACIAS: Santiago Abascal, of the rising far-right Vox Party, has emerged as a potential kingmaker.",
+       "forms": [
+        "rising"
+       ]
+      }
+     ],
+     "homeWords": [
+      "poll",
+      "election",
+      "immigration",
+      "issue",
+      "party"
+     ],
+     "keyVocab": [
+      "poll",
+      "election",
+      "immigration",
+      "issue",
+      "party",
+      "minister",
+      "majority",
+      "opposition"
+     ]
+    },
+    {
+     "id": "2026-11-29-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+     "dek": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S. bank failure in more…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+     "byline": "Chandelis Duster",
+     "dateLabel": "2026-11-29",
+     "words": 365,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S. bank failure in more than two years.",
+       "zh": "联邦监管机构已接管并关闭联合诚信银行，因为发现位于印第安纳州埃文斯维尔的这家机构已无法维持运营，这标志着美国两年多来最大的银行倒闭事件。"
+      },
+      {
+       "en": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
+       "zh": "联邦存款保险公司周五表示，First Citizens Bank将接管United Fidelity近60亿美元资产中的“绝大部分”。"
+      },
+      {
+       "en": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\"",
+       "zh": "货币监理署（Treasury Department 的独立部门）星期五表示，在发现该银行“可能无法在正常营业过程中支付其债务或满足存款人的要求”后，它任命联邦存款保险公司（FDIC）为该银行基金的接管人。"
+      },
+      {
+       "en": "The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
+       "zh": "联邦存款保险公司（FDIC）周五建议联合信托银行的客户继续使用该银行的分行，直到收到First Citizens通知其已完成系统变更。"
+      },
+      {
+       "en": "The bank's collapse is the seventh U.S. bank failure this year, according to the FDIC. It is also the largest bank failure since 2024. That April, Republic First Bank was closed by the Pennsylvania Department of Banking and Securities for being in \"unsafe and unsound condition.\" The bank at the time had $6 billion in assets and $4 billion in deposits, according to the FDIC.",
+       "zh": "根据美国联邦存款保险公司（FDIC）的数据，这家银行的倒闭是今年美国第七家破产的银行。这也是自2024年以来规模最大的银行倒闭。2024年4月，宾夕法尼亚州银行与证券部门因其“不安全且不稳健的状况”关闭了第一共和国银行。根据FDIC的数据，当时该银行拥有60亿美元的资产和40亿美元的存款。"
+      },
+      {
+       "en": "United Fidelity Bank had $5.9 billion in total assets and $5.4 billion in total deposits as of Sept. 30, 2026, according to the FDIC. The failure will cost an estimated $1.83 billion to the Deposit Insurance Fund, which protects banks when they close. The bank said in a message on its website that all deposits have been transferred to First-Citizens Bank & Trust Company, known as First Citizens Bank, which will acquire 20 branches across four U.S. states and two in the Virgin Islands.",
+       "zh": "根据联邦存款保险公司（FDIC）的数据，截至2026年9月30日，联合诚信银行（United Fidelity Bank）的总资产为59亿美元，总存款为54亿美元。此次倒闭预计将使保护银行关闭的存款保险基金损失约18.3亿美元。该银行在其网站上的一则信息中表示，所有存款已转至First-Citizens Bank & Trust Company（简称First Citizens Bank），该银行将收购分布在美国四个州的20家分行以及维京群岛的两家分行。"
+      },
+      {
+       "en": "Frank B. Holding, Jr., chairman and CEO of First Citizens Bank, said Friday that the transaction was \"financially and strategically compelling.\" Holding, Jr. also said they \"look forward to welcoming our new customers, earning their trust and positioning our company for continued success.\"",
+       "zh": "First Citizens银行的董事长兼首席执行官Frank B. Holding Jr.周五表示，这笔交易“在财务上和战略上都是令人信服的。”Holding Jr.还表示，他们“期待欢迎我们的新客户，赢得他们的信任，并将我们的公司定位于持续成功。”"
+      },
+      {
+       "en": "First Citizens, based in Raleigh, N.C., previously acquired Silicon Valley Bank after the tech industry-focused lender in 2023 became one of the largest banks to fail in the country since the 2008 financial crisis.",
+       "zh": "总部位于北卡罗来纳州罗利的First Citizens，此前收购了硅谷银行，该银行专注于科技行业，在2023年成为自2008年金融危机以来美国倒闭的最大银行之一。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S.",
+       "forms": []
+      },
+      {
+       "w": "regulator",
+       "pos": "n.",
+       "zh": "监管机构",
+       "ex": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S.",
+       "forms": [
+        "regulators"
+       ]
+      },
+      {
+       "w": "deposit",
+       "pos": "n.",
+       "zh": "矿床；存款",
+       "ex": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
+       "forms": [
+        "deposits"
+       ]
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
+       "forms": []
+      },
+      {
+       "w": "asset",
+       "pos": "n.",
+       "zh": "资产",
+       "ex": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
+       "forms": [
+        "assets"
+       ]
+      },
+      {
+       "w": "currency",
+       "pos": "n.",
+       "zh": "货币",
+       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
+       "forms": []
+      },
+      {
+       "w": "fund",
+       "pos": "n.",
+       "zh": "基金；资金",
+       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
+       "forms": []
+      },
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
+       "forms": [
+        "demands"
+       ]
+      },
+      {
+       "w": "customer",
+       "pos": "n.",
+       "zh": "顾客；客户",
+       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
+       "forms": [
+        "customers"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
+       "forms": [
+        "changes"
+       ]
+      },
+      {
+       "w": "collapse",
+       "pos": "v.",
+       "zh": "崩溃；倒塌",
+       "ex": "The bank's collapse is the seventh U.S.",
+       "forms": []
+      },
+      {
+       "w": "total",
+       "pos": "n.",
+       "zh": "总数",
+       "ex": "United Fidelity Bank had $5.9 billion in total assets and $5.4 billion in total deposits as of Sept.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "federal",
+      "regulator",
+      "deposit",
+      "billion",
+      "asset"
+     ],
+     "keyVocab": [
+      "federal",
+      "regulator",
+      "deposit",
+      "billion",
+      "asset",
+      "currency",
+      "fund",
+      "demand"
+     ]
+    },
+    {
+     "id": "2026-11-29-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+     "dek": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next week facing tough questions from lawmakers.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+     "byline": "Maham Javaid",
+     "dateLabel": "2026-11-29",
+     "words": 534,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next week facing tough questions from lawmakers.",
+       "zh": "英伟达新恢复任职的首席执行官黄仁勋下周将前往华盛顿特区，面对议员们的尖锐提问。"
+      },
+      {
+       "en": "Jensen Huang will be in Washington, D.C., next week and face tough questions from lawmakers of both parties. It'll be one of his first appearances as the newly reinstated CEO of Nvidia. For 11 days, the chipmaker was under interim leadership after reports that Huang had had multiple affairs. Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials. NPR's Maham Javaid joins us in our studios. Maham, thanks so much for being with us.",
+       "zh": "黄仁勋下周将前往华盛顿特区，面对来自两党议员的尖锐提问。这将是他作为新恢复任命的英伟达首席执行官的首次亮相之一。在有关黄仁勋有多次婚外情的报道出来后，这家芯片制造商曾在临时领导下运作了11天。现在国会正在调查指控，称他的一位合作者与中国情报官员有接触。NPR的马哈姆·贾维德（Maham Javaid）加入我们的演播室。马哈姆，非常感谢你与我们在一起。"
+      },
+      {
+       "en": "JAVAID: Well, it feels like they've been emboldened by his return. Congress had already asked Huang, his general counsel and the commerce secretary, Howard Lutnick, to appear for hearings. But since Huang's return, lawmakers on both sides of the aisle have really spoken out about their concerns. They say that when Huang resigned, there were outstanding questions about whether Nvidia was involved in chip smuggling, questions about the company compromising U.S. national security and about the Chinese ability to spy on U.S. technology. There's been no answers to these questions from the Trump administration or the company, and yet Huang is back.",
+       "zh": "JAVAID：嗯，感觉他们因为他的回归而变得更加大胆了。国会已经要求黄及其总法律顾问和商务部长霍华德·卢特尼克出席听证会。但自从黄回归以来，两党议员都对他们的担忧发表了明确的意见。他们表示，当黄辞职时，有一些未解答的问题，包括英伟达是否涉及芯片走私、公司是否威胁美国国家安全，以及中国是否有能力监控美国技术。特朗普政府或公司对这些问题都没有给出答案，而黄却回来了。"
+      },
+      {
+       "en": "SIMON: And President Trump has taken credit for convincing Nvidia's board to bring back Huang. How's Congress responded to that?",
+       "zh": "西蒙：特朗普总统声称是他说服英伟达董事会让黄仁勋回来。国会对此有何回应？"
+      },
+      {
+       "en": "JAVAID: Well, The New York Times reported that Huang told his staff that the president did not pressure the board to bring him back, but President Trump says he intervened. Several House Democratic committee leaders wrote a letter to the president this week questioning whether he's prioritizing friends and allies over the country's economic and national security. Remember, the president owns shares of Nvidia. They gave Trump until December 8 to respond to their questions. Separately, U.S. Senate Minority Leader Chuck Schumer says Democrats will do everything in their power to investigate any wrongdoing by Huang, Nvidia and anyone else found to be bypassing export controls for financial gain.",
+       "zh": "JAVAID：好吧，《纽约时报》报道称，黄告诉他的员工，总统并未施压董事会让他回归，但特朗普总统表示他曾干预过。几位众议院民主党委员会领导本周给总统写了一封信，质疑他是否将朋友和盟友置于国家经济和国家安全之上。记住，总统持有英伟达的股份。他们给特朗普直到12月8日来回应他们的问题。此外，美国参议院少数党领袖查克·舒默表示，民主党将尽其所能调查黄、英伟达以及任何被发现为了财务利益而规避出口管制的人士的不当行为。"
+      },
+      {
+       "en": "JAVAID: OK. So as soon as they come back from Thanksgiving, Huang will sit in for a closed-door transcribed interview before three House panels. The next day, the same House members will interview Nvidia's general counsel. Then Huang will appear in a public hearing in front of the Senate Banking Committee. That one is going to get a lot of attention.",
+       "zh": "JAVAID：好的。所以一旦他们从感恩节回来，黄将参加三委员会的闭门录音采访。第二天，同一批众议院成员将采访英伟达的总法律顾问。然后黄将在参议院银行委员会的公开听证会上出席。那次听证会将会引起很多关注。"
+      },
+      {
+       "en": "SIMON: And, Maham, do you have any idea of what lawmakers are going to ask Huang, and others, for that matter?",
+       "zh": "西蒙：马哈姆，你是否知道立法者打算问黄以及其他人什么？"
+      },
+      {
+       "en": "JAVAID: The hearings are going to focus on trying to determine who knew what and when and if Huang's behavior posed any risks to the U.S. We should expect a lot of focus on Alice Huang, one of the women Jensen Huang had an affair with. Congressional staff were briefed this week about Ms. Huang. Officials say there's no evidence that she's a Chinese spy, and there's no proof that she began the affair to gather intelligence for the Chinese government. But there are signs pointing to a man who has ties to China's Ministry of State Security. He's been described as her husband and/or her business partner. So it's possible that she may have passed along information after the affair began.",
+       "zh": "JAVAID：听证会将重点尝试确定谁知道了什么以及何时知道，以及黄先生的行为是否对美国构成任何风险。我们应该预计会有大量关注聚焦于Alice Huang，也就是黄仁勋曾经有婚外情的女性之一。国会工作人员本周收到了关于黄女士的简报。官员们表示，没有证据表明她是中国间谍，也没有证据证明她开始这段婚外情是为了为中国政府收集情报。但有迹象指向一名与中国国家安全部有联系的男子。他被描述为她的丈夫和/或商业伙伴。因此，有可能她在婚外情开始后传递了信息。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "Jensen Huang will be in Washington, D.C., next week and face tough questions from lawmakers of both parties.",
+       "forms": [
+        "parties"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "For 11 days, the chipmaker was under interim leadership after reports that Huang had had multiple affairs.",
+       "forms": [
+        "reported",
+        "reports"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "They say that when Huang resigned, there were outstanding questions about whether Nvidia was involved in chip smuggling, questions about the company compromising U.S.",
+       "forms": []
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "national security and about the Chinese ability to spy on U.S.",
+       "forms": []
+      },
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "technology.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "There's been no answers to these questions from the Trump administration or the company, and yet Huang is back.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "SIMON: And President Trump has taken credit for convincing Nvidia's board to bring back Huang.",
+       "forms": []
+      },
+      {
+       "w": "credit",
+       "pos": "n.",
+       "zh": "信贷；信用",
+       "ex": "SIMON: And President Trump has taken credit for convincing Nvidia's board to bring back Huang.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "Several House Democratic committee leaders wrote a letter to the president this week questioning whether he's prioritizing friends and allies over the country's economic and national security.",
+       "forms": [
+        "leaders"
+       ]
+      }
+     ],
+     "homeWords": [
+      "party",
+      "report",
+      "congress",
+      "intelligence",
+      "official"
+     ],
+     "keyVocab": [
+      "party",
+      "report",
+      "congress",
+      "intelligence",
+      "official",
+      "chip",
+      "national",
+      "technology"
+     ]
+    },
+    {
+     "id": "2026-11-29-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Trump's impact on an Ohio steel plant",
+     "dek": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution — and greenhouse gas emissions. But that…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/20/nx-s1-5860971/trumps-impact-on-ohio-steel-plant",
+     "byline": "Reid Frazier",
+     "dateLabel": "2026-11-29",
+     "words": 354,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution — and greenhouse gas emissions. But that plan has changed under President Trump",
+       "zh": "俄亥俄州米德尔敦的大型钢铁厂计划停止使用焦炭，这是一种精炼的煤炭形式。此举本可以减少有害空气污染——以及温室气体排放。但在特朗普总统执政下，这一计划已经发生了变化。"
+      },
+      {
+       "en": "In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution. Under the Biden administration, the mill had planned to clean up its operations by shifting away from coal, but that has changed under President Trump. Middletown is now one example of the administration's efforts to boost fossil fuels. The Allegheny Front's Reid Frazier reports.",
+       "zh": "在俄亥俄州的米德尔敦，一家大型钢铁厂是该市最大的雇主，也是当地空气污染的最大来源。在拜登政府期间，该钢铁厂计划通过减少使用煤炭来清理其运营，但在特朗普总统执政下，这一计划发生了变化。米德尔敦现在是政府努力推动化石燃料的一个例子。阿勒格尼前线的里德·弗雷泽报道。"
+      },
+      {
+       "en": "REID FRAZIER, BYLINE: Donna Ballinger stands outside her house in Middletown, Ohio.",
+       "zh": "REID FRAZIER，署名：唐娜·巴林格站在她位于俄亥俄州米德尔敦的房子外面。"
+      },
+      {
+       "en": "FRAZIER: Through a thicket of trees, she points to the Middletown Works, a steel mill which rises several stories above her home.",
+       "zh": "弗雷泽：透过一片树丛，她指向米德尔顿工厂，一座比她家高出好几层的钢铁厂。"
+      },
+      {
+       "en": "FRAZIER: The plant makes steel the traditional way - using coke, a refined form of coal. That process emits a lot of air pollution, including carbon dioxide, which contributes to climate change. It also releases lots of soot, which drifts down onto Ballinger's neighborhood.",
+       "zh": "弗雷泽：这家工厂以传统方式生产钢铁——使用焦炭，一种精炼的煤形式。这个过程会排放大量空气污染物，包括导致气候变化的二氧化碳。它还会释放大量烟尘，飘落到巴林格的社区中。"
+      },
+      {
+       "en": "BALLINGER: It's the fallout that's on everything we own, cars, property, kids' toys. You can't touch anything. You can't open your windows.",
+       "zh": "巴林格：到处都是落下的辐射，我们拥有的一切，汽车、房产、孩子的玩具。你什么都不能碰。你不能开窗户。"
+      },
+      {
+       "en": "FRAZIER: That soot is bad for human health. According to the EPA, the tiny particles are linked to higher rates of heart and lung problems, including asthma. Ballinger eventually got so fed up with the air quality, she began working with the local Sierra Club to try to force the plant to clean up.",
+       "zh": "FRAZIER：那种烟尘对人体健康有害。根据美国环保署的数据，这些微小颗粒与心脏和肺部问题的发病率升高有关，包括哮喘。Ballinger 最终对空气质量感到非常不满，她开始与当地的塞拉俱乐部合作，试图迫使工厂进行清理。"
+      },
+      {
+       "en": "Then a few years ago, the steel mill did announce plans to cut its air pollution. Its owner, Cleveland-Cliffs, said it would convert to a new steelmaking process that doesn't use coal. Instead, it would switch to using natural gas or hydrogen. That would cut both the plant's local air pollution and its carbon footprint. That's important because the steel industry is a major source of climate pollution. CEO Lourenco Goncalves told investors at the time, hydrogen was the solution.",
+       "zh": "几年前，这家钢铁厂确实宣布了减少空气污染的计划。其所有者克利夫兰-克利夫斯公司表示，他们将转换为一种不使用煤的新炼钢工艺。相反，改用天然气或氢气。这将减少工厂的本地空气污染和碳足迹。这很重要，因为钢铁行业是产生气候污染的主要来源。当时，首席执行官洛伦索·贡萨尔维斯告诉投资者，氢气就是解决方案。"
+      },
+      {
+       "en": "LAURENCO GONCALVES: We believe hydrogen will be the true game changer for the decarbonization of steel.",
+       "zh": "劳伦科·贡萨尔维斯：我们相信氢气将成为钢铁脱碳的真正游戏改变者。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "plant",
+       "pos": "n.",
+       "zh": "工厂；植物",
+       "ex": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal.",
+       "forms": []
+      },
+      {
+       "w": "pollution",
+       "pos": "n.",
+       "zh": "污染",
+       "ex": "The switch would have cut hazardous air pollution — and greenhouse gas emissions.",
+       "forms": []
+      },
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "The switch would have cut hazardous air pollution — and greenhouse gas emissions.",
+       "forms": []
+      },
+      {
+       "w": "emission",
+       "pos": "n.",
+       "zh": "排放；排放物",
+       "ex": "The switch would have cut hazardous air pollution — and greenhouse gas emissions.",
+       "forms": [
+        "emissions"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "But that plan has changed under President Trump In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution.",
+       "forms": [
+        "changed"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "But that plan has changed under President Trump In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution.",
+       "forms": []
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "But that plan has changed under President Trump In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "Under the Biden administration, the mill had planned to clean up its operations by shifting away from coal, but that has changed under President Trump.",
+       "forms": []
+      },
+      {
+       "w": "shift",
+       "pos": "n.",
+       "zh": "转变；转移",
+       "ex": "Under the Biden administration, the mill had planned to clean up its operations by shifting away from coal, but that has changed under President Trump.",
+       "forms": [
+        "shifting"
+       ]
+      },
+      {
+       "w": "boost",
+       "pos": "v.",
+       "zh": "提振；推动",
+       "ex": "Middletown is now one example of the administration's efforts to boost fossil fuels.",
+       "forms": []
+      },
+      {
+       "w": "fossil",
+       "pos": "n.",
+       "zh": "化石",
+       "ex": "Middletown is now one example of the administration's efforts to boost fossil fuels.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "The Allegheny Front's Reid Frazier reports.",
+       "forms": [
+        "reports"
+       ]
+      }
+     ],
+     "homeWords": [
+      "plant",
+      "pollution",
+      "gas",
+      "emission",
+      "change"
+     ],
+     "keyVocab": [
+      "plant",
+      "pollution",
+      "gas",
+      "emission",
+      "change",
+      "president",
+      "local",
+      "administration"
+     ]
+    },
+    {
+     "id": "2026-11-29-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+     "dek": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+     "byline": "Jasmine Garsd",
+     "dateLabel": "2026-11-29",
+     "words": 364,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America. Within roughly 48 hours, donors had answered with more than a million dollars.",
+       "zh": "纽约——当纽约官员推迟了第100届梅西感恩节游行时，数百名参加活动的学生音乐家面临一个问题：如何支付在美国最昂贵城市中多停留两天的费用。在大约48小时内，捐助者已经捐赠了超过一百万美元。"
+      },
+      {
+       "en": "Citing safety concerns during a powerful storm system that hit the city on Thursday, city officials, the NYPD and Macy's announced that the parade would not go on as planned. It was rescheduled for Saturday, the first postponement in the event's century-long history.",
+       "zh": "由于周四袭击该市的强烈风暴系统涉及安全问题，市政府官员、纽约警察局和梅西百货宣布游行将不会按计划进行。游行已改期至周六，这是该活动百年历史上的首次推迟。"
+      },
+      {
+       "en": "For the marching bands, many with hundreds of members, that meant a financial scramble: lodging for a couple more nights, meals, and transportation. The University of Alabama's Million Dollar Band was among the seven bands that had to withdraw, and individual performers elsewhere also dropped out because they could not change their plans on short notice.",
+       "zh": "对于那些有数百名成员的行进乐队来说，这意味着一场经济上的奔波：多住几晚的住宿、餐饮以及交通费。阿拉巴马大学的百万美元乐队是七个不得不撤出的乐队之一，而其他地方的个别表演者也因为无法在短时间内改变计划而退出了。"
+      },
+      {
+       "en": "The University of Illinois' band, named the Marching Illini, due to make only their second appearance in the parade, announced Thursday that they needed $175,000 to cover the unexpected costs of keeping their 410 student performers in the city.",
+       "zh": "伊利诺伊大学的乐队，名为 Marching Illini，将仅第二次出现在游行中，于周四宣布，他们需要 175,000 美元来支付让他们的 410 名学生表演者留在城市的意外费用。"
+      },
+      {
+       "en": "By Friday, the band confirmed it had hit that goal, and ended up receiving over $350,000.",
+       "zh": "到星期五，乐队确认他们已经达到了那个目标，并最终获得了超过 35 万美元。"
+      },
+      {
+       "en": "Other bands raised even more. Pearland High School's marching band from Texas told CBS News that it had collected about $350,000 to keep its roughly 500 members in New York.",
+       "zh": "其他乐队筹集的更多。来自德克萨斯州的皮尔兰高中行进乐队告诉 CBS 新闻，他们已经筹集了大约 35 万美元，以维持其约 500 名成员在纽约的活动。"
+      },
+      {
+       "en": "According to a New York Post report, four bands - Pearland High, the Hawaii All-State Marching Band, Tennessee-based Dobyns-Bennett High School and the James F. Byrnes Rebel Regiment from South Carolina raised a total of $1.2 million to stay for the parade.",
+       "zh": "根据《纽约邮报》的报道，四支乐队——皮尔兰高中、夏威夷全州行进乐队、位于田纳西的多宾斯-贝内特高中以及来自南卡罗来纳州的詹姆斯·F·伯恩斯叛军团——筹集了总计120万美元以参加游行。"
+      },
+      {
+       "en": "Some bands also received an unexpected boost from airlines. In a statement to NPR, Bradford Yamamoto, the executive director of Nā Koa Aliʻi Hawaiʻi All-State Marching Band said: \"we met our goal and because of the support of our community and the help of companies like Alaska/Hawaiian Airlines, the Macy's Foundation, and American Savings Bank. But, it was really the grassroots support of everyday people donating on an average of $65. This immense effort by everyone ensured we could stay, march, and get home.\"",
+       "zh": "一些乐队也意外地得到了航空公司的支持。在接受NPR采访时，Nā Koa Aliʻi Hawaiʻi全州行进乐队执行董事布拉德福德·山本（Bradford Yamamoto）表示：“我们达到了目标，这要归功于我们社区的支持以及像阿拉斯加/夏威夷航空公司、梅西基金会和美国储蓄银行等公司的帮助。但真正让我们得以实现的，是日常人们平均捐赠65美元的基层支持。这种每个人的巨大努力确保了我们能够留下来、行进并安全回家。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "student",
+       "pos": "n.",
+       "zh": "学生",
+       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
+       "forms": []
+      },
+      {
+       "w": "musician",
+       "pos": "n.",
+       "zh": "音乐家",
+       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
+       "forms": [
+        "musicians"
+       ]
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Within roughly 48 hours, donors had answered with more than a million dollars.",
+       "forms": []
+      },
+      {
+       "w": "cite",
+       "pos": "v.",
+       "zh": "引用；援引",
+       "ex": "Citing safety concerns during a powerful storm system that hit the city on Thursday, city officials, the NYPD and Macy's announced that the parade would not go on as planned.",
+       "forms": [
+        "citing"
+       ]
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "Citing safety concerns during a powerful storm system that hit the city on Thursday, city officials, the NYPD and Macy's announced that the parade would not go on as planned.",
+       "forms": [
+        "announced"
+       ]
+      },
+      {
+       "w": "history",
+       "pos": "n.",
+       "zh": "历史",
+       "ex": "It was rescheduled for Saturday, the first postponement in the event's century-long history.",
+       "forms": []
+      },
+      {
+       "w": "financial",
+       "pos": "adj.",
+       "zh": "金融的；财务的",
+       "ex": "For the marching bands, many with hundreds of members, that meant a financial scramble: lodging for a couple more nights, meals, and transportation.",
+       "forms": []
+      },
+      {
+       "w": "scramble",
+       "pos": "n.",
+       "zh": "争抢；仓促应对",
+       "ex": "For the marching bands, many with hundreds of members, that meant a financial scramble: lodging for a couple more nights, meals, and transportation.",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "The University of Alabama's Million Dollar Band was among the seven bands that had to withdraw, and individual performers elsewhere also dropped out because they could not change their plans on short notice.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "The University of Alabama's Million Dollar Band was among the seven bands that had to withdraw, and individual performers elsewhere also dropped out because they could not change their plans on short notice.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "official",
+      "student",
+      "musician",
+      "problem",
+      "million"
+     ],
+     "keyVocab": [
+      "official",
+      "student",
+      "musician",
+      "problem",
+      "million",
+      "cite",
+      "announce",
+      "history"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "articles": [
@@ -4528,802 +5350,6 @@ window.__MERIDIAN_DATA__ = {
       "majority",
       "official",
       "change"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "articles": [
-    {
-     "id": "2026-11-22-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "What did Xi Jinping get from the bear hug with Trump at the Shenzhen summit?",
-     "dek": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/21/nx-s1-6048741/what-did-xi-jinping-get-from-the-bear-hug-with-trump-at-the-shenzhen-summit",
-     "byline": "Rob Schmitz",
-     "dateLabel": "2026-11-22",
-     "words": 393,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-       "zh": "美国国家公共电台（NPR）的罗伯·施密茨（Rob Schmitz）与马里兰大学公共政策学院中美关系项目主任罗伯特·戴利（Robert Daly）就特朗普总统本周对中国的访问进行了访谈。"
-      },
-      {
-       "en": "When the president goes on a big diplomatic trip, it's not always clear what's happening in all those meetings they go to. That was true during President Trump's trip to China this week, but there were intriguing public moments.",
-       "zh": "当总统进行重大外交访问时，他所参加的所有会议的具体情况并不总是很清楚。本周特朗普总统访华期间也是如此，但也有一些引人注目的公开场合。"
-      },
-      {
-       "en": "SCHMITZ: A group of children chanted, warm welcome, over and over, as Xi Jinping met Trump on the tarmac. Now add a third leader to the mix.",
-       "zh": "SCHMITZ：习近平在停机坪上与特朗普会面时，一群孩子一遍又一遍地高呼“热烈欢迎”。现在，再加入第三位领导人。"
-      },
-      {
-       "en": "SCHMITZ: That was Vladimir Putin, who's also a friend of Xi Jinping's, though the two may preside over an uneasy alliance. The stakes were high. Trump is looking for a breakthrough on nuclear weapons control. The U.S. and China are in a faceoff over AI, and a deal to end the bloodshed in Ukraine has been elusive.",
-       "zh": "SCHMITZ：那是弗拉基米尔·普京，他也是习近平的朋友，尽管两人可能领导着一个并不稳固的联盟。利害关系重大。特朗普正在寻求在核武器控制方面取得突破。美国和中国正在人工智能问题上针锋相对，而结束乌克兰流血冲突的协议一直遥不可及。"
-      },
-      {
-       "en": "Now that the summit's over, we're joined by someone who can help make sense of what happened. Robert Daly was a U.S. foreign service officer in China and now directs the program on U.S.-China relations at the University of Maryland School of Public Policy. And he's here with me in the studio. Welcome.",
-       "zh": "峰会已经结束，现在我们请来了一位嘉宾，他将帮助我们理解峰会期间发生的事情。罗伯特·戴利曾是美国驻华外交官，现任马里兰大学公共政策学院中美关系项目主任。他现在和我一起在演播室。欢迎。"
-      },
-      {
-       "en": "DALY: Xi Jinping - as always, his first goal is performative. It is to have the Chinese people see him as a world leader, beneficent, competent, hosting others who are coming somewhat cap in hand, at least in a very friendly way, to China. There's a very ancient saying in Chinese, (speaking Chinese), which means the 10,000 kingdoms all come to the center here. And Xi has been hosting an awful lot of leaders recently.",
-       "zh": "戴利：习近平——一如既往，他的首要目标是表演性。那就是让中国人民将他视为一位仁慈、干练的世界领袖，接待那些多少有些低声下气地、至少是以非常友好的方式前来中国的其他国家领导人。中国有一句非常古老的俗语，（用中文说），意思是万国来朝。习近平最近接待了非常多的领导人。"
-      },
-      {
-       "en": "DALY: He did very well from the Chinese point of view. I think that the hug of Donald Trump - we tend to see that from an American point of view as being friendly. Now, whether that's performative, friendship or truly felt is only for them to say. But for the Chinese, that's an unusually warm and humanizing move for Xi. Even the Chinese people will complain that their leaders are often too stayed, too in control. And this warmth, I think, also makes him look good, as does all the formal ceremony.",
-       "zh": "戴利：从中国的角度来看，他做得非常好。我认为，唐纳德·特朗普的拥抱——我们倾向于从美国的角度来看待这一举动，认为这是友好的表现。至于那是表演性的友谊还是真情实感，只有他们自己知道。但对于中国人来说，这是习近平一个非常热情、富有亲和力的举动。就连中国人民也会抱怨说，他们的领导人往往过于拘谨，过于克制。我认为，这种热情也让他看起来很棒，所有正式的仪式也是如此。"
-      },
-      {
-       "en": "SCHMITZ: We also had Vladimir Putin there, the president of Russia. What was his goal at this meeting?",
-       "zh": "SCHMITZ：俄罗斯总统弗拉基米尔·普京也在场。他在这次会议上的目标是什么？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-       "forms": []
-      },
-      {
-       "w": "school",
-       "pos": "n.",
-       "zh": "学校",
-       "ex": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-       "forms": []
-      },
-      {
-       "w": "policy",
-       "pos": "n.",
-       "zh": "政策；方针",
-       "ex": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "Now add a third leader to the mix.",
-       "forms": [
-        "leaders"
-       ]
-      },
-      {
-       "w": "alliance",
-       "pos": "n.",
-       "zh": "联盟",
-       "ex": "SCHMITZ: That was Vladimir Putin, who's also a friend of Xi Jinping's, though the two may preside over an uneasy alliance.",
-       "forms": []
-      },
-      {
-       "w": "nuclear",
-       "pos": "adj.",
-       "zh": "核的；核能的",
-       "ex": "Trump is looking for a breakthrough on nuclear weapons control.",
-       "forms": []
-      },
-      {
-       "w": "foreign",
-       "pos": "adj.",
-       "zh": "外国的",
-       "ex": "foreign service officer in China and now directs the program on U.S.-China relations at the University of Maryland School of Public Policy.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "foreign service officer in China and now directs the program on U.S.-China relations at the University of Maryland School of Public Policy.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "university",
-      "school",
-      "public",
-      "policy",
-      "president"
-     ],
-     "keyVocab": [
-      "university",
-      "school",
-      "public",
-      "policy",
-      "president",
-      "leader",
-      "alliance",
-      "nuclear"
-     ]
-    },
-    {
-     "id": "2026-11-22-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "The AI boom had a really bad week — and it's raising loud alarms",
-     "dek": "A yearslong AI boom showed signs of unraveling this week in spectacular fashion.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/21/nx-s1-6048729/ai-stock-markets-anthropic-nvidia",
-     "byline": "Rafael Nam",
-     "dateLabel": "2026-11-22",
-     "words": 257,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "A yearslong AI boom showed signs of unraveling this week in spectacular fashion.",
-       "zh": "持续多年的AI热潮本周以戏剧性的方式显现出衰退的迹象。"
-      },
-      {
-       "en": "AI-related stocks have powered markets to record highs and helped support the broader economy. But investors now fear that a potential bubble in the sector could be bursting, which could spark wider financial repercussions.",
-       "zh": "与人工智能相关的股票推动市场创下历史新高，并有助于支撑更广泛的经济。但投资者现在担心该行业的潜在泡沫可能破裂，这可能会引发更广泛的金融影响。"
-      },
-      {
-       "en": "Here's what to know about the week in AI and why alarm bells are ringing",
-       "zh": "以下是本周人工智能领域值得关注的动态，以及为何警钟正在敲响。"
-      },
-      {
-       "en": "Investors were hoping the stock market debut of AI giant Anthropic this week would provide a boost to the markets. Instead, the entire stock market got pummeled on Friday, sparking one of the worst weeks that Wall Street has seen in quite some time.",
-       "zh": "投资者曾希望，人工智能巨头Anthropic本周的股市首秀将提振市场。然而，整个股市周五却遭遇重挫，引发了华尔街一段时间以来最糟糕的一周。"
-      },
-      {
-       "en": "The tech-heavy Nasdaq dropped 10% for the week, its worst performance since the onset of COVID-19 pandemic lockdowns in March 2020. Even Anthropic, which gained 17% on its debut, ended up slumping more than 8% to close near its IPO price on Friday.",
-       "zh": "科技股为主的纳斯达克指数本周下跌 10%，这是自 2020 年 3 月新冠疫情封锁开始以来的最差表现。即使是首日上涨 17% 的 Anthropic，最终也下跌了 8% 以上，周五收盘时接近其 IPO 价格。"
-      },
-      {
-       "en": "Meanwhile, both the S&P 500 and the Dow Jones Industrial Average entered a correction as of the close of trade on Friday, meaning a drop of 10% from their recent highs.",
-       "zh": "与此同时，截至周五收盘，标准普尔500指数和道琼斯工业平均指数均进入回调区间，这意味着较近期高点下跌了10%。"
-      },
-      {
-       "en": "It's the culmination of weeks of fears that have been building up about the sustainability of the AI trade.",
-       "zh": "这是对人工智能板块可持续性数周来不断积累的担忧情绪的最终爆发。"
-      },
-      {
-       "en": "Back in September, the Federal Reserve raised interest rates for the first time in over three years. That poses a big challenge to AI companies because they still need to borrow billions of dollars to do things like build out data centers that power the growth of their technologies. Higher interest rates make borrowing more expensive for them.",
-       "zh": "早在9月份，美联储就迎来了三年多以来的首次加息。这对人工智能公司构成了巨大挑战，因为它们仍需要借贷数十亿美元来开展各种工作，例如建设数据中心，为它们的技术发展提供动力。利率的提高使他们的借贷成本更高。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "boom",
-       "pos": "n.",
-       "zh": "繁荣；激增",
-       "ex": "A yearslong AI boom showed signs of unraveling this week in spectacular fashion.",
-       "forms": []
-      },
-      {
-       "w": "fashion",
-       "pos": "n.",
-       "zh": "时尚；时装",
-       "ex": "A yearslong AI boom showed signs of unraveling this week in spectacular fashion.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "AI-related stocks have powered markets to record highs and helped support the broader economy.",
-       "forms": [
-        "powered"
-       ]
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "AI-related stocks have powered markets to record highs and helped support the broader economy.",
-       "forms": [
-        "markets"
-       ]
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "AI-related stocks have powered markets to record highs and helped support the broader economy.",
-       "forms": []
-      },
-      {
-       "w": "economy",
-       "pos": "n.",
-       "zh": "经济",
-       "ex": "AI-related stocks have powered markets to record highs and helped support the broader economy.",
-       "forms": []
-      },
-      {
-       "w": "investor",
-       "pos": "n.",
-       "zh": "投资者",
-       "ex": "But investors now fear that a potential bubble in the sector could be bursting, which could spark wider financial repercussions.",
-       "forms": [
-        "investors"
-       ]
-      },
-      {
-       "w": "bubble",
-       "pos": "n.",
-       "zh": "泡沫",
-       "ex": "But investors now fear that a potential bubble in the sector could be bursting, which could spark wider financial repercussions.",
-       "forms": []
-      },
-      {
-       "w": "spark",
-       "pos": "v.",
-       "zh": "引发；点燃",
-       "ex": "But investors now fear that a potential bubble in the sector could be bursting, which could spark wider financial repercussions.",
-       "forms": [
-        "sparking"
-       ]
-      },
-      {
-       "w": "financial",
-       "pos": "adj.",
-       "zh": "金融的；财务的",
-       "ex": "But investors now fear that a potential bubble in the sector could be bursting, which could spark wider financial repercussions.",
-       "forms": []
-      },
-      {
-       "w": "boost",
-       "pos": "v.",
-       "zh": "提振；推动",
-       "ex": "Here's what to know about the week in AI and why alarm bells are ringing Investors were hoping the stock market debut of AI giant Anthropic this week would provide a boost to the markets.",
-       "forms": []
-      },
-      {
-       "w": "pandemic",
-       "pos": "n.",
-       "zh": "大流行病",
-       "ex": "The tech-heavy Nasdaq dropped 10% for the week, its worst performance since the onset of COVID-19 pandemic lockdowns in March 2020.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "boom",
-      "fashion",
-      "power",
-      "market",
-      "support"
-     ],
-     "keyVocab": [
-      "boom",
-      "fashion",
-      "power",
-      "market",
-      "support",
-      "economy",
-      "investor",
-      "bubble"
-     ]
-    },
-    {
-     "id": "2026-11-22-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Google employees protest AI in schools policy",
-     "dek": "More than 550 Google employees signed a petition to allow schools access to Search without AI. Parents and educators protested outside Google offices in 6 cities last week for the same ask.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/21/nx-s1-6048599/google-employees-protest-ai-in-schools-policy",
-     "byline": "Sequoia Carrillo",
-     "dateLabel": "2026-11-22",
-     "words": 459,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "More than 550 Google employees signed a petition to allow schools access to Search without AI. Parents and educators protested outside Google offices in 6 cities last week for the same ask.",
-       "zh": "550多名谷歌员工签署了一份请愿书，要求允许学校使用不含人工智能的搜索功能。上周，家长和教育工作者在6个城市的谷歌办事处外举行抗议，提出同样的要求。"
-      },
-      {
-       "en": "Parents and educators want Google to provide an AI-free version of the search engine for students. The backlash started after the company announced that they would not unbundle AI from their tools for education. Now some Google employees are joining in the push to provide AI-free access to students. NPR education reporter Sequoia Carrillo is following the story. She joins us now. Hey, Sequoia.",
-       "zh": "家长和教育工作者希望Google为学生提供无人工智能版本的搜索引擎。在该公司宣布不会将其教育工具与人工智能分离后，反弹情绪开始出现。现在，一些谷歌员工也加入到推动为学生提供无人工智能访问的行列中来。NPR教育记者Sequoia Carrillo正在跟进此事。她现在加入了我们的节目。嗨，Sequoia。"
-      },
-      {
-       "en": "SCHMITZ: So parents have mixed feelings, obviously, about using AI in the classroom. Why is Google taking such a firm stance on this?",
-       "zh": "SCHMITZ：显然，家长们对于在课堂上使用人工智能持喜忧参半的态度。为什么Google在这方面态度如此坚决？"
-      },
-      {
-       "en": "CARRILLO: I think mixed feelings is actually kind of a nice read of the situation. I've pretty much only talked to very angry parents, and we have a lot of very angry legislators, too, at the state and at national levels. Why Google's taking such a firm stance? There's no clear answer. I mean, some will point you to the fact that Google's very heavily invested in AI, and they want schools to be just as invested in it.",
-       "zh": "CARRILLO：我认为“喜忧参半”其实是对当前情况的恰当描述。我几乎只和非常愤怒的家长谈过，在州一级和国家一级，我们也有很多非常愤怒的立法者。为什么谷歌要采取如此强硬的立场？没有明确的答案。我的意思是，有些人会告诉你，Google在人工智能方面投入了大量资金，他们希望学校也能像他们一样投入大量资金。"
-      },
-      {
-       "en": "And I actually spoke to some people who pointed me towards two court cases earlier this year. Google got those dismissed by arguing that AI Overview and their search function are one tool. And those dismissals might mean that breaking them up could potentially be legally difficult for them. And when I talk to Google, they would not give us comments. So who is to say right now?",
-       "zh": "我实际上和一些人聊过，他们向我提到了今年早些时候的两起法院案件。Google通过辩称AI Overview和他们的搜索功能是一个工具，使这两起案件被驳回。这些驳回可能意味着，从法律上来说，将它们拆分可能对他们来说有难度。当我与Google沟通时，他们不愿向我们发表评论。所以现在谁能说得准呢？"
-      },
-      {
-       "en": "SCHMITZ: That's really interesting. So it sounds like Google has sort of backed itself into a legal corner on this issue, and it sounds like Google's own employees are angry about this.",
-       "zh": "SCHMITZ：这真有意思。听起来在这个问题上，谷歌似乎把自己逼进了法律的死胡同，而且谷歌自己的员工对此也很不满。"
-      },
-      {
-       "en": "CARRILLO: Yes. So Google employees are now weighing in. A small percentage signed a petition to allow schools the option to use search without AI overview, and the union for Google employees says that they're worried that this could damage the company's reputation among students and teachers and end up with schools ultimately shutting out Google's products altogether. There is some merit to that. Earlier this month, we saw protests across the country outside of Google offices because of this exact stance.",
-       "zh": "CARRILLO：是的。所以现在Google的员工正在发表意见。一小部分员工签署了一份请愿书，要求允许学校选择使用不带AI概览的搜索功能。Google员工工会表示，他们担心这可能会损害公司在学生和教师中的声誉，最终导致学校彻底弃用Google的产品。这种说法有一定道理。本月早些时候，我们看到正是因为这一立场，全国各地在谷歌办事处外发生了抗议活动。"
-      },
-      {
-       "en": "SCHMITZ: So what are schools doing to prepare for this change?",
-       "zh": "SCHMITZ：那么，学校正在采取哪些措施来为这一变化做好准备？"
-      },
-      {
-       "en": "CARRILLO: People are definitely finding workarounds, and if they haven't already found it, they're definitely working on it. They say something as simple as the Chrome extension might be able to help districts keep the search engine. Fairfax County, a very large, well-funded district in Northern Virginia, was actually already doing this. They're piloting a kind of ad-blocking-type tool for AI on their school devices that they developed.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "employee",
-       "pos": "n.",
-       "zh": "雇员",
-       "ex": "More than 550 Google employees signed a petition to allow schools access to Search without AI.",
-       "forms": [
-        "employees"
-       ]
-      },
-      {
-       "w": "school",
-       "pos": "n.",
-       "zh": "学校",
-       "ex": "More than 550 Google employees signed a petition to allow schools access to Search without AI.",
-       "forms": [
-        "schools"
-       ]
-      },
-      {
-       "w": "protest",
-       "pos": "n.",
-       "zh": "抗议",
-       "ex": "Parents and educators protested outside Google offices in 6 cities last week for the same ask.",
-       "forms": [
-        "protested",
-        "protests"
-       ]
-      },
-      {
-       "w": "student",
-       "pos": "n.",
-       "zh": "学生",
-       "ex": "Parents and educators want Google to provide an AI-free version of the search engine for students.",
-       "forms": [
-        "students"
-       ]
-      },
-      {
-       "w": "announce",
-       "pos": "v.",
-       "zh": "宣布；公布",
-       "ex": "The backlash started after the company announced that they would not unbundle AI from their tools for education.",
-       "forms": [
-        "announced"
-       ]
-      },
-      {
-       "w": "education",
-       "pos": "n.",
-       "zh": "教育",
-       "ex": "The backlash started after the company announced that they would not unbundle AI from their tools for education.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "I've pretty much only talked to very angry parents, and we have a lot of very angry legislators, too, at the state and at national levels.",
-       "forms": []
-      },
-      {
-       "w": "level",
-       "pos": "n.",
-       "zh": "水平；层级",
-       "ex": "I've pretty much only talked to very angry parents, and we have a lot of very angry legislators, too, at the state and at national levels.",
-       "forms": [
-        "levels"
-       ]
-      },
-      {
-       "w": "court",
-       "pos": "n.",
-       "zh": "法院；法庭",
-       "ex": "And I actually spoke to some people who pointed me towards two court cases earlier this year.",
-       "forms": []
-      },
-      {
-       "w": "dismiss",
-       "pos": "v.",
-       "zh": "驳回；不予理会",
-       "ex": "Google got those dismissed by arguing that AI Overview and their search function are one tool.",
-       "forms": [
-        "dismissed"
-       ]
-      },
-      {
-       "w": "argue",
-       "pos": "v.",
-       "zh": "主张；争论",
-       "ex": "Google got those dismissed by arguing that AI Overview and their search function are one tool.",
-       "forms": [
-        "arguing"
-       ]
-      },
-      {
-       "w": "comment",
-       "pos": "n.",
-       "zh": "评论；意见",
-       "ex": "And when I talk to Google, they would not give us comments.",
-       "forms": [
-        "comments"
-       ]
-      }
-     ],
-     "homeWords": [
-      "employee",
-      "school",
-      "protest",
-      "student",
-      "announce"
-     ],
-     "keyVocab": [
-      "employee",
-      "school",
-      "protest",
-      "student",
-      "announce",
-      "education",
-      "national",
-      "level"
-     ]
-    },
-    {
-     "id": "2026-11-22-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Senate permitting bill speeds up renewables, divides greens over oil and gas",
-     "dek": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/21/nx-s1-6046482/senate-permitting-bill-speeds-up-renewables-divides-greens-over-oil-and-gas",
-     "byline": "Matthew Brown",
-     "dateLabel": "2026-11-22",
-     "words": 355,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "zh": ""
-      },
-      {
-       "en": "This week, the Senate passed a bipartisan bill that's meant to speed up construction of new energy infrastructure projects. It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters. But this bill divides Democrats and some of their key allies. NPR political reporter Matthew Brown joins us now. Matthew, thanks so much for being with us.",
-       "zh": ""
-      },
-      {
-       "en": "SIMON: So this bill is a rare example of bipartisan support. How did it come together?",
-       "zh": ""
-      },
-      {
-       "en": "BROWN: Well, lawmakers say they heard loud and clear that cost-of-living concerns are a top priority for Americans. This bill was co-sponsored by two Democrats and two Republicans and seeks to address those concerns by cutting or streamlining a lot of the regulations that many projects have to go through before they can be built. These are really complicated projects and can take years, sometimes even more than a decade, before they're finished. The idea is that if Congress cuts a lot of the red tape here, then more of these projects will be built, more energy will be produced and prices would then hopefully go down for Americans.",
-       "zh": ""
-      },
-      {
-       "en": "Here's one of the bill's authors, West Virginia Republican Shelley Moore Capito, talking up the bill on the Senate floor ahead of its final passage.",
-       "zh": ""
-      },
-      {
-       "en": "SHELLEY MOORE CAPITO: American people have used their voices, and they've made them clear. And we must listen. They deserve bipartisan solutions that make life more affordable. That's what this bill does.",
-       "zh": ""
-      },
-      {
-       "en": "SIMON: But, Matthew, how would this bill make life more affordable?",
-       "zh": ""
-      },
-      {
-       "en": "BROWN: Well, this would rewrite some of the nation's most important environmental laws - things like the National Environmental Policy Act, the Clean Water Act and the Endangered Species Act. It's really worth emphasizing these are bedrock protections that have been on the books for decades, and they were designed to make sure that things like animal species, local ecosystems and archaeological sites aren't damaged by development.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "reform",
-       "pos": "n.",
-       "zh": "改革",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "renewable",
-       "pos": "adj.",
-       "zh": "可再生的",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "This week, the Senate passed a bipartisan bill that's meant to speed up construction of new energy infrastructure projects.",
-       "forms": []
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
-       "forms": [
-        "elections"
-       ]
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
-       "forms": [
-        "rising"
-       ]
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
-       "forms": [
-        "costs"
-       ]
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "SIMON: So this bill is a rare example of bipartisan support.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "reform",
-      "senate",
-      "renewable",
-      "energy",
-      "oil"
-     ],
-     "keyVocab": [
-      "reform",
-      "senate",
-      "renewable",
-      "energy",
-      "oil",
-      "gas",
-      "industry",
-      "infrastructure"
-     ]
-    },
-    {
-     "id": "2026-11-22-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Paolo Bulgari, who turned a family jewelry business into a global brand, dies at 89",
-     "dek": "ATHENS, Greece (AP) — Paolo Bulgari, the grandson of a Greek silversmith who helped transform the family jewelry business into a global luxury brand synonymous with Italian glamour and design, has…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/21/g-s1-154971/bulgari-jewelry-obit",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-11-22",
-     "words": 315,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "ATHENS, Greece (AP) — Paolo Bulgari, the grandson of a Greek silversmith who helped transform the family jewelry business into a global luxury brand synonymous with Italian glamour and design, has died. He was 89.",
-       "zh": ""
-      },
-      {
-       "en": "His family announced his death Saturday, describing him as \"the greatest jeweler of our time\" and praising his humanity and entrepreneurial talent.",
-       "zh": ""
-      },
-      {
-       "en": "Bulgari presided for decades over a brand celebrated by supermodels, Hollywood stars and collectors for its bold designs and distinctive use of color.",
-       "zh": ""
-      },
-      {
-       "en": "Born in Rome in 1937, he was the grandson of Sotirios Voulgaris, who founded the jewelry business after leaving Greece. Originally from Paramythia, a mountain village in the Epirus region of northwestern Greece renowned for its silver jewelry, Voulgaris fled Ottoman rule and settled in Naples before opening a shop in Rome, adapting both his craft and his family name to his new home.",
-       "zh": ""
-      },
-      {
-       "en": "Paolo Bulgari joined the family business shortly after leaving school. Working alongside his father, Giorgio, he initially focused on precious stones, developing an expertise in gemstones that would inform his work as a designer and businessman throughout his career.",
-       "zh": ""
-      },
-      {
-       "en": "Turning away from the delicate aesthetic associated with Parisian jewelry houses, the Bulgari family embraced bold gemstones, rich yellow gold, generous proportions and unexpected combinations of color. Drawing inspiration from ancient Rome and Italy's artistic heritage, the distinctive style helped set the brand apart internationally.",
-       "zh": ""
-      },
-      {
-       "en": "Alongside his brother Nicola and nephew Francesco Trapani, Bulgari led the company's expansion into major luxury markets, opening stores in New York, Paris, Geneva and Monte Carlo. The business diversified beyond jewelry into watches, perfumes, leather goods and, eventually, hotels.",
-       "zh": ""
-      },
-      {
-       "en": "Heading the group since the mid-1980s, Bulgari guided the company through a period of significant international growth. Its jewelry was a fixture on celebrities spanning from Elizabeth Taylor to Zendaya. Tall and silver-haired, he occasionally appeared alongside the stars wearing his creations, maintaining a characteristically reserved presence.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "ATHENS, Greece (AP) — Paolo Bulgari, the grandson of a Greek silversmith who helped transform the family jewelry business into a global luxury brand synonymous with Italian glamour and design, has died.",
-       "forms": []
-      },
-      {
-       "w": "global",
-       "pos": "adj.",
-       "zh": "全球的",
-       "ex": "ATHENS, Greece (AP) — Paolo Bulgari, the grandson of a Greek silversmith who helped transform the family jewelry business into a global luxury brand synonymous with Italian glamour and design, has died.",
-       "forms": []
-      },
-      {
-       "w": "announce",
-       "pos": "v.",
-       "zh": "宣布；公布",
-       "ex": "His family announced his death Saturday, describing him as \"the greatest jeweler of our time\" and praising his humanity and entrepreneurial talent.",
-       "forms": [
-        "announced"
-       ]
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "His family announced his death Saturday, describing him as \"the greatest jeweler of our time\" and praising his humanity and entrepreneurial talent.",
-       "forms": [
-        "describing"
-       ]
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "Originally from Paramythia, a mountain village in the Epirus region of northwestern Greece renowned for its silver jewelry, Voulgaris fled Ottoman rule and settled in Naples before opening a shop in Rome, adapting both his craft and his family name to his new home.",
-       "forms": []
-      },
-      {
-       "w": "school",
-       "pos": "n.",
-       "zh": "学校",
-       "ex": "Paolo Bulgari joined the family business shortly after leaving school.",
-       "forms": []
-      },
-      {
-       "w": "career",
-       "pos": "n.",
-       "zh": "职业；生涯",
-       "ex": "Working alongside his father, Giorgio, he initially focused on precious stones, developing an expertise in gemstones that would inform his work as a designer and businessman throughout his career.",
-       "forms": []
-      },
-      {
-       "w": "aesthetic",
-       "pos": "n.",
-       "zh": "美学；审美",
-       "ex": "Turning away from the delicate aesthetic associated with Parisian jewelry houses, the Bulgari family embraced bold gemstones, rich yellow gold, generous proportions and unexpected combinations of color.",
-       "forms": []
-      },
-      {
-       "w": "heritage",
-       "pos": "n.",
-       "zh": "遗产；传承",
-       "ex": "Drawing inspiration from ancient Rome and Italy's artistic heritage, the distinctive style helped set the brand apart internationally.",
-       "forms": []
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "Alongside his brother Nicola and nephew Francesco Trapani, Bulgari led the company's expansion into major luxury markets, opening stores in New York, Paris, Geneva and Monte Carlo.",
-       "forms": [
-        "markets"
-       ]
-      },
-      {
-       "w": "significant",
-       "pos": "adj.",
-       "zh": "显著的；重要的",
-       "ex": "Heading the group since the mid-1980s, Bulgari guided the company through a period of significant international growth.",
-       "forms": []
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "Heading the group since the mid-1980s, Bulgari guided the company through a period of significant international growth.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "family",
-      "global",
-      "announce",
-      "describe",
-      "region"
-     ],
-     "keyVocab": [
-      "family",
-      "global",
-      "announce",
-      "describe",
-      "region",
-      "school",
-      "career",
-      "aesthetic"
      ]
     }
    ]
