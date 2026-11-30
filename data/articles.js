@@ -1,6 +1,689 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-11-29T07:47:12.820750+00:00",
+ "updated": "2026-11-30T08:48:28.093562+00:00",
  "days": [
+  {
+   "date": "2026-11-30",
+   "articles": [
+    {
+     "id": "2026-11-30-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Communities say race for Congo's cobalt is poisoning their lives",
+     "dek": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+     "byline": "Emmet Livingstone",
+     "dateLabel": "2026-11-30",
+     "words": 338,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+       "zh": "随着全球大国争夺刚果的钴，生活在矿区阴影下的社区正在为正义而斗争，他们称有毒污染正在破坏他们的健康并夺走生命。"
+      },
+      {
+       "en": "Dozens of people in the Democratic Republic of Congo are suing a Chinese mining company. They blame the multinational firm for serious health problems caused by mining pollution. Congo produces more than 70% of the world's cobalt to make rechargeable batteries. Local residents say they are paying the price. Emmet Livingstone reports.",
+       "zh": "在刚果民主共和国，数十人正在起诉一家中国矿业公司。他们指责这家跨国公司因采矿污染导致严重的健康问题。刚果生产全球超过70%的钴，用于制造可充电电池。当地居民表示，他们正在为此付出代价。埃米特·利文斯通报道。"
+      },
+      {
+       "en": "EMMET LIVINGSTONE, BYLINE: Kolwezi is a boom town in a country better known for its poverty. On the road out of town, there are endless trucks weighed down with cobalt and copper beginning a journey that, for the most part, ends in China.",
+       "zh": "埃米特·利文斯通，署名：科尔韦齐是一个繁荣的城镇，而这个国家更以贫困闻名。在出城的路上，排满了装载着钴和铜的卡车，开始一段旅程，而大部分的旅程最终都将抵达中国。"
+      },
+      {
+       "en": "LIVINGSTONE: But behind the frenetic industrial activity is toxic pollution, and in Kolwezi, you can taste it in the air.",
+       "zh": "利文斯通：但是在狂热的工业活动背后，是有毒的污染，在科尔韦齐，你甚至可以在空气中尝到它。"
+      },
+      {
+       "en": "LIVINGSTONE: This man is among 27 people who have taken a mining company and the Congolese government to court, accusing both of responsibility for the environmental damage. He lives in a small community next to COMMUS, a copper and cobalt mine owned by the Chinese multinational Zijin.",
+       "zh": "利文斯通：这个人是27人中的一员，他们将一家采矿公司和刚果政府告上法庭，指责双方对环境破坏负有责任。他住在COMMUS旁边的一个小社区，该矿是由中国跨国公司紫金集团拥有的铜钴矿。"
+      },
+      {
+       "en": "LIVINGSTONE: He says that people often break out in itchy hives and that children suffer from headaches and nosebleeds. Like other claimants, he has asked NPR not to identify him, fearing retribution from the company or government. Although their names are public in court documents, the claimants want to avoid further exposure.",
+       "zh": "利文斯通：他说人们经常出现瘙痒的荨麻疹，孩子们还会头痛和流鼻血。像其他索赔人一样，他要求 NPR 不透露他的身份，担心公司或政府的报复。尽管他们的名字在法庭文件中是公开的，索赔人仍希望避免进一步曝光。"
+      },
+      {
+       "en": "LIVINGSTONE: According to research published in June by the organization Source International, the area around the COMMUS mine has double the recommended levels of fine particulate matter in the air. This is particularly dangerous to pregnant women and young children. Local nurse Heritier Bukassa practices in a clinic right below a towering mountain of mine tailings. He says health problems are ubiquitous.",
+       "zh": "利文斯通：根据国际组织Source International在六月发布的研究，COMMUS矿周围地区的空气中细颗粒物含量是推荐水平的两倍。这对孕妇和幼儿尤其危险。当地护士赫里蒂耶·布卡萨在一个位于高耸矿渣山脚下的诊所工作。他说健康问题普遍存在。"
+      },
+      {
+       "en": "LIVINGSTONE: \"You'll see people using knives to scratch themselves to relieve the itching,\" he says. Bukassa also points to frequent miscarriages, as well as babies who are born with cleft palates.",
+       "zh": "利文斯通：“你会看到有人用刀子挠自己以缓解瘙痒，”他说。布卡萨还提到频繁的流产，以及出生时有腭裂的婴儿。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "global",
+       "pos": "adj.",
+       "zh": "全球的",
+       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+       "forms": [
+        "powers"
+       ]
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+       "forms": [
+        "communities"
+       ]
+      },
+      {
+       "w": "pollution",
+       "pos": "n.",
+       "zh": "污染",
+       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+       "forms": []
+      },
+      {
+       "w": "health",
+       "pos": "n.",
+       "zh": "健康；卫生",
+       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+       "forms": []
+      },
+      {
+       "w": "claim",
+       "pos": "v.",
+       "zh": "声称；主张",
+       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+       "forms": [
+        "claiming"
+       ]
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "They blame the multinational firm for serious health problems caused by mining pollution.",
+       "forms": [
+        "problems"
+       ]
+      },
+      {
+       "w": "battery",
+       "pos": "n.",
+       "zh": "电池",
+       "ex": "Congo produces more than 70% of the world's cobalt to make rechargeable batteries.",
+       "forms": [
+        "batteries"
+       ]
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "Local residents say they are paying the price.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "Local residents say they are paying the price.",
+       "forms": [
+        "residents"
+       ]
+      },
+      {
+       "w": "price",
+       "pos": "n.",
+       "zh": "价格",
+       "ex": "Local residents say they are paying the price.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Emmet Livingstone reports.",
+       "forms": [
+        "reports"
+       ]
+      }
+     ],
+     "homeWords": [
+      "global",
+      "power",
+      "community",
+      "pollution",
+      "health"
+     ],
+     "keyVocab": [
+      "global",
+      "power",
+      "community",
+      "pollution",
+      "health",
+      "claim",
+      "problem",
+      "battery"
+     ]
+    },
+    {
+     "id": "2026-11-30-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+     "dek": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+     "byline": "Emily Feng",
+     "dateLabel": "2026-11-30",
+     "words": 240,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+       "zh": "许多购物者在这个节日期间通过在二手店购物来应对高物价。NPR的艾米莉·冯与《邮报》记者玛吉·彭曼一起访问了华盛顿特区的菲亚·托马斯的二手商店。"
+      },
+      {
+       "en": "Shopping during the holiday season doesn't have to mean something new. Thrift stores and secondhand sellers are trying to turn Christmas into Thriftmas.",
+       "zh": "在假日季节购物并不一定意味着购买全新的东西。二手商店和二手卖家正试图将圣诞节变成“节省圣诞”."
+      },
+      {
+       "en": "FENG: And we are hanging out among the racks at Fia's Fabulous Finds, a thrift shop right here in Washington, D.C. Owner Fia Thomas fills up her shop from yard sales and estate sales, and she's right here next to me. Fia...",
+       "zh": "FENG：我们正在华盛顿特区这家名为 Fia's Fabulous Finds 的二手商店里逛店。店主 Fia Thomas 会从庭院甩卖和遗产甩卖中补充她的商店，而她就坐在我旁边。Fia…"
+      },
+      {
+       "en": "FENG: ...Tell me, is secondhand shopping getting more popular?",
+       "zh": "FENG: ...告诉我，二手购物越来越流行了吗？"
+      },
+      {
+       "en": "THOMAS: Shopping is definitely getting more popular. People are really trying to find economical ways to find good-quality pieces. But honestly, it is just the right thing to do from a sustainability standpoint. I'm finding it to be trending right now - thrifting, secondhand flea markets, estate sales, buying on Vinted and Poshmark and all those other platforms.",
+       "zh": "托马斯：购物确实越来越受欢迎。人们真的在努力寻找经济实惠又高质量的商品。不过，说实话，从可持续性的角度来看，这确实是正确的做法。我发现这现在很流行——二手店、电跳蚤市场、遗产拍卖，在 Vinted 和 Poshmark 以及所有其他平台上购物。"
+      },
+      {
+       "en": "THOMAS: Oh, my goodness. I did. I have to even mention that? It is so much more.",
+       "zh": "托马斯：哦，我的天哪。我真的说了。我甚至需要提到这个吗？这远不止如此。"
+      },
+      {
+       "en": "THOMAS: And it's my therapy. It's so much fun because you never know what you're going to find. It's always like going on a treasure hunt, and it's always something that could possibly be the most unique thing you've ever - you saw.",
+       "zh": "托马斯：这是我的疗法。这太有趣了，因为你永远不知道会发现什么。总是像在进行一次寻宝探险，而且总可能是你见过的最独特的东西。"
+      },
+      {
+       "en": "FENG: We have thrifter and Washington Post reporter Maggie Penman here. I hear you are a fellow thrifter.",
+       "zh": "FENG：我们这里有省钱达人和《华盛顿邮报》记者玛吉·彭曼。我听说你也是个省钱达人。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "price",
+       "pos": "n.",
+       "zh": "价格",
+       "ex": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores.",
+       "forms": [
+        "prices"
+       ]
+      },
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "I'm finding it to be trending right now - thrifting, secondhand flea markets, estate sales, buying on Vinted and Poshmark and all those other platforms.",
+       "forms": [
+        "markets"
+       ]
+      },
+      {
+       "w": "platform",
+       "pos": "n.",
+       "zh": "平台",
+       "ex": "I'm finding it to be trending right now - thrifting, secondhand flea markets, estate sales, buying on Vinted and Poshmark and all those other platforms.",
+       "forms": [
+        "platforms"
+       ]
+      },
+      {
+       "w": "therapy",
+       "pos": "n.",
+       "zh": "治疗；疗法",
+       "ex": "THOMAS: And it's my therapy.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "price",
+      "market",
+      "platform",
+      "therapy"
+     ],
+     "keyVocab": [
+      "price",
+      "market",
+      "platform",
+      "therapy"
+     ]
+    },
+    {
+     "id": "2026-11-30-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Why women in tech are reluctant to talk about Nvidia boss's conduct",
+     "dek": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct,…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
+     "byline": "Alejandra Marquez Janse",
+     "dateLabel": "2026-11-30",
+     "words": 598,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
+       "zh": "NPR的Andrea Hsu谈到，在科技行业的女性中，有一种不愿意讨论Nvidia首席执行官黄仁勋在违反公司行为准则后重新就任的情况的倾向，包括与直接下属发生婚外情。"
+      },
+      {
+       "en": "NVIDIA CEO Jensen Huang will testify before Congress this week, answering tough questions from lawmakers in what will amount to a test for its stock as well as its boss. NPR labor and workplace correspondent Andrea Hsu has been covering the NVIDIA story from the perspective of its workforce. One of the hardest jobs for a reporter is getting people to talk about important issues when they think their jobs or reputations may be on the line. Here's Andrea on ALL THINGS CONSIDERED last year, talking about how hard it was reporting on federal workers who had been laid off when Elon Musk's DOGE team slashed hundreds of thousands of jobs.",
+       "zh": "NVIDIA首席执行官黄仁勋本周将出席国会作证，回答议员们的尖锐问题，这将成为一次对其股票及其老板的考验。NPR劳工与职场记者许安德烈亚一直从员工的角度报道NVIDIA的相关故事。对于记者来说，最难的工作之一是让人们谈论重要问题，尤其当他们觉得自己的工作或声誉可能受到威胁时。去年，在《万事皆考》中，安德烈亚谈到了报道联邦工作人员被裁时的艰难经历，当时埃隆·马斯克的DOGE团队裁掉了数十万个职位。"
+      },
+      {
+       "en": "ANDREA HSU, BYLINE: People worry that, you know, if they're seen speaking to NPR, being critical of this administration somehow, that they will be targeted. I think there's a real fear of that right now.",
+       "zh": "安德里亚·许 报道：人们担心，如果别人看到他们在接受 NPR 采访时对本届政府提出批评，他们可能会成为攻击的目标。我认为现在确实存在这种担忧。"
+      },
+      {
+       "en": "CONTRERAS: Now she's finding a similar silence among women who work in tech. For the past week, she has been reporting on what women in the tech industry think about the Jensen Huang scandal. Huang was reappointed CEO of chipmaker NVIDIA last week, even though he violated the company's code conduct, including by having an affair with a direct report. And NVIDIA is still investigating his relationship with a woman who the U.S. government says was in contact with Chinese intelligence. Still, Andrea's reporting has been hard going.",
+       "zh": "CONTRERAS：现在，她在科技行业工作的女性中也发现了类似的沉默。在过去的一周里，她一直在报道科技行业女性对黄仁勋丑闻的看法。上周，黄仁勋再次被任命为芯片制造商NVIDIA的首席执行官，尽管他违反了公司的行为准则，包括与一名直接下属有婚外情。而NVIDIA仍在调查他与一名美国政府称曾与中国情报接触的女性的关系。不过，安德烈亚的报道过程一直很艰难。"
+      },
+      {
+       "en": "HSU: I started reaching out to women's groups in Silicon Valley and, you know, individuals who have been outspoken before about the tech bro culture. You know, a handful of people did write back and declined to speak, but, you know, a lot of people just didn't respond at all.",
+       "zh": "许：我开始联系硅谷的女性团体，以及那些以前就对科技兄弟文化直言不讳的个人。你知道，有少数人确实回信了，但拒绝发言，不过，也有很多人根本没有回应。"
+      },
+      {
+       "en": "CONTRERAS: So for today's Reporter's Notebook, I ask Andrea how she's been approaching women who she hopes will go on the record for this story.",
+       "zh": "CONTRERAS：所以在今天的记者笔记中，我问安德里亚她是如何接触那些她希望在这篇报道中出面受访的女性的。"
+      },
+      {
+       "en": "HSU: Yeah. Well, I try to make clear right off the bat that I realize it's not easy, that this is a sensitive issue, and I understand, you know, if they don't want to speak publicly. I usually tell people, you know, ideally, I'd love to speak on tape, but I'm also open to talking off tape because, regardless, it's helpful for me to just have these conversations. And, you know, I should explain NPR, as you know, is very strict about anonymous sources. We try to only use them in extraordinary situations. And so for example, I have spoken with an NVIDIA employee, and that person didn't want me to use their name out of fear of retaliation.",
+       "zh": "HSU：是的。嗯，我尽量一开始就说明我意识到这并不容易，这是一个敏感的问题，我也理解，如果他们不想公开发言。我通常会告诉人们，理想情况下，我很希望能录音采访，但我也愿意在不录音的情况下交谈，因为无论如何，能进行这些对话对我来说都是有帮助的。你知道，我还应该解释一下NPR，正如你知道的那样，NPR 对匿名消息来源非常严格。我们尽量只在特殊情况下使用匿名来源。例如，我曾经与一位NVIDIA的员工交谈过，那个人因为担心报复，不希望我使用他们的名字。"
+      },
+      {
+       "en": "And, you know, so we are not naming them, but I will share that I learned quite a bit about what things have been like at NVIDIA from this person since the scandal broke. And I learned how there is this group of extreme loyalists at NVIDIA, people who see the CEO, Jensen Huang, as this genius founder - that's a phrase that I've heard a lot in recent weeks - they believe he can do no wrong. And then I also learned that there are people at the company who think his behavior is problematic, and they question the NVIDIA board's decision to bring him back, and they're trying to figure out how they might raise their complaints in a way that doesn't create problems for them at work.",
+       "zh": "你知道的，所以我们没有点名，但我会分享自从丑闻爆发以来，我从这个人那里学到的一些关于 NVIDIA 情况的事情。我了解到 NVIDIA 有一群极端的忠实拥护者，这些人把 CEO 黄仁勋视为天才创始人——这是我最近几周经常听到的一个说法——他们相信他不会犯错。同时我还了解到，公司里也有人认为他的行为存在问题，他们质疑 NVIDIA 董事会让他回来的决定，并且他们正在努力寻找一种方式来提出自己的抱怨，同时不让自己在工作中遇到麻烦。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "discuss",
+       "pos": "v.",
+       "zh": "讨论",
+       "ex": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
+       "forms": []
+      },
+      {
+       "w": "violate",
+       "pos": "v.",
+       "zh": "违反；侵犯",
+       "ex": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
+       "forms": [
+        "violated"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
+       "forms": [
+        "reporting"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "NVIDIA CEO Jensen Huang will testify before Congress this week, answering tough questions from lawmakers in what will amount to a test for its stock as well as its boss.",
+       "forms": []
+      },
+      {
+       "w": "workforce",
+       "pos": "n.",
+       "zh": "劳动力；员工总数",
+       "ex": "NPR labor and workplace correspondent Andrea Hsu has been covering the NVIDIA story from the perspective of its workforce.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "One of the hardest jobs for a reporter is getting people to talk about important issues when they think their jobs or reputations may be on the line.",
+       "forms": [
+        "issues"
+       ]
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "Here's Andrea on ALL THINGS CONSIDERED last year, talking about how hard it was reporting on federal workers who had been laid off when Elon Musk's DOGE team slashed hundreds of thousands of jobs.",
+       "forms": []
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "Here's Andrea on ALL THINGS CONSIDERED last year, talking about how hard it was reporting on federal workers who had been laid off when Elon Musk's DOGE team slashed hundreds of thousands of jobs.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "critical",
+       "pos": "adj.",
+       "zh": "关键的；批评的",
+       "ex": "ANDREA HSU, BYLINE: People worry that, you know, if they're seen speaking to NPR, being critical of this administration somehow, that they will be targeted.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "ANDREA HSU, BYLINE: People worry that, you know, if they're seen speaking to NPR, being critical of this administration somehow, that they will be targeted.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "For the past week, she has been reporting on what women in the tech industry think about the Jensen Huang scandal.",
+       "forms": []
+      },
+      {
+       "w": "scandal",
+       "pos": "n.",
+       "zh": "丑闻",
+       "ex": "For the past week, she has been reporting on what women in the tech industry think about the Jensen Huang scandal.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "discuss",
+      "violate",
+      "report",
+      "congress",
+      "workforce"
+     ],
+     "keyVocab": [
+      "discuss",
+      "violate",
+      "report",
+      "congress",
+      "workforce",
+      "issue",
+      "federal",
+      "worker"
+     ]
+    },
+    {
+     "id": "2026-11-30-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Senate permitting bill speeds up renewables, divides greens over oil and gas",
+     "dek": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/21/nx-s1-6046482/senate-permitting-bill-speeds-up-renewables-divides-greens-over-oil-and-gas",
+     "byline": "Matthew Brown",
+     "dateLabel": "2026-11-30",
+     "words": 355,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "zh": "参议院的一项许可改革法案可能有助于加快可再生能源项目的发展，但其中有些有利于石油和天然气行业的条款却让环保人士产生分歧。"
+      },
+      {
+       "en": "This week, the Senate passed a bipartisan bill that's meant to speed up construction of new energy infrastructure projects. It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters. But this bill divides Democrats and some of their key allies. NPR political reporter Matthew Brown joins us now. Matthew, thanks so much for being with us.",
+       "zh": "本周，参议院通过了一项两党法案，旨在加快新型能源基础设施项目的建设。这发生在中期选举之后，当时许多选民最关心的就是负担能力和不断上涨的能源成本。但这项法案在民主党内部以及一些关键盟友之间存在分歧。NPR政治记者马修·布朗现在加入我们。马修，非常感谢你与我们同在。"
+      },
+      {
+       "en": "SIMON: So this bill is a rare example of bipartisan support. How did it come together?",
+       "zh": "西蒙：所以这项法案是罕见的两党支持的例子。它是如何形成的？"
+      },
+      {
+       "en": "BROWN: Well, lawmakers say they heard loud and clear that cost-of-living concerns are a top priority for Americans. This bill was co-sponsored by two Democrats and two Republicans and seeks to address those concerns by cutting or streamlining a lot of the regulations that many projects have to go through before they can be built. These are really complicated projects and can take years, sometimes even more than a decade, before they're finished. The idea is that if Congress cuts a lot of the red tape here, then more of these projects will be built, more energy will be produced and prices would then hopefully go down for Americans.",
+       "zh": "布朗：嗯，立法者表示，他们听得很清楚，生活成本问题是美国人的首要关注。这项法案由两名民主党人和两名共和党人共同发起，旨在通过削减或简化许多项目在建造前必须经历的法规，从而应对这些关切。这些项目真的很复杂，有时甚至需要十年以上才能完成。其想法是，如果国会在这里削减大量繁文缛节，那么将有更多这些项目被建成，产生更多能源，并希望价格对美国人来说会下降。"
+      },
+      {
+       "en": "Here's one of the bill's authors, West Virginia Republican Shelley Moore Capito, talking up the bill on the Senate floor ahead of its final passage.",
+       "zh": "这是该法案的其中一位作者，来自西弗吉尼亚州的共和党人谢利·摩尔·卡皮托，在法案最终通过前在参议院发言宣传该法案。"
+      },
+      {
+       "en": "SHELLEY MOORE CAPITO: American people have used their voices, and they've made them clear. And we must listen. They deserve bipartisan solutions that make life more affordable. That's what this bill does.",
+       "zh": "谢莉·摩尔·卡皮托：美国人民已经发出他们的声音，并且表达得很清楚。我们必须倾听。他们应得到能够让生活更实惠的两党解决方案。这就是这项法案所做的事情。"
+      },
+      {
+       "en": "SIMON: But, Matthew, how would this bill make life more affordable?",
+       "zh": "西蒙：但是，马修，这项法案如何让生活更负担得起呢？"
+      },
+      {
+       "en": "BROWN: Well, this would rewrite some of the nation's most important environmental laws - things like the National Environmental Policy Act, the Clean Water Act and the Endangered Species Act. It's really worth emphasizing these are bedrock protections that have been on the books for decades, and they were designed to make sure that things like animal species, local ecosystems and archaeological sites aren't damaged by development.",
+       "zh": "布朗：嗯，这将重写一些国家最重要的环境法律——比如《国家环境政策法》、《清洁水法》和《濒危物种法》。真的值得强调的是，这些是几十年来的基础性保护措施，它们的目的是确保像动物物种、当地生态系统和考古遗址这样的东西不会因开发而受到破坏。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "reform",
+       "pos": "n.",
+       "zh": "改革",
+       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "forms": []
+      },
+      {
+       "w": "senate",
+       "pos": "n.",
+       "zh": "参议院",
+       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "forms": []
+      },
+      {
+       "w": "renewable",
+       "pos": "adj.",
+       "zh": "可再生的",
+       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "forms": []
+      },
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "forms": []
+      },
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
+       "forms": []
+      },
+      {
+       "w": "infrastructure",
+       "pos": "n.",
+       "zh": "基础设施",
+       "ex": "This week, the Senate passed a bipartisan bill that's meant to speed up construction of new energy infrastructure projects.",
+       "forms": []
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
+       "forms": [
+        "elections"
+       ]
+      },
+      {
+       "w": "rise",
+       "pos": "n.",
+       "zh": "上升；上涨",
+       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
+       "forms": [
+        "rising"
+       ]
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
+       "forms": [
+        "costs"
+       ]
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "SIMON: So this bill is a rare example of bipartisan support.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "reform",
+      "senate",
+      "renewable",
+      "energy",
+      "oil"
+     ],
+     "keyVocab": [
+      "reform",
+      "senate",
+      "renewable",
+      "energy",
+      "oil",
+      "gas",
+      "industry",
+      "infrastructure"
+     ]
+    },
+    {
+     "id": "2026-11-30-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "'Horizontal Crocodile' is a kids' book that is loooong on both jokes and heart",
+     "dek": "Author Scott Rothman and illustrator Brian Won first worked together on the 2025 picture book Warm and Fuzzy. They had such a nice time, Rothman says, that he wanted to keep it going. So he…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-5907875/picture-this-horizontal-crocodile-scott-rothman-brian-won",
+     "byline": "Samantha Balaban",
+     "dateLabel": "2026-11-30",
+     "words": 478,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Author Scott Rothman and illustrator Brian Won first worked together on the 2025 picture book Warm and Fuzzy. They had such a nice time, Rothman says, that he wanted to keep it going. So he emailed Won \"and asked him if he had any sketches or doodles or characters that he was thinking about.\"",
+       "zh": "作者斯科特·罗斯曼和插画家布赖恩·温首次合作是在2025年的绘本《温暖而模糊》中。罗斯曼说，他们合作得非常愉快，他想继续合作。因此，他给温发了封电子邮件，“问他是否有任何正在考虑的素描、涂鸦或角色。”"
+      },
+      {
+       "en": "\"I had this drawing of a crocodile that I really loved,\" says Won. \"I just didn't know what to do with it. I sent that drawing to Scott.\" It had something to do, maybe, with the tooth fairy or the crocodile losing its teeth. \"It was going nowhere real fast.\"",
+       "zh": "“我有一幅我非常喜欢的鳄鱼画，”Won 说。 “我只是不知道该怎么处理它。我把那幅画寄给了 Scott。” 这可能和牙仙或者鳄鱼掉牙有关。 “它进展得非常慢。”"
+      },
+      {
+       "en": "Rothman countered with what he calls a \"terrible\" idea about a crocodile who has to go shopping for couches. \"Because couches are also horizontal,\" explains Rothman. And then Won, Rothman remembers, responded \"'Yeah, and then we can fill it with all these horizontal things.'\" A long toothbrush, a long sandwich, a long screwdriver — you get the idea.",
+       "zh": "罗斯曼反驳说了一个他称之为“可怕”的想法，关于一只不得不去购买沙发的鳄鱼。“因为沙发也是水平的，”罗斯曼解释道。然后罗斯曼记得，溫回答说：“是啊，然后我们可以把它填满所有这些水平的东西。”一把长牙刷、一条长三明治、一把长螺丝刀——你明白意思了。"
+      },
+      {
+       "en": "\"I think I even sent you the Elvis Presley song 'Long Black Limousine,'\" remembers Won, \"and that was kind of a soundtrack for us as we were trying to figure this out.\"",
+       "zh": "“我记得我甚至还给你发过埃尔维斯·普雷斯利的歌曲《长黑轿车》，”温回忆道，“那在某种程度上成了我们的配乐，当时我们正试着弄清楚这一切。”"
+      },
+      {
+       "en": "The Elvis Presley song is not about a crocodile — it's about a funeral procession — but a crocodile riding in the back of a long black limousine (driven by a lizard) was the first image that Won drew for the story that became his second book with Rothman, Horizontal Crocodile.",
+       "zh": "埃尔维斯·普雷斯利的歌曲不是关于鳄鱼的——它是关于葬礼队伍的——但一只鳄鱼坐在一辆长黑色豪华轿车的后排（由一只蜥蜴驾驶）却是温为他与罗斯曼合作的第二本书《水平鳄鱼》所绘的故事的第一个形象。"
+      },
+      {
+       "en": "\"That was kind of our North Star,\" says Rothman. \"We needed to always think of the length and the — for lack of a better word — horizontal-ness. Then it was up to me to try to figure out a story.\"",
+       "zh": "罗思曼说：“那在某种程度上是我们的北极星。我们需要时刻考虑长度和——找不到更好的词——水平性。然后就轮到我尝试去构思一个故事了。”"
+      },
+      {
+       "en": "Horizontal Crocodile is about a very long crocodile who lives in a very long house. One day his friend, Horizontal Alligator, calls and says he wants to come over for a playdate. Oh, and also, Horizontal Alligator has changed his name. While Horizontal Crocodile is getting ready for his friend's visit, he accidentally breaks his couch. Thus, he calls a limousine to take him couch shopping. Comedy ensues and we follow Horizontal Crocodile on a series of misadventures until Horizontal Alligator — or whatever his new name is — arrives.",
+       "zh": "《水平鳄鱼》讲述的是一只住在很长房子里的非常长的鳄鱼的故事。一天，他的朋友水平短吻鳄打电话来说他想来玩。哦，对了，水平短吻鳄也改了名字。当水平鳄鱼为朋友的到来做准备时，他不小心弄坏了沙发。因此，他叫了一辆豪华轿车去买沙发。由此引发了一连串的喜剧事件，我们跟随水平鳄鱼经历了一系列的冒险，直到水平短吻鳄——或者说现在的新名字——到来。"
+      },
+      {
+       "en": "\"I gave Horizontal Crocodile a very ribbon-like body shape,\" says Won. \"By doing so, that made Horizontal Crocodile not only longer, but he could fill up different parts of the screen.\" Won used a lot of earth-toned colors and what he describes as an I Dream of Jeannie palette — a lot of pinks and blues. He made all the illustrations digitally, on an iPad Pro. \"Working digitally gives me that opportunity to go back a couple steps if I need to,\" Won explains. \"Whereas if I was really committing with a brush, it takes a much stronger person than I am.\"",
+       "zh": "沃恩说：“我给横向鳄鱼设计了一个非常丝带状的身体形状。通过这样做，横向鳄鱼不仅变得更长，还可以填满屏幕的不同部分。”沃恩使用了大量土色调和他所描述的《我梦到珍妮》的调色板——大量的粉色和蓝色。他所有的插图都是在 iPad Pro 上数字制作的。沃恩解释说：“数字创作让我有机会在需要时回退几步，而如果是真正用画笔作画，那就需要比我更强的人才能做到。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "\"Because couches are also horizontal,\" explains Rothman.",
+       "forms": [
+        "explains"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "Oh, and also, Horizontal Alligator has changed his name.",
+       "forms": [
+        "changed"
+       ]
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "\"By doing so, that made Horizontal Crocodile not only longer, but he could fill up different parts of the screen.\" Won used a lot of earth-toned colors and what he describes as an I Dream of Jeannie palette — a lot of pinks and blues.",
+       "forms": [
+        "describes"
+       ]
+      },
+      {
+       "w": "opportunity",
+       "pos": "n.",
+       "zh": "机会",
+       "ex": "\"Working digitally gives me that opportunity to go back a couple steps if I need to,\" Won explains.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "explain",
+      "change",
+      "describe",
+      "opportunity"
+     ],
+     "keyVocab": [
+      "explain",
+      "change",
+      "describe",
+      "opportunity"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "articles": [
@@ -4570,786 +5253,6 @@ window.__MERIDIAN_DATA__ = {
       "migrant",
       "land",
       "number"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "articles": [
-    {
-     "id": "2026-11-23-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Ukraine war spilling into NATO territory",
-     "dek": "The war between Russia and Ukraine once again creeps onto European territory – from attacks on ships to missiles in Poland and fresh allegations of Russian operations inside Denmark.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/22/nx-s1-6050236/ukraine-war-spilling-into-nato-territory",
-     "byline": "Teri Schultz",
-     "dateLabel": "2026-11-23",
-     "words": 596,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "The war between Russia and Ukraine once again creeps onto European territory – from attacks on ships to missiles in Poland and fresh allegations of Russian operations inside Denmark.",
-       "zh": "俄罗斯与乌克兰之间的战争再次蔓延到欧洲领土——从对船只的袭击到波兰的导弹袭击，以及针对俄罗斯在丹麦内部行动的新指控。"
-      },
-      {
-       "en": "A Russian ship was set ablaze after it was struck by a drone in the Baltic Sea. Yet another sign that the war in Ukraine is, at times, spilling over into the rest of Europe. This comes just days after President Trump called Russian President Vladimir Putin his friend. Teri Schultz joins us now from Brussels. Teri, let's start in the Gulf of Finland. A Russian cargo ship was hit by a drone there Saturday and caught fire. What's the latest on that?",
-       "zh": "一艘俄罗斯船在波罗的海被无人机击中后起火。这又是一个迹象，显示乌克兰战争有时会蔓延到欧洲其他地区。这发生在特朗普总统称俄罗斯总统弗拉基米尔·普京为他的朋友几天之后。特里·舒尔茨现在从布鲁塞尔加入我们。特里，让我们从芬兰湾开始。上周六，一艘俄罗斯货船在那里被无人机击中并起火。最新情况如何？"
-      },
-      {
-       "en": "TERI SCHULTZ, BYLINE: Well, a few hours ago, Rob, Russia took control of this cargo ship, the Sparta II, and towed it out of Finnish waters a day after, as you mentioned, it was hit by a drone. The crew was rescued by another Russian vessel traveling nearby at the time of the strike. Now, the attack is presumed to have come from Ukraine, but Kyiv has not yet claimed responsibility. Finnish President Alexander Stubb referred to the incident as an unfortunate reminder that the, quote, \"consequences of Russia's war of aggression are also visible in our region.\" Interestingly, teams from both Finland and neighboring Estonia came Saturday and helped Russian ships try to put out the fire on board. Stubb thanked all of those involved for what he called responsible and professional actions.",
-       "zh": "特里·舒尔茨(Teri Schultz) 署名：几小时前，罗布，俄罗斯控制了这艘货船“斯巴达二号”(Sparta II)，并将其从芬兰水域拖出，正如你提到的，这发生在它被无人机击中后的第二天。当时另一艘在附近航行的俄罗斯船只救出了船员。目前，攻击被认为是来自乌克兰，但基辅尚未承认责任。芬兰总统亚历山大·斯图布(Alexander Stubb) 将此次事件称为一个不幸的提醒，引用原话：“俄罗斯侵略战争的后果在我们地区也是显而易见的。”有趣的是，来自芬兰和邻国爱沙尼亚的团队在周六到达，并帮助俄罗斯船只试图扑灭船上的火灾。斯图布感谢所有参与人员，他称其为负责任且专业的行动。"
-      },
-      {
-       "en": "SCHMITZ: So if the Sparta II was in the service of the Russian military, why didn't Finland seize the ship to put it out of business?",
-       "zh": "施密茨：所以如果斯巴达II号为俄罗斯军方服务，为什么芬兰没有扣押这艘船以使其停运呢？"
-      },
-      {
-       "en": "SCHULTZ: There was a lot of talk about this in Finland because this ship transports weapons and other supplies to Russia to use against Ukraine. And the vessel itself is under U.S. and U.K. sanctions, and its owner is under European Union sanctions. But the conclusion this time was that it would create too big an environmental hazard to keep it in Finnish waters. Here's how it was described in a press conference by Jukka-Pekka Lumilahti, the director of sea operations for the Finnish Border Guard.",
-       "zh": "舒尔茨：在芬兰，这件事引起了很多讨论，因为这艘船向俄罗斯运送武器和其他物资，用于对抗乌克兰。而且这艘船本身受到美国和英国的制裁，其船东也受到欧盟的制裁。但这次的结论是，将其留在芬兰水域会造成过大的环境风险。在一次新闻发布会上，芬兰边境警卫队海上行动主管尤卡-佩卡·卢米拉希是这样描述的。"
-      },
-      {
-       "en": "JUKKA-PEKKA LUMILAHTI: (Through interpreter) If we would let the vessel burn, it would most likely sink. And after that, it would cause a major environmental risk for Finland and Estonia.",
-       "zh": "JUKKA-PEKKA LUMILAHTI：（通过翻译）如果我们让船只燃烧，它很可能会沉没。之后，这将对芬兰和爱沙尼亚造成重大环境风险。"
-      },
-      {
-       "en": "SCHULTZ: So as much as Finland would be pleased to take a military cargo ship out of Moscow's arsenal, in this case, they were basically saying good riddance.",
-       "zh": "舒尔茨：所以，尽管芬兰很高兴能从莫斯科的军火库里拿走一艘军用货船，但在这种情况下，他们基本上是在说再见了，好走不送。"
-      },
-      {
-       "en": "SCHMITZ: So Ukraine is not the only one launching far-reaching strikes. Last Friday, Russia launched missiles into Polish territory. And I understand that you were there covering a nearby military exercise involving nearly a dozen countries, and it was that that was suspected to be Russia's reason for doing this, right?",
-       "zh": "SCHMITZ：所以乌克兰并不是唯一发动远程打击的国家。上周五，俄罗斯向波兰领土发射了导弹。据我了解，你当时正在那里报道一次涉及近十多个国家的附近军事演习，而这次演习被怀疑是俄罗斯这样做的原因，对吧？"
-      },
-      {
-       "en": "SCHULTZ: Yeah, that's right. There were three Russian cruise missiles that landed between 30 and 60 miles from this military exercise, which was training forces for what's envisioned to eventually be a peace-monitoring mission in post-war Ukraine. At the time, all we knew on the ground was that there were multiple air alerts, at one time even telling us to take cover. And that happens often in Poland, especially at that location just over a hundred miles from the Ukrainian border. But this is particularly risky for the Russians, as they never know whether they'll kill people from a NATO country on the ground. NATO Secretary General Mark Rutte was asked by a crowd of reporters in Warsaw whether the alliance can do anything to stop these Russian incursions.",
-       "zh": "舒尔茨：是的，没错。有三枚俄罗斯巡航导弹落在距离这次军演大约30到60英里的地方，这次军演是为了训练部队参与预计将来在战后乌克兰执行的和平观察任务。当时，我们在现场所知道的只是出现了多次空袭警报，有一次甚至告诉我们要寻找掩护。在波兰，这种情况经常发生，特别是在距离乌克兰边境刚刚一百多英里的那个地点。但这对俄罗斯人来说尤其危险，因为他们永远不知道是否会杀到北约国家的人员。北约秘书长马克·吕特在华沙被一群记者问到，联盟是否能采取任何措施阻止这些俄罗斯的入侵。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "territory",
-       "pos": "n.",
-       "zh": "领土",
-       "ex": "The war between Russia and Ukraine once again creeps onto European territory – from attacks on ships to missiles in Poland and fresh allegations of Russian operations inside Denmark.",
-       "forms": []
-      },
-      {
-       "w": "missile",
-       "pos": "n.",
-       "zh": "导弹",
-       "ex": "The war between Russia and Ukraine once again creeps onto European territory – from attacks on ships to missiles in Poland and fresh allegations of Russian operations inside Denmark.",
-       "forms": [
-        "missiles"
-       ]
-      },
-      {
-       "w": "drone",
-       "pos": "n.",
-       "zh": "无人机",
-       "ex": "A Russian ship was set ablaze after it was struck by a drone in the Baltic Sea.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "This comes just days after President Trump called Russian President Vladimir Putin his friend.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "TERI SCHULTZ, BYLINE: Well, a few hours ago, Rob, Russia took control of this cargo ship, the Sparta II, and towed it out of Finnish waters a day after, as you mentioned, it was hit by a drone.",
-       "forms": [
-        "waters"
-       ]
-      },
-      {
-       "w": "strike",
-       "pos": "n.",
-       "zh": "罢工；打击",
-       "ex": "The crew was rescued by another Russian vessel traveling nearby at the time of the strike.",
-       "forms": [
-        "strikes"
-       ]
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "Now, the attack is presumed to have come from Ukraine, but Kyiv has not yet claimed responsibility.",
-       "forms": [
-        "claimed"
-       ]
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "Finnish President Alexander Stubb referred to the incident as an unfortunate reminder that the, quote, \"consequences of Russia's war of aggression are also visible in our region.\" Interestingly, teams from both Finland and neighboring Estonia came Saturday and helped Russian ships try to put out the fire on board.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "SCHMITZ: So if the Sparta II was in the service of the Russian military, why didn't Finland seize the ship to put it out of business?",
-       "forms": []
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "SCHMITZ: So if the Sparta II was in the service of the Russian military, why didn't Finland seize the ship to put it out of business?",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "SCHULTZ: There was a lot of talk about this in Finland because this ship transports weapons and other supplies to Russia to use against Ukraine.",
-       "forms": [
-        "supplies"
-       ]
-      },
-      {
-       "w": "sanction",
-       "pos": "n.",
-       "zh": "制裁",
-       "ex": "sanctions, and its owner is under European Union sanctions.",
-       "forms": [
-        "sanctions"
-       ]
-      }
-     ],
-     "homeWords": [
-      "territory",
-      "missile",
-      "drone",
-      "president",
-      "water"
-     ],
-     "keyVocab": [
-      "territory",
-      "missile",
-      "drone",
-      "president",
-      "water",
-      "strike",
-      "claim",
-      "region"
-     ]
-    },
-    {
-     "id": "2026-11-23-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "He expected a small-business loan. He got a 7-year nightmare",
-     "dek": "GLENDALE, Calif. — Sitting at his desk, tucked into a corner of his teenage bedroom — a place where he'd never intended to return, well into middle age — Vahe Shahinian rereads the emails that…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/22/nx-s1-5752261/small-business-loan-merchant-cash-advance",
-     "byline": "Alina Selyukh",
-     "dateLabel": "2026-11-23",
-     "words": 250,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "GLENDALE, Calif. — Sitting at his desk, tucked into a corner of his teenage bedroom — a place where he'd never intended to return, well into middle age — Vahe Shahinian rereads the emails that split his life into before and after.",
-       "zh": "加利福尼亚州格伦代尔——坐在他的书桌前，书桌被安置在他青少年时期的卧室一角——这是一个他从未打算在中年以后回来的地方——瓦赫·沙希尼安重读那些将他的人生划分为之前和之后的电子邮件。"
-      },
-      {
-       "en": "A broker was offering to fund Shahinian's small business with a line of credit worth $750,000.",
-       "zh": "一位经纪人正在提供资金支持Shahinian的小企业，额度为75万美元的信用额度。"
-      },
-      {
-       "en": "It was 2019, and Shahinian's company soared, like a miniature Live Nation-Ticketmaster, selling tickets and producing concerts around Los Angeles and beyond. He imagined how much he could do with stable funding.",
-       "zh": "那是2019年，沙希尼安的公司蒸蒸日上，就像一个迷你版的Live Nation-Ticketmaster，在洛杉矶及其他地区售票并制作演唱会。他设想如果有稳定的资金支持，他能做多少事情。"
-      },
-      {
-       "en": "The pitch had a catch: Shahinian would first accept a third of the sum and start paying it back immediately, in daily installments of $3,600. After 30 days, he could access the rest of the money. He crunched the numbers, followed up with questions — and took the deal.",
-       "zh": "这个提议有一个附加条件：Shahinian 首先会接受总额的三分之一，并立即开始偿还，每天分期支付 3,600 美元。30 天后，他才能使用剩余的钱。他算了算账，提出了一些问题——然后接受了这个协议。"
-      },
-      {
-       "en": "Shahinian sent the daily payments, he says, for 30 days. Then 40. Then 50.",
-       "zh": "Shahinian说，他每天支付了30天。然后是40天。然后是50天。"
-      },
-      {
-       "en": "\"From that day,\" he says, \"it's been one long day, one long nightmare.\"",
-       "zh": "“从那一天起，”他说，“就像是一整天，一场漫长的噩梦。”"
-      },
-      {
-       "en": "For seven years, Shahinian has been mired in the shadowy industry that is now the fastest-growing source of funding for small business in the United States. It's largely unregulated, promising fast money at a tremendous cost. And Shahinian's lawsuit against his funders could become one of the first of its kind to go to trial.",
-       "zh": "七年来，Shahinian一直陷在这个如今成为美国小企业最快增长资金来源的阴暗行业中。它在很大程度上不受监管，承诺快速赚钱，但代价巨大。而Shahinian针对他的资金方提起的诉讼可能成为首批将开庭审理的此类案件之一。"
-      },
-      {
-       "en": "Before the \"incident,\" as Shahinian calls his fateful deal, he'd been in business for 15 years, building his company from a side hustle into his main source of income.",
-       "zh": "在沙希尼安所称的那次“事件”发生之前，他已经经营了十五年的生意，将公司从副业发展成主要收入来源。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "fund",
-       "pos": "n.",
-       "zh": "基金；资金",
-       "ex": "A broker was offering to fund Shahinian's small business with a line of credit worth $750,000.",
-       "forms": [
-        "funding"
-       ]
-      },
-      {
-       "w": "credit",
-       "pos": "n.",
-       "zh": "信贷；信用",
-       "ex": "A broker was offering to fund Shahinian's small business with a line of credit worth $750,000.",
-       "forms": []
-      },
-      {
-       "w": "soar",
-       "pos": "v.",
-       "zh": "飙升；猛涨",
-       "ex": "It was 2019, and Shahinian's company soared, like a miniature Live Nation-Ticketmaster, selling tickets and producing concerts around Los Angeles and beyond.",
-       "forms": [
-        "soared"
-       ]
-      },
-      {
-       "w": "accept",
-       "pos": "v.",
-       "zh": "接受",
-       "ex": "The pitch had a catch: Shahinian would first accept a third of the sum and start paying it back immediately, in daily installments of $3,600.",
-       "forms": []
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "He crunched the numbers, followed up with questions — and took the deal.",
-       "forms": [
-        "numbers"
-       ]
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "\"From that day,\" he says, \"it's been one long day, one long nightmare.\" For seven years, Shahinian has been mired in the shadowy industry that is now the fastest-growing source of funding for small business in the United States.",
-       "forms": []
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "It's largely unregulated, promising fast money at a tremendous cost.",
-       "forms": []
-      },
-      {
-       "w": "lawsuit",
-       "pos": "n.",
-       "zh": "诉讼",
-       "ex": "And Shahinian's lawsuit against his funders could become one of the first of its kind to go to trial.",
-       "forms": []
-      },
-      {
-       "w": "trial",
-       "pos": "n.",
-       "zh": "审判；试验",
-       "ex": "And Shahinian's lawsuit against his funders could become one of the first of its kind to go to trial.",
-       "forms": []
-      },
-      {
-       "w": "income",
-       "pos": "n.",
-       "zh": "收入",
-       "ex": "Before the \"incident,\" as Shahinian calls his fateful deal, he'd been in business for 15 years, building his company from a side hustle into his main source of income.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "fund",
-      "credit",
-      "soar",
-      "accept",
-      "number"
-     ],
-     "keyVocab": [
-      "fund",
-      "credit",
-      "soar",
-      "accept",
-      "number",
-      "industry",
-      "cost",
-      "lawsuit"
-     ]
-    },
-    {
-     "id": "2026-11-23-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Killer robots: U.N. talks fall short of hopes for legally binding rules",
-     "dek": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\"",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones",
-     "byline": "Imogen Foulkes",
-     "dateLabel": "2026-11-23",
-     "words": 296,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\"",
-       "zh": "日内瓦——在日内瓦联合国会晤的外交官们已经同意开始讨论规范致命自主武器的选项，这种武器通常被称为“杀手机器人”。"
-      },
-      {
-       "en": "After a week of negotiations that dragged on until the small hours of Saturday morning, a compromise emerged: countries would have two years to suggest regulations that could be legally binding, but could also be optional.",
-       "zh": "经过一周的谈判，谈判一直拖到周六凌晨，达成了一个妥协：各国将有两年的时间提出可能具有法律约束力但也可以是可选的规定。"
-      },
-      {
-       "en": "Bleary-eyed negotiators insisted the agreement was better than nothing and showed the U.N.'s disarmament process could still function. But for many humanitarian organizations and many countries, the deal falls far short of what they had hoped for.",
-       "zh": "眼睛昏花的谈判代表坚持认为，这项协议总比没有好，并显示联合国的裁军进程仍然可以运作。但对于许多人道主义组织和许多国家来说，这项协议远未达到他们的期望。"
-      },
-      {
-       "en": "Before the negotiations got underway, the International Committee of the Red Cross, the guardian of the Geneva Conventions, said it was urgent for legally binding rules to be drafted within a year. That call was backed by the U.N. secretary-general and by Pope Leo.",
-       "zh": "在谈判开始之前，作为日内瓦公约的守护者的红十字国际委员会表示，迫切需要在一年内起草具有法律约束力的规则。这一呼吁得到了联合国秘书长和教皇利奥的支持。"
-      },
-      {
-       "en": "Their concerns stem from the kind of warfare we are now seeing. In Ukraine, Sudan and Gaza, civilians are being killed by semi-autonomous drones. This year in Sudan, 80% of civilian deaths were caused by drones according to the U.N.",
-       "zh": "他们的担忧源于我们现在所看到的战争类型。在乌克兰、苏丹和加沙，平民正遭到半自主无人机的杀害。据联合国称，今年在苏丹，80%的平民死亡是由无人机造成的。"
-      },
-      {
-       "en": "Humans remain, albeit very remotely, in control for now, but humanitarian organizations fear we are on the verge of seeing artificial intelligence-assisted weapons make the decision to kill entirely on their own.",
-       "zh": "人类仍然暂时处于控制之中，尽管控制力非常有限，但人道主义组织担心，我们正处于人工智能辅助武器完全自主作出杀戮决定的边缘。"
-      },
-      {
-       "en": "\"There is a fundamental ethical concern with having what are essentially these life-and-death decisions determined by programming, determined by an algorithm,\" said ICRC legal adviser Georgia Hinds. \"That's not something that you can fix with better technology. That is a moral red line that we cannot cross.\"",
-       "zh": "红十字国际委员会法律顾问乔治亚·欣兹表示：“让本质上关乎生死的决定由程序、由算法来决定，这是一个根本的伦理问题。这不是通过更好的技术就能解决的。这是一条我们不能跨越的道德红线。”"
-      },
-      {
-       "en": "No one went into the negotiations thinking they would be easy; some of the world's most powerful countries, among them the U.S., Russia and Israel, had already indicated their reluctance to agree to binding regulations.",
-       "zh": "没有人进入谈判时认为事情会很容易；世界上一些最强大的国家，其中包括美国、俄罗斯和以色列，已经表示不愿意同意有约束力的规定。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "diplomat",
-       "pos": "n.",
-       "zh": "外交官",
-       "ex": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\" After a week of negotiations that dragged on until the small hours of Saturday morning, a compromise emerged: countries would have two years to suggest regulations that could be legally binding, but could also be optional.",
-       "forms": [
-        "diplomats"
-       ]
-      },
-      {
-       "w": "discuss",
-       "pos": "v.",
-       "zh": "讨论",
-       "ex": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\" After a week of negotiations that dragged on until the small hours of Saturday morning, a compromise emerged: countries would have two years to suggest regulations that could be legally binding, but could also be optional.",
-       "forms": [
-        "discussing"
-       ]
-      },
-      {
-       "w": "negotiation",
-       "pos": "n.",
-       "zh": "谈判；协商",
-       "ex": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\" After a week of negotiations that dragged on until the small hours of Saturday morning, a compromise emerged: countries would have two years to suggest regulations that could be legally binding, but could also be optional.",
-       "forms": [
-        "negotiations"
-       ]
-      },
-      {
-       "w": "emerge",
-       "pos": "v.",
-       "zh": "出现；浮现",
-       "ex": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\" After a week of negotiations that dragged on until the small hours of Saturday morning, a compromise emerged: countries would have two years to suggest regulations that could be legally binding, but could also be optional.",
-       "forms": [
-        "emerged"
-       ]
-      },
-      {
-       "w": "suggest",
-       "pos": "v.",
-       "zh": "表明；建议",
-       "ex": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\" After a week of negotiations that dragged on until the small hours of Saturday morning, a compromise emerged: countries would have two years to suggest regulations that could be legally binding, but could also be optional.",
-       "forms": []
-      },
-      {
-       "w": "regulation",
-       "pos": "n.",
-       "zh": "监管；法规",
-       "ex": "GENEVA — Diplomats meeting at the United Nations in Geneva have agreed to start discussing options to regulate lethal autonomous weapons, often called \"killer robots.\" After a week of negotiations that dragged on until the small hours of Saturday morning, a compromise emerged: countries would have two years to suggest regulations that could be legally binding, but could also be optional.",
-       "forms": [
-        "regulations"
-       ]
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "But for many humanitarian organizations and many countries, the deal falls far short of what they had hoped for.",
-       "forms": [
-        "falls"
-       ]
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "Before the negotiations got underway, the International Committee of the Red Cross, the guardian of the Geneva Conventions, said it was urgent for legally binding rules to be drafted within a year.",
-       "forms": []
-      },
-      {
-       "w": "drone",
-       "pos": "n.",
-       "zh": "无人机",
-       "ex": "In Ukraine, Sudan and Gaza, civilians are being killed by semi-autonomous drones.",
-       "forms": [
-        "drones"
-       ]
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "Humans remain, albeit very remotely, in control for now, but humanitarian organizations fear we are on the verge of seeing artificial intelligence-assisted weapons make the decision to kill entirely on their own.",
-       "forms": []
-      },
-      {
-       "w": "fundamental",
-       "pos": "adj.",
-       "zh": "根本的；基本的",
-       "ex": "\"There is a fundamental ethical concern with having what are essentially these life-and-death decisions determined by programming, determined by an algorithm,\" said ICRC legal adviser Georgia Hinds.",
-       "forms": []
-      },
-      {
-       "w": "algorithm",
-       "pos": "n.",
-       "zh": "算法",
-       "ex": "\"There is a fundamental ethical concern with having what are essentially these life-and-death decisions determined by programming, determined by an algorithm,\" said ICRC legal adviser Georgia Hinds.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "diplomat",
-      "discuss",
-      "negotiation",
-      "emerge",
-      "suggest"
-     ],
-     "keyVocab": [
-      "diplomat",
-      "discuss",
-      "negotiation",
-      "emerge",
-      "suggest",
-      "regulation",
-      "fall",
-      "international"
-     ]
-    },
-    {
-     "id": "2026-11-23-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "What it's like at a climate conference as talks collapse",
-     "dek": "What it's like in the halls of a climate conference as it collapses",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/22/nx-s1-6050248/what-its-like-at-a-climate-conference-as-talks-collapse",
-     "byline": "Rachel Waldholz",
-     "dateLabel": "2026-11-23",
-     "words": 456,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "What it's like in the halls of a climate conference as it collapses",
-       "zh": "气候会议崩溃时大堂里的情形"
-      },
-      {
-       "en": "After two weeks of negotiations, international climate talks fail to reach an agreement. NPR's Rachel Waldholz was in Turkey for the conference.",
-       "zh": "经过两周的谈判，国际气候会议未能达成协议。NPR的Rachel Waldholz参加了在土耳其举行的会议。"
-      },
-      {
-       "en": "International climate talks in Antalya, Turkey, ended today after negotiations fell apart. NPR's Rachel Waldholz has been at the conference and sent us this report.",
-       "zh": "土耳其安塔利亚的国际气候谈判在谈判破裂后于今天结束。美国国家公共电台的拉切尔·沃尔德霍尔茨一直在现场参加会议，并向我们发送了这份报道。"
-      },
-      {
-       "en": "RACHEL WALDHOLZ, BYLINE: I'm here in the Antalya Expo Center, which, for the past two weeks, has been packed with some 70,000 people who came to the COP31 climate conference. Now it's almost completely empty. In fact, they're disassembling parts of the venue around me. The climate talks ran two days past their scheduled end. By the time the gavel fell, many negotiators had already left to catch their flights home. Australia climate chief Chris Bowen led the negotiations.",
-       "zh": "瑞切尔·沃尔德霍尔茨（RACHEL WALDHOLZ），署名：我现在在安塔利亚博览中心，在过去的两周里，这里挤满了大约7万名参加联合国气候变化大会（COP31）的人。现在这里几乎已经空无一人。实际上，他们正在我周围拆卸场馆的一部分设施。气候谈判比预定时间延长了两天。等到会议主席敲下木槌时，许多谈判代表已经离开赶回家。澳大利亚气候首席代表克里斯·鲍文（Chris Bowen）主持了此次谈判。"
-      },
-      {
-       "en": "CHRIS BOWEN: I haven't slept for the last three nights, been negotiating all the way through, but more importantly, people on delegations came at it and gave it everything they had.",
-       "zh": "克里斯·鲍文：我在过去三晚都没睡觉，一直在进行谈判，但更重要的是，代表团的人们全力以赴地投入其中。"
-      },
-      {
-       "en": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change. Looming over it all is that this is the first summit to squarely face the reality that the planet will miss a key target of the Paris Climate Agreement, reaching warming of 1.5 degrees Celsius or 2.7 degrees Fahrenheit above pre-Industrial levels. The U.N. says limiting that overshoot requires cutting the use of fossil fuels nearly in half in the next 10 to 15 years. Many countries wanted an agreement explicitly calling for a transition away from coal, oil and natural gas. But big oil-producing countries, like Saudi Arabia, blocked any mention of fossil fuels. Ultimately, the European Union decided no deal was better than the deal on the table. Darragh O'Brien is Ireland's environment minister.",
-       "zh": "瓦尔德霍尔茨：代表们带着长长的愿望清单来到安塔利亚，从加速全球经济电气化到为发展中国家提供资金以应对气候变化的影响。笼罩在这一切之上的是，这是首次首脑会议正面面对一个现实：地球将无法实现《巴黎气候协定》的关键目标，即全球气温较工业化前水平升高控制在1.5摄氏度或2.7华氏度以内。联合国表示，要限制超标，需要在未来10到15年内将化石燃料的使用量几乎减半。许多国家希望达成一项明确要求逐步摆脱煤炭、石油和天然气的协议。但像沙特阿拉伯这样的主要产油国阻止了关于化石燃料的任何提及。最终，欧盟决定，没有协议比现有协议更好。达拉·奥布赖恩是爱尔兰环境部长。"
-      },
-      {
-       "en": "DARRAGH O'BRIEN: We will not endorse a cover decision or an Antalya pact that does not even mention fossil fuels, which is the key driver of climate change.",
-       "zh": "DARRAGH O'BRIEN：我们不会支持一项封面决定或安塔利亚协议，如果它甚至没有提到化石燃料，而化石燃料是气候变化的关键驱动因素。"
-      },
-      {
-       "en": "WALDHOLZ: Many negotiators left the expo center dragging their suitcases on the way to the airport. They'll pick up negotiations next year at the next climate summit in Ethiopia. I'm Rachel Waldholz in Antalya, Turkey.",
-       "zh": "瓦尔德霍尔茨：许多谈判代表离开博览中心时拖着行李箱前往机场。他们将在明年埃塞俄比亚举行的下一次气候峰会上继续谈判。我是雷切尔·瓦尔德霍尔茨，来自土耳其安塔利亚。"
-      },
-      {
-       "en": "Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record. Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
-       "zh": "NPR 节目的文字记录的准确性和可用性可能有所不同。文字记录的文本也可能会被修改以纠正错误或与音频更新保持一致。音频可能在原始广播或发布后进行编辑。NPR 节目的权威记录是音频记录。请注意，NPR 平台和产品也包括一些由第三方制作的节目；NPR 无法保证这些内容的文字记录，并且一些文字记录可能使用自动或其他工具制作。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
-       "forms": []
-      },
-      {
-       "w": "collapse",
-       "pos": "v.",
-       "zh": "崩溃；倒塌",
-       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
-       "forms": [
-        "collapses"
-       ]
-      },
-      {
-       "w": "negotiation",
-       "pos": "n.",
-       "zh": "谈判；协商",
-       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
-       "forms": [
-        "negotiations"
-       ]
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "NPR's Rachel Waldholz has been at the conference and sent us this report.",
-       "forms": []
-      },
-      {
-       "w": "global",
-       "pos": "adj.",
-       "zh": "全球的",
-       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
-       "forms": []
-      },
-      {
-       "w": "economy",
-       "pos": "n.",
-       "zh": "经济",
-       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
-       "forms": []
-      },
-      {
-       "w": "impact",
-       "pos": "n.",
-       "zh": "影响；冲击",
-       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
-       "forms": [
-        "impacts"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
-       "forms": []
-      },
-      {
-       "w": "summit",
-       "pos": "n.",
-       "zh": "峰会；顶峰",
-       "ex": "Looming over it all is that this is the first summit to squarely face the reality that the planet will miss a key target of the Paris Climate Agreement, reaching warming of 1.5 degrees Celsius or 2.7 degrees Fahrenheit above pre-Industrial levels.",
-       "forms": []
-      },
-      {
-       "w": "level",
-       "pos": "n.",
-       "zh": "水平；层级",
-       "ex": "Looming over it all is that this is the first summit to squarely face the reality that the planet will miss a key target of the Paris Climate Agreement, reaching warming of 1.5 degrees Celsius or 2.7 degrees Fahrenheit above pre-Industrial levels.",
-       "forms": [
-        "levels"
-       ]
-      },
-      {
-       "w": "fossil",
-       "pos": "n.",
-       "zh": "化石",
-       "ex": "says limiting that overshoot requires cutting the use of fossil fuels nearly in half in the next 10 to 15 years.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "climate",
-      "collapse",
-      "negotiation",
-      "international",
-      "report"
-     ],
-     "keyVocab": [
-      "climate",
-      "collapse",
-      "negotiation",
-      "international",
-      "report",
-      "global",
-      "economy",
-      "impact"
-     ]
-    },
-    {
-     "id": "2026-11-23-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Meet the young authors! A literacy program inspires kids in South Africa",
-     "dek": "JOHANNESBURG — It's an ordinary Saturday morning in Alexandra township, known simply as Alex or sometimes dubbed Gomora, a reference to the biblical city of Gomorrah that was known for its wickedness.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/22/g-s1-154387/books-children-authors-south-africa-literacy",
-     "byline": "Kate Bartlett",
-     "dateLabel": "2026-11-23",
-     "words": 305,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "JOHANNESBURG — It's an ordinary Saturday morning in Alexandra township, known simply as Alex or sometimes dubbed Gomora, a reference to the biblical city of Gomorrah that was known for its wickedness.",
-       "zh": "约翰内斯堡——这是亚历山德拉镇的一个普通星期六早晨，这里通常被简称为亚历克斯，有时也被称为戈莫拉，取名自圣经中的罪恶城市戈摩拉。"
-      },
-      {
-       "en": "That nickname stems from Alexandra's high crime rates. It's a high-density area, where modest brick houses and tin shacks stretch as far as the eye can see and rotting garbage piles up along potholed streets.",
-       "zh": "这个绰号源自亚历山德拉的高犯罪率。这里是一个高密度地区，简陋的砖房和铁皮棚一直延伸到视线尽头，坑洼的街道上堆积着腐烂的垃圾。"
-      },
-      {
-       "en": "But that image doesn't intrude on an event at a small building at the Kwabhekilanga Sports Ground. There's a palpable sense of excitement. Something different is happening this weekend and community members have turned up for it.",
-       "zh": "但那幅画面并没有干扰Kwabhekilanga体育场小建筑中的活动。现场充满了明显的兴奋感。这个周末发生了一些不同寻常的事情，社区成员都赶来了。"
-      },
-      {
-       "en": "It's a book launch for a collection entitled From Gomora to the World. Stories from Alex. The seven stories in the self-published anthology have been written by children from the township who attend a free weekly literacy program.",
-       "zh": "这是《从戈莫拉到世界——亚历克斯的故事》一书的发布会。这本自费出版的选集中的七个故事由来自该镇的孩子们创作，他们参加一个免费的每周读写项目。"
-      },
-      {
-       "en": "South Africa is in the midst of a literacy crisis, with one international study showing a majority of 10-year-olds — some 81% — are unable to read for meaning in any of South Africa's 12 official languages.",
-       "zh": "南非正处于识字危机之中，一项国际研究显示，大多数10岁的儿童——约81%——无法用南非的12种官方语言中的任何一种进行意义阅读。"
-      },
-      {
-       "en": "The grassroots program Read Alex has been trying to change this, offering a weekend reading club, mainly in English, to instill a love of books in children. Launched by the Run Alex Athletics Club, it has about 50 participants. Among the activities: an annual public speaking competition, two spelling bees and a book drive on Mandela Day every year that brings in about 500 volumes — some of which the kids take home and some of which go to libraries.",
-       "zh": "基层项目“Read Alex”一直在试图改变这种状况，提供一个主要用英语进行的周末阅读俱乐部，以培养儿童对书籍的热爱。该项目由“Run Alex Athletics Club”发起，约有50名参与者。活动包括：每年的公开演讲比赛、两场拼写比赛，以及每年曼德拉日举行的图书募捐活动，筹集约500本书——其中一些让孩子们带回家，另一些则捐给图书馆。"
-      },
-      {
-       "en": "Now, not only are the children getting to practice their reading, some of them have tried their hand at writing their own stories.",
-       "zh": "现在，孩子们不仅可以练习阅读，其中一些孩子还尝试写自己的故事。"
-      },
-      {
-       "en": "The newly published authors sit up front, ready to sign the pile of freshly-printed books for sale and answer questions about their process.",
-       "zh": "新近出版的作者坐在前排，准备为待售的一摞新印刷的书签名，并回答关于他们创作过程的问题。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "rate",
-       "pos": "n.",
-       "zh": "比率；速度",
-       "ex": "That nickname stems from Alexandra's high crime rates.",
-       "forms": [
-        "rates"
-       ]
-      },
-      {
-       "w": "modest",
-       "pos": "adj.",
-       "zh": "适度的；谦虚的",
-       "ex": "It's a high-density area, where modest brick houses and tin shacks stretch as far as the eye can see and rotting garbage piles up along potholed streets.",
-       "forms": []
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "Something different is happening this weekend and community members have turned up for it.",
-       "forms": []
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "South Africa is in the midst of a literacy crisis, with one international study showing a majority of 10-year-olds — some 81% — are unable to read for meaning in any of South Africa's 12 official languages.",
-       "forms": []
-      },
-      {
-       "w": "study",
-       "pos": "n.",
-       "zh": "研究；学习",
-       "ex": "South Africa is in the midst of a literacy crisis, with one international study showing a majority of 10-year-olds — some 81% — are unable to read for meaning in any of South Africa's 12 official languages.",
-       "forms": []
-      },
-      {
-       "w": "majority",
-       "pos": "n.",
-       "zh": "多数；大多数",
-       "ex": "South Africa is in the midst of a literacy crisis, with one international study showing a majority of 10-year-olds — some 81% — are unable to read for meaning in any of South Africa's 12 official languages.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "South Africa is in the midst of a literacy crisis, with one international study showing a majority of 10-year-olds — some 81% — are unable to read for meaning in any of South Africa's 12 official languages.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "The grassroots program Read Alex has been trying to change this, offering a weekend reading club, mainly in English, to instill a love of books in children.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "Among the activities: an annual public speaking competition, two spelling bees and a book drive on Mandela Day every year that brings in about 500 volumes — some of which the kids take home and some of which go to libraries.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "rate",
-      "modest",
-      "community",
-      "international",
-      "study"
-     ],
-     "keyVocab": [
-      "rate",
-      "modest",
-      "community",
-      "international",
-      "study",
-      "majority",
-      "official",
-      "change"
      ]
     }
    ]
