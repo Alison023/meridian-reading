@@ -1,6 +1,801 @@
 {
- "updated": "2026-11-30T08:48:28.093562+00:00",
+ "updated": "2026-12-01T16:22:35.687525+00:00",
  "days": [
+  {
+   "date": "2026-12-02",
+   "articles": [
+    {
+     "id": "2026-12-02-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+     "dek": "BEIJING — Chinese President Xi Jinping gave Kim Jong Un a lavish welcome in Beijing on Tuesday during the North Korean leader's first state visit to China, pledging to strengthen high-level…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-02",
+     "words": 350,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "BEIJING — Chinese President Xi Jinping gave Kim Jong Un a lavish welcome in Beijing on Tuesday during the North Korean leader's first state visit to China, pledging to strengthen high-level exchanges and promote stable economic and trade ties.",
+       "zh": "北京——在朝鲜领导人金正恩首次对中国进行国事访问期间，中国国家主席习近平周二在北京对他进行了隆重欢迎，并承诺加强高层交往，促进经济和贸易关系的稳定发展。"
+      },
+      {
+       "en": "\"The firm stance of the Chinese (Communist) Party and government in placing great importance on the traditional friendship between China and North Korea will not change,\" Xi told Kim after a welcoming ceremony at the Great Hall of the People, according to excerpts aired by Chinese state broadcaster CCTV.",
+       "zh": "据中国国家电视台 CCTV 播出的节选，习近平在人民大会堂的欢迎仪式后对金正恩表示：“中方（共产党）和政府高度重视中朝传统友谊的坚定立场不会改变。”"
+      },
+      {
+       "en": "Kim said developing ties with China was his most steadfast strategic choice and pledged to build \"the most special, most consolidated and most sincere relationship,\" CCTV reported.",
+       "zh": "据中央电视台报道，金正恩表示，与中国发展关系是他最坚定的战略选择，并承诺建立“最特别、最巩固、最真诚的关系”。"
+      },
+      {
+       "en": "China has long been North Korea's main diplomatic backer and economic lifeline. But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine. Relations with China had previously cooled after Beijing backed U.N. Security Council resolutions in 2016 and 2017 toughening sanctions on North Korea over its nuclear and missile tests.",
+       "zh": "长期以来，中国一直是朝鲜的主要外交支持者和经济生命线。但近年来，随着金正恩优先与俄罗斯发展关系，为支持其对乌克兰的战争提供武器和部队，人们对两国关系产生了疑问。在此之前，由于北京在2016年和2017年支持联合国安理会针对朝鲜核武器和导弹试验加强制裁的决议，中朝关系曾一度降温。"
+      },
+      {
+       "en": "Footage released by Chinese state broadcaster CCTV showed Kim's motorcade approaching Tiananmen Square and ceremonial artillery guns lined up outside the Great Hall of the People. Kim had arrived in Beijing earlier Tuesday aboard his private train, accompanied by top deputies, including Foreign Minister Choe Son Hui.",
+       "zh": "中国国家广播电视台CCTV发布的画面显示，金正恩的车队驶近天安门广场，人民大会堂外摆放着整齐的仪式用大炮。金正恩于周二早些时候乘坐私人列车抵达北京，随行的还有包括外交部长崔善惠在内的高级副手。"
+      },
+      {
+       "en": "Xi welcomed Kim at the Great Hall with a ceremony featuring an honor guard and a military band, similar to those held for other visiting foreign leaders. The two leaders greeted their delegations, listened to the national anthems and inspected the honor guard. Dozens of children holding bouquets also greeted them.",
+       "zh": "习近平在大礼堂以仪仗队和军乐队的仪式欢迎金正恩，这类仪式与接待其他来访外国领导人时类似。两位领导人会见了各自的代表团，聆听国歌并检阅了仪仗队。还有几十名手捧花束的孩子向他们致意。"
+      },
+      {
+       "en": "Xi said he and Kim should direct their government departments to carry out their agreements, expand practical cooperation and advance cross-border infrastructure development.",
+       "zh": "习近平表示，他和金正恩应指示各自的政府部门落实双方协议，扩大务实合作，推进跨境基础设施建设。"
+      },
+      {
+       "en": "\"Facing the current international situation of intertwined change and turmoil, both sides should strengthen solidarity and cooperation, and use the certainty of the development of China-North Korea relations to respond to the uncertainties brought by the changes in the external environment,\" he said, according to the excerpts.",
+       "zh": "他根据摘录表示：“面对当前国际形势的变局与动荡交织，双方应加强团结与合作，用中朝关系发展的确定性应对外部环境变化带来的不确定性。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "BEIJING — Chinese President Xi Jinping gave Kim Jong Un a lavish welcome in Beijing on Tuesday during the North Korean leader's first state visit to China, pledging to strengthen high-level exchanges and promote stable economic and trade ties.",
+       "forms": []
+      },
+      {
+       "w": "pledge",
+       "pos": "v.",
+       "zh": "承诺；保证",
+       "ex": "BEIJING — Chinese President Xi Jinping gave Kim Jong Un a lavish welcome in Beijing on Tuesday during the North Korean leader's first state visit to China, pledging to strengthen high-level exchanges and promote stable economic and trade ties.",
+       "forms": [
+        "pledged",
+        "pledging"
+       ]
+      },
+      {
+       "w": "strengthen",
+       "pos": "v.",
+       "zh": "加强",
+       "ex": "BEIJING — Chinese President Xi Jinping gave Kim Jong Un a lavish welcome in Beijing on Tuesday during the North Korean leader's first state visit to China, pledging to strengthen high-level exchanges and promote stable economic and trade ties.",
+       "forms": []
+      },
+      {
+       "w": "economic",
+       "pos": "adj.",
+       "zh": "经济的",
+       "ex": "BEIJING — Chinese President Xi Jinping gave Kim Jong Un a lavish welcome in Beijing on Tuesday during the North Korean leader's first state visit to China, pledging to strengthen high-level exchanges and promote stable economic and trade ties.",
+       "forms": []
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "\"The firm stance of the Chinese (Communist) Party and government in placing great importance on the traditional friendship between China and North Korea will not change,\" Xi told Kim after a welcoming ceremony at the Great Hall of the People, according to excerpts aired by Chinese state broadcaster CCTV.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "\"The firm stance of the Chinese (Communist) Party and government in placing great importance on the traditional friendship between China and North Korea will not change,\" Xi told Kim after a welcoming ceremony at the Great Hall of the People, according to excerpts aired by Chinese state broadcaster CCTV.",
+       "forms": [
+        "changes"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Kim said developing ties with China was his most steadfast strategic choice and pledged to build \"the most special, most consolidated and most sincere relationship,\" CCTV reported.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "emerge",
+       "pos": "v.",
+       "zh": "出现；浮现",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": [
+        "emerged"
+       ]
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": [
+        "supplying"
+       ]
+      },
+      {
+       "w": "troops",
+       "pos": "n.",
+       "zh": "部队；军队",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": []
+      },
+      {
+       "w": "sanction",
+       "pos": "n.",
+       "zh": "制裁",
+       "ex": "Security Council resolutions in 2016 and 2017 toughening sanctions on North Korea over its nuclear and missile tests.",
+       "forms": [
+        "sanctions"
+       ]
+      }
+     ],
+     "homeWords": [
+      "president",
+      "pledge",
+      "strengthen",
+      "economic",
+      "party"
+     ],
+     "keyVocab": [
+      "president",
+      "pledge",
+      "strengthen",
+      "economic",
+      "party",
+      "change",
+      "report",
+      "emerge"
+     ]
+    },
+    {
+     "id": "2026-12-02-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+     "dek": "QUEENS, N.Y. — On a Queens avenue, an owner sits alone in his empty sporting goods store. Customers have been scarce since this neighborhood has been hit by multiple immigration operations, he…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+     "byline": "Jasmine Garsd",
+     "dateLabel": "2026-12-02",
+     "words": 449,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "QUEENS, N.Y. — On a Queens avenue, an owner sits alone in his empty sporting goods store. Customers have been scarce since this neighborhood has been hit by multiple immigration operations, he says, asking NPR not to name him; he worries about being targeted by the government. He estimates business has been down by about a quarter in the last year.",
+       "zh": "纽约皇后区——在皇后区的一条大街上，一位店主独自坐在他空荡荡的运动用品商店里。他说，自从这个社区遭遇多次移民执法行动以来，顾客就变得稀少，他要求 NPR 不透露他的名字；他担心自己会成为政府的目标。他估计去年生意下降了大约四分之一。"
+      },
+      {
+       "en": "\"We've had this store for seven years, but after this president took office, business has plummeted. We used to have more customers than we could handle. Now we have to pray to God that we can sell one item in a day,\" he says.",
+       "zh": "“我们已经经营这家店七年了，但自从这位总统上任后，生意直线下滑。我们以前顾客多到应接不暇。现在我们必须祈祷上帝，希望一天能卖出一件商品，”他说。"
+      },
+      {
+       "en": "He is hardly alone. A growing body of work shows that the Trump administration's aggressive deportation campaign is costing the economy billions of dollars.",
+       "zh": "他几乎并不孤单。越来越多的研究表明，特朗普政府的激进遣返行动正让经济损失数十亿美元。"
+      },
+      {
+       "en": "\"It's just a general fear factor,\" says Tom Grech, president of the Queens Chamber of Commerce. He describes the problem as twofold: \"Businesses can't get their employees to all come into work. Whether they're valid citizens or not documented, many of the workers are just not coming into work.\" But the clientele is also staying home out of fear. \"That's the double whammy.\"",
+       "zh": "“这只是普遍的恐惧因素，”皇后区商会会长汤姆·格雷奇说。他将问题描述为双重的：“企业无法让所有员工到岗工作。无论他们是合法公民还是没有身份的，许多工人就是不来上班。”但客户也因恐惧而待在家里。“这就是双重打击。”"
+      },
+      {
+       "en": "For decades, the message from conservative politicians has been that immigrants steal jobs and lower wages for American workers. And for decades, economists have said that's just not how it works.",
+       "zh": "几十年来，保守派政治家的信息一直是，移民会抢走美国工人的工作并压低工资。而几十年来，经济学家一直在说，事情并不是这样运作的。"
+      },
+      {
+       "en": "\"The research is extremely clear,\" says economist Chloe East of the University of Colorado Boulder. \"Overwhelmingly, immigration is good for the economy and good for U.S.-born workers. The reality is the number of jobs is completely a function of the size of the population. Immigrants are not just workers. They're also consumers. They eat out at restaurants. They get haircuts. They go to the grocery store. And when there is a mass deportation campaign, that means there are fewer people eating out at restaurants and getting haircuts, and that causes fewer jobs for everybody.\"",
+       "zh": "科罗拉多大学博尔德分校的经济学家克洛伊·伊斯特说：“研究结果非常明确。压倒性地，移民对经济有利，对美国本土出生的工人也有利。事实上，工作岗位的数量完全取决于人口规模。移民不仅仅是工人。他们也是消费者。他们去餐馆就餐。他们去理发。他们去杂货店购物。而当进行大规模驱逐行动时，这意味着去餐馆就餐和理发的人减少了，这会导致每个人的工作岗位减少。”"
+      },
+      {
+       "en": "East has studied the effects of mass deportations in the U.S. since the Obama administration. She says the argument that deporting immigrants raises wages for American workers is also false: More workers, she says, means more residents, and more consumer demand.",
+       "zh": "伊斯特自奥巴马政府以来一直研究美国大规模驱逐的影响。她说，将移民驱逐出境可以提高美国工人工资的论点也是错误的：她说，更多的工人意味着更多的居民，以及更多的消费者需求。"
+      },
+      {
+       "en": "Other research came to similar conclusions. A 2024 study by the University of New Hampshire found that the deportation of about half a million immigrants during the Obama administration lowered jobs by 0.5% and wages by 0.6%. Studies on this matter have even delved into historic records to analyze the Chinese Exclusion Act of 1882, which banned Chinese laborers and pushed out many who were already living in the U.S. One study by the libertarian Cato Institute found that the act reduced the lifetime earnings of the white male labor force.",
+       "zh": "其他研究得出了类似的结论。新罕布什尔大学在2024年的一项研究发现，在奥巴马政府期间驱逐大约50万移民导致就业岗位下降了0.5%，工资下降了0.6%。关于这一问题的研究甚至深入到历史记录，分析了1882年的《排华法案》，该法案禁止中国劳工并迫使许多已经在美国居住的人离开。一项由自由主义的凯托研究所进行的研究发现，该法案降低了白人工人男性的终身收入。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "customer",
+       "pos": "n.",
+       "zh": "顾客；客户",
+       "ex": "Customers have been scarce since this neighborhood has been hit by multiple immigration operations, he says, asking NPR not to name him; he worries about being targeted by the government.",
+       "forms": [
+        "customers"
+       ]
+      },
+      {
+       "w": "scarce",
+       "pos": "adj.",
+       "zh": "稀缺的",
+       "ex": "Customers have been scarce since this neighborhood has been hit by multiple immigration operations, he says, asking NPR not to name him; he worries about being targeted by the government.",
+       "forms": []
+      },
+      {
+       "w": "immigration",
+       "pos": "n.",
+       "zh": "移民（入境）",
+       "ex": "Customers have been scarce since this neighborhood has been hit by multiple immigration operations, he says, asking NPR not to name him; he worries about being targeted by the government.",
+       "forms": []
+      },
+      {
+       "w": "estimate",
+       "pos": "n.",
+       "zh": "估计；估算",
+       "ex": "He estimates business has been down by about a quarter in the last year.",
+       "forms": [
+        "estimates"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "\"We've had this store for seven years, but after this president took office, business has plummeted.",
+       "forms": []
+      },
+      {
+       "w": "plummet",
+       "pos": "v.",
+       "zh": "暴跌；骤降",
+       "ex": "\"We've had this store for seven years, but after this president took office, business has plummeted.",
+       "forms": [
+        "plummeted"
+       ]
+      },
+      {
+       "w": "campaign",
+       "pos": "n.",
+       "zh": "竞选；运动",
+       "ex": "A growing body of work shows that the Trump administration's aggressive deportation campaign is costing the economy billions of dollars.",
+       "forms": []
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "A growing body of work shows that the Trump administration's aggressive deportation campaign is costing the economy billions of dollars.",
+       "forms": [
+        "costing"
+       ]
+      },
+      {
+       "w": "economy",
+       "pos": "n.",
+       "zh": "经济",
+       "ex": "A growing body of work shows that the Trump administration's aggressive deportation campaign is costing the economy billions of dollars.",
+       "forms": []
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "A growing body of work shows that the Trump administration's aggressive deportation campaign is costing the economy billions of dollars.",
+       "forms": [
+        "billions"
+       ]
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "He describes the problem as twofold: \"Businesses can't get their employees to all come into work.",
+       "forms": [
+        "describes"
+       ]
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "He describes the problem as twofold: \"Businesses can't get their employees to all come into work.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "customer",
+      "scarce",
+      "immigration",
+      "estimate",
+      "president"
+     ],
+     "keyVocab": [
+      "customer",
+      "scarce",
+      "immigration",
+      "estimate",
+      "president",
+      "plummet",
+      "campaign",
+      "cost"
+     ]
+    },
+    {
+     "id": "2026-12-02-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+     "dek": "Newly reinstated Nvidia CEO Jensen Huang is on Capitol Hill this week, kicking off what's expected to be a prolonged public inquiry into how the company's most advanced artificial intelligence…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+     "byline": "Maham Javaid",
+     "dateLabel": "2026-12-02",
+     "words": 314,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Newly reinstated Nvidia CEO Jensen Huang is on Capitol Hill this week, kicking off what's expected to be a prolonged public inquiry into how the company's most advanced artificial intelligence chips wound up in China.",
+       "zh": "新近恢复职务的英伟达首席执行官黄仁勋本周正在国会山，他启动了预计将会持续的公开调查，调查内容是该公司最先进的人工智能芯片如何流入中国。"
+      },
+      {
+       "en": "Lawmakers from both parties will ask Huang tough questions about his affair with Alice Huang, a Chinese executive U.S. officials say has had contact with China's Ministry of State Security, and if together or individually they played a role in bypassing export controls meant to keep Nvidia's top AI chips from reaching China.",
+       "zh": "两党议员将就黄与Alice Huang的婚外情向黄提出尖锐问题。美国官员称，Alice Huang是一位曾与中国国家安全部接触的中国高管，并且议员们将调查他们是否共同或单独在绕过旨在阻止英伟达顶级人工智能芯片流入中国的出口管制中发挥了作用。"
+      },
+      {
+       "en": "In Huang's prepared remarks before a closed-door session on Tuesday, he addressed concerns over his extramarital relationship and whether it jeopardized national security.",
+       "zh": "在周二闭门会议前黄某准备的发言中，他回应了关于他婚外情的担忧以及这是否危及国家安全的问题。"
+      },
+      {
+       "en": "\"I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang,\" Jensen Huang stated.",
+       "zh": "黄仁勋表示：“我不相信我曾向黄爱丽提供过关于NVIDIA或其他任何敏感或机密的信息。”"
+      },
+      {
+       "en": "\"During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government,\" he added.",
+       "zh": "他补充说：“在我与黄爱丽的接触中，我并不认为她是中国的情报人员或间谍，我也从未从美国政府收到过关于她的所谓防御性情报简报。”"
+      },
+      {
+       "en": "He also spent significant time explaining the importance of the U.S. winning the AI race and being involved in the Chinese market.",
+       "zh": "他还花了大量时间解释美国在人工智能赛跑中获胜以及参与中国市场的重要性。"
+      },
+      {
+       "en": "Huang resigned as CEO and president of Nvidia on Nov. 12, following reports of multiple affairs, including one with Alice Huang and another with an Nvidia executive who reported to him. Nvidia's board reinstated Huang just 11 days later, after President Trump lobbied on his behalf. Huang has denied that the president pressured the board, but Trump told CNBC that it was easy to convince board members once the company's stock prices started dropping.",
+       "zh": "黄仁勋于11月12日辞去了英伟达首席执行官和总裁职务，此前有多起婚外情传闻，包括与黄爱丽丝及一名向他汇报工作的英伟达高管的关系。11天后，在特朗普总统为其进行游说后，英伟达董事会恢复了黄仁勋的职务。黄仁勋否认总统对董事会施加压力，但特朗普告诉CNBC，一旦公司股价开始下跌，说服董事会成员很容易。"
+      },
+      {
+       "en": "This week's hearings are likely to be the opening act of a lengthy series of investigations into Huang, Nvidia and the Trump administration's approach towards restricting advanced AI technology from reaching its top adversary, once Democrats take control of the House and Senate in January.",
+       "zh": "本周的听证会很可能是针对黄、英伟达以及特朗普政府在限制先进人工智能技术向其主要对手扩散方面的做法的一系列长时间调查的开端，一旦民主党在一月控制众议院和参议院。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "Newly reinstated Nvidia CEO Jensen Huang is on Capitol Hill this week, kicking off what's expected to be a prolonged public inquiry into how the company's most advanced artificial intelligence chips wound up in China.",
+       "forms": [
+        "expected"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "Newly reinstated Nvidia CEO Jensen Huang is on Capitol Hill this week, kicking off what's expected to be a prolonged public inquiry into how the company's most advanced artificial intelligence chips wound up in China.",
+       "forms": []
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "Newly reinstated Nvidia CEO Jensen Huang is on Capitol Hill this week, kicking off what's expected to be a prolonged public inquiry into how the company's most advanced artificial intelligence chips wound up in China.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Newly reinstated Nvidia CEO Jensen Huang is on Capitol Hill this week, kicking off what's expected to be a prolonged public inquiry into how the company's most advanced artificial intelligence chips wound up in China.",
+       "forms": []
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "Newly reinstated Nvidia CEO Jensen Huang is on Capitol Hill this week, kicking off what's expected to be a prolonged public inquiry into how the company's most advanced artificial intelligence chips wound up in China.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "Lawmakers from both parties will ask Huang tough questions about his affair with Alice Huang, a Chinese executive U.S.",
+       "forms": [
+        "parties"
+       ]
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "officials say has had contact with China's Ministry of State Security, and if together or individually they played a role in bypassing export controls meant to keep Nvidia's top AI chips from reaching China.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "officials say has had contact with China's Ministry of State Security, and if together or individually they played a role in bypassing export controls meant to keep Nvidia's top AI chips from reaching China.",
+       "forms": []
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "In Huang's prepared remarks before a closed-door session on Tuesday, he addressed concerns over his extramarital relationship and whether it jeopardized national security.",
+       "forms": []
+      },
+      {
+       "w": "asset",
+       "pos": "n.",
+       "zh": "资产",
+       "ex": "\"During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S.",
+       "forms": []
+      },
+      {
+       "w": "significant",
+       "pos": "adj.",
+       "zh": "显著的；重要的",
+       "ex": "He also spent significant time explaining the importance of the U.S.",
+       "forms": []
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "He also spent significant time explaining the importance of the U.S.",
+       "forms": [
+        "explaining"
+       ]
+      }
+     ],
+     "homeWords": [
+      "expect",
+      "public",
+      "artificial",
+      "intelligence",
+      "chip"
+     ],
+     "keyVocab": [
+      "expect",
+      "public",
+      "artificial",
+      "intelligence",
+      "chip",
+      "party",
+      "official",
+      "export"
+     ]
+    },
+    {
+     "id": "2026-12-02-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "What it's like at a climate conference as talks collapse",
+     "dek": "What it's like in the halls of a climate conference as it collapses",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/22/nx-s1-6050248/what-its-like-at-a-climate-conference-as-talks-collapse",
+     "byline": "Rachel Waldholz",
+     "dateLabel": "2026-12-02",
+     "words": 456,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "What it's like in the halls of a climate conference as it collapses",
+       "zh": "气候会议解体时会场里的情况是怎样的"
+      },
+      {
+       "en": "After two weeks of negotiations, international climate talks fail to reach an agreement. NPR's Rachel Waldholz was in Turkey for the conference.",
+       "zh": "经过两周的谈判，国际气候会议未能达成协议。NPR的瑞秋·沃尔德霍尔茨在土耳其参加了此次会议。"
+      },
+      {
+       "en": "International climate talks in Antalya, Turkey, ended today after negotiations fell apart. NPR's Rachel Waldholz has been at the conference and sent us this report.",
+       "zh": "在土耳其安塔利亚举行的国际气候谈判在谈判破裂后今天结束。NPR的Rachel Waldholz一直在会议现场，并为我们发送了这份报道。"
+      },
+      {
+       "en": "RACHEL WALDHOLZ, BYLINE: I'm here in the Antalya Expo Center, which, for the past two weeks, has been packed with some 70,000 people who came to the COP31 climate conference. Now it's almost completely empty. In fact, they're disassembling parts of the venue around me. The climate talks ran two days past their scheduled end. By the time the gavel fell, many negotiators had already left to catch their flights home. Australia climate chief Chris Bowen led the negotiations.",
+       "zh": "瑞秋·沃尔德霍尔茨，署名记者：我现在在安塔利亚博览中心，这里在过去两周吸引了大约70,000人来参加COP31气候大会。现在几乎完全空了。实际上，他们正在我周围拆卸会场的部分设施。气候谈判比原定时间延长了两天才结束。当会议槌落下时，许多谈判代表已经离开去赶回家的航班。澳大利亚气候事务主管克里斯·鲍文领导了谈判。"
+      },
+      {
+       "en": "CHRIS BOWEN: I haven't slept for the last three nights, been negotiating all the way through, but more importantly, people on delegations came at it and gave it everything they had.",
+       "zh": "克里斯·鲍文：我过去三晚都没睡，一直在谈判，但更重要的是，参加代表团的人全力以赴投入其中。"
+      },
+      {
+       "en": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change. Looming over it all is that this is the first summit to squarely face the reality that the planet will miss a key target of the Paris Climate Agreement, reaching warming of 1.5 degrees Celsius or 2.7 degrees Fahrenheit above pre-Industrial levels. The U.N. says limiting that overshoot requires cutting the use of fossil fuels nearly in half in the next 10 to 15 years. Many countries wanted an agreement explicitly calling for a transition away from coal, oil and natural gas. But big oil-producing countries, like Saudi Arabia, blocked any mention of fossil fuels. Ultimately, the European Union decided no deal was better than the deal on the table. Darragh O'Brien is Ireland's environment minister.",
+       "zh": "沃尔德霍尔茨：代表们带着长长的愿望清单来到安塔利亚，从让全球经济更多地电气化，到为发展中国家提供资金以帮助应对气候变化的影响。笼罩在这一切之上的是，这是首个正面面对一个现实的峰会——地球将无法达到《巴黎气候协定》的一个关键目标，即将气温升幅控制在比工业化前水平高出1.5摄氏度或2.7华氏度以内。联合国表示，要限制这种超标，需要在未来10到15年内将化石燃料的使用量减少近一半。许多国家希望达成一项明确要求从煤炭、石油和天然气过渡的协议。但像沙特阿拉伯这样的主要产油国阻止了对化石燃料的任何提及。最终，欧盟决定，没有协议比现有协议更好。达拉赫·奥布莱恩是爱尔兰环境部长。"
+      },
+      {
+       "en": "DARRAGH O'BRIEN: We will not endorse a cover decision or an Antalya pact that does not even mention fossil fuels, which is the key driver of climate change.",
+       "zh": "达拉格·奥布赖恩：我们不会支持一项封面决定或安塔利亚协议，如果它甚至没有提到化石燃料，而化石燃料是气候变化的关键驱动因素。"
+      },
+      {
+       "en": "WALDHOLZ: Many negotiators left the expo center dragging their suitcases on the way to the airport. They'll pick up negotiations next year at the next climate summit in Ethiopia. I'm Rachel Waldholz in Antalya, Turkey.",
+       "zh": "WALDHOLZ：许多谈判代表离开展览中心时拖着行李箱去机场。他们将在明年埃塞俄比亚的下一个气候峰会上恢复谈判。我是来自土耳其安塔利亚的瑞秋·瓦尔德霍尔茨。"
+      },
+      {
+       "en": "Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record. Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
+       "zh": "NPR 节目的文字记录的准确性和可用性可能会有所不同。文字记录文本也可能会被修改以纠正错误或与音频更新保持一致。音频可能在原始广播或发布后进行编辑。NPR 节目的权威记录是音频记录。请注意，NPR 平台和产品也包含一些由第三方制作的节目；NPR 无法保证这些内容的文字记录，并且部分文字记录可能是使用自动化或其他工具生成的。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
+       "forms": []
+      },
+      {
+       "w": "collapse",
+       "pos": "v.",
+       "zh": "崩溃；倒塌",
+       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
+       "forms": [
+        "collapses"
+       ]
+      },
+      {
+       "w": "negotiation",
+       "pos": "n.",
+       "zh": "谈判；协商",
+       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
+       "forms": [
+        "negotiations"
+       ]
+      },
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "What it's like in the halls of a climate conference as it collapses After two weeks of negotiations, international climate talks fail to reach an agreement.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "NPR's Rachel Waldholz has been at the conference and sent us this report.",
+       "forms": []
+      },
+      {
+       "w": "global",
+       "pos": "adj.",
+       "zh": "全球的",
+       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
+       "forms": []
+      },
+      {
+       "w": "economy",
+       "pos": "n.",
+       "zh": "经济",
+       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
+       "forms": []
+      },
+      {
+       "w": "impact",
+       "pos": "n.",
+       "zh": "影响；冲击",
+       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
+       "forms": [
+        "impacts"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "WALDHOLZ: Delegates came to Antalya with long wish lists, from electrifying more of the global economy to money for developing countries to help deal with the impacts of climate change.",
+       "forms": []
+      },
+      {
+       "w": "summit",
+       "pos": "n.",
+       "zh": "峰会；顶峰",
+       "ex": "Looming over it all is that this is the first summit to squarely face the reality that the planet will miss a key target of the Paris Climate Agreement, reaching warming of 1.5 degrees Celsius or 2.7 degrees Fahrenheit above pre-Industrial levels.",
+       "forms": []
+      },
+      {
+       "w": "level",
+       "pos": "n.",
+       "zh": "水平；层级",
+       "ex": "Looming over it all is that this is the first summit to squarely face the reality that the planet will miss a key target of the Paris Climate Agreement, reaching warming of 1.5 degrees Celsius or 2.7 degrees Fahrenheit above pre-Industrial levels.",
+       "forms": [
+        "levels"
+       ]
+      },
+      {
+       "w": "fossil",
+       "pos": "n.",
+       "zh": "化石",
+       "ex": "says limiting that overshoot requires cutting the use of fossil fuels nearly in half in the next 10 to 15 years.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "climate",
+      "collapse",
+      "negotiation",
+      "international",
+      "report"
+     ],
+     "keyVocab": [
+      "climate",
+      "collapse",
+      "negotiation",
+      "international",
+      "report",
+      "global",
+      "economy",
+      "impact"
+     ]
+    },
+    {
+     "id": "2026-12-02-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "What do you cook the night you tell the kids you're getting divorced?",
+     "dek": "There's no perfect menu for giving someone bad news at the dinner table. What do you cook when you tell your kids their lives are about to become upended? That's the question Carla Lalli, a former…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/30/nx-s1-6054026/carla-lalli-food-is-a-feeling",
+     "byline": "Tonya Mosley",
+     "dateLabel": "2026-12-02",
+     "words": 400,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "There's no perfect menu for giving someone bad news at the dinner table. What do you cook when you tell your kids their lives are about to become upended? That's the question Carla Lalli, a former food director at Bon Appétit, found herself asking a few years ago, after she and her husband decided to end their 24-year marriage.",
+       "zh": "在餐桌上向别人传达坏消息并没有完美的菜单。当你告诉你的孩子他们的生活即将被打乱时，你该做什么菜？这是卡拉·拉利（Carla Lalli）几年前在她和丈夫决定结束他们24年的婚姻后，发现自己在问的问题。"
+      },
+      {
+       "en": "\"It's a terrible feeling of knowing something that is going to forever change your kids' lives and to be in control of when this sort of bubble of innocence bursts for them,\" Lalli says.",
+       "zh": "拉利说：“知道某件事将永远改变你孩子的生活，并且能够掌控这种天真泡沫何时会在他们身上破裂，这种感觉非常可怕。”"
+      },
+      {
+       "en": "Lalli dismissed takeout as too depressing. But she also didn't want to risk ruining her kids' favorite meal by tying it to bad news. Skipping dinner was out of the question — so she settled on pork chops.",
+       "zh": "拉莉认为外卖太让人沮丧。但她也不想冒着把孩子最喜欢的食物与坏消息联系起来的风险。跳过晚餐是不可能的——所以她决定做猪排。"
+      },
+      {
+       "en": "\"The idea that a terrible day would also not have dinner would be an even worse day to me somehow,\" she says. \"If we ate, it was a signal that something was still normal, we were still human, and there would still be nourishment.\"",
+       "zh": "“她说，‘对于我来说，糟糕的一天如果连晚餐都没有，那会是更糟糕的一天。’ ‘如果我们吃饭，这表明还有一些东西是正常的，我们仍然是人类，而且仍然会有营养。’"
+      },
+      {
+       "en": "In her new book, Food is a Feeling, Lalli tells that story, along with what happened when she found herself cooking for one after the divorce. Part cookbook, part memoir, the book is a collection of personal essays and cherished recipes. Some of the recipes in the book are very simple, but Lalli says even a bowl of cereal comes with choices about how to make it in a way that feels just right.",
+       "zh": "在她的新书《食物是一种感觉》中，拉利讲述了这个故事，以及她在离婚后发现自己一个人做饭时的经历。部分是食谱，部分是回忆录，这本书是个人随笔和珍藏食谱的合集。书中的一些食谱非常简单，但拉利表示，即使是一碗麦片，也需要做出选择，以一种感觉恰到好处的方式来制作。"
+      },
+      {
+       "en": "\"Those little choices about what type of milk you choose or which [is] your favorite bowl — those things matter, and they matter to the experience of enjoying that thing. And so that's what I wanted to bring attention to,\" she says.",
+       "zh": "“那些关于你选择哪种牛奶或者你最喜欢哪只碗的小选择——这些事情很重要，它们关系到享受那件事情的体验。所以这就是我想要引起注意的，”她说。"
+      },
+      {
+       "en": "I [worried about] letting people down, not fulfilling expectations, making people sad. That made me feel terrible. We have a super close-knit family, and I think that my ex and I had done a pretty [good] job of not displaying how kind of broken things had gotten. So there was also this surprise element of it that I think I felt worse about doing. But I also think I feel guilty about … the decision to put my happiness in front. And that was very difficult for me to do for lots of reasons.",
+       "zh": "我[担心]让别人失望，无法满足他们的期望，让别人难过。那让我感觉非常糟糕。我们家非常亲密，而我认为我和我的前任做得相当[好]，没有展示出事情已经多么破碎。所以这其中还有一种意外因素，我觉得我因此做事感觉更糟。但我也认为我为……把自己的幸福置于前面这个决定而感到内疚。因为很多原因，这对我来说非常困难。"
+      },
+      {
+       "en": "On the buttery rice she made for herself on the first night she was single",
+       "zh": "在她单身的第一个夜晚，她为自己做的黄油米饭上"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "news",
+       "pos": "n.",
+       "zh": "新闻",
+       "ex": "There's no perfect menu for giving someone bad news at the dinner table.",
+       "forms": []
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "That's the question Carla Lalli, a former food director at Bon Appétit, found herself asking a few years ago, after she and her husband decided to end their 24-year marriage.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "\"It's a terrible feeling of knowing something that is going to forever change your kids' lives and to be in control of when this sort of bubble of innocence bursts for them,\" Lalli says.",
+       "forms": []
+      },
+      {
+       "w": "bubble",
+       "pos": "n.",
+       "zh": "泡沫",
+       "ex": "\"It's a terrible feeling of knowing something that is going to forever change your kids' lives and to be in control of when this sort of bubble of innocence bursts for them,\" Lalli says.",
+       "forms": []
+      },
+      {
+       "w": "dismiss",
+       "pos": "v.",
+       "zh": "驳回；不予理会",
+       "ex": "Lalli dismissed takeout as too depressing.",
+       "forms": [
+        "dismissed"
+       ]
+      },
+      {
+       "w": "risk",
+       "pos": "n.",
+       "zh": "风险",
+       "ex": "But she also didn't want to risk ruining her kids' favorite meal by tying it to bad news.",
+       "forms": []
+      },
+      {
+       "w": "memoir",
+       "pos": "n.",
+       "zh": "回忆录",
+       "ex": "Part cookbook, part memoir, the book is a collection of personal essays and cherished recipes.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "We have a super close-knit family, and I think that my ex and I had done a pretty [good] job of not displaying how kind of broken things had gotten.",
+       "forms": []
+      },
+      {
+       "w": "reason",
+       "pos": "n.",
+       "zh": "原因；理由",
+       "ex": "And that was very difficult for me to do for lots of reasons.",
+       "forms": [
+        "reasons"
+       ]
+      }
+     ],
+     "homeWords": [
+      "news",
+      "food",
+      "change",
+      "bubble",
+      "dismiss"
+     ],
+     "keyVocab": [
+      "news",
+      "food",
+      "change",
+      "bubble",
+      "dismiss",
+      "risk",
+      "memoir",
+      "family"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "articles": [
@@ -4457,802 +5252,6 @@
       "industry",
       "president",
       "export"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "articles": [
-    {
-     "id": "2026-11-24-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Bleeding, birth defects: Congo residents sue over alleged mining pollution",
-     "dek": "KOLWEZI, Democratic Republic of Congo — In a small cinderblock home in the scrub beside a Chinese-owned copper and cobalt mine in Kolwezi, a mother shares a story of devastating loss.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6042912/drc-congo-mining-china-copper-colbalt-critical-minerals",
-     "byline": "Emmet Livingstone",
-     "dateLabel": "2026-11-24",
-     "words": 243,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "KOLWEZI, Democratic Republic of Congo — In a small cinderblock home in the scrub beside a Chinese-owned copper and cobalt mine in Kolwezi, a mother shares a story of devastating loss.",
-       "zh": "刚果民主共和国科卢韦齐——在一座位于科卢韦齐一家中资铜钴矿旁边的灌木丛中的小砖房里，一位母亲讲述了一个关于惨痛损失的故事。"
-      },
-      {
-       "en": "She believes pollution from the neighboring mine is responsible for her family's suffering.",
-       "zh": "她认为，邻近矿山的污染是导致她家人遭受苦难的原因。"
-      },
-      {
-       "en": "She has lost three children. Two died at birth. A third suffered repeated nosebleeds before dying. One of her two surviving children has stunted growth.",
-       "zh": "她失去了三个孩子。两个孩子刚出生就夭折了。第三个孩子在去世前反复出现鼻出血。她幸存的两个孩子中有一个发育迟缓。"
-      },
-      {
-       "en": "Now she and 26 other residents are taking the company to court in a rare attempt to hold alleged polluters accountable in the Democratic Republic of Congo. They are also suing the government, accusing it of failing to enforce environmental regulations.",
-       "zh": "现在，她和其他26名居民正在起诉该公司，这是在刚果民主共和国罕见的一次追究涉嫌污染者责任的尝试。他们还起诉了政府，指控政府未能执行环境法规。"
-      },
-      {
-       "en": "Like other plaintiffs, she asked NPR not to identify her, fearing retribution from the company or government. Although the claimants' names are public in court documents, they want to avoid further exposure. Their lawyers also fear the plaintiffs could face intimidation from other locals.",
-       "zh": "与其他原告一样，她要求NPR不要透露她的身份，因为她担心会遭到公司或政府的报复。虽然法院文件中公开了原告的姓名，但他们希望避免进一步曝光。他们的律师也担心原告可能会受到其他当地人的恐吓。"
-      },
-      {
-       "en": "\"Our children are the first victims,\" she said, as the sun set over a nearby mound of mine tailings. \"What we're hoping for is to see justice done.\"",
-       "zh": "“我们的孩子是第一批受害者，”她说，这时太阳正落到附近的一座尾矿堆上。“我们希望看到正义得到伸张。”"
-      },
-      {
-       "en": "The plaintiffs, whose case began Nov. 3, describe similar problems: contaminated water, nosebleeds, skin rashes, miscarriages and birth defects, which they blame on mining pollution.",
-       "zh": "原告的诉讼于11月3日开始，他们描述了类似的问题：水质污染、鼻出血、皮肤皮疹、流产和先天缺陷，他们将这些问题归咎于采矿污染。"
-      },
-      {
-       "en": "The mine, known as COMMUS, is owned by Chinese multinational Zijin and lies in Kolwezi, a city of more than 500,000 people in the heart of Congo's copper belt, a southern region with vast mineral reserves.",
-       "zh": "该矿场名为COMMUS，由中国跨国公司紫金矿业所有，位于科卢韦齐，这是一座拥有50多万人口的城市，地处刚果铜矿带的中心，该地区位于刚果南部，拥有丰富的矿产储量。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "pollution",
-       "pos": "n.",
-       "zh": "污染",
-       "ex": "She believes pollution from the neighboring mine is responsible for her family's suffering.",
-       "forms": []
-      },
-      {
-       "w": "growth",
-       "pos": "n.",
-       "zh": "增长",
-       "ex": "One of her two surviving children has stunted growth.",
-       "forms": []
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "Now she and 26 other residents are taking the company to court in a rare attempt to hold alleged polluters accountable in the Democratic Republic of Congo.",
-       "forms": [
-        "residents"
-       ]
-      },
-      {
-       "w": "court",
-       "pos": "n.",
-       "zh": "法院；法庭",
-       "ex": "Now she and 26 other residents are taking the company to court in a rare attempt to hold alleged polluters accountable in the Democratic Republic of Congo.",
-       "forms": []
-      },
-      {
-       "w": "enforce",
-       "pos": "v.",
-       "zh": "执行；强制实施",
-       "ex": "They are also suing the government, accusing it of failing to enforce environmental regulations.",
-       "forms": []
-      },
-      {
-       "w": "regulation",
-       "pos": "n.",
-       "zh": "监管；法规",
-       "ex": "They are also suing the government, accusing it of failing to enforce environmental regulations.",
-       "forms": [
-        "regulations"
-       ]
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "Although the claimants' names are public in court documents, they want to avoid further exposure.",
-       "forms": []
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "Their lawyers also fear the plaintiffs could face intimidation from other locals.",
-       "forms": [
-        "locals"
-       ]
-      },
-      {
-       "w": "victim",
-       "pos": "n.",
-       "zh": "受害者",
-       "ex": "\"Our children are the first victims,\" she said, as the sun set over a nearby mound of mine tailings.",
-       "forms": [
-        "victims"
-       ]
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "3, describe similar problems: contaminated water, nosebleeds, skin rashes, miscarriages and birth defects, which they blame on mining pollution.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "3, describe similar problems: contaminated water, nosebleeds, skin rashes, miscarriages and birth defects, which they blame on mining pollution.",
-       "forms": [
-        "problems"
-       ]
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "3, describe similar problems: contaminated water, nosebleeds, skin rashes, miscarriages and birth defects, which they blame on mining pollution.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "pollution",
-      "growth",
-      "resident",
-      "court",
-      "enforce"
-     ],
-     "keyVocab": [
-      "pollution",
-      "growth",
-      "resident",
-      "court",
-      "enforce",
-      "regulation",
-      "public",
-      "local"
-     ]
-    },
-    {
-     "id": "2026-11-24-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "They attended Trump's meme coin dinner. It didn't go well",
-     "dek": "Headed to what some have called \"the most exclusive dinner in the world,\" hosted by President Trump, crypto investor Morten Christensen and his young sister Gabriëlle Felen had butterflies in…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6051604/trump-crypto-corruption-meme-coin-dinner",
-     "byline": "Rafael Nam",
-     "dateLabel": "2026-11-24",
-     "words": 293,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Headed to what some have called \"the most exclusive dinner in the world,\" hosted by President Trump, crypto investor Morten Christensen and his young sister Gabriëlle Felen had butterflies in their stomachs.",
-       "zh": "在前往一些人称之为“世界上最尊贵的晚宴”的路上，由特朗普总统主办的这场晚宴让加密货币投资者Morten Christensen和他的妹妹Gabriëlle Felen感到紧张不已。"
-      },
-      {
-       "en": "The dinner on Sunday, Nov. 22, was meant to reward the top holders of the president's meme coin — a type of crypto currency that Trump had launched just days before his inauguration.",
-       "zh": "11月22日（星期日）的晚宴旨在奖励总统迷因币的最大持有者，这种加密货币是特朗普在就职前几天推出的。"
-      },
-      {
-       "en": "\"I'm excited!,\" said Christensen. \"It's always nice to dress up for an event. My sister looks amazing!\"",
-       "zh": "“我很兴奋！”克里斯滕森说。“为参加活动盛装打扮总是很棒。我妹妹看起来太棒了！”"
-      },
-      {
-       "en": "Christensen — the founder of a crypto website called Airdrop Alert — is a veteran trader who got the crypto bug as far back as 2013. He has attended each of the previous two events Trump has held for the top holders of his meme coin.",
-       "zh": "克里斯滕森是名为Airdrop Alert的加密货币网站的创始人，他是一位资深交易员，早在2013年就迷上了加密货币。他参加了特朗普此前为他的迷因币顶级持有者举办的两场活动。"
-      },
-      {
-       "en": "For him it was just a chance to get a glimpse of the president. Christensen said that he's not political — and always advises others to \"never buy a political meme coin ever.\"",
-       "zh": "对他来说，这只是一个一睹总统风采的机会。克里斯滕森表示，他并不关心政治，并且总是建议其他人“永远不要购买政治迷因币”。"
-      },
-      {
-       "en": "The events have been intensely controversial. Anti-corruption activists have said they pose enormous conflicts of interest concerns, effectively rewarding those who buy the most coins with access to the president. Top buyers get the closest access.",
-       "zh": "这些活动备受争议。反腐败活动人士表示，这些活动引发了巨大的利益冲突问题，实际上是对购买最多代币的人给予接触总统的奖励。购买量最大的买家可以获得最亲密的接触机会。"
-      },
-      {
-       "en": "Christensen was unsure if he would attend this latest dinner. But a sharp drop in the value of Trump's meme coin — from a peak of over $70 in January 2025 to now less than a dollar — had sharply reduced the cost of qualifying as a top holder, which provides access to the dinner.",
-       "zh": "克里斯滕森不确定自己是否会参加这次最新的晚宴。但特朗普的迷因币价值大幅下跌——从2025年1月的峰值70多美元跌至现在的不到1美元——这大大降低了成为顶级持有者的成本，而顶级持有者有资格参加晚宴。"
-      },
-      {
-       "en": "And, above all, it was a chance to bring his sister Felen for the ride.",
-       "zh": "最重要的是，他有机会带上妹妹Felen一起骑行。"
-      },
-      {
-       "en": "On Sunday night, Christensen and Felen agreed to provide NPR with voice memos through an event that turned out to be something they likely won't forget.",
-       "zh": "周日晚上，克里斯滕森和费伦同意通过一场他们可能永远不会忘记的活动，向NPR提供语音备忘录。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Headed to what some have called \"the most exclusive dinner in the world,\" hosted by President Trump, crypto investor Morten Christensen and his young sister Gabriëlle Felen had butterflies in their stomachs.",
-       "forms": []
-      },
-      {
-       "w": "investor",
-       "pos": "n.",
-       "zh": "投资者",
-       "ex": "Headed to what some have called \"the most exclusive dinner in the world,\" hosted by President Trump, crypto investor Morten Christensen and his young sister Gabriëlle Felen had butterflies in their stomachs.",
-       "forms": []
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "Headed to what some have called \"the most exclusive dinner in the world,\" hosted by President Trump, crypto investor Morten Christensen and his young sister Gabriëlle Felen had butterflies in their stomachs.",
-       "forms": []
-      },
-      {
-       "w": "currency",
-       "pos": "n.",
-       "zh": "货币",
-       "ex": "22, was meant to reward the top holders of the president's meme coin — a type of crypto currency that Trump had launched just days before his inauguration.",
-       "forms": []
-      },
-      {
-       "w": "activist",
-       "pos": "n.",
-       "zh": "活动家；积极分子",
-       "ex": "Anti-corruption activists have said they pose enormous conflicts of interest concerns, effectively rewarding those who buy the most coins with access to the president.",
-       "forms": [
-        "activists"
-       ]
-      },
-      {
-       "w": "enormous",
-       "pos": "adj.",
-       "zh": "巨大的；庞大的",
-       "ex": "Anti-corruption activists have said they pose enormous conflicts of interest concerns, effectively rewarding those who buy the most coins with access to the president.",
-       "forms": []
-      },
-      {
-       "w": "conflict",
-       "pos": "n.",
-       "zh": "冲突",
-       "ex": "Anti-corruption activists have said they pose enormous conflicts of interest concerns, effectively rewarding those who buy the most coins with access to the president.",
-       "forms": [
-        "conflicts"
-       ]
-      },
-      {
-       "w": "sharp",
-       "pos": "adj.",
-       "zh": "急剧的；锋利的",
-       "ex": "But a sharp drop in the value of Trump's meme coin — from a peak of over $70 in January 2025 to now less than a dollar — had sharply reduced the cost of qualifying as a top holder, which provides access to the dinner.",
-       "forms": []
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "But a sharp drop in the value of Trump's meme coin — from a peak of over $70 in January 2025 to now less than a dollar — had sharply reduced the cost of qualifying as a top holder, which provides access to the dinner.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "investor",
-      "young",
-      "currency",
-      "activist"
-     ],
-     "keyVocab": [
-      "president",
-      "investor",
-      "young",
-      "currency",
-      "activist",
-      "enormous",
-      "conflict",
-      "sharp"
-     ]
-    },
-    {
-     "id": "2026-11-24-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Trump claims credit as Jensen Huang returns to Nvidia",
-     "dek": "Nvidia reinstated Jensen Huang as CEO of the world's largest chipmaker on Monday, sending the company's stock soaring as President Trump claimed credit for brokering his close ally's return.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/23/nx-s1-6050910/nvidias-jensen-huang-trump",
-     "byline": "Shannon Bond",
-     "dateLabel": "2026-11-24",
-     "words": 331,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Nvidia reinstated Jensen Huang as CEO of the world's largest chipmaker on Monday, sending the company's stock soaring as President Trump claimed credit for brokering his close ally's return.",
-       "zh": "周一，英伟达（Nvidia）重新任命黄仁勋（Jensen Huang）为这家全球最大芯片制造商的首席执行官，该公司股价应声飙升，而特朗普总统则宣称自己促成了这位亲密盟友的回归。"
-      },
-      {
-       "en": "It was a stunning reversal of fortune for Huang. He resigned less than two weeks ago, following news reports of extramarital affairs, including with a woman U.S. intelligence agencies suspected of being a Chinese spy.",
-       "zh": "这对黄来说是命运的惊人逆转。在有关他婚外情的报道传出后，他于不到两周前辞职。这些报道称，他的婚外情对象中包括一名被美国情报机构怀疑是中国间谍的女性。"
-      },
-      {
-       "en": "In a statement put out just before the market opened, Nvidia said its board voted unanimously in favor of bringing back Huang after a series of conversations and meetings, as well as input from people at \"senior levels\" of the U.S. government. \"Based on that input, the Board is confident that Mr. Huang's reinstatement poses no national security risk,\" the board said.",
-       "zh": "英伟达在市场开盘前发布的一份声明中表示，经过一系列的讨论和会议，以及美国政府“高层”人士的意见，其董事会一致投票赞成让黄仁勋复职。董事会表示：“根据这些意见，董事会有信心认为黄先生的复职不会对国家安全构成风险。”"
-      },
-      {
-       "en": "Nvidia's stock price shot up more than 30% on Monday, helping buoy stock indexes after last week's losses, which were driven by the tech sector.",
-       "zh": "英伟达的股价周一飙升逾30%，帮助提振了在上周受科技板块拖累而下跌的股市指数。"
-      },
-      {
-       "en": "Trump endorsed the move, calling it the \"correct and proper decision\" in a social media post. He said Huang's leadership was needed \"in order to ensure the Success and Prosperity of not only the Company, but the American Economy.\"",
-       "zh": "特朗普在社交媒体帖文中表示支持这一举措，称其为“正确且恰当的决定”。他说，需要黄仁勋的领导力，“以确保不仅是公司的成功和繁荣，还有美国经济的成功和繁荣。”"
-      },
-      {
-       "en": "The president had repeatedly urged Nvidia's board to reinstate Huang as CEO in public comments and on social media. In a lengthy interview with CNBC Monday morning, Trump claimed his influence helped Huang get his job back.",
-       "zh": "特朗普总统曾在公开场合和社交媒体上多次敦促英伟达董事会恢复黄仁勋的首席执行官职务。在周一上午接受CNBC的长时间采访中，特朗普声称他的影响力帮助黄仁勋重获职位。"
-      },
-      {
-       "en": "\"I don't want to say, but basically I was represented at the board,\" the president said, in response to a question about a report in Semafor that he had called directly into the Nvidia board meeting.",
-       "zh": "在回答有关Semafor的一篇报道的问题时，该总裁表示：“我不想多说，但基本上我在董事会是有代表的。”该报道称，他曾直接致电参加Nvidia的董事会会议。"
-      },
-      {
-       "en": "\"I spoke to them. Let me just put it that way. And I convinced them,\" Trump told CNBC. \"And I must tell you, it was a lot easier to convince them yesterday than it was a week and a half ago.\"",
-       "zh": "“我和他们谈过了。我就这么说吧。我让他们相信了，”特朗普对CNBC表示。“我必须告诉你们，昨天说服他们比一个半星期前容易得多。”"
-      },
-      {
-       "en": "He later added: \"When the stock starts dropping forty, fifty percent, it was a lot easier for me to do it yesterday than it would have been.\"",
-       "zh": "他后来补充道：“当股价开始下跌40%、50%时，我昨天采取行动要比现在容易得多。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "soar",
-       "pos": "v.",
-       "zh": "飙升；猛涨",
-       "ex": "Nvidia reinstated Jensen Huang as CEO of the world's largest chipmaker on Monday, sending the company's stock soaring as President Trump claimed credit for brokering his close ally's return.",
-       "forms": [
-        "soaring"
-       ]
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Nvidia reinstated Jensen Huang as CEO of the world's largest chipmaker on Monday, sending the company's stock soaring as President Trump claimed credit for brokering his close ally's return.",
-       "forms": []
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "Nvidia reinstated Jensen Huang as CEO of the world's largest chipmaker on Monday, sending the company's stock soaring as President Trump claimed credit for brokering his close ally's return.",
-       "forms": [
-        "claimed"
-       ]
-      },
-      {
-       "w": "credit",
-       "pos": "n.",
-       "zh": "信贷；信用",
-       "ex": "Nvidia reinstated Jensen Huang as CEO of the world's largest chipmaker on Monday, sending the company's stock soaring as President Trump claimed credit for brokering his close ally's return.",
-       "forms": []
-      },
-      {
-       "w": "news",
-       "pos": "n.",
-       "zh": "新闻",
-       "ex": "He resigned less than two weeks ago, following news reports of extramarital affairs, including with a woman U.S.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "He resigned less than two weeks ago, following news reports of extramarital affairs, including with a woman U.S.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "intelligence agencies suspected of being a Chinese spy.",
-       "forms": []
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "intelligence agencies suspected of being a Chinese spy.",
-       "forms": [
-        "agencies"
-       ]
-      },
-      {
-       "w": "statement",
-       "pos": "n.",
-       "zh": "声明；陈述",
-       "ex": "In a statement put out just before the market opened, Nvidia said its board voted unanimously in favor of bringing back Huang after a series of conversations and meetings, as well as input from people at \"senior levels\" of the U.S.",
-       "forms": []
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "In a statement put out just before the market opened, Nvidia said its board voted unanimously in favor of bringing back Huang after a series of conversations and meetings, as well as input from people at \"senior levels\" of the U.S.",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "In a statement put out just before the market opened, Nvidia said its board voted unanimously in favor of bringing back Huang after a series of conversations and meetings, as well as input from people at \"senior levels\" of the U.S.",
-       "forms": [
-        "voted"
-       ]
-      },
-      {
-       "w": "level",
-       "pos": "n.",
-       "zh": "水平；层级",
-       "ex": "In a statement put out just before the market opened, Nvidia said its board voted unanimously in favor of bringing back Huang after a series of conversations and meetings, as well as input from people at \"senior levels\" of the U.S.",
-       "forms": [
-        "levels"
-       ]
-      }
-     ],
-     "homeWords": [
-      "soar",
-      "president",
-      "claim",
-      "credit",
-      "news"
-     ],
-     "keyVocab": [
-      "soar",
-      "president",
-      "claim",
-      "credit",
-      "news",
-      "report",
-      "intelligence",
-      "agency"
-     ]
-    },
-    {
-     "id": "2026-11-24-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Meet Colombia's fuzzy 'water guardians'",
-     "dek": "MONGUÍ, Colombia — Moisés Moreno greets visitors at his greenhouse 10,000 feet high in the Andes Mountains. Underneath the plastic roof, he nurtures tiny seedlings that can grow to be 30-feet tall.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6038806/colombia-water-plants-frailejons",
-     "byline": "John Otis",
-     "dateLabel": "2026-11-24",
-     "words": 292,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "MONGUÍ, Colombia — Moisés Moreno greets visitors at his greenhouse 10,000 feet high in the Andes Mountains. Underneath the plastic roof, he nurtures tiny seedlings that can grow to be 30-feet tall.",
-       "zh": "哥伦比亚蒙圭——Moisés Moreno 在位于安第斯山脉海拔 10000 英尺的温室里迎接游客。在塑料棚顶下，他悉心培育着细小的幼苗，这些幼苗长大后可长到30英尺高。"
-      },
-      {
-       "en": "\"Do you know anything about frailejons?\" Moreno asks his visitors, who are mostly clueless.",
-       "zh": "“你们对弗莱洪有什么了解吗？” 莫雷诺问他的访客，他们大多一无所知。"
-      },
-      {
-       "en": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "zh": "弗莱莱洪与向日葵同属一科，是哥伦比亚高山湿地（被称为“páramos”）的标志性植物，对该国的供水至关重要。"
-      },
-      {
-       "en": "The wooly fuzz on their leaves protect frailejons from the cold and absorb water from the cloud cover. This helps maintain moisture in the páramos, which are the source of major rivers, and much of Colombia's water.",
-       "zh": "叶子上的绒毛可以保护弗雷洪植物免受寒冷，并从云层中吸收水分。这有助于保持高寒草甸的水分，而高寒草甸是主要河流以及哥伦比亚大部分水源的源头。"
-      },
-      {
-       "en": "But frailejons and the páramos where they grow face a growing array of threats, including farmers, cattle ranchers and coal miners who are gradually pushing higher into the Andes. In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "zh": "然而，弗雷莱洪植物及其生长的帕拉莫正面临着越来越多的威胁，包括正逐步向安第斯山脉更高处推进的农民、牧场主和煤矿工人。此外，气候变化正在使山区变暖，使入侵物种能够在更高海拔地区生存，并破坏脆弱的生态系统。"
-      },
-      {
-       "en": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
-       "zh": "哥伦比亚植物专家、纽约植物园首席科学官毛里西奥·迪亚兹格拉纳多斯（Mauricio Diazgranados）表示，在近150种弗莱莱洪植物中，有三分之二面临威胁，其中17种濒临灭绝。"
-      },
-      {
-       "en": "\"They are a keystone species for maintaining the páramos and play a key role in water production,\" he says. \"But most frailejons are in trouble,\"",
-       "zh": "“它们是维持高寒草甸的伞物种，在水源涵养方面发挥着关键作用。”他说，“但大多数弗莱洪植物都面临困境。”"
-      },
-      {
-       "en": "When explorers first spotted the shrubs mysteriously protruding from the mountain fog centuries ago, they reminded them of hooded monks. Hence the name frailejon, which is Spanish for \"big friar.\"",
-       "zh": "几个世纪前，当探险家们第一次看到这些灌木丛神秘地从山间雾气中冒出来时，它们让探险家们想起了头戴兜帽的僧侣。因此，它们得名“frailejon”，在西班牙语中意为“大修士”。"
-      },
-      {
-       "en": "The long, thin leaves of some species bend toward the sky and resemble palm fronds. Many are stout in the middle because, rather than falling to the ground, their dying leaves slump down to form a brownish outer shell to their trunks.",
-       "zh": "有些物种的叶子又长又细，向天空弯曲，形似棕榈叶。许多龙血树的中间部分很粗壮，因为它们的枯叶不会掉落到地上，而是下垂形成棕褐色的外壳包裹在树干上。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "vital",
-       "pos": "adj.",
-       "zh": "至关重要的",
-       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "forms": []
-      },
-      {
-       "w": "cloud",
-       "pos": "n.",
-       "zh": "云（计算）；云",
-       "ex": "The wooly fuzz on their leaves protect frailejons from the cold and absorb water from the cloud cover.",
-       "forms": []
-      },
-      {
-       "w": "threat",
-       "pos": "n.",
-       "zh": "威胁",
-       "ex": "But frailejons and the páramos where they grow face a growing array of threats, including farmers, cattle ranchers and coal miners who are gradually pushing higher into the Andes.",
-       "forms": [
-        "threats"
-       ]
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "species",
-       "pos": "n.",
-       "zh": "物种",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "fragile",
-       "pos": "adj.",
-       "zh": "脆弱的",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "ecosystem",
-       "pos": "n.",
-       "zh": "生态系统",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": [
-        "ecosystems"
-       ]
-      },
-      {
-       "w": "risk",
-       "pos": "n.",
-       "zh": "风险",
-       "ex": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "vital",
-      "water",
-      "supply",
-      "cloud",
-      "threat"
-     ],
-     "keyVocab": [
-      "vital",
-      "water",
-      "supply",
-      "cloud",
-      "threat",
-      "climate",
-      "change",
-      "species"
-     ]
-    },
-    {
-     "id": "2026-11-24-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Black travelers on Route 66 weren't welcome at most gas stations — except this one",
-     "dek": "During the Jim Crow Era, Black families traveling Route 66, the historic highway that ran more than 2,000 miles from Chicago to Los Angeles, needed to carry food and gas with them. Most…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-5928337/threatt-filling-station-oklahoma-route-66",
-     "byline": "Jennifer Vanasco",
-     "dateLabel": "2026-11-24",
-     "words": 328,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "During the Jim Crow Era, Black families traveling Route 66, the historic highway that ran more than 2,000 miles from Chicago to Los Angeles, needed to carry food and gas with them. Most restaurants, gas stations and motels wouldn't serve them.",
-       "zh": "在吉姆·克劳时代，黑人家庭在66号公路上旅行时需要随身携带食物和汽油。这条历史悠久的公路从芝加哥一直延伸到洛杉矶，全长超过2000英里。大多数餐厅、加油站和汽车旅馆都不愿意为他们提供服务。"
-      },
-      {
-       "en": "But there was one place they were guaranteed to find respite: a small, family-owned business just east of Oklahoma City that offered fuel, food and a place to stop for the night. The Threatt Filling Station, according to the National Trust for Historic Preservation, was the only known Black-owned and operated gas station along the famous Mother Road.",
-       "zh": "但有一个地方可以让他们安心歇脚：位于俄克拉荷马城以东的一家小型家族企业，这里提供燃油、食物和过夜场所。据美国国家历史保护信托基金会称，Threatt加油站是著名的“母亲之路”沿线唯一一家已知由黑人拥有和经营的加油站。"
-      },
-      {
-       "en": "\"Grandpa took care of whatever they needed to have,\" said Linda Fisher, the granddaughter of the station's founder, Allen Threatt Sr. Her family still owns the station and the 150 acres around it.",
-       "zh": "“爷爷会满足他们的所有需求。”车站创始人大卫·特雷特（Allen Threatt Sr.）的孙女琳达·费舍尔（Linda Fisher）说道。她的家人至今仍拥有该车站及其周围150英亩的土地。"
-      },
-      {
-       "en": "\"If they didn't have any food, they fed them,\" she said. \"If they needed some kind of shelter or blankets or those types of things, Grandpa and Grandma made sure they got those kinds of things.\"",
-       "zh": "“如果他们没有食物，爷爷奶奶就会给他们吃的，”她说。“如果他们需要某种住所、毯子或类似的东西，爷爷奶奶就会想办法让他们得到这些东西。”"
-      },
-      {
-       "en": "Threatt moved from Alabama to the farming community of Luther, Okla., in the early 1900s as part of the Great Migration. His father had been born into slavery, and Threatt and his wife, Alberta, seeking stability and refuge, wanted their own farm.",
-       "zh": "20 世纪初，Threatt 随大迁徙的浪潮从阿拉巴马州迁至俄克拉荷马州卢瑟的农业社区。他的父亲生来就是奴隶，Threatt和妻子Alberta为了寻求稳定和庇护，希望拥有自己的农场。"
-      },
-      {
-       "en": "At the time, Oklahoma was a place where Black migrants could own land and form their own towns. Between 1865 and 1920, Black Americans settled more than 50 \"all-Black\" municipalities in Oklahoma, the largest number of any state.",
-       "zh": "当时，俄克拉荷马州是黑人移民可以拥有土地并建立自己城镇的地方。1865 年至 1920 年间，黑人美国人在俄克拉荷马州建立了 50 多个“全黑人”城镇，数量之多在全美各州中名列前茅。"
-      },
-      {
-       "en": "But Oklahoma also had its issues — by the time of the Great Depression, many of those all-Black towns had ceased to exist. And there was a rise in \"sundown towns\": all-white communities that warned non-white people to get out before dark, or they would face violence or police harassment. There was a sundown town on either side of the filling station during the Jim Crow era, Fisher said.",
-       "zh": "但俄克拉荷马州也有自己的问题——到大萧条时期，许多全黑人城镇已不复存在。“日落镇”的数量也有所增加：“日落镇”是全白人社区，他们警告非白人要在天黑前离开，否则将面临暴力或警察骚扰。Fisher说，在吉姆·克劳时代，加油站的两侧都有一个日落镇。"
-      },
-      {
-       "en": "But at the Threatt Filling Station, \"everyone was welcome,\" Fisher said.",
-       "zh": "但菲舍尔说，在特雷特加油站，“人人皆受欢迎”。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "During the Jim Crow Era, Black families traveling Route 66, the historic highway that ran more than 2,000 miles from Chicago to Los Angeles, needed to carry food and gas with them.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "During the Jim Crow Era, Black families traveling Route 66, the historic highway that ran more than 2,000 miles from Chicago to Los Angeles, needed to carry food and gas with them.",
-       "forms": []
-      },
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "During the Jim Crow Era, Black families traveling Route 66, the historic highway that ran more than 2,000 miles from Chicago to Los Angeles, needed to carry food and gas with them.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "The Threatt Filling Station, according to the National Trust for Historic Preservation, was the only known Black-owned and operated gas station along the famous Mother Road.",
-       "forms": []
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "\"If they needed some kind of shelter or blankets or those types of things, Grandpa and Grandma made sure they got those kinds of things.\" Threatt moved from Alabama to the farming community of Luther, Okla., in the early 1900s as part of the Great Migration.",
-       "forms": [
-        "communities"
-       ]
-      },
-      {
-       "w": "migrant",
-       "pos": "n.",
-       "zh": "移民；迁徙者",
-       "ex": "At the time, Oklahoma was a place where Black migrants could own land and form their own towns.",
-       "forms": [
-        "migrants"
-       ]
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "At the time, Oklahoma was a place where Black migrants could own land and form their own towns.",
-       "forms": []
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "Between 1865 and 1920, Black Americans settled more than 50 \"all-Black\" municipalities in Oklahoma, the largest number of any state.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "But Oklahoma also had its issues — by the time of the Great Depression, many of those all-Black towns had ceased to exist.",
-       "forms": [
-        "issues"
-       ]
-      },
-      {
-       "w": "depression",
-       "pos": "n.",
-       "zh": "抑郁症；萧条",
-       "ex": "But Oklahoma also had its issues — by the time of the Great Depression, many of those all-Black towns had ceased to exist.",
-       "forms": []
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "And there was a rise in \"sundown towns\": all-white communities that warned non-white people to get out before dark, or they would face violence or police harassment.",
-       "forms": []
-      },
-      {
-       "w": "warn",
-       "pos": "v.",
-       "zh": "警告",
-       "ex": "And there was a rise in \"sundown towns\": all-white communities that warned non-white people to get out before dark, or they would face violence or police harassment.",
-       "forms": [
-        "warned"
-       ]
-      }
-     ],
-     "homeWords": [
-      "family",
-      "food",
-      "gas",
-      "national",
-      "community"
-     ],
-     "keyVocab": [
-      "family",
-      "food",
-      "gas",
-      "national",
-      "community",
-      "migrant",
-      "land",
-      "number"
      ]
     }
    ]
