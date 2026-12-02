@@ -1,6 +1,819 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-01T16:22:35.687525+00:00",
+ "updated": "2026-12-02T21:49:23.348624+00:00",
  "days": [
+  {
+   "date": "2026-12-03",
+   "articles": [
+    {
+     "id": "2026-12-03-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+     "dek": "BEIJING — China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-03",
+     "words": 327,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "BEIJING — China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+       "zh": "北京——在朝鲜领导人金正恩首次访华的第二天，中国和朝鲜周三赞扬了双方日益加深的合作，因为北京和平壤关系日益紧密。"
+      },
+      {
+       "en": "Beijing has long been Pyongyang's main diplomatic backer and economic lifeline, and this is Kim's seventh visit to China since taking office in late 2011. But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "zh": "长期以来，北京一直是平壤的主要外交支持者和经济命脉，而这是金正恩自2011年末上任以来第七次访问中国。但近年来，随着金正恩将重点放在与俄罗斯的关系上，向其提供武器和军队以支持其对乌克兰的战争，人们对他们之间的关系产生了疑问。"
+      },
+      {
+       "en": "Chinese President Xi Jinping, Kim and their wives Peng Liyuan and Ri Sol Ju chatted over tea at Zhongnanhai, a former imperial garden that now serves as headquarters of China's top leadership, state broadcaster CCTV reported. Xi said he and Kim had fruitful talks the day before.",
+       "zh": "据国家广播公司央视报道，中国国家主席习近平、金正恩及他们的夫人彭丽媛和李雪主在中南海——一个曾经的皇家花园，现在作为中国最高领导层总部——边喝茶边聊天。习近平表示，他和金正恩前一天进行了富有成果的会谈。"
+      },
+      {
+       "en": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
+       "zh": "报道称，他被引用的话说：“我们就继续保持高质量、高水平交流，深化和拓展务实合作，加强人民和文化交流以增进人民之间的联系，达成了新的重要共识。”"
+      },
+      {
+       "en": "According to the report, Kim said he had in-depth exchanges with Xi, and said he hoped to strengthen exchanges with China through party-to-party and local channels.",
+       "zh": "根据报告，金正恩表示他与习近平进行了深入交流，并表示希望通过党对党和地方渠道加强与中国的交流。"
+      },
+      {
+       "en": "Kim arrived in Beijing Tuesday aboard his private train and received a lavish welcome ceremony before sitting down for talks with Xi. It is unclear what his itinerary is in China, though CCTV said Xi and Peng held a luncheon for Kim and his wife on Wednesday after the tea gathering.",
+       "zh": "金正恩周二乘坐他的私人列车抵达北京，并在举行盛大的欢迎仪式后与习近平会谈。他在中国的行程尚不清楚，但央视报道称，在茶叙之后，习近平和彭丽媛周三为金正恩及其夫人举办了午宴。"
+      },
+      {
+       "en": "China's official Xinhua News Agency reported that Kim also visited the Party School of the ruling Chinese Communist Party's Central Committee, where he said he hopes party schools in the two nations would strengthen cooperation.",
+       "zh": "中国官方新华社报道，金正恩还访问了中国共产党中央委员会的党校，他表示希望两国的党校能够加强合作。"
+      },
+      {
+       "en": "Relations between China and North Korea appeared to be warming. Xi made a rare trip to North Korea in June. Four months later, a new bridge linking the two nations opened, and Kim later made a one-day trip to China via that crossing.",
+       "zh": "中朝关系似乎正在升温。习近平在六月罕见地访问了朝鲜。四个月后，一座连接两国的新桥梁开放，随后金正恩通过该通道对中国进行了为期一天的访问。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "BEIJING — China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+       "forms": []
+      },
+      {
+       "w": "economic",
+       "pos": "adj.",
+       "zh": "经济的",
+       "ex": "Beijing has long been Pyongyang's main diplomatic backer and economic lifeline, and this is Kim's seventh visit to China since taking office in late 2011.",
+       "forms": []
+      },
+      {
+       "w": "emerge",
+       "pos": "v.",
+       "zh": "出现；浮现",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": [
+        "emerged"
+       ]
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": [
+        "supplying"
+       ]
+      },
+      {
+       "w": "troops",
+       "pos": "n.",
+       "zh": "部队；军队",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Chinese President Xi Jinping, Kim and their wives Peng Liyuan and Ri Sol Ju chatted over tea at Zhongnanhai, a former imperial garden that now serves as headquarters of China's top leadership, state broadcaster CCTV reported.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Chinese President Xi Jinping, Kim and their wives Peng Liyuan and Ri Sol Ju chatted over tea at Zhongnanhai, a former imperial garden that now serves as headquarters of China's top leadership, state broadcaster CCTV reported.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "expand",
+       "pos": "v.",
+       "zh": "扩大；扩张",
+       "ex": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
+       "forms": [
+        "expanding"
+       ]
+      },
+      {
+       "w": "strengthen",
+       "pos": "v.",
+       "zh": "加强",
+       "ex": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
+       "forms": [
+        "strengthening"
+       ]
+      },
+      {
+       "w": "bond",
+       "pos": "n.",
+       "zh": "债券",
+       "ex": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
+       "forms": [
+        "bonds"
+       ]
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "According to the report, Kim said he had in-depth exchanges with Xi, and said he hoped to strengthen exchanges with China through party-to-party and local channels.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "leader",
+      "economic",
+      "emerge",
+      "supply",
+      "troops"
+     ],
+     "keyVocab": [
+      "leader",
+      "economic",
+      "emerge",
+      "supply",
+      "troops",
+      "support",
+      "president",
+      "report"
+     ]
+    },
+    {
+     "id": "2026-12-03-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+     "dek": "In the age of artificial intelligence, U.S. employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+     "byline": "Cory Turner",
+     "dateLabel": "2026-12-03",
+     "words": 296,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "In the age of artificial intelligence, U.S. employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools.",
+       "zh": "在人工智能时代，美国雇主压倒性地表示，他们在新入职的初级员工中更看重老式的沟通和批判性思维能力，而不是使用人工智能工具的能力。"
+      },
+      {
+       "en": "That's according to the results of a new poll of 2,500 employers who make hiring decisions in the U.S.",
+       "zh": "根据对美国2,500名做出招聘决策的雇主进行的新民意调查的结果显示。"
+      },
+      {
+       "en": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll. And, the report went on, AI hasn't weakened employers' confidence in higher education or their preference for candidates with a degree.",
+       "zh": "“尽管人工智能正在改变雇主所寻找的技能，但它并没有取代雇主历来重视的持久的人类技能，”由卢米纳基金会和盖洛普合作进行的调查发布的《雇主重视什么》报告周三表示。报告还指出，人工智能并没有削弱雇主对高等教育的信心，也没有改变他们对拥有学位候选人的偏好。"
+      },
+      {
+       "en": "1. Communication and critical thinking matter more than AI skills.",
+       "zh": "1. 沟通和批判性思维比人工智能技能更重要。"
+      },
+      {
+       "en": "When it comes to the skills employers value most in first-time hires, communication skills top the list, with 83% of employers rating them \"very important.\" It was a phenomenon that held true across industries, including construction, utilities and financial activities.",
+       "zh": "谈到雇主在首次雇用人员中最看重的技能时，沟通能力名列榜首，83%的雇主认为其“非常重要”。这一现象在各个行业都适用，包括建筑、公共事业和金融活动。"
+      },
+      {
+       "en": "Next on the list of \"very important\" skills: Employers value a worker's ability to engage in civil discourse (69%), think critically (68%) and adapt (65%).",
+       "zh": "接下来要列出的“非常重要”的技能：雇主重视员工进行文明讨论的能力（69%）、批判性思维能力（68%）以及适应能力（65%）。"
+      },
+      {
+       "en": "\"We're hearing all this stuff about AI and how it's changing work,\" says Courtney Brown at Lumina Foundation, which focuses on higher education and workforce training. \"But what this poll found is, employers still want people who can think critically, communicate clearly and exercise judgment. And I think that's really important.\"",
+       "zh": "“我们听到很多关于人工智能以及它如何改变工作的消息，”专注于高等教育和劳动力培训的卢米纳基金会（Lumina Foundation）的科特妮·布朗（Courtney Brown）说。“但是这项民意调查发现，雇主们仍然希望员工具备批判性思维、清晰沟通以及判断力。我认为这真的非常重要。”"
+      },
+      {
+       "en": "Just over half of employers consider it \"very important\" that new hires have technical or job-specific knowledge, while just 30% think facility with AI tools is crucial. One caveat, though: It's not that employers don't expect their new hires to use AI; it's that they think employees who have strong critical-thinking skills are well-suited to keep up with the rapidly changing technology.",
+       "zh": "刚刚超过一半的雇主认为，新员工具备技术或具体工作知识“非常重要”，而只有30%的人认为熟练使用人工智能工具至关重要。不过，有一点需要注意：并不是说雇主不期望新员工使用人工智能，而是他们认为具备强大批判性思维能力的员工能够很好地跟上快速变化的技术。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "In the age of artificial intelligence, U.S.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "In the age of artificial intelligence, U.S.",
+       "forms": []
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "That's according to the results of a new poll of 2,500 employers who make hiring decisions in the U.S.",
+       "forms": [
+        "results"
+       ]
+      },
+      {
+       "w": "poll",
+       "pos": "n.",
+       "zh": "民意调查",
+       "ex": "That's according to the results of a new poll of 2,500 employers who make hiring decisions in the U.S.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll.",
+       "forms": [
+        "changing"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll.",
+       "forms": []
+      },
+      {
+       "w": "collaborate",
+       "pos": "v.",
+       "zh": "合作；协作",
+       "ex": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll.",
+       "forms": [
+        "collaborated"
+       ]
+      },
+      {
+       "w": "education",
+       "pos": "n.",
+       "zh": "教育",
+       "ex": "And, the report went on, AI hasn't weakened employers' confidence in higher education or their preference for candidates with a degree.",
+       "forms": []
+      },
+      {
+       "w": "candidate",
+       "pos": "n.",
+       "zh": "候选人",
+       "ex": "And, the report went on, AI hasn't weakened employers' confidence in higher education or their preference for candidates with a degree.",
+       "forms": [
+        "candidates"
+       ]
+      },
+      {
+       "w": "critical",
+       "pos": "adj.",
+       "zh": "关键的；批评的",
+       "ex": "employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools.",
+       "forms": []
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "When it comes to the skills employers value most in first-time hires, communication skills top the list, with 83% of employers rating them \"very important.\" It was a phenomenon that held true across industries, including construction, utilities and financial activities.",
+       "forms": [
+        "rating"
+       ]
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "When it comes to the skills employers value most in first-time hires, communication skills top the list, with 83% of employers rating them \"very important.\" It was a phenomenon that held true across industries, including construction, utilities and financial activities.",
+       "forms": [
+        "industries"
+       ]
+      }
+     ],
+     "homeWords": [
+      "artificial",
+      "intelligence",
+      "result",
+      "poll",
+      "change"
+     ],
+     "keyVocab": [
+      "artificial",
+      "intelligence",
+      "result",
+      "poll",
+      "change",
+      "report",
+      "collaborate",
+      "education"
+     ]
+    },
+    {
+     "id": "2026-12-03-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
+     "dek": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
+     "byline": "Michel Martin",
+     "dateLabel": "2026-12-03",
+     "words": 244,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill",
+       "zh": "人工智能政策分析师对英伟达黄仁勋在国会山作证作出反应"
+      },
+      {
+       "en": "As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
+       "zh": "随着美国寻求保持其在技术上的优势，英伟达正面临日益严格的审查，原因是其努力防止先进的人工智能芯片落入中国军方手中。"
+      },
+      {
+       "en": "In a nearly 12-hour closed-door session with lawmakers Tuesday, Nvidia CEO Jensen Huang maintained that his company had not knowingly sold restricted chips to customers who would divert them to China.",
+       "zh": "周二，在与立法者举行的近12小时闭门会议上，英伟达首席执行官黄仁勋坚持表示，他的公司并未有意向会将受限芯片转卖给会将其转移到中国的客户。"
+      },
+      {
+       "en": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
+       "zh": "但科技分析公司决策树研究的创始人格雷戈里·艾伦告诉《晨间编辑》，价值数十亿美元的英伟达先进芯片已经运往中国，包括军事人工智能研究机构。"
+      },
+      {
+       "en": "The technology is particularly valuable to China, Allen said, given the difficulty of reproducing advanced American chips domestically. U.S. export restrictions have limited China's access to the specialized equipment needed to manufacture advanced chips.",
+       "zh": "艾伦表示，这项技术对中国特别有价值，因为在国内重现先进美国芯片非常困难。美国的出口限制限制了中国获取制造先进芯片所需的专用设备的渠道。"
+      },
+      {
+       "en": "\"Both the United States and China agree that this is foundational to the future of military superiority,\" said Allen, who helped develop AI weapons at the Department of Defense.",
+       "zh": "“美国和中国都同意，这是未来军事优势的基础，”艾伦说，他曾在国防部参与开发人工智能武器。"
+      },
+      {
+       "en": "Allen's concerns about Nvidia's safeguards date back to a 2025 conversation with the company's export control executives. Despite assurances that they took compliance seriously, Allen said, executives acknowledged they had not read news reports documenting smuggling tactics that could circumvent their safeguards. He described the company's efforts as \"embarrassing.\"",
+       "zh": "艾伦对英伟达防护措施的担忧可以追溯到2025年他与公司出口管制高管的谈话。尽管他们保证会认真对待合规问题，艾伦表示，高管们承认他们并没有阅读报道走私手段的新闻，这些手段可能绕过公司的防护措施。他形容公司的努力为“令人尴尬”。"
+      },
+      {
+       "en": "Congress is weighing further restrictions on chip exports to China, and Huang is scheduled to testify publicly before the Senate Banking Committee on Thursday.",
+       "zh": "国会正在权衡对华芯片出口的进一步限制，黄定于周四在参议院银行委员会公开作证。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "policy",
+       "pos": "n.",
+       "zh": "政策；方针",
+       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
+       "forms": []
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
+       "forms": []
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
+       "forms": []
+      },
+      {
+       "w": "restrict",
+       "pos": "v.",
+       "zh": "限制",
+       "ex": "In a nearly 12-hour closed-door session with lawmakers Tuesday, Nvidia CEO Jensen Huang maintained that his company had not knowingly sold restricted chips to customers who would divert them to China.",
+       "forms": [
+        "restricted"
+       ]
+      },
+      {
+       "w": "customer",
+       "pos": "n.",
+       "zh": "顾客；客户",
+       "ex": "In a nearly 12-hour closed-door session with lawmakers Tuesday, Nvidia CEO Jensen Huang maintained that his company had not knowingly sold restricted chips to customers who would divert them to China.",
+       "forms": [
+        "customers"
+       ]
+      },
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
+       "forms": []
+      },
+      {
+       "w": "analysis",
+       "pos": "n.",
+       "zh": "分析",
+       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
+       "forms": []
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
+       "forms": [
+        "billions"
+       ]
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "export restrictions have limited China's access to the specialized equipment needed to manufacture advanced chips.",
+       "forms": [
+        "exports"
+       ]
+      }
+     ],
+     "homeWords": [
+      "policy",
+      "artificial",
+      "intelligence",
+      "chip",
+      "military"
+     ],
+     "keyVocab": [
+      "policy",
+      "artificial",
+      "intelligence",
+      "chip",
+      "military",
+      "restrict",
+      "customer",
+      "technology"
+     ]
+    },
+    {
+     "id": "2026-12-03-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Meet Colombia's fuzzy 'water guardians'",
+     "dek": "MONGUÍ, Colombia — Moisés Moreno greets visitors at his greenhouse 10,000 feet high in the Andes Mountains. Underneath the plastic roof, he nurtures tiny seedlings that can grow to be 30-feet tall.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6038806/colombia-water-plants-frailejons",
+     "byline": "John Otis",
+     "dateLabel": "2026-12-03",
+     "words": 292,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "MONGUÍ, Colombia — Moisés Moreno greets visitors at his greenhouse 10,000 feet high in the Andes Mountains. Underneath the plastic roof, he nurtures tiny seedlings that can grow to be 30-feet tall.",
+       "zh": "哥伦比亚蒙圭 — 莫伊塞斯·莫雷诺在安第斯山脉海拔一万英尺的温室中迎接访客。在塑料屋顶下，他培育着能长到30英尺高的小苗。"
+      },
+      {
+       "en": "\"Do you know anything about frailejons?\" Moreno asks his visitors, who are mostly clueless.",
+       "zh": "“你对狐尾菜了解多少？”莫雷诺问他的访客们，他们大多一无所知。"
+      },
+      {
+       "en": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
+       "zh": "与向日葵相关，火炬花是哥伦比亚高山湿地（称为帕拉莫斯）的标志性植物，对该国的供水至关重要。"
+      },
+      {
+       "en": "The wooly fuzz on their leaves protect frailejons from the cold and absorb water from the cloud cover. This helps maintain moisture in the páramos, which are the source of major rivers, and much of Colombia's water.",
+       "zh": "它们叶子上的毛茸茸的绒毛保护高山菊免受寒冷，并从云雾中吸收水分。这有助于保持高山湿地的水分，高山湿地是主要河流的源头，也是哥伦比亚大部分水源的来源。"
+      },
+      {
+       "en": "But frailejons and the páramos where they grow face a growing array of threats, including farmers, cattle ranchers and coal miners who are gradually pushing higher into the Andes. In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
+       "zh": "但是熔毛菊和它们生长的高山草甸面临越来越多的威胁，包括逐渐向安第斯山脉高处推进的农民、养牛者和煤矿开采者。此外，气候变化正在使山脉变暖，使入侵物种能够在更高的海拔生存并扰乱它们脆弱的生态系统。"
+      },
+      {
+       "en": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
+       "zh": "哥伦比亚植物专家、纽约植物园首席科学官毛里西奥·迪亚兹格拉纳多斯表示，在近150种玻利维亚火绒草中，有三分之二面临风险，其中17种濒临灭绝。"
+      },
+      {
+       "en": "\"They are a keystone species for maintaining the páramos and play a key role in water production,\" he says. \"But most frailejons are in trouble,\"",
+       "zh": "“它们是维持高山草甸生态系统的关键物种，在水资源生产中起着重要作用，”他说。“但大多数Frailejons正面临困境。”"
+      },
+      {
+       "en": "When explorers first spotted the shrubs mysteriously protruding from the mountain fog centuries ago, they reminded them of hooded monks. Hence the name frailejon, which is Spanish for \"big friar.\"",
+       "zh": "几个世纪前，当探险者首次发现灌木神秘地从山雾中突出来时，它们让人想起戴帽僧侣。因此得名 frailejon，在西班牙语中意为“大修士”。"
+      },
+      {
+       "en": "The long, thin leaves of some species bend toward the sky and resemble palm fronds. Many are stout in the middle because, rather than falling to the ground, their dying leaves slump down to form a brownish outer shell to their trunks.",
+       "zh": "一些物种的长而细的叶子向天空弯曲，类似棕榈叶。许多植物的中部很粗，因为它们的枯叶不是落到地面，而是下垂，形成树干的棕色外壳。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "vital",
+       "pos": "adj.",
+       "zh": "至关重要的",
+       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
+       "forms": []
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
+       "forms": []
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
+       "forms": []
+      },
+      {
+       "w": "cloud",
+       "pos": "n.",
+       "zh": "云（计算）；云",
+       "ex": "The wooly fuzz on their leaves protect frailejons from the cold and absorb water from the cloud cover.",
+       "forms": []
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "But frailejons and the páramos where they grow face a growing array of threats, including farmers, cattle ranchers and coal miners who are gradually pushing higher into the Andes.",
+       "forms": [
+        "threats"
+       ]
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
+       "forms": []
+      },
+      {
+       "w": "species",
+       "pos": "n.",
+       "zh": "物种",
+       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
+       "forms": []
+      },
+      {
+       "w": "fragile",
+       "pos": "adj.",
+       "zh": "脆弱的",
+       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
+       "forms": []
+      },
+      {
+       "w": "ecosystem",
+       "pos": "n.",
+       "zh": "生态系统",
+       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
+       "forms": [
+        "ecosystems"
+       ]
+      },
+      {
+       "w": "risk",
+       "pos": "n.",
+       "zh": "风险",
+       "ex": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
+       "forms": []
+      },
+      {
+       "w": "plant",
+       "pos": "n.",
+       "zh": "工厂；植物",
+       "ex": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "vital",
+      "water",
+      "supply",
+      "cloud",
+      "threat"
+     ],
+     "keyVocab": [
+      "vital",
+      "water",
+      "supply",
+      "cloud",
+      "threat",
+      "climate",
+      "change",
+      "species"
+     ]
+    },
+    {
+     "id": "2026-12-03-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+     "dek": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+     "byline": "Dave Davies",
+     "dateLabel": "2026-12-03",
+     "words": 661,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
+       "zh": "《60分钟》的制片人迈克尔·雷和奥丽安娜·齐尔·德·格拉纳多斯解释了外国特工如何使用专门的能量武器对全球的美国人员造成永久性伤害。"
+      },
+      {
+       "en": "This is FRESH AIR. I'm Dave Davies. You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome. And you could be forgiven if you have the impression that the health issues were vague and transient and that nobody really figured out the cause. Our guests today, veteran journalists Michael Rey and Oriana Zill de Granados, would tell you those impressions are the result of a deliberate effort by parts of the U.S. government to downplay the harm inflicted on those personnel and to cover up growing evidence of the kind of weapon employed against them and the foreign actor responsible for those attacks.",
+       "zh": "这里是《新鲜空气》。我是戴夫·戴维斯。你可能记得几年前曾听说过困扰美国驻古巴外交官的神秘健康问题，这一现象后来被称为“哈瓦那综合症”。如果你觉得这些健康问题模糊而短暂，而且没人真正搞清楚原因，也不足为奇。我们今天的嘉宾，资深记者迈克尔·雷和奥丽安娜·齐尔·德·格拉纳多斯，会告诉你，这种印象实际上是美国政府部分机构有意削弱对相关人员伤害的严重性的结果，同时也是为了掩盖针对他们所使用的武器类型以及负责这些攻击的外国行为者的越来越多的证据。"
+      },
+      {
+       "en": "Rey and Zill de Granados are award-winning producers on CBS's program \"60 Minutes,\" and they've been reporting on the attacks for 10 years. In a gripping new book, they detail the serious and permanent injuries inflicted on U.S. personnel in Cuba and around the world. They also provide convincing evidence of the kind of high-tech, directed energy beam used in the attacks and of the foreign adversary behind them. Their reporting, revealed in segments on \"60 Minutes\" and in the book, includes on-the-record accounts from survivors of the attacks and government employees who investigated them. Their new book is \"The Havana Syndrome: Secret Weapons, A Government Cover-Up, And The Greatest Spy Mystery Of Our Time.\"",
+       "zh": "Rey 和 Zill de Granados 是 CBS 节目《60 分钟》的获奖制片人，他们已经报道这些袭击事件达十年之久。在一本引人入胜的新书中，他们详述了在古巴及全球各地对美国人员造成的严重和永久性伤害。他们还提供了令人信服的证据，说明这种袭击使用了高科技定向能束，并指出了背后的外国对手。他们的报道，通过《60 分钟》的节目片段以及书中内容，包含了袭击幸存者和参与调查的政府工作人员的在案陈述。他们的新书名为《哈瓦那综合症：秘密武器、政府掩盖与我们时代最伟大的间谍谜案》。"
+      },
+      {
+       "en": "DAVIES: I want to begin with one of these attacks, and this is a woman - this was in 2021 in Tbilisi, Georgia, not Cuba. She was the wife of a Justice Department employee, and you eventually got her to agree to an on-camera interview for 60 minutes. And this is what she says happened when she was doing laundry in her house in a room that has a window facing the street.",
+       "zh": "戴维斯：我想从其中一次袭击开始讲起，这是发生在一名女性身上的——这是2021年在格鲁吉亚的第比利斯，而不是古巴。她是司法部一名员工的妻子，你最终让她同意接受《60分钟》的镜头采访。她说自己在家里洗衣服时发生了什么，当时她所在的房间有一扇窗户朝向街道。"
+      },
+      {
+       "en": "JOY: As I'm reaching into the dryer, I am completely consumed by a piercing sound that I can only describe as when you listen to a movie, and the main character is also consumed by the sound after a bomb goes off, that is similar to the sound that I heard. And it just pierced my ears, came in my left side, felt like it came through the window into my left ear. I immediately felt fullness in my head and just a piercing headache. And when I realized that I needed to get out of the laundry room, I left the room and went into our bedroom next door and projectile vomited in our bathroom.",
+       "zh": "JOY：当我伸手去拿烘干机里的东西时，我完全被一种刺耳的声音吞没了，这种声音我只能形容为你在看电影时，主角在炸弹爆炸后也被声音吞没的那种感觉，这种声音类似于我听到的声音。它直刺我的耳朵，从左侧传来，感觉像是从窗户传进左耳。我立刻感到头部充满不适，还有强烈的头痛。当我意识到自己需要离开洗衣房时，我就离开了房间，走到隔壁的卧室，然后在浴室里剧烈呕吐。"
+      },
+      {
+       "en": "DAVIES: And that's from the \"60 Minutes\" interview with a woman who was afflicted by one of these attacks. You know, Michael Rey, you wrote about this, I believe. What we heard there really doesn't begin to describe the damage that this attack did to her. How bad was it?",
+       "zh": "DAVIES：那是来自《60分钟》的采访，采访对象是一位遭受过这些攻击的女性。你知道，Michael Rey，我相信你写过这方面的内容。我们在那里听到的，根本无法开始描述这次攻击对她造成的伤害。情况有多严重？"
+      },
+      {
+       "en": "REY: No. So we were fortunate enough to get in touch with Joy (ph) early on in our process. And she agreed to tell us her whole story with candor that surprised us. So, Joy, which is not her name - we agreed not to use her full name - is what's often called a trailing spouse in the State Department and government circles, and that's the civilian spouse of a government employee. So she was in Tbilisi, Georgia, where her husband was posted at the embassy. They had an 8 or 9-year-old son there, and she had come home to pick up her son from the school bus and had gone up to her second-floor laundry room, as she said in that clip, to do her laundry and had this shocking experience of a force of energy, of pain. She actually described it in person as being hit in the head with a solid object out of nowhere.",
+       "zh": "REY：不。所以我们很幸运能够在早期阶段联系到乔伊（音），她同意坦率地讲述她的整个故事，这让我们感到吃惊。所以，乔伊，这不是她的真名——我们约定不使用她的全名——在国务院和政府圈子里通常被称为“随行配偶”，也就是政府雇员的平民配偶。她当时在格鲁吉亚第比利斯，她的丈夫被派驻在大使馆。他们在那里有一个八九岁的儿子，她回家是为了接儿子放学上校车，然后去了她所说的那段视频中提到的二楼洗衣房去洗衣服，却经历了这一令人震惊的经历——一股能量的冲击和疼痛。她实际上当面描述这件事时说，就像是突然被一件实物打在头上。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S.",
+       "forms": []
+      },
+      {
+       "w": "foreign",
+       "pos": "adj.",
+       "zh": "外国的",
+       "ex": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S.",
+       "forms": []
+      },
+      {
+       "w": "health",
+       "pos": "n.",
+       "zh": "健康；卫生",
+       "ex": "You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome.",
+       "forms": []
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome.",
+       "forms": [
+        "problems"
+       ]
+      },
+      {
+       "w": "diplomat",
+       "pos": "n.",
+       "zh": "外交官",
+       "ex": "You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome.",
+       "forms": [
+        "diplomats"
+       ]
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "And you could be forgiven if you have the impression that the health issues were vague and transient and that nobody really figured out the cause.",
+       "forms": [
+        "issues"
+       ]
+      },
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "Our guests today, veteran journalists Michael Rey and Oriana Zill de Granados, would tell you those impressions are the result of a deliberate effort by parts of the U.S.",
+       "forms": [
+        "journalists"
+       ]
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "Our guests today, veteran journalists Michael Rey and Oriana Zill de Granados, would tell you those impressions are the result of a deliberate effort by parts of the U.S.",
+       "forms": []
+      },
+      {
+       "w": "evidence",
+       "pos": "n.",
+       "zh": "证据",
+       "ex": "government to downplay the harm inflicted on those personnel and to cover up growing evidence of the kind of weapon employed against them and the foreign actor responsible for those attacks.",
+       "forms": []
+      },
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "government to downplay the harm inflicted on those personnel and to cover up growing evidence of the kind of weapon employed against them and the foreign actor responsible for those attacks.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Rey and Zill de Granados are award-winning producers on CBS's program \"60 Minutes,\" and they've been reporting on the attacks for 10 years.",
+       "forms": [
+        "reporting"
+       ]
+      }
+     ],
+     "homeWords": [
+      "explain",
+      "foreign",
+      "energy",
+      "health",
+      "problem"
+     ],
+     "keyVocab": [
+      "explain",
+      "foreign",
+      "energy",
+      "health",
+      "problem",
+      "diplomat",
+      "issue",
+      "journalist"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "articles": [
@@ -4502,756 +5315,6 @@ window.__MERIDIAN_DATA__ = {
       "outlook",
       "reveal",
       "album"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "articles": [
-    {
-     "id": "2026-11-25-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Who really owns the Albanian land Jared Kushner wants to turn into a 5-star resort?",
-     "dek": "ZVERNEC, Albania — In the summer of 2021, Jared Kushner and Ivanka Trump boarded a yacht owned by Nat Rothschild, an heir to the European banking family. On the way from Montenegro to Greece, the…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/g-s1-154623/albania-jared-kushner-land-deal-protests",
-     "byline": "Rob Schmitz",
-     "dateLabel": "2026-11-25",
-     "words": 377,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "ZVERNEC, Albania — In the summer of 2021, Jared Kushner and Ivanka Trump boarded a yacht owned by Nat Rothschild, an heir to the European banking family. On the way from Montenegro to Greece, the yacht anchored off the coast of Albania.",
-       "zh": "阿尔巴尼亚兹韦尔内茨 — 2021年夏天，贾里德·库什纳和伊万卡·特朗普登上了由纳特·罗斯柴尔德拥有的游艇，他是欧洲银行世家的继承人。在从黑山到希腊的途中，游艇在阿尔巴尼亚海岸停泊。"
-      },
-      {
-       "en": "And, as Kushner told an investment conference last year, that's when Albanian Prime Minister Edi Rama arrived at the boat to tell them about his plan for the country.",
-       "zh": "正如库什纳去年在一次投资会议上所说的，那时阿尔巴尼亚总理埃迪·拉马来到船上，向他们讲述他对国家的计划。"
-      },
-      {
-       "en": "\"I was very impressed by what he wanted to do with the country,\" said Kushner. \"I really didn't know anything about the country and I didn't understand the history, and the darkness of the history with the communism and terrible leadership led to it being fully undeveloped as a nation.\"",
-       "zh": "库什纳说：“我对他想要对这个国家所做的事情印象非常深刻。我真的对这个国家一无所知，也不了解历史，而共产主义和可怕领导下的历史黑暗导致它作为一个国家完全未开发。”"
-      },
-      {
-       "en": "A year later, Kushner was looking for development opportunities in the Balkans. He returned to the Albanian coast — to the city of Vlore, which was finishing the construction of an airport atop a wetland near an undeveloped coastline. \"And obviously, a country's going to build an airport by the coast in a place they think is most beautiful,\" Kushner told the conference, \"so we went there and we were looking for opportunities, and we found some incredible opportunities.\"",
-       "zh": "一年后，库什纳正在寻找在巴尔干地区的发展机会。他回到了阿尔巴尼亚海岸——弗洛雷市，那里的湿地靠近一片未开发的海岸线，机场建设即将完工。“显然，一个国家会在他们认为最美的地方沿海建机场，”库什纳在会议上说，“所以我们去了那里，寻找机会，并且我们发现了一些令人难以置信的机会。”"
-      },
-      {
-       "en": "Kushner found those opportunities at Hidrovor Beach, an expanse of caramel-colored sand along the southern Albanian coast, with the gentle waves of the Adriatic lapping its perimeter and a view of an uninhabited island. A company working for Kushner purchased this land and 300 acres surrounding it for more than $130 million in April. But several people here tell NPR this is not Kushner's land.",
-       "zh": "库什纳在Hidrovor海滩发现了这些机会，这里是阿尔巴尼亚南部海岸上一片焦糖色的沙滩，亚得里亚海的温和海浪拍打着海滩边缘，可以看到一座无人居住的岛屿。一家为库什纳工作的公司在四月以超过1.3亿美元的价格购买了这块土地及其周围的300英亩土地。但这里的几个人告诉NPR，这并不是库什纳的土地。"
-      },
-      {
-       "en": "\"This land here belonged to my family for centuries,\" says Gentian Mocka, who claims his family has owned this strip of beach and wetland since the time of the Ottoman Empire. He provided NPR land titles that appear to prove this.",
-       "zh": "“这片土地属于我的家族已经数百年了，”Gentian Mocka说道，他声称他的家族自奥斯曼帝国时期起就拥有这片海滩和湿地。他向NPR提供了似乎可以证明这一点的土地所有权文件。"
-      },
-      {
-       "en": "After World War II, Albania's Communist government seized it — along with all private land.",
-       "zh": "二战后，阿尔巴尼亚的共产党政府没收了它——以及所有私人土地。"
-      },
-      {
-       "en": "When communism fell in 1991, families like Mocka's embarked on a years-long process to get their land back. \"But then our problems started with the guys that were much more powerful than we were — had a lot of political support, were very rich and very well connected with the politics of that time,\" says Mocka.",
-       "zh": "当共产主义在1991年垮台时，像莫卡这样的家庭开始了长达数年的土地取回过程。莫卡说：“但之后我们的问题开始出现在那些比我们强大得多的人身上——他们拥有大量政治支持，非常富有，并且与当时的政治关系密切。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "ZVERNEC, Albania — In the summer of 2021, Jared Kushner and Ivanka Trump boarded a yacht owned by Nat Rothschild, an heir to the European banking family.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "investment",
-       "pos": "n.",
-       "zh": "投资",
-       "ex": "And, as Kushner told an investment conference last year, that's when Albanian Prime Minister Edi Rama arrived at the boat to tell them about his plan for the country.",
-       "forms": []
-      },
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "And, as Kushner told an investment conference last year, that's when Albanian Prime Minister Edi Rama arrived at the boat to tell them about his plan for the country.",
-       "forms": []
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "\"I really didn't know anything about the country and I didn't understand the history, and the darkness of the history with the communism and terrible leadership led to it being fully undeveloped as a nation.\" A year later, Kushner was looking for development opportunities in the Balkans.",
-       "forms": []
-      },
-      {
-       "w": "opportunity",
-       "pos": "n.",
-       "zh": "机会",
-       "ex": "\"I really didn't know anything about the country and I didn't understand the history, and the darkness of the history with the communism and terrible leadership led to it being fully undeveloped as a nation.\" A year later, Kushner was looking for development opportunities in the Balkans.",
-       "forms": [
-        "opportunities"
-       ]
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "A company working for Kushner purchased this land and 300 acres surrounding it for more than $130 million in April.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "A company working for Kushner purchased this land and 300 acres surrounding it for more than $130 million in April.",
-       "forms": []
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "\"This land here belonged to my family for centuries,\" says Gentian Mocka, who claims his family has owned this strip of beach and wetland since the time of the Ottoman Empire.",
-       "forms": [
-        "claims"
-       ]
-      },
-      {
-       "w": "private",
-       "pos": "adj.",
-       "zh": "私人的；私营的",
-       "ex": "After World War II, Albania's Communist government seized it — along with all private land.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "\"But then our problems started with the guys that were much more powerful than we were — had a lot of political support, were very rich and very well connected with the politics of that time,\" says Mocka.",
-       "forms": [
-        "problems"
-       ]
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "\"But then our problems started with the guys that were much more powerful than we were — had a lot of political support, were very rich and very well connected with the politics of that time,\" says Mocka.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "family",
-      "investment",
-      "minister",
-      "history",
-      "opportunity"
-     ],
-     "keyVocab": [
-      "family",
-      "investment",
-      "minister",
-      "history",
-      "opportunity",
-      "land",
-      "million",
-      "claim"
-     ]
-    },
-    {
-     "id": "2026-11-25-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Unpacking President Trump's financial stake in Nvidia",
-     "dek": "NPR's Scott Detrow speaks with Dan Alexander, a senior editor at Forbes and author of a book about President Trump's businesses, about the president's holdings in Nvidia given recent news.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6052402/unpacking-president-trumps-financial-stake-in-nvidia",
-     "byline": "Tyler Bartlam",
-     "dateLabel": "2026-11-25",
-     "words": 315,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "NPR's Scott Detrow speaks with Dan Alexander, a senior editor at Forbes and author of a book about President Trump's businesses, about the president's holdings in Nvidia given recent news.",
-       "zh": "NPR的Scott Detrow与福布斯高级编辑、《总统特朗普商业》一书的作者Dan Alexander讨论了关于总统在Nvidia持股的最新消息。"
-      },
-      {
-       "en": "Let's connect a few things we know about this whole Nvidia situation. One is that President Trump said he convinced Nvidia's board of directors to reinstate Jensen Huang as CEO. Another is that Trump, or the people who manage his money, have purchased a lot of Nvidia stock since this second term began. One more thing to consider. Nvidia's stock price has roughly tripled over the past three years during the AI investment boom and as Jensen Huang has become a trusted advisor to the Trump White House. So how should we think about all this? We're going to bring in Dan Alexander, a senior editor at Forbes, who oversees coverage of money and politics. He's also an MS NOW contributor. Thanks for coming by.",
-       "zh": "让我们把关于整个英伟达情况的一些已知信息联系起来。首先，特朗普总统表示他说服了英伟达的董事会，让黄仁勋重新担任首席执行官。其次，特朗普或管理他资金的人，自他第二任期开始以来购买了大量英伟达股票。还有一件事要考虑。过去三年，在人工智能投资热潮期间，随着黄仁勋成为特朗普白宫的可信顾问，英伟达的股价大约翻了三倍。那么，我们该如何看待这一切呢？我们将请来《福布斯》的高级编辑丹·亚历山大，他负责监督财务和政治报道。他还是MS NOW的撰稿人。感谢您的到来。"
-      },
-      {
-       "en": "DETROW: Is there a number or a stat that you can cite that best represents President Trump's holdings in Nvidia?",
-       "zh": "DETROW：有没有一个数字或统计数据可以代表特朗普总统在英伟达的持股情况？"
-      },
-      {
-       "en": "ALEXANDER: But the latest reporting suggests that the range of his holdings is roughly 5 to $54 million. The stock price is moving a lot each year day.",
-       "zh": "亚历山大：但最新的报道显示，他的持股范围大约在 5 到 5400 万美元之间。股票价格每天波动很大。"
-      },
-      {
-       "en": "ALEXANDER: So that's a number that is big, but also undetermined. And keep in mind that Trump's overall liquid holdings are roughly $2 billion.",
-       "zh": "亚历山大：所以这是一个很大的数字，但也是不确定的。记住，特朗普的总体流动资产大约为20亿美元。"
-      },
-      {
-       "en": "DETROW: So this is a large amount of money, incredible wealth for most people. But in the scheme of Donald Trump's holdings, not the biggest asset.",
-       "zh": "DETROW：所以这是一大笔钱，对于大多数人来说是难以置信的财富。但在唐纳德·特朗普的财产中，这并不是最大的资产。"
-      },
-      {
-       "en": "ALEXANDER: Not the biggest asset by a long shot. But that doesn't necessarily mean that he doesn't think about the fact that it's an asset.",
-       "zh": "亚历山大：绝对算不上最大的资产。但这并不一定意味着他不考虑它是一个资产这个事实。"
-      },
-      {
-       "en": "ALEXANDER: And particularly if it's on the higher end of that range, I mean, you know, $50 million certainly matters to Donald Trump.",
-       "zh": "亚历山大：特别是如果它在那个范围的高端，我是说，你知道，5000万美元对唐纳德·特朗普来说肯定很重要。"
-      },
-      {
-       "en": "DETROW: Yeah. I mean, the range that you're giving comes from financial disclosures, right?",
-       "zh": "DETROW：是的。我是说，你给出的范围是来自财务披露，对吧？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "NPR's Scott Detrow speaks with Dan Alexander, a senior editor at Forbes and author of a book about President Trump's businesses, about the president's holdings in Nvidia given recent news.",
-       "forms": []
-      },
-      {
-       "w": "news",
-       "pos": "n.",
-       "zh": "新闻",
-       "ex": "NPR's Scott Detrow speaks with Dan Alexander, a senior editor at Forbes and author of a book about President Trump's businesses, about the president's holdings in Nvidia given recent news.",
-       "forms": []
-      },
-      {
-       "w": "price",
-       "pos": "n.",
-       "zh": "价格",
-       "ex": "Nvidia's stock price has roughly tripled over the past three years during the AI investment boom and as Jensen Huang has become a trusted advisor to the Trump White House.",
-       "forms": []
-      },
-      {
-       "w": "triple",
-       "pos": "v.",
-       "zh": "增至三倍",
-       "ex": "Nvidia's stock price has roughly tripled over the past three years during the AI investment boom and as Jensen Huang has become a trusted advisor to the Trump White House.",
-       "forms": [
-        "tripled"
-       ]
-      },
-      {
-       "w": "investment",
-       "pos": "n.",
-       "zh": "投资",
-       "ex": "Nvidia's stock price has roughly tripled over the past three years during the AI investment boom and as Jensen Huang has become a trusted advisor to the Trump White House.",
-       "forms": []
-      },
-      {
-       "w": "boom",
-       "pos": "n.",
-       "zh": "繁荣；激增",
-       "ex": "Nvidia's stock price has roughly tripled over the past three years during the AI investment boom and as Jensen Huang has become a trusted advisor to the Trump White House.",
-       "forms": []
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "DETROW: Is there a number or a stat that you can cite that best represents President Trump's holdings in Nvidia?",
-       "forms": []
-      },
-      {
-       "w": "cite",
-       "pos": "v.",
-       "zh": "引用；援引",
-       "ex": "DETROW: Is there a number or a stat that you can cite that best represents President Trump's holdings in Nvidia?",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "ALEXANDER: But the latest reporting suggests that the range of his holdings is roughly 5 to $54 million.",
-       "forms": [
-        "reporting"
-       ]
-      },
-      {
-       "w": "suggest",
-       "pos": "v.",
-       "zh": "表明；建议",
-       "ex": "ALEXANDER: But the latest reporting suggests that the range of his holdings is roughly 5 to $54 million.",
-       "forms": [
-        "suggests"
-       ]
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "ALEXANDER: But the latest reporting suggests that the range of his holdings is roughly 5 to $54 million.",
-       "forms": []
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "And keep in mind that Trump's overall liquid holdings are roughly $2 billion.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "news",
-      "price",
-      "triple",
-      "investment"
-     ],
-     "keyVocab": [
-      "president",
-      "news",
-      "price",
-      "triple",
-      "investment",
-      "boom",
-      "number",
-      "cite"
-     ]
-    },
-    {
-     "id": "2026-11-25-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "How high technology is changing cargo crime",
-     "dek": "Now our Planet Money podcast brings us a tale of highway bandits and holiday turkeys. Sarah Gonzalez reports that an age-old crime of hijacking is blending with high technology.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6051029/how-high-technology-is-changing-cargo-crime",
-     "byline": "Sarah Gonzalez",
-     "dateLabel": "2026-11-25",
-     "words": 277,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Now our Planet Money podcast brings us a tale of highway bandits and holiday turkeys. Sarah Gonzalez reports that an age-old crime of hijacking is blending with high technology.",
-       "zh": "现在，我们的《Planet Money》播客为我们带来了一个关于公路强盗和节日火鸡的故事。Sarah Gonzalez 报道说，一种古老的劫夺犯罪正在与高科技结合。"
-      },
-      {
-       "en": "SARAH GONZALEZ, BYLINE: What was the load? What did they steal?",
-       "zh": "萨拉·冈萨雷斯，署名：装载的是什么？他们偷了什么？"
-      },
-      {
-       "en": "JOHN: A hundred and two thousand dollars is what that one was.",
-       "zh": "约翰：那一个是十万二千美元。"
-      },
-      {
-       "en": "GONZALEZ: John (ph) owns a line of trucks that have been targeted and hit twice now. Food and beverage cargo theft, in particular, is up 47%. It's hard to trace a missing turkey, you know? And cargo theft does get a little predictable around the holidays.",
-       "zh": "冈萨雷斯：约翰（音）拥有一条卡车线路，现在已经两次成为目标并受到攻击。特别是食品和饮料货物的盗窃，增加了47%。追踪一只丢失的火鸡很难，你知道吗？而且在假期期间，货物盗窃确实变得有些可预测。"
-      },
-      {
-       "en": "GONZALEZ: Just a couple weeks ago, $10,000 worth of beef was stolen. A tequila truck's been hit. Half a million dollars' worth of shellfish was hijacked. In June, Rob Cook with the company A21 Wine & Spirits, lost half a million dollars' worth of bourbon.",
-       "zh": "冈萨雷斯：就在几周前，价值一万美元的牛肉被盗。一辆龙舌兰酒卡车遭到袭击。价值五十万美元的贝类被劫持。六月，公司A21葡萄酒与烈酒的Rob Cook损失了价值五十万美元的波本威士忌。"
-      },
-      {
-       "en": "ROB COOK: Yeah, it was a full truck load of Noble Oak bourbon.",
-       "zh": "罗布·库克：是的，那是一整卡车的诺布尔橡木波本威士忌。"
-      },
-      {
-       "en": "GONZALEZ: All right, here's how these schemes work. Hackers are targeting the nerve center of the trucking industry, their load boards. Load boards are like these online bulletin boards where a company like Rob's will say, hey, I have a load I need picked up in Philly and sent to New Jersey. And then certified truck drivers go on and say, I want that job. I'll move that load. Rob's bourbon was matched with the trucker on these load boards. The bourbon was picked up, but then never arrived. They called the dispatcher to check in, a guy named Eddie (ph).",
-       "zh": "冈萨雷斯：好吧，这些骗局是这样运作的。黑客瞄准了卡车运输行业的神经中枢——他们的货运板。货运板就像这些在线公告板，公司像Rob's会在上面发布信息，说，嘿，我有一批货物需要从费城运到新泽西。然后认证的卡车司机会上去说，我想接这个工作，我来运这批货。Rob's的波本威士忌就是通过这些货运板与卡车司机匹配的。波本威士忌被取走了，但却从未送到。他们给调度员打电话去确认，一个叫埃迪的人。"
-      },
-      {
-       "en": "COOK: Eddie, hey, where's our load? It hasn't shown up yet. Eddie says, oh, it'll be there in an hour.",
-       "zh": "厨师：埃迪，嘿，我们的货物在哪儿？还没到。埃迪说，哦，一小时后会到的。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Sarah Gonzalez reports that an age-old crime of hijacking is blending with high technology.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "Sarah Gonzalez reports that an age-old crime of hijacking is blending with high technology.",
-       "forms": []
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "Food and beverage cargo theft, in particular, is up 47%.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "Half a million dollars' worth of shellfish was hijacked.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "Hackers are targeting the nerve center of the trucking industry, their load boards.",
-       "forms": []
-      },
-      {
-       "w": "online",
-       "pos": "adj.",
-       "zh": "在线的",
-       "ex": "Load boards are like these online bulletin boards where a company like Rob's will say, hey, I have a load I need picked up in Philly and sent to New Jersey.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "report",
-      "technology",
-      "food",
-      "million",
-      "industry"
-     ],
-     "keyVocab": [
-      "report",
-      "technology",
-      "food",
-      "million",
-      "industry",
-      "online"
-     ]
-    },
-    {
-     "id": "2026-11-25-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Oil slicks in the Strait of Hormuz are harming the environment",
-     "dek": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
-     "byline": "Aya Batrawy",
-     "dateLabel": "2026-11-25",
-     "words": 409,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "zh": "随着战争和油轮袭击将关键水域变成环境灾难，霍尔木兹海峡有超过600处油污威胁海洋生物。"
-      },
-      {
-       "en": "Iran's Revolutionary Guard Corps has been attacking oil tankers at a record pace. The IRGC says it's hitting several tankers a day. That's despite U.S. military efforts to guide ships through the Strait of Hormuz. NPR's Aya Batrawy saw oil washing ashore in the nearby United Arab Emirates.",
-       "zh": "伊朗革命卫队以创纪录的速度袭击油轮。伊朗革命卫队表示每天攻击数艘油轮。尽管美国军方努力引导船只通过霍尔木兹海峡，但袭击仍在发生。NPR的阿娅·巴特拉维看到石油冲上海滩，在附近的阿拉伯联合酋长国。"
-      },
-      {
-       "en": "AYA BATRAWY, BYLINE: It's a bright and sunny day here in Khor Fakkan in the United Arab Emirates. And this beach is open, there's families here, the water is clear. But there are several stretches of the beach in the United Arab Emirates that are now closed because of oil spills because Iran continues to attack oil tankers trying to go in or out of the Strait of Hormuz.",
-       "zh": "阿雅·巴特劳伊，署名：这里是阿拉伯联合酋长国的霍尔法坎，今天阳光明媚。这个海滩开放，很多家庭在这里，水很清澈。但阿联酋有几段海滩现在关闭，因为发生了石油泄漏，而伊朗继续攻击试图进出霍尔木兹海峡的油轮。"
-      },
-      {
-       "en": "BATRAWY: The U.N. has tracked around 150 attacks on ships since the start of the war. Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles. Inesaf Benzaki is a campaigner with Greenpeace Middle East and North Africa.",
-       "zh": "BATRAWY：联合国自战争开始以来已经追踪了大约150起针对船只的袭击。绿色和平组织表示，其卫星监测已经发现这些袭击和战争可能在海湾水域产生了超过600处油污，面积约为8,000平方英里。Inesaf Benzaki 是绿色和平中东和北非地区的活动家。"
-      },
-      {
-       "en": "INESAF BENZAKI: It is really the repeated aspect of it in such a small area that compounds the scale of the damage. And yes, of course long-term monitoring, environmental monitoring is essential. But we can gauge that recovery will need a lot of time.",
-       "zh": "伊内萨夫·本扎基：真正加剧损害规模的是它在如此小的区域内反复发生的特点。当然，长期监测、环境监测是必不可少的。但我们可以判断，恢复将需要很长时间。"
-      },
-      {
-       "en": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on. One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude. That oil washed up on the UAE's shores a couple weeks later. The entire coast of the emirate of Umm Al Quwain has been closed to the public ever since. The sand has dark brown hues, and the smell of oil permeates the air.",
-       "zh": "BATRAWY：她说，这些反复发生的石油泄漏造成的损害不仅危害海洋生物和像红树林这样的敏感生态系统，还影响海湾依赖的食物链和饮用水供应。伊朗在10月2日的一次袭击击中了运载200万桶原油的一艘船。几周后，这些原油漂到了阿联酋的海岸。自此之后，乌姆盖万酋长国的整个海岸对公众关闭。沙滩呈深棕色，空气中弥漫着石油的气味。"
-      },
-      {
-       "en": "I can see a clean-up crew. I can see men in, you know, these hazard outfits cleaning up the coast. There's some kind of generator running and a hose to sort of suck, I guess, the oil, the petrol out of the water.",
-       "zh": "我可以看到一个清理队。我可以看到一些穿着危险防护服的人在清理海岸。那里有某种发电机在运转，还有一根管子，好像是用来吸出海水中的油和汽油。"
-      },
-      {
-       "en": "To draw attention to the environmental costs of the war, British endurance swimmer Lewis Pugh swam in the Strait of Hormuz this month. Pugh describes the experience for The Associated Press.",
-       "zh": "为了引起人们对战争环境成本的关注，英国耐力游泳运动员刘易斯·普格本月在霍尔木兹海峡游泳。普格向美联社描述了这一经历。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": []
-      },
-      {
-       "w": "vital",
-       "pos": "adj.",
-       "zh": "至关重要的",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": [
-        "waters"
-       ]
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "military efforts to guide ships through the Strait of Hormuz.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "And this beach is open, there's families here, the water is clear.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "satellite",
-       "pos": "n.",
-       "zh": "卫星",
-       "ex": "Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles.",
-       "forms": []
-      },
-      {
-       "w": "essential",
-       "pos": "adj.",
-       "zh": "必不可少的",
-       "ex": "And yes, of course long-term monitoring, environmental monitoring is essential.",
-       "forms": []
-      },
-      {
-       "w": "recovery",
-       "pos": "n.",
-       "zh": "复苏；恢复",
-       "ex": "But we can gauge that recovery will need a lot of time.",
-       "forms": []
-      },
-      {
-       "w": "ecosystem",
-       "pos": "n.",
-       "zh": "生态系统",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": [
-        "ecosystems"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": [
-        "supplies"
-       ]
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "oil",
-      "vital",
-      "water",
-      "military",
-      "family"
-     ],
-     "keyVocab": [
-      "oil",
-      "vital",
-      "water",
-      "military",
-      "family",
-      "satellite",
-      "essential",
-      "recovery"
-     ]
-    },
-    {
-     "id": "2026-11-25-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "How tariffs, fuel and fertilizer costs are squeezing the U.S.'s biggest apple region",
-     "dek": "As Sean Gilbert stepped out of his white GMC pickup, he breathed in the scent of applewood and Columbia Basin dust. Here, just south of Wapato, Wash., one of his 50-acre Gala and Red Delicious…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/sections/the-picture-show/2026/11/24/g-s1-154620/how-high-costs-are-squeezing-apple-producers",
-     "byline": "Anna King",
-     "dateLabel": "2026-11-25",
-     "words": 439,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "As Sean Gilbert stepped out of his white GMC pickup, he breathed in the scent of applewood and Columbia Basin dust. Here, just south of Wapato, Wash., one of his 50-acre Gala and Red Delicious apple orchards is ground into huge piles of mulch chips. The wood chipper is the size of a semi-truck and belts out a screeching racket.",
-       "zh": "当肖恩·吉尔伯特走出他那辆白色的GMC皮卡时，他吸入了苹果木和哥伦比亚盆地尘土的气息。在这里，位于华盛顿州瓦帕托以南，他的50英亩嘎啦苹果和红美味苹果果园之一被碾成了巨大的覆盖物木屑堆。木屑机的大小相当于一辆半挂卡车，发出尖锐刺耳的噪音。"
-      },
-      {
-       "en": "He said this ground will lay fallow. It will cost this fifth-generation apple farmer less to leave it unplanted and weedy than to plant another orchard or crop. He scooped up a handful of applewood mulch. \"It's a bit of a relief that we're not going to continue to be hemorrhaging dollars on orchards that the market doesn't want,\" he said. \"It hasn't been making sense for a while.\"",
-       "zh": "他说这块地将闲置不耕种。对于这位已经传承到第五代的苹果农来说，不种植、任其长满杂草的成本比再种一个果园或农作物要低。他捧起一把苹果木覆盖物，说：“我们不再在市场不需要的果园上不断亏钱，有点松了一口气。”他说，“这已经有一阵子不合算了。”"
-      },
-      {
-       "en": "Washington's $9 billion industry grows nearly 70% of the nation's fresh apples, according to Jon DeVaney, president of the Washington State Tree Fruit Association.",
-       "zh": "根据华盛顿州果树协会主席乔恩·德瓦尼的说法，华盛顿州价值90亿美元的产业生产了全国近70%的鲜苹果。"
-      },
-      {
-       "en": "DeVaney said farmers are being pressed by the costs of labor, fuel, fertilizer, equipment, as well as weak exports from international tariffs and a strong dollar that diminishes foreign purchasing power.",
-       "zh": "DeVaney表示，农民正受到劳动力、燃料、化肥、设备成本的压力，以及由于国际关税和强势美元削弱了外国购买力而导致的出口疲软的影响。"
-      },
-      {
-       "en": "He estimated thousands of acres of apple orchards across the Northwest are being rapidly torn out, or are not being actively cared for, because many farmers aren't making money growing the fruit. And after several years of similar economic conditions, many farms have gone deep into debt – with even some large, well-established operations filing for bankruptcy.",
-       "zh": "他估计，整个西北部的数千英亩苹果园正在迅速被拆除，或者没有得到积极管理，因为许多农民种植苹果无法赚钱。在经历了几年类似的经济状况之后，许多农场已经陷入巨额债务——甚至一些大型、知名的经营实体也不得不申请破产。"
-      },
-      {
-       "en": "In the late summer and fall, unpicked apples have been left to rot in branches and on the ground. Over the past few years, an estimated thousands of acres have only been partially picked or not picked at all, according to Kate Tynan, senior vice president of the Northwest Horticultural Council, a trade association that advocates for the Northwest tree fruit industry on federal policy issues and international trade.",
-       "zh": "在晚夏和秋季，未采摘的苹果被遗留在树枝上和地面上腐烂。根据西北园艺委员会高级副总裁凯特·泰南（Kate Tynan）的说法，过去几年，据估计有数千英亩的苹果园只是部分采摘或根本没有采摘。该委员会是一个贸易协会，代表西北地区的果树产业在联邦政策问题和国际贸易上进行倡导。"
-      },
-      {
-       "en": "Recent federal regulatory changes would effectively lower wages for some immigrant workers and take housing costs out of their paychecks. Tynan said with updates to the way wages are calculated, farm owners are hoping they'll be able to break even – but the farm workers union has pushed back on these changes and an upcoming federal judicial decision could put operators on the hook for backpay for the 2026 season.",
-       "zh": "近期的联邦监管变动实际上会降低一些移民工人的工资，并将住房成本从他们的工资中剔除。泰南表示，随着工资计算方式的更新，农场主希望他们能够保本——但农场工人工会对这些变动提出了反对意见，而即将到来的联邦司法裁决可能会让经营者为2026年的工作季支付补发工资负责。"
-      },
-      {
-       "en": "U.S. farmers have also been especially hard hit by tariffs and high input costs. The Trump administration announced $12 billion in payments to farmers at the end of 2025 that primarily targeted farmers who grow crops such as soybeans and corn. Tynan said much of that relief has not reached farmers that grow specialty crops like fruit and vegetables.",
-       "zh": "美国农民也因关税和高投入成本而受到特别严重的打击。特朗普政府在2025年底宣布向农民提供120亿美元的支付，这些支付主要针对种植大豆和玉米等作物的农民。泰南表示，这些救济金中的大部分尚未到达种植水果和蔬菜等特种作物的农民手中。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "Here, just south of Wapato, Wash., one of his 50-acre Gala and Red Delicious apple orchards is ground into huge piles of mulch chips.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "It will cost this fifth-generation apple farmer less to leave it unplanted and weedy than to plant another orchard or crop.",
-       "forms": [
-        "costs"
-       ]
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "It will cost this fifth-generation apple farmer less to leave it unplanted and weedy than to plant another orchard or crop.",
-       "forms": []
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "\"It's a bit of a relief that we're not going to continue to be hemorrhaging dollars on orchards that the market doesn't want,\" he said.",
-       "forms": []
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "\"It hasn't been making sense for a while.\" Washington's $9 billion industry grows nearly 70% of the nation's fresh apples, according to Jon DeVaney, president of the Washington State Tree Fruit Association.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "\"It hasn't been making sense for a while.\" Washington's $9 billion industry grows nearly 70% of the nation's fresh apples, according to Jon DeVaney, president of the Washington State Tree Fruit Association.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "\"It hasn't been making sense for a while.\" Washington's $9 billion industry grows nearly 70% of the nation's fresh apples, according to Jon DeVaney, president of the Washington State Tree Fruit Association.",
-       "forms": []
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "DeVaney said farmers are being pressed by the costs of labor, fuel, fertilizer, equipment, as well as weak exports from international tariffs and a strong dollar that diminishes foreign purchasing power.",
-       "forms": [
-        "exports"
-       ]
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "DeVaney said farmers are being pressed by the costs of labor, fuel, fertilizer, equipment, as well as weak exports from international tariffs and a strong dollar that diminishes foreign purchasing power.",
-       "forms": []
-      },
-      {
-       "w": "tariff",
-       "pos": "n.",
-       "zh": "关税",
-       "ex": "DeVaney said farmers are being pressed by the costs of labor, fuel, fertilizer, equipment, as well as weak exports from international tariffs and a strong dollar that diminishes foreign purchasing power.",
-       "forms": [
-        "tariffs"
-       ]
-      },
-      {
-       "w": "foreign",
-       "pos": "adj.",
-       "zh": "外国的",
-       "ex": "DeVaney said farmers are being pressed by the costs of labor, fuel, fertilizer, equipment, as well as weak exports from international tariffs and a strong dollar that diminishes foreign purchasing power.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "DeVaney said farmers are being pressed by the costs of labor, fuel, fertilizer, equipment, as well as weak exports from international tariffs and a strong dollar that diminishes foreign purchasing power.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "chip",
-      "cost",
-      "plant",
-      "market",
-      "billion"
-     ],
-     "keyVocab": [
-      "chip",
-      "cost",
-      "plant",
-      "market",
-      "billion",
-      "industry",
-      "president",
-      "export"
      ]
     }
    ]
