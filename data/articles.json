@@ -1,6 +1,771 @@
 {
- "updated": "2026-12-02T21:49:23.348624+00:00",
+ "updated": "2026-12-04T01:18:24.108700+00:00",
  "days": [
+  {
+   "date": "2026-12-04",
+   "articles": [
+    {
+     "id": "2026-12-04-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+     "dek": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-04",
+     "words": 298,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
+       "zh": "新德里——总理纳伦德拉·莫迪已经启动了印度几十年来最具影响力的选举改革之一，为在2029年大选之前大规模扩大议会和重新划定选区铺平了道路。在那次选举中，他预计将寻求创纪录的第四个任期。"
+      },
+      {
+       "en": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
+       "zh": "这项由国会两院通过的立法，将把直接选举产生的下议院议员人数从543席增加到最多850席，这是五十多年来的首次，同时在长期由男性主导的立法机构中为女性保留更多席位。"
+      },
+      {
+       "en": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
+       "zh": "对于莫迪来说，这为他提供了一个机会，将具有里程碑意义的选举改革转化为政治资本，通过在关键的州选举前增强他的印度教民族主义的印度人民党在女性选民中的吸引力。"
+      },
+      {
+       "en": "But the implications go beyond increased representation for women. The expansion of Parliament will follow the redrawing of parliamentary voting boundaries, a politically sensitive exercise that could reshape India's political landscape. Opposition parties have warned that the process could tilt the playing field in favor of Modi's BJP, raising concerns about political gerrymandering and the concentration of power.",
+       "zh": "但其影响不仅限于提高女性的代表性。议会的扩张将伴随议会选区边界的重新划定，这是一个政治上敏感的操作，可能重塑印度的政治格局。反对党警告称，这一过程可能使选举环境倾向莫迪的人民党，从而引发对政治划分选区和权力集中化的担忧。"
+      },
+      {
+       "en": "India has one of the world's highest ratios of people to national legislators. Each member of Parliament now represents an average of 2.7 million people, up from 1.7 million in 2004, according to official estimates.",
+       "zh": "印度的人均国会议员比例位居世界前列。根据官方估计，现在每位议员平均代表270万人，而2004年为170万。"
+      },
+      {
+       "en": "The legislation provides for a uniform 50% increase in parliamentary seats, with one-third reserved for women. The expansion will improve women's representation in the world's most populous country, where they remain poorly represented in politics.",
+       "zh": "该立法规定议会席位统一增加50%，其中三分之一保留给女性。这一扩展将改善世界上人口最多国家女性的代表性，而她们在政治领域仍然代表性不足。"
+      },
+      {
+       "en": "\"They will collectively force the Parliament to work better,\" said Ranjana Kumari, a women's rights advocate.",
+       "zh": "女性权利倡导者兰贾纳·库玛里说：“他们将共同迫使议会更好地工作。”"
+      },
+      {
+       "en": "But political experts say a larger Parliament and more women in the lower house will not necessarily make the institution more effective.",
+       "zh": "但政治专家表示，议会规模扩大以及下议院女性增多并不一定会使该机构更有效。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "minister",
+       "pos": "n.",
+       "zh": "部长；大臣",
+       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
+       "forms": []
+      },
+      {
+       "w": "parliament",
+       "pos": "n.",
+       "zh": "议会",
+       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
+       "forms": []
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
+       "forms": [
+        "voting"
+       ]
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
+       "forms": [
+        "elections"
+       ]
+      },
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
+       "forms": [
+        "expected"
+       ]
+      },
+      {
+       "w": "legislation",
+       "pos": "n.",
+       "zh": "立法；法规",
+       "ex": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
+       "forms": []
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
+       "forms": [
+        "increased"
+       ]
+      },
+      {
+       "w": "dominate",
+       "pos": "v.",
+       "zh": "主导；支配",
+       "ex": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
+       "forms": [
+        "dominated"
+       ]
+      },
+      {
+       "w": "opportunity",
+       "pos": "n.",
+       "zh": "机会",
+       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
+       "forms": []
+      },
+      {
+       "w": "reform",
+       "pos": "n.",
+       "zh": "改革",
+       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
+       "forms": []
+      },
+      {
+       "w": "bolster",
+       "pos": "v.",
+       "zh": "支撑；增强",
+       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
+       "forms": [
+        "bolstering"
+       ]
+      },
+      {
+       "w": "appeal",
+       "pos": "n.",
+       "zh": "上诉；呼吁",
+       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "minister",
+      "parliament",
+      "vote",
+      "election",
+      "expect"
+     ],
+     "keyVocab": [
+      "minister",
+      "parliament",
+      "vote",
+      "election",
+      "expect",
+      "legislation",
+      "increase",
+      "dominate"
+     ]
+    },
+    {
+     "id": "2026-12-04-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+     "dek": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+     "byline": "Shannon Bond",
+     "dateLabel": "2026-12-04",
+     "words": 305,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
+       "zh": "Nvidia 首席执行官黄仁勋在周四与参议院银行委员会的激烈听证会上首次公开承认，他公司的芯片被走私到中国，这也是他长期否认的事情。"
+      },
+      {
+       "en": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S. officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
+       "zh": "黄面对关于英伟达最先进的人工智能芯片如何流入中国的广泛提问，以及他与Alice Huang的关系问题。Alice Huang是英伟达一位客户的高管，美国官员称她曾与中国间谍机构有联系，她的公司正在因向中国走私芯片而接受调查。"
+      },
+      {
+       "en": "Over roughly three hours, lawmakers from both parties lit into Huang, questioning his judgement and fitness to lead the world's largest chipmaker, and expressing deep skepticism of his claims that he didn't understand Nvidia's geopolitical significance and the national security risks it faces.",
+       "zh": "在大约三个小时的时间里，两党的立法者对黄进行了猛攻，质疑他的判断力和领导世界最大芯片制造商的能力，并对他声称自己不理解英伟达的地缘政治重要性及其面临的国家安全风险表示深刻怀疑。"
+      },
+      {
+       "en": "\"Your judgment, your trustworthiness, your truthfulness, is coming into serious doubt today,\" said Democratic Sen. Catherine Cortez Masto of Nevada. \"And I don't know honestly whether it is willful blindness or just plain incompetence, as you sit here today, that you do not know what's going on in your company.\"",
+       "zh": "内华达州民主党参议员凯瑟琳·科尔特斯·马斯托说：“今天，你的判断力、可靠性和诚信正在受到严重质疑。我实话实说，我不知道这是否是故意的盲目无知，还是单纯的无能，因为你今天坐在这里，却不知道你的公司里发生了什么。”"
+      },
+      {
+       "en": "Republican Sen. Tim Scott of South Carolina, the committee chairman, told Huang he had a choice: \"If national security was jeopardized, wittingly or unwittingly, you can be part of the cleanup crew or the cover-up crew.\"",
+       "zh": "南卡罗来纳州的共和党参议员、委员会主席蒂姆·斯科特告诉黄，他有一个选择：“如果国家安全受到威胁，无论是有意还是无意，你可以成为清理队的一员，也可以成为掩盖队的一员。”"
+      },
+      {
+       "en": "Unsatisfied with Huang's answers, senators made calls to subpoena Nvidia's board of directors and Commerce Secretary Howard Lutnick to testify about what they knew, and when, about Huang's affair and how Nvidia's chips wound up in China.",
+       "zh": "对黄的回答不满意，参议员们呼吁传唤英伟达董事会和商务部长霍华德·卢特尼克作证，说明他们何时知道黄的婚外情，以及英伟达的芯片是如何流入中国的。"
+      },
+      {
+       "en": "Top Nvidia chips went to China, in violation of U.S. export laws",
+       "zh": "顶级英伟达芯片流向中国，违反了美国出口法"
+      },
+      {
+       "en": "Huang and Nvidia long maintained the company's most advanced chips, which are used to train and run cutting-edge AI models and are seen as a powerful asset in the U.S.-China AI race, were not being smuggled into or otherwise diverted to China.",
+       "zh": "黄仁勋和英伟达长期坚持该公司最先进的芯片——这些芯片用于训练和运行前沿人工智能模型，并被视为美中人工智能竞争中的一项重要资产——并未被走私入境或以其他方式转移到中国。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "acknowledge",
+       "pos": "v.",
+       "zh": "承认",
+       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
+       "forms": [
+        "acknowledged"
+       ]
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "deny",
+       "pos": "v.",
+       "zh": "否认",
+       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
+       "forms": [
+        "denied"
+       ]
+      },
+      {
+       "w": "senate",
+       "pos": "n.",
+       "zh": "参议院",
+       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
+       "forms": []
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S.",
+       "forms": []
+      },
+      {
+       "w": "customer",
+       "pos": "n.",
+       "zh": "顾客；客户",
+       "ex": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "agency",
+       "pos": "n.",
+       "zh": "机构；代理",
+       "ex": "officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
+       "forms": []
+      },
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
+       "forms": []
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "Over roughly three hours, lawmakers from both parties lit into Huang, questioning his judgement and fitness to lead the world's largest chipmaker, and expressing deep skepticism of his claims that he didn't understand Nvidia's geopolitical significance and the national security risks it faces.",
+       "forms": [
+        "parties"
+       ]
+      },
+      {
+       "w": "claim",
+       "pos": "v.",
+       "zh": "声称；主张",
+       "ex": "Over roughly three hours, lawmakers from both parties lit into Huang, questioning his judgement and fitness to lead the world's largest chipmaker, and expressing deep skepticism of his claims that he didn't understand Nvidia's geopolitical significance and the national security risks it faces.",
+       "forms": [
+        "claims"
+       ]
+      }
+     ],
+     "homeWords": [
+      "acknowledge",
+      "chip",
+      "deny",
+      "senate",
+      "artificial"
+     ],
+     "keyVocab": [
+      "acknowledge",
+      "chip",
+      "deny",
+      "senate",
+      "artificial",
+      "intelligence",
+      "customer",
+      "official"
+     ]
+    },
+    {
+     "id": "2026-12-04-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "There's a better way to FaceTime with your grandkids",
+     "dek": "I have a confession to make. I sometimes dread when my parents ask to video chat with my three-year-old.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+     "byline": "Malaka Gharib",
+     "dateLabel": "2026-12-04",
+     "words": 328,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "I have a confession to make. I sometimes dread when my parents ask to video chat with my three-year-old.",
+       "zh": "我有一个要坦白的事情。我有时候会害怕当我的父母要求和我三岁的孩子视频聊天时。"
+      },
+      {
+       "en": "I have to chase my kid around the house while my mom repeats the question, \"How are you, bud?\" over and over again. Or keep the phone away from my kid (who desperately wants to press the \"big red button\") as my dad tries to \"tickle\" him through the phone.",
+       "zh": "我得在屋子里追着我的孩子跑，而我妈妈一遍又一遍地重复问：“你好吗，孩子？”或者我得把手机从想要按“红色大按钮”的孩子手中拿开，而我爸爸则试图通过电话“挠他痒痒”。"
+      },
+      {
+       "en": "It's very sweet that my parents want to stay connected and I'm grateful that they make the effort — but it's stressful on my part, and I'm not sure what my kid (or my parents) are getting out of it.",
+       "zh": "我父母想保持联系非常贴心，我也很感激他们付出努力——但对我来说这很有压力，而且我不确定我的孩子（或我的父母）能从中得到什么。"
+      },
+      {
+       "en": "Thankfully, my colleague Andee Tagle thought of doing an episode on this very topic. She spoke to developmental psychologist Lauren Myers, who has studied how children communicate with adults through video chat.",
+       "zh": "谢天谢地，我的同事安迪·塔格尔想到了做一期关于这个话题的节目。她采访了发展心理学家劳伦·迈尔斯，劳伦研究了儿童如何通过视频聊天与成人沟通。"
+      },
+      {
+       "en": "Video chatting can bring kids and loved ones closer together. Unlike other types of traditional screen time, like watching a television show, virtual communication can build relationships. \"It stands apart because there's a person on the other end responding to you in real time,\" she says.",
+       "zh": "视频聊天可以让孩子和亲人彼此更加亲近。与看电视节目等其他类型的传统屏幕时间不同，虚拟交流可以建立关系。“它与众不同，因为另一端有人在实时回应你，”她说。"
+      },
+      {
+       "en": "Myers shares tips to help your family have a less chaotic and more meaningful FaceTime session.",
+       "zh": "迈尔斯分享了帮助你的家庭进行更有意义、少些混乱的FaceTime通话的小贴士。"
+      },
+      {
+       "en": "It's tempting to hand your 18-month-old the phone when his auntie calls so you can get your laundry done — but resist the urge. In a 2018 study, Myers found that kids \"really rely on the person in the room to try to figure out\" what to do in a video chat.",
+       "zh": "当你的小孩18个月大时，如果他的姑姑打电话来，你可能会想把手机递给他以便完成洗衣工作——但要抵制这种冲动。在2018年的一项研究中，Myers发现，孩子们“真的依赖房间里的人来尝试搞清楚”在视频聊天中该做什么。"
+      },
+      {
+       "en": "If you aren't engaged on the call, your kid won't be either. But Myers' research suggests if you are responding to questions and exchanging pleasantries, chances are your kid will follow your lead.",
+       "zh": "如果你在通话中不参与，你的孩子也不会参与。但迈尔斯的研究表明，如果你在回答问题和进行寒暄，你的孩子很可能会跟随你的做法。"
+      },
+      {
+       "en": "They're more engaging than unstructured activities, according to Myers' research. Chitchatting with a three-year-old about how preschool is going, for example, won't lead to an engaging back and forth. \"That's how you'd have a conversation with an adult,\" Myers says.",
+       "zh": "根据迈尔斯的研究，它们比无结构的活动更有吸引力。例如，和一个三岁的孩子闲聊幼儿园的情况，不会引发有趣的互动。\"那是你和成年人交谈的方式，\"迈尔斯说。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "study",
+       "pos": "n.",
+       "zh": "研究；学习",
+       "ex": "She spoke to developmental psychologist Lauren Myers, who has studied how children communicate with adults through video chat.",
+       "forms": [
+        "studied"
+       ]
+      },
+      {
+       "w": "virtual",
+       "pos": "adj.",
+       "zh": "虚拟的",
+       "ex": "Unlike other types of traditional screen time, like watching a television show, virtual communication can build relationships.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "Myers shares tips to help your family have a less chaotic and more meaningful FaceTime session.",
+       "forms": []
+      },
+      {
+       "w": "urge",
+       "pos": "v.",
+       "zh": "敦促；力劝",
+       "ex": "It's tempting to hand your 18-month-old the phone when his auntie calls so you can get your laundry done — but resist the urge.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "But Myers' research suggests if you are responding to questions and exchanging pleasantries, chances are your kid will follow your lead.",
+       "forms": []
+      },
+      {
+       "w": "suggest",
+       "pos": "v.",
+       "zh": "表明；建议",
+       "ex": "But Myers' research suggests if you are responding to questions and exchanging pleasantries, chances are your kid will follow your lead.",
+       "forms": [
+        "suggests"
+       ]
+      }
+     ],
+     "homeWords": [
+      "study",
+      "virtual",
+      "family",
+      "urge",
+      "research"
+     ],
+     "keyVocab": [
+      "study",
+      "virtual",
+      "family",
+      "urge",
+      "research",
+      "suggest"
+     ]
+    },
+    {
+     "id": "2026-12-04-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Oil slicks in the Strait of Hormuz are harming the environment",
+     "dek": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
+     "byline": "Aya Batrawy",
+     "dateLabel": "2026-12-04",
+     "words": 409,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "zh": "霍尔木兹海峡的600多片油污正在威胁海洋生物，因为战争和油轮袭击使这一重要水域变成了环境灾难。"
+      },
+      {
+       "en": "Iran's Revolutionary Guard Corps has been attacking oil tankers at a record pace. The IRGC says it's hitting several tankers a day. That's despite U.S. military efforts to guide ships through the Strait of Hormuz. NPR's Aya Batrawy saw oil washing ashore in the nearby United Arab Emirates.",
+       "zh": "伊朗革命卫队一直以创纪录的速度袭击油轮。伊朗革命卫队表示，它每天打击多艘油轮。尽管美国军方努力引导船只通过霍尔木兹海峡，袭击仍在发生。NPR的Aya Batrawy在邻近的阿拉伯联合酋长国看到了石油被冲上岸。"
+      },
+      {
+       "en": "AYA BATRAWY, BYLINE: It's a bright and sunny day here in Khor Fakkan in the United Arab Emirates. And this beach is open, there's families here, the water is clear. But there are several stretches of the beach in the United Arab Emirates that are now closed because of oil spills because Iran continues to attack oil tankers trying to go in or out of the Strait of Hormuz.",
+       "zh": "阿亚·巴特拉维，署名：在阿拉伯联合酋长国的霍尔法坎，今天阳光明媚。这片海滩对公众开放，这里有家庭，水很清澈。但阿拉伯联合酋长国有几处海滩现在因石油泄漏而关闭，因为伊朗继续攻击试图进出霍尔木兹海峡的油轮。"
+      },
+      {
+       "en": "BATRAWY: The U.N. has tracked around 150 attacks on ships since the start of the war. Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles. Inesaf Benzaki is a campaigner with Greenpeace Middle East and North Africa.",
+       "zh": "巴特拉维：联合国自战争开始以来已经追踪到大约150起针对船只的攻击。绿色和平组织表示，其卫星监测已经在波斯湾水域发现了600多处可能的油污，这些都是由这些攻击和战争造成的，总面积约为8,000平方英里。伊内萨夫·本扎基是绿色和平中东和北非的活动人员。"
+      },
+      {
+       "en": "INESAF BENZAKI: It is really the repeated aspect of it in such a small area that compounds the scale of the damage. And yes, of course long-term monitoring, environmental monitoring is essential. But we can gauge that recovery will need a lot of time.",
+       "zh": "INESAF BENZAKI：就是在这么小的区域内反复发生，使得损害的规模加剧。是的，当然，长期监测、环境监测是必不可少的。但我们可以判断，恢复将需要很长时间。"
+      },
+      {
+       "en": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on. One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude. That oil washed up on the UAE's shores a couple weeks later. The entire coast of the emirate of Umm Al Quwain has been closed to the public ever since. The sand has dark brown hues, and the smell of oil permeates the air.",
+       "zh": "巴特拉维：她说，这些反复发生的石油泄漏造成的损害不仅伤害了海洋生物和像红树林这样的敏感生态系统，而且还影响了海湾依赖的食物链和饮用水供应。伊朗在10月2日的一次攻击击中了一艘运输200万桶原油的船只。几周后，这些石油冲上了阿联酋的海岸。从那以后，乌姆盖万酋长国的整个海岸线都已向公众关闭。沙子呈深棕色，空气中弥漫着石油的气味。"
+      },
+      {
+       "en": "I can see a clean-up crew. I can see men in, you know, these hazard outfits cleaning up the coast. There's some kind of generator running and a hose to sort of suck, I guess, the oil, the petrol out of the water.",
+       "zh": "我能看到一队清理队。我能看到一些穿着防护服的男人在清理海岸。有某种发电机在运行，还有一根软管，用来吸出水里的石油，汽油之类的东西。我猜是这样。"
+      },
+      {
+       "en": "To draw attention to the environmental costs of the war, British endurance swimmer Lewis Pugh swam in the Strait of Hormuz this month. Pugh describes the experience for The Associated Press.",
+       "zh": "为了引起人们对战争环境代价的关注，英国耐力泳者刘易斯·普夫本月在霍尔木兹海峡游泳。普夫向美联社描述了这一经历。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "forms": []
+      },
+      {
+       "w": "vital",
+       "pos": "adj.",
+       "zh": "至关重要的",
+       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "forms": []
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "forms": [
+        "waters"
+       ]
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "military efforts to guide ships through the Strait of Hormuz.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "And this beach is open, there's families here, the water is clear.",
+       "forms": [
+        "families"
+       ]
+      },
+      {
+       "w": "satellite",
+       "pos": "n.",
+       "zh": "卫星",
+       "ex": "Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles.",
+       "forms": []
+      },
+      {
+       "w": "essential",
+       "pos": "adj.",
+       "zh": "必不可少的",
+       "ex": "And yes, of course long-term monitoring, environmental monitoring is essential.",
+       "forms": []
+      },
+      {
+       "w": "recovery",
+       "pos": "n.",
+       "zh": "复苏；恢复",
+       "ex": "But we can gauge that recovery will need a lot of time.",
+       "forms": []
+      },
+      {
+       "w": "ecosystem",
+       "pos": "n.",
+       "zh": "生态系统",
+       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
+       "forms": [
+        "ecosystems"
+       ]
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
+       "forms": []
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
+       "forms": [
+        "supplies"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "oil",
+      "vital",
+      "water",
+      "military",
+      "family"
+     ],
+     "keyVocab": [
+      "oil",
+      "vital",
+      "water",
+      "military",
+      "family",
+      "satellite",
+      "essential",
+      "recovery"
+     ]
+    },
+    {
+     "id": "2026-12-04-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+     "dek": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture. The Smithsonian Institution announced Thursday that Brackett will begin this role…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+     "byline": "Jennifer Vanasco",
+     "dateLabel": "2026-12-04",
+     "words": 305,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture. The Smithsonian Institution announced Thursday that Brackett will begin this role officially on Dec. 14.",
+       "zh": "Shanita Brackett 将成为国家非裔美国人历史与文化博物馆的新馆长。史密森学会周四宣布，Brackett 将于 12 月 14 日正式开始担任这一职务。"
+      },
+      {
+       "en": "The appointment comes as the institution faces unprecedented scrutiny from the Trump administration.",
+       "zh": "这一任命是在该机构面临特朗普政府前所未有的审查之际进行的。"
+      },
+      {
+       "en": "Brackett has been serving as the acting director since 2025 and has been at the museum for a decade.",
+       "zh": "布拉克特自2025年以来一直担任代理馆长，并且在博物馆工作了十年。"
+      },
+      {
+       "en": "\"As someone who helped build this museum from the ground up, I know how important leadership continuity is to its future,\" said Lonnie G. Bunch III, Secretary of the Smithsonian Institution, in a statement. He was the founding director of the African American history museum. \"Shanita has played a critical role in the museum's success and growth. She brings the vision, experience and commitment necessary to lead it into its next chapter. I have every confidence that she will continue to deepen the museum's impact and inspire audiences around the world.\"",
+       "zh": "史密森学会秘书隆尼·G·邦奇三世在一份声明中表示：“作为曾从零开始帮助建立这座博物馆的人，我深知领导层的连续性对其未来的重要性。” 他是非洲裔美国人历史博物馆的创始馆长。“Shanita 在博物馆的成功和发展中发挥了关键作用。她具备引领博物馆进入下一个阶段所需的远见、经验和承诺。我完全相信，她将继续加深博物馆的影响力，并激励全世界的观众。”"
+      },
+      {
+       "en": "The museum is one of eight that were ordered to undergo a \"comprehensive internal review\" by the president in a March 2025 executive order; Trump has said the institution is under the influence of a \"divisive, race-centered ideology.\"",
+       "zh": "根据2025年3月的一项总统行政命令，该博物馆是八个被要求进行“全面内部审查”的博物馆之一；特朗普曾表示，该机构受到一种“分裂性的、以种族为中心的意识形态”的影响。"
+      },
+      {
+       "en": "The previous director, Kevin Young, had gone on personal leave before the order was issued. He stepped down in April 2025.",
+       "zh": "前任主管凯文·杨在命令发布前已经请了私人假。他于2025年4月辞职。"
+      },
+      {
+       "en": "Bunch announced in September that he would retire at the end of this December, after 38 years at the Smithsonian. He was named secretary in June 2019 and was the first African American and first historian to serve in the role.",
+       "zh": "班奇在九月份宣布，他将在今年十二月底退休，在史密森学会工作了38年。他于2019年6月被任命为秘书，是第一位担任这一职务的非裔美国人和第一位历史学家。"
+      },
+      {
+       "en": "The Smithsonian has continued to feel pressure from the Trump Administration. In November, media reports said a Trump aide had been photographed on the Washington, D.C. metro with a laptop screen outlining plans to review everything from its exhibition pipeline to its Equal Employment Opportunity Commission compliance plan.",
+       "zh": "史密森学会继续感受到来自特朗普政府的压力。去年十一月，媒体报道称，一名特朗普助手在华盛顿特区地铁上被拍到，其笔记本电脑屏幕上显示了审查从展览计划到平等就业机会委员会合规计划等各方面的计划。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
+       "forms": []
+      },
+      {
+       "w": "museum",
+       "pos": "n.",
+       "zh": "博物馆",
+       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
+       "forms": []
+      },
+      {
+       "w": "history",
+       "pos": "n.",
+       "zh": "历史",
+       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
+       "forms": []
+      },
+      {
+       "w": "culture",
+       "pos": "n.",
+       "zh": "文化",
+       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
+       "forms": []
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "The Smithsonian Institution announced Thursday that Brackett will begin this role officially on Dec.",
+       "forms": [
+        "announced"
+       ]
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "The appointment comes as the institution faces unprecedented scrutiny from the Trump administration.",
+       "forms": []
+      },
+      {
+       "w": "future",
+       "pos": "n.",
+       "zh": "未来",
+       "ex": "\"As someone who helped build this museum from the ground up, I know how important leadership continuity is to its future,\" said Lonnie G.",
+       "forms": []
+      },
+      {
+       "w": "statement",
+       "pos": "n.",
+       "zh": "声明；陈述",
+       "ex": "Bunch III, Secretary of the Smithsonian Institution, in a statement.",
+       "forms": []
+      },
+      {
+       "w": "critical",
+       "pos": "adj.",
+       "zh": "关键的；批评的",
+       "ex": "\"Shanita has played a critical role in the museum's success and growth.",
+       "forms": []
+      },
+      {
+       "w": "growth",
+       "pos": "n.",
+       "zh": "增长",
+       "ex": "\"Shanita has played a critical role in the museum's success and growth.",
+       "forms": []
+      },
+      {
+       "w": "impact",
+       "pos": "n.",
+       "zh": "影响；冲击",
+       "ex": "I have every confidence that she will continue to deepen the museum's impact and inspire audiences around the world.\" The museum is one of eight that were ordered to undergo a \"comprehensive internal review\" by the president in a March 2025 executive order; Trump has said the institution is under the influence of a \"divisive, race-centered ideology.\" The previous director, Kevin Young, had gone on personal leave before the order was issued.",
+       "forms": []
+      },
+      {
+       "w": "audience",
+       "pos": "n.",
+       "zh": "观众；受众",
+       "ex": "I have every confidence that she will continue to deepen the museum's impact and inspire audiences around the world.\" The museum is one of eight that were ordered to undergo a \"comprehensive internal review\" by the president in a March 2025 executive order; Trump has said the institution is under the influence of a \"divisive, race-centered ideology.\" The previous director, Kevin Young, had gone on personal leave before the order was issued.",
+       "forms": [
+        "audiences"
+       ]
+      }
+     ],
+     "homeWords": [
+      "national",
+      "museum",
+      "history",
+      "culture",
+      "announce"
+     ],
+     "keyVocab": [
+      "national",
+      "museum",
+      "history",
+      "culture",
+      "announce",
+      "administration",
+      "future",
+      "statement"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "articles": [
@@ -4521,800 +5286,6 @@
       "plant",
       "history",
       "culture"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "articles": [
-    {
-     "id": "2026-11-26-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "How American Thanksgiving took root -- and evolved -- in Liberia",
-     "dek": "How American Thanksgiving took root — and evolved — in Liberia",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer",
-     "byline": "Ari Daniel",
-     "dateLabel": "2026-11-26",
-     "words": 266,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "How American Thanksgiving took root — and evolved — in Liberia",
-       "zh": "美国感恩节如何在利比里亚生根——并发展"
-      },
-      {
-       "en": "Yvonne Capehart Weah is from Liberia, a country in West Africa, and she's one of twelve siblings.",
-       "zh": "伊冯·凯普哈特·维亚来自利比里亚，这是西非的一个国家，她有十二个兄弟姐妹中的一个。"
-      },
-      {
-       "en": "\"I'm the second to the last one — I'm the eleventh,\" she says. \"We have large families in Liberia.\"",
-       "zh": "“我是倒数第二个——我是第十一位，”她说。“我们在利比里亚家庭都很大家庭。”"
-      },
-      {
-       "en": "Every year on the first Thursday in November, Weah's family gathers in Caldwell, the township where she grew up, to celebrate Liberian Thanksgiving.",
-       "zh": "每年十一月的第一个星期四，维亚的家人都会在她成长的市镇考德威尔聚会，庆祝利比里亚感恩节。"
-      },
-      {
-       "en": "\"When we come together, the group become [so] large that you are not able to sit around a dining table,\" she explains. \"So we do it outside under the tree. And when we meet, it's almost like we're having a party.\"",
-       "zh": "“当我们聚在一起时，团队变得[如此]庞大，你无法围坐在餐桌旁，”她解释道。 “所以我们就在树下户外进行。当我们见面时，几乎就像是在开派对。”"
-      },
-      {
-       "en": "The Liberian holiday dates back to the first half of the 19th century when the American Colonization Society established the community that would grow into the country. It was founded by Black Americans — both those born free and enslaved people who had been emancipated — whose departure was sometimes voluntary, sometimes forced. \"The settlers from America brought that Thanksgiving Day tradition to Liberia,\" says Weah. Once transplanted, the holiday evolved over time in response to national events.",
-       "zh": "利比里亚的节日起源于19世纪上半叶，当时美国殖民协会建立了逐渐发展成为该国的社区。这个社区由黑人美国人创立——包括那些天生自由的人和已获解放的奴隶——他们的离开有时是自愿的，有时是被迫的。“来自美国的定居者将感恩节的传统带到了利比里亚，”韦亚说。一旦被引入，这个节日随着国家事件的发展逐渐演变。"
-      },
-      {
-       "en": "Liberia gained its independence in 1847 but the British continued trying to take swaths of territory. In 1883, President Alfred Francis Russell, an Episcopalian priest, called upon God to help halt the incursions.",
-       "zh": "利比里亚在1847年获得独立，但英国人继续试图占领大片领土。1883年，主教会牧师、总统阿尔弗雷德·弗朗西斯·拉塞尔呼求上帝帮助阻止入侵。"
-      },
-      {
-       "en": "That invocation was a \"prayer of protection against the intruders, preventing intrusion into our territory,\" says Weah.",
-       "zh": "韦阿说：“那次祈祷是‘为防止入侵者进入我们的领土而进行的保护祈祷’。”"
-      },
-      {
-       "en": "The Liberians managed to maintain their sovereignty. And that year, the legislature officially established Thanksgiving as a national holiday steeped in the religious gratitude of the moment.",
-       "zh": "利比里亚人设法保持了他们的主权。那一年，立法机构正式将感恩节确立为一个国家假日，充满了当时的宗教感恩情怀。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "\"We have large families in Liberia.\" Every year on the first Thursday in November, Weah's family gathers in Caldwell, the township where she grew up, to celebrate Liberian Thanksgiving.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "\"When we come together, the group become [so] large that you are not able to sit around a dining table,\" she explains.",
-       "forms": [
-        "explains"
-       ]
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "And when we meet, it's almost like we're having a party.\" The Liberian holiday dates back to the first half of the 19th century when the American Colonization Society established the community that would grow into the country.",
-       "forms": []
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "And when we meet, it's almost like we're having a party.\" The Liberian holiday dates back to the first half of the 19th century when the American Colonization Society established the community that would grow into the country.",
-       "forms": []
-      },
-      {
-       "w": "tradition",
-       "pos": "n.",
-       "zh": "传统",
-       "ex": "\"The settlers from America brought that Thanksgiving Day tradition to Liberia,\" says Weah.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "Once transplanted, the holiday evolved over time in response to national events.",
-       "forms": []
-      },
-      {
-       "w": "territory",
-       "pos": "n.",
-       "zh": "领土",
-       "ex": "Liberia gained its independence in 1847 but the British continued trying to take swaths of territory.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "In 1883, President Alfred Francis Russell, an Episcopalian priest, called upon God to help halt the incursions.",
-       "forms": []
-      },
-      {
-       "w": "halt",
-       "pos": "v.",
-       "zh": "停止；叫停",
-       "ex": "In 1883, President Alfred Francis Russell, an Episcopalian priest, called upon God to help halt the incursions.",
-       "forms": []
-      },
-      {
-       "w": "sovereignty",
-       "pos": "n.",
-       "zh": "主权",
-       "ex": "The Liberians managed to maintain their sovereignty.",
-       "forms": []
-      },
-      {
-       "w": "steep",
-       "pos": "adj.",
-       "zh": "陡峭的；（涨跌）急剧的",
-       "ex": "And that year, the legislature officially established Thanksgiving as a national holiday steeped in the religious gratitude of the moment.",
-       "forms": [
-        "steeped"
-       ]
-      }
-     ],
-     "homeWords": [
-      "family",
-      "explain",
-      "party",
-      "community",
-      "tradition"
-     ],
-     "keyVocab": [
-      "family",
-      "explain",
-      "party",
-      "community",
-      "tradition",
-      "national",
-      "territory",
-      "president"
-     ]
-    },
-    {
-     "id": "2026-11-26-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-     "dek": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-     "byline": "David Folkenflik",
-     "dateLabel": "2026-11-26",
-     "words": 313,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "zh": "一名联邦法官已阻止特朗普总统及其政府采取行动挑战ABC电视网的广播许可证，裁定这是对特朗普不喜欢的讽刺、评论和新闻报道的违宪惩罚。"
-      },
-      {
-       "en": "In her preliminary injunction filed Wednesday, U.S. District Court Judge Loren AliKhan found that the federal agency's early reviews represented retaliation for speech the Trump administration resented.",
-       "zh": "在她于周三提交的初步禁令中，美国地方法院法官洛伦·阿里汗认定，该联邦机构的早期审查是对特朗普政府不满的言论的报复。"
-      },
-      {
-       "en": "Such perceived offenses included late-night host Jimmy Kimmel's jabs at the president, the critical remarks of hosts on the chat show The View, and the moderation of a presidential debate in September 2024.",
-       "zh": "这种被认为的冒犯包括深夜节目主持人吉米·基梅尔对总统的嘲讽、《观点》访谈节目主持人的批评性言论，以及2024年9月的一场总统辩论的主持方式。"
-      },
-      {
-       "en": "ABC and its corporate parent, the Walt Disney Co., serve six of the 10 largest markets in the U.S., including New York, Los Angeles, and Houston. They contribute significantly to the network's bottom line.",
-       "zh": "ABC及其母公司沃尔特·迪士尼公司在美国最大的十个市场中服务于六个市场，包括纽约、洛杉矶和休斯顿。他们对该网络的盈利贡献显著。"
-      },
-      {
-       "en": "\"Given the extreme, indeed existential, nature of the possible penalty Plaintiffs face -- loss of their broadcast licenses -- the court concludes that early license renewal proceedings create a risk sufficient to chill a broadcaster of ordinary firmness,\" Judge AliKhan wrote.",
-       "zh": "阿里汗法官写道：“鉴于原告可能面临的处罚具有极端性，甚至关系生死——失去他们的广播许可——法院认为，提前的许可证续期程序造成的风险足以使一名普通坚韧的广播员感到畏缩。”"
-      },
-      {
-       "en": "She rejected the Trump administration's motion to dismiss the lawsuit from ABC and Disney challenging the review of the local licenses. Usually the licenses last eight years and are up for review on a staggered basis. They are rarely taken away.",
-       "zh": "她驳回了特朗普政府要求驳回ABC和迪士尼针对地方牌照审查的诉讼的动议。通常，这些牌照有效期为八年，并且是分批进行审查的。它们很少被收回。"
-      },
-      {
-       "en": "In her ruling, AliKhan relied heavily on public statements and social media postings in which Trump attacked ABC and Disney, as well as posts by Trump's pick as the chair of the Federal Communications Commission, Brendan Carr.",
-       "zh": "在她的裁决中，阿里汗主要依赖特朗普攻击ABC和迪士尼的公开声明和社交媒体帖子，以及特朗普提名的联邦通信委员会主席布伦丹·卡尔的帖子。"
-      },
-      {
-       "en": "\"What started in 2020 as questions about how ABC 'can keep getting a license' if it 'report[s] fake news,' ... has crescendoed into repeated calls for the Commission to strip ABC's broadcast licenses for their editorial decisions,\" she wrote. \"The court counts eleven such calls made by President Trump over the past two years -- the most recent being in July 2026.\"",
-       "zh": "她写道：“从2020年开始，人们就开始质疑ABC‘如何在报导假新闻的情况下仍能获得许可’，……这已经升级为反复要求委员会因ABC的编辑决策而剥夺其广播许可证的呼声。” “法院统计了特朗普总统在过去两年中提出的十一次此类呼吁——最近的一次是在2026年7月。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "forms": []
-      },
-      {
-       "w": "judge",
-       "pos": "n.",
-       "zh": "法官",
-       "ex": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "forms": []
-      },
-      {
-       "w": "challenge",
-       "pos": "n.",
-       "zh": "挑战",
-       "ex": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "forms": [
-        "challenging"
-       ]
-      },
-      {
-       "w": "broadcast",
-       "pos": "n.",
-       "zh": "广播；播出",
-       "ex": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "forms": []
-      },
-      {
-       "w": "news",
-       "pos": "n.",
-       "zh": "新闻",
-       "ex": "A federal judge has blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding it to be an unconstitutional punishment for satire, commentary and news coverage that Trump doesn't like.",
-       "forms": []
-      },
-      {
-       "w": "court",
-       "pos": "n.",
-       "zh": "法院；法庭",
-       "ex": "District Court Judge Loren AliKhan found that the federal agency's early reviews represented retaliation for speech the Trump administration resented.",
-       "forms": []
-      },
-      {
-       "w": "speech",
-       "pos": "n.",
-       "zh": "演讲；言论",
-       "ex": "District Court Judge Loren AliKhan found that the federal agency's early reviews represented retaliation for speech the Trump administration resented.",
-       "forms": []
-      },
-      {
-       "w": "critical",
-       "pos": "adj.",
-       "zh": "关键的；批评的",
-       "ex": "Such perceived offenses included late-night host Jimmy Kimmel's jabs at the president, the critical remarks of hosts on the chat show The View, and the moderation of a presidential debate in September 2024.",
-       "forms": []
-      },
-      {
-       "w": "debate",
-       "pos": "n.",
-       "zh": "辩论；争论",
-       "ex": "Such perceived offenses included late-night host Jimmy Kimmel's jabs at the president, the critical remarks of hosts on the chat show The View, and the moderation of a presidential debate in September 2024.",
-       "forms": []
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "ABC and its corporate parent, the Walt Disney Co., serve six of the 10 largest markets in the U.S., including New York, Los Angeles, and Houston.",
-       "forms": [
-        "markets"
-       ]
-      }
-     ],
-     "homeWords": [
-      "federal",
-      "judge",
-      "president",
-      "administration",
-      "challenge"
-     ],
-     "keyVocab": [
-      "federal",
-      "judge",
-      "president",
-      "administration",
-      "challenge",
-      "broadcast",
-      "news",
-      "court"
-     ]
-    },
-    {
-     "id": "2026-11-26-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
-     "dek": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk's rocket company,…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/g-s1-155940/fcc-spacex-satellites-data-centers-in-space",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-11-26",
-     "words": 366,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-       "zh": "特朗普政府周三批准了SpaceX部署100万颗卫星，该公司表示这些卫星将创建太空数据中心，这是埃隆·马斯克的火箭公司的一个长期远大目标，此举引发了一些科学家的怀疑和警觉。"
-      },
-      {
-       "en": "The U.S. Federal Communications Commission lauded its authorization as a historic first amid the artificial intelligence race. It said that SpaceX's one million \"orbital compute modules\" (forming a data center constellation called \"Starmind\") would process massive amounts of data that would be used back on Earth — and bring humans closer to harnessing \"the full power of the sun.\"",
-       "zh": "美国联邦通信委员会称其批准为人工智能竞赛中的历史性首次。委员会表示，SpaceX 的一百万个“轨道计算模块”（形成一个名为“Starmind”的数据中心星座）将处理大量数据，这些数据将用于地球上的应用——并使人类更接近利用“太阳的全部力量”。"
-      },
-      {
-       "en": "\"America is leading the world into the era of super intelligence,\" FCC Chairman Brendan Carr, who was appointed by Republican President Donald Trump, said in a statement. He added that Wednesday's move \"opens a bold new frontier.\"",
-       "zh": "“美国正在引领世界进入超级智能时代，”由共和党总统唐纳德·特朗普任命的FCC主席布伦丹·卡尔在一份声明中表示。他补充说，周三的举措“开启了一个大胆的新前沿。”"
-      },
-      {
-       "en": "A lengthier authorization order published by the FCC noted that the company must deploy at least \"one authorized space station\" by 2033 — and then gradually add more and more through 2040. Musk welcomed the decision over social media.",
-       "zh": "美国联邦通信委员会（FCC）发布的一份较长的授权命令指出，该公司必须在2033年前部署至少“一颗获授权的卫星”，然后在2040年前逐步增加更多。马斯克在社交媒体上对这一决定表示欢迎。"
-      },
-      {
-       "en": "The world's richest man has long vowed to form vast, solar-powered data centers in space to help run AI tools on Earth. But scientists and industry experts have stressed enormous technical and financial obstacles, as well as a host of environmental concerns.",
-       "zh": "世界首富长期以来一直誓言在太空建立庞大的太阳能数据中心，以帮助在地球上运行人工智能工具。但科学家和行业专家强调了巨大的技术和财务障碍，以及一系列环境问题。"
-      },
-      {
-       "en": "Adam Becker, an astrophysicist and author, called the prospect of launching a million satellites into space to create data centers \"a fantasy.\"",
-       "zh": "天体物理学家兼作家亚当·贝克称将一百万颗卫星发射到太空以建立数据中心的前景为“一种幻想”。"
-      },
-      {
-       "en": "Proponents of data centers in space argue that capturing the sun's energy would ease pressure on power grids and cut demand for sprawling computing warehouses on Earth (and resources like water needed to cool them). Space seems to offer a solution because it is cold, but it is also a vacuum, trapping heat inside objects much like a thermos. Becker explained that there are \"basic physical limits\" to otherwise radiating that heat out — and sending lots of smaller satellites could potentially carry the necessary material combined, but it would be expensive and difficult.",
-       "zh": "空间数据中心的支持者认为，捕获太阳能可以减轻电网的压力，并减少对地面大型计算仓库以及用于冷却它们的水等资源的需求。空间似乎提供了一种解决方案，因为那里很冷，但它也是一个真空，就像保温瓶一样将热量困在物体内部。Becker解释说，要将热量辐射出去存在“基本的物理限制”——而发送大量较小的卫星可能可以组合携带所需材料，但这将既昂贵又困难。"
-      },
-      {
-       "en": "He and others also point to additional risks, such as atmospheric pollution through launches and reentries, as well as possible in-orbit collisions that could impact other essential satellites.",
-       "zh": "他和其他人还指出了额外的风险，例如发射和再入大气层导致的大气污染，以及可能发生的轨道内碰撞，这些碰撞可能影响其他重要的卫星。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-       "forms": []
-      },
-      {
-       "w": "satellite",
-       "pos": "n.",
-       "zh": "卫星",
-       "ex": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-       "forms": [
-        "satellites"
-       ]
-      },
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-       "forms": []
-      },
-      {
-       "w": "scientist",
-       "pos": "n.",
-       "zh": "科学家",
-       "ex": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-       "forms": [
-        "scientists"
-       ]
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Federal Communications Commission lauded its authorization as a historic first amid the artificial intelligence race.",
-       "forms": []
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "Federal Communications Commission lauded its authorization as a historic first amid the artificial intelligence race.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Federal Communications Commission lauded its authorization as a historic first amid the artificial intelligence race.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "It said that SpaceX's one million \"orbital compute modules\" (forming a data center constellation called \"Starmind\") would process massive amounts of data that would be used back on Earth — and bring humans closer to harnessing \"the full power of the sun.\" \"America is leading the world into the era of super intelligence,\" FCC Chairman Brendan Carr, who was appointed by Republican President Donald Trump, said in a statement.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "It said that SpaceX's one million \"orbital compute modules\" (forming a data center constellation called \"Starmind\") would process massive amounts of data that would be used back on Earth — and bring humans closer to harnessing \"the full power of the sun.\" \"America is leading the world into the era of super intelligence,\" FCC Chairman Brendan Carr, who was appointed by Republican President Donald Trump, said in a statement.",
-       "forms": []
-      },
-      {
-       "w": "statement",
-       "pos": "n.",
-       "zh": "声明；陈述",
-       "ex": "It said that SpaceX's one million \"orbital compute modules\" (forming a data center constellation called \"Starmind\") would process massive amounts of data that would be used back on Earth — and bring humans closer to harnessing \"the full power of the sun.\" \"America is leading the world into the era of super intelligence,\" FCC Chairman Brendan Carr, who was appointed by Republican President Donald Trump, said in a statement.",
-       "forms": []
-      },
-      {
-       "w": "social",
-       "pos": "adj.",
-       "zh": "社会的；社交的",
-       "ex": "Musk welcomed the decision over social media.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "administration",
-      "million",
-      "satellite",
-      "data",
-      "scientist"
-     ],
-     "keyVocab": [
-      "administration",
-      "million",
-      "satellite",
-      "data",
-      "scientist",
-      "federal",
-      "artificial",
-      "intelligence"
-     ]
-    },
-    {
-     "id": "2026-11-26-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "These deer walk 300 miles a year. The race is on to save their migration",
-     "dek": "On a spring morning, a mule deer and her fawn follow a well-worn trail through the Wyoming sagebrush. They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6022517/wildlife-migration-wyoming-deer-yellowstone",
-     "byline": "Lauren Sommer",
-     "dateLabel": "2026-11-26",
-     "words": 366,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "On a spring morning, a mule deer and her fawn follow a well-worn trail through the Wyoming sagebrush. They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
-       "zh": "在一个春天的早晨，一只骡鹿和她的幼鹿沿着怀俄明州鼠尾草丛中的一条常走的小径行进。它们正在进行一次150英里的旅程，这是美国本土48州中最长的陆地迁徙之一。"
-      },
-      {
-       "en": "Like many other migrations in the U.S., the mule deer's epic journey is hidden in plain sight. Mule deer move in small groups instead of large herds, following pathways likely used for millennia. They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
-       "zh": "像美国的许多其他迁徙一样，骡鹿的史诗般旅程隐藏在显眼之处。骡鹿以小群体而不是大群体移动，沿着可能已使用千年的路径行进。它们是怀俄明州西部大黄石生态系统的一部分，在那里，麋鹿、鹿和叉角羚羚仍然有空间在广阔的土地上迁徙。"
-      },
-      {
-       "en": "They migrate with careful seasonal choreography, timed to reach the best feeding grounds in summer and avoid the harshest winter weather. Still, as the climate gets hotter, that timing is being tested.",
-       "zh": "它们按着精心安排的季节性节奏迁徙，时机掌握在夏季到达最佳觅食地，并躲避最严酷的冬季天气。然而，随着气候变得更热，这种时机正在受到考验。"
-      },
-      {
-       "en": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer. Their migrations are also being constricted by development, forcing them to navigate a complex maze of fences, roads and subdivisions. Research shows mule deer may be able to adapt to increasingly unpredictable seasons, but development is limiting that ability.",
-       "zh": "美国西部的干旱越来越严重，限制了鹿的食物供应。它们的迁徙也受到开发的限制，迫使它们穿越复杂的围栏、道路和住宅区迷宫。研究表明，骡鹿可能能够适应越来越不可预测的季节，但开发正在限制这一能力。"
-      },
-      {
-       "en": "Wyoming is working to keep migration routes from being severed. It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths. Landowners and conservation groups are also permanently preserving open lands and working ranches.",
-       "zh": "怀俄明州正在努力防止迁徙路线被切断。它是为数不多的几个为野生动物保护迁徙通道的州之一，在最关键的路径上限制开发。土地所有者和保护组织也在永久保护开放土地和运作中的农场。"
-      },
-      {
-       "en": "The question is whether that work can keep pace with growth. Wyoming's migratory wildlife are on the decline. The state's mule deer population was more than 500,000 in 1990. It's now half of that number.",
-       "zh": "问题是那项工作是否能跟上增长的步伐。怀俄明州的候鸟野生动物数量正在下降。1990 年，该州的骡鹿数量超过 50 万。现在只剩一半。"
-      },
-      {
-       "en": "\"The history of wildlife migration is one of loss – we've lost migrations around the world,\" says Matt Kauffman, wildlife biologist with the U.S. Geological Survey and the University of Wyoming. \"We are in this little race to map the migrations and figure out what tools we need to keep those landscapes open, as the American West continues to change.\"",
-       "zh": "“野生动物迁徙的历史是一个失落的历史——我们已经在世界各地失去了迁徙，”美国地质调查局和怀俄明大学的野生动物生物学家马特·考夫曼说。“我们正处在这场小小的竞赛中，试图绘制迁徙路线图，并弄清楚我们需要什么工具来保持这些景观的开放，因为美国西部正在不断变化。”"
-      },
-      {
-       "en": "In the foothills outside Pinedale, Wyoming, Kauffman and research associate Ashley Townsend make their way through the sagebrush, scanning for a radio signal. They pick one up – a beep, beep, beep – from a mule deer with a tracking collar, which the team put on months earlier.",
-       "zh": "在怀俄明州派恩代尔外的山麓地带，考夫曼和研究助理阿什利·汤森穿过鼠尾草丛，搜索无线电信号。他们接收到一个信号——哔、哔、哔——来自一只戴着跟踪项圈的骡鹿，这是团队几个月前给它戴上的。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
-       "forms": [
-        "lands"
-       ]
-      },
-      {
-       "w": "ecosystem",
-       "pos": "n.",
-       "zh": "生态系统",
-       "ex": "They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
-       "forms": []
-      },
-      {
-       "w": "vast",
-       "pos": "adj.",
-       "zh": "巨大的；广阔的",
-       "ex": "They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
-       "forms": []
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Still, as the climate gets hotter, that timing is being tested.",
-       "forms": []
-      },
-      {
-       "w": "drought",
-       "pos": "n.",
-       "zh": "干旱",
-       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
-       "forms": [
-        "droughts"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
-       "forms": [
-        "supplies"
-       ]
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "Research shows mule deer may be able to adapt to increasingly unpredictable seasons, but development is limiting that ability.",
-       "forms": []
-      },
-      {
-       "w": "severe",
-       "pos": "adj.",
-       "zh": "严重的；严峻的",
-       "ex": "Wyoming is working to keep migration routes from being severed.",
-       "forms": [
-        "severed"
-       ]
-      },
-      {
-       "w": "wildlife",
-       "pos": "n.",
-       "zh": "野生动物",
-       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
-       "forms": []
-      },
-      {
-       "w": "restrict",
-       "pos": "v.",
-       "zh": "限制",
-       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
-       "forms": [
-        "restricting"
-       ]
-      },
-      {
-       "w": "crucial",
-       "pos": "adj.",
-       "zh": "至关重要的",
-       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "land",
-      "ecosystem",
-      "vast",
-      "climate",
-      "drought"
-     ],
-     "keyVocab": [
-      "land",
-      "ecosystem",
-      "vast",
-      "climate",
-      "drought",
-      "food",
-      "supply",
-      "research"
-     ]
-    },
-    {
-     "id": "2026-11-26-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65",
-     "dek": "Andy Taylor, the original guitarist of the 1980s English new wave band Duran Duran, whose huge pop hits included \"Hungry Like the Wolf,\" \"The Reflex\" and \"Rio\" and were inextricably linked to the…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/g-s1-155934/andy-taylor-duran-duran-obit",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-11-26",
-     "words": 384,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Andy Taylor, the original guitarist of the 1980s English new wave band Duran Duran, whose huge pop hits included \"Hungry Like the Wolf,\" \"The Reflex\" and \"Rio\" and were inextricably linked to the launch of MTV, has died. He was 65.",
-       "zh": "安迪·泰勒，1980年代英国新浪潮乐队Duran Duran的原吉他手，该乐队的巨大流行曲目包括《Hungry Like the Wolf》《The Reflex》和《Rio》，并与MTV的启动密不可分，已去世。他享年65岁。"
-      },
-      {
-       "en": "Taylor's death was confirmed by his family and bandmates in a statement posted on social media and Duran Duran's website.",
-       "zh": "泰勒的死亡得到了他的家人和乐队成员的确认，他们在社交媒体和杜兰杜兰乐队的网站上发布了声明。"
-      },
-      {
-       "en": "\"From the moment he arrived in Birmingham from the North East with a guitar and an unshakeable belief in what we could become, he brought an indelible fire and swagger to our music. His playing drove the songs that took us around the world, and with a dry wit that was matched only by his wonderfully unsentimental, no-nonsense outlook on life he kept us grounded and gave the band its edge through the extraordinary years that followed,\" the band said.",
-       "zh": "乐队表示：“从他从东北带着吉他和对我们未来可能成就的坚定信念抵达伯明翰的那一刻起，他就为我们的音乐带来了不可磨灭的激情和自信。他的演奏推动了那些带我们走遍世界的歌曲，而他那干练的机智，以及他那极其实际、毫不矫情的人生态度，让我们保持脚踏实地，并在接下来的非凡岁月中赋予乐队锋芒。”"
-      },
-      {
-       "en": "On the night he was inducted into the Rock & Roll Hall of Fame in November 2022, Taylor revealed that he had been battling Stage 4 metastatic prostate cancer for several years and was unable to attend.",
-       "zh": "2022年11月，在他入选摇滚名人堂的那个晚上，泰勒透露他已经与四期转移性前列腺癌抗争了数年，因此无法出席。"
-      },
-      {
-       "en": "\"I would like to thank each of my brothers in this great band,\" he wrote. \"You can dream about what happened to us but to experience it, on one's own terms, as mates, was beyond incredible.\"",
-       "zh": "他写道：“我想感谢这个伟大乐队中的每一位兄弟。你可以梦想我们所经历的事情，但亲身体验它，以自己的方式，作为伙伴，那真是难以置信。”"
-      },
-      {
-       "en": "The two-time Grammy Award-winners had nine gold records and six platinum ones, with 20 Top 20 singles in the U.K. and 18 in the U.S. They were two-time Ivor Novello Award winners and are MTV Video Visionary Award recipients.",
-       "zh": "这两次格莱美奖得主拥有九张金唱片和六张白金唱片，在英国有20首进入前20名的单曲，在美国有18首。他们是两次艾沃·诺维洛奖得主，也是MTV视频先锋奖的获得者。"
-      },
-      {
-       "en": "The band's 1981 debut album \"Duran Duran\" had their first hit single, \"Planet Earth,\" but it was \"Rio\" that transformed them into trans-Atlantic stars. The Rock Hall explained their appeal this way: \"They were new wave outsiders who became music video stars — 'Tiger Beat' fashion pinups who rocked arenas.\"",
-       "zh": "该乐队1981年的首张专辑《Duran Duran》推出了他们的第一首热门单曲《Planet Earth》，但正是《Rio》让他们成为跨大西洋的明星。摇滚名人堂这样解释他们的吸引力：“他们是成为音乐视频明星的新潮外来者——《Tiger Beat》时尚偶像，在大型体育馆演出。”"
-      },
-      {
-       "en": "The band's imperial stage occurred with a trio of hit albums between 1981 and 1983, with such dance-floor barnburners as \"Girls on Film\" and \"Union of the Snake\" and the moody ballads \"The Chauffeur\" and \"Save a Prayer.\" Other hits in the coming years included \"The Wild Boys,\" \"New Moon on Monday\" and \"Come Undone.\" Their popularity was cemented when they recorded the James Bond theme song \"A View to a Kill\" and earned a slot at Live Aid in 1985.",
-       "zh": "乐队的巅峰时期发生在1981年至1983年之间，他们推出了三张热门专辑，其中包括舞池热曲《Girls on Film》和《Union of the Snake》，以及情绪化的抒情歌《The Chauffeur》和《Save a Prayer》。在接下来的几年里，其他热门歌曲还包括《The Wild Boys》、《New Moon on Monday》和《Come Undone》。他们的人气在录制詹姆斯·邦德主题曲《A View to a Kill》并获得1985年Live Aid演出机会时得到了巩固。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "confirm",
-       "pos": "v.",
-       "zh": "证实；确认",
-       "ex": "Taylor's death was confirmed by his family and bandmates in a statement posted on social media and Duran Duran's website.",
-       "forms": [
-        "confirmed"
-       ]
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "Taylor's death was confirmed by his family and bandmates in a statement posted on social media and Duran Duran's website.",
-       "forms": []
-      },
-      {
-       "w": "statement",
-       "pos": "n.",
-       "zh": "声明；陈述",
-       "ex": "Taylor's death was confirmed by his family and bandmates in a statement posted on social media and Duran Duran's website.",
-       "forms": []
-      },
-      {
-       "w": "social",
-       "pos": "adj.",
-       "zh": "社会的；社交的",
-       "ex": "Taylor's death was confirmed by his family and bandmates in a statement posted on social media and Duran Duran's website.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "Taylor's death was confirmed by his family and bandmates in a statement posted on social media and Duran Duran's website.",
-       "forms": []
-      },
-      {
-       "w": "outlook",
-       "pos": "n.",
-       "zh": "前景；展望",
-       "ex": "His playing drove the songs that took us around the world, and with a dry wit that was matched only by his wonderfully unsentimental, no-nonsense outlook on life he kept us grounded and gave the band its edge through the extraordinary years that followed,\" the band said.",
-       "forms": []
-      },
-      {
-       "w": "reveal",
-       "pos": "v.",
-       "zh": "揭示；透露",
-       "ex": "On the night he was inducted into the Rock & Roll Hall of Fame in November 2022, Taylor revealed that he had been battling Stage 4 metastatic prostate cancer for several years and was unable to attend.",
-       "forms": [
-        "revealed"
-       ]
-      },
-      {
-       "w": "album",
-       "pos": "n.",
-       "zh": "专辑；唱片",
-       "ex": "The band's 1981 debut album \"Duran Duran\" had their first hit single, \"Planet Earth,\" but it was \"Rio\" that transformed them into trans-Atlantic stars.",
-       "forms": [
-        "albums"
-       ]
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "The Rock Hall explained their appeal this way: \"They were new wave outsiders who became music video stars — 'Tiger Beat' fashion pinups who rocked arenas.\" The band's imperial stage occurred with a trio of hit albums between 1981 and 1983, with such dance-floor barnburners as \"Girls on Film\" and \"Union of the Snake\" and the moody ballads \"The Chauffeur\" and \"Save a Prayer.\" Other hits in the coming years included \"The Wild Boys,\" \"New Moon on Monday\" and \"Come Undone.\" Their popularity was cemented when they recorded the James Bond theme song \"A View to a Kill\" and earned a slot at Live Aid in 1985.",
-       "forms": [
-        "explained"
-       ]
-      },
-      {
-       "w": "appeal",
-       "pos": "n.",
-       "zh": "上诉；呼吁",
-       "ex": "The Rock Hall explained their appeal this way: \"They were new wave outsiders who became music video stars — 'Tiger Beat' fashion pinups who rocked arenas.\" The band's imperial stage occurred with a trio of hit albums between 1981 and 1983, with such dance-floor barnburners as \"Girls on Film\" and \"Union of the Snake\" and the moody ballads \"The Chauffeur\" and \"Save a Prayer.\" Other hits in the coming years included \"The Wild Boys,\" \"New Moon on Monday\" and \"Come Undone.\" Their popularity was cemented when they recorded the James Bond theme song \"A View to a Kill\" and earned a slot at Live Aid in 1985.",
-       "forms": []
-      },
-      {
-       "w": "fashion",
-       "pos": "n.",
-       "zh": "时尚；时装",
-       "ex": "The Rock Hall explained their appeal this way: \"They were new wave outsiders who became music video stars — 'Tiger Beat' fashion pinups who rocked arenas.\" The band's imperial stage occurred with a trio of hit albums between 1981 and 1983, with such dance-floor barnburners as \"Girls on Film\" and \"Union of the Snake\" and the moody ballads \"The Chauffeur\" and \"Save a Prayer.\" Other hits in the coming years included \"The Wild Boys,\" \"New Moon on Monday\" and \"Come Undone.\" Their popularity was cemented when they recorded the James Bond theme song \"A View to a Kill\" and earned a slot at Live Aid in 1985.",
-       "forms": []
-      },
-      {
-       "w": "film",
-       "pos": "n.",
-       "zh": "电影；影片",
-       "ex": "The Rock Hall explained their appeal this way: \"They were new wave outsiders who became music video stars — 'Tiger Beat' fashion pinups who rocked arenas.\" The band's imperial stage occurred with a trio of hit albums between 1981 and 1983, with such dance-floor barnburners as \"Girls on Film\" and \"Union of the Snake\" and the moody ballads \"The Chauffeur\" and \"Save a Prayer.\" Other hits in the coming years included \"The Wild Boys,\" \"New Moon on Monday\" and \"Come Undone.\" Their popularity was cemented when they recorded the James Bond theme song \"A View to a Kill\" and earned a slot at Live Aid in 1985.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "confirm",
-      "family",
-      "statement",
-      "social",
-      "media"
-     ],
-     "keyVocab": [
-      "confirm",
-      "family",
-      "statement",
-      "social",
-      "media",
-      "outlook",
-      "reveal",
-      "album"
      ]
     }
    ]
