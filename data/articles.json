@@ -1,6 +1,742 @@
 {
- "updated": "2026-12-04T01:18:24.108700+00:00",
+ "updated": "2026-12-05T08:10:34.960737+00:00",
  "days": [
+  {
+   "date": "2026-12-05",
+   "articles": [
+    {
+     "id": "2026-12-05-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+     "dek": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-05",
+     "words": 244,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+       "zh": "哈瓦那——周五，两架小型飞机在哈瓦那投下传单，要求享有包括自由选举和言论自由在内的权利，此举被古巴总统米格尔·迪亚斯-卡内尔谴责为反政府挑衅。"
+      },
+      {
+       "en": "It wasn't immediately clear who organized the operation. Witnesses said they saw two planes flying over the Cuban capital, as people and security officials began to gather near the island's Capitol. AP journalists saw at least one of the planes.",
+       "zh": "尚不清楚是谁组织了这次行动。目击者说，他们看到两架飞机飞越古巴首都，当地民众和安全官员开始在岛上的国会大厦附近聚集。美联社记者至少看到了其中一架飞机。"
+      },
+      {
+       "en": "\"Oh my god!\" an unidentified woman exclaimed as hundreds of flyers fell from the sky, with one man wondering aloud if they included dangerous chemicals.",
+       "zh": "“天啊！”一名身份不明的女子惊叫道，随着数百张传单从天而降，一名男子大声猜测它们是否含有危险化学物质。"
+      },
+      {
+       "en": "Witnesses said they saw a peace symbol on one of the planes, and that police snatched flyers from their hands. The planes also dropped small packages, although it wasn't immediately clear what was in them. Some people seized the packages and ran.",
+       "zh": "目击者说他们看到一架飞机上有和平符号，并且警方从他们手中抢走了传单。飞机还投下了小包裹，尽管目前尚不清楚里面有什么。一些人抓住这些包裹然后跑开了。"
+      },
+      {
+       "en": "When asked what she made of the flyers, 49-year-old Havana resident Kenia Domínguez shrugged. \"Anything can happen here,\" she said.",
+       "zh": "当被问及她对传单有何看法时，49岁的哈瓦那居民肯尼亚·多明格斯耸了耸肩。“这里什么都可能发生，”她说。"
+      },
+      {
+       "en": "Díaz-Canel called the incident \"a clear counterrevolutionary provocation\" and said it was \"part of an escalating campaign of aggression against Cuba that compromises our security and territorial integrity.\"",
+       "zh": "迪亚斯-卡内尔将这一事件称为“明显的反革命挑衅”，并表示这是“针对古巴的一场升级的侵略活动的一部分，危及我们的安全和领土完整。”"
+      },
+      {
+       "en": "The leaflets fell as the president and other top government officials participated in a pilgrimage in the southeastern city of Santiago to honor former revolutionary leader Fidel Castro.",
+       "zh": "当总统和其他政府高级官员在东南部城市圣地亚哥参加朝圣活动以纪念前革命领导人菲德尔·卡斯特罗时，传单落下了。"
+      },
+      {
+       "en": "Cuba's Interior Ministry wrote on X that Díaz-Canel has called for the strengthening of a defense zone, \"ensuring it possesses the autonomy and capacity to act in exceptional situations.\"",
+       "zh": "古巴内政部在X上写道，迪亚斯-卡内尔呼吁加强防御区，“确保其在特殊情况下具备自主权和行动能力。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+       "forms": [
+        "demanding"
+       ]
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+       "forms": [
+        "elections"
+       ]
+      },
+      {
+       "w": "speech",
+       "pos": "n.",
+       "zh": "演讲；言论",
+       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Witnesses said they saw two planes flying over the Cuban capital, as people and security officials began to gather near the island's Capitol.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "AP journalists saw at least one of the planes.",
+       "forms": [
+        "journalists"
+       ]
+      },
+      {
+       "w": "police",
+       "pos": "n.",
+       "zh": "警察",
+       "ex": "Witnesses said they saw a peace symbol on one of the planes, and that police snatched flyers from their hands.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "When asked what she made of the flyers, 49-year-old Havana resident Kenia Domínguez shrugged.",
+       "forms": []
+      },
+      {
+       "w": "campaign",
+       "pos": "n.",
+       "zh": "竞选；运动",
+       "ex": "Díaz-Canel called the incident \"a clear counterrevolutionary provocation\" and said it was \"part of an escalating campaign of aggression against Cuba that compromises our security and territorial integrity.\" The leaflets fell as the president and other top government officials participated in a pilgrimage in the southeastern city of Santiago to honor former revolutionary leader Fidel Castro.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "Díaz-Canel called the incident \"a clear counterrevolutionary provocation\" and said it was \"part of an escalating campaign of aggression against Cuba that compromises our security and territorial integrity.\" The leaflets fell as the president and other top government officials participated in a pilgrimage in the southeastern city of Santiago to honor former revolutionary leader Fidel Castro.",
+       "forms": []
+      },
+      {
+       "w": "strengthen",
+       "pos": "v.",
+       "zh": "加强",
+       "ex": "Cuba's Interior Ministry wrote on X that Díaz-Canel has called for the strengthening of a defense zone, \"ensuring it possesses the autonomy and capacity to act in exceptional situations.\"",
+       "forms": [
+        "strengthening"
+       ]
+      }
+     ],
+     "homeWords": [
+      "demand",
+      "election",
+      "speech",
+      "president",
+      "official"
+     ],
+     "keyVocab": [
+      "demand",
+      "election",
+      "speech",
+      "president",
+      "official",
+      "journalist",
+      "police",
+      "resident"
+     ]
+    },
+    {
+     "id": "2026-12-05-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "How confidence hurts you (in sports betting)",
+     "dek": "Welp, AI is helping set the law for a town of ~20,000 in Georgia. An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+     "byline": "Cooper Katz McKim",
+     "dateLabel": "2026-12-05",
+     "words": 326,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Welp, AI is helping set the law for a town of ~20,000 in Georgia. An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
+       "zh": "嗯，人工智能正在帮助制定佐治亚州一个约有2万人小镇的法律。一位名叫Steven Hsieh的创业记者向当地政府提交了超过150份公共记录请求，要求提供他们聊天机器人的对话记录。"
+      },
+      {
+       "en": "Kingsland, Georgia's city manager Lee Spell handed over an export of his ChatGPT history covering three years of labor. He used the chatbot to help draft ordinances around data centers, tiny homes, and the city's actual anti-discrimination policy.",
+       "zh": "乔治亚州金斯兰市的城市经理李·斯佩尔交出了他三年来的 ChatGPT 历史记录导出文件。他使用该聊天机器人协助起草有关数据中心、小型住宅以及该市实际反歧视政策的条例。"
+      },
+      {
+       "en": "Planet Money co-host Jeff Guo posted in Slack: \"Genius public records request idea. Leading to a very unusual profile.\"",
+       "zh": "《Planet Money》联合主持人Jeff Guo在Slack上发布：\"天才的公共记录请求主意。导致了一个非常不寻常的档案。\""
+      },
+      {
+       "en": "- How Canada and the U.S. could reach trade nirvana in a day",
+       "zh": "- 加拿大和美国如何在一天内实现贸易极乐"
+      },
+      {
+       "en": "Are AI's cryptography advances going to break the internet?: Anthropic announced a (theoretical) breakthrough in attacking cryptography this week. The fear is that AI would become powerful enough to attack encryption protecting data on the internet like your WhatsApp messages or online banking. The security risks to crypto are worrisome enough that bitcoin fell to its lowest point in more than two years yesterday. OpenAI (reportedly) limited research earlier this month that could lead to undermining encryption.",
+       "zh": "人工智能的密码学进展会破坏互联网吗？：Anthropic 本周宣布在攻击密码学方面取得了（理论上的）突破。人们担心人工智能可能变得足够强大，从而攻击保护互联网数据的加密，如你的 WhatsApp 消息或网银。对加密的安全风险令人担忧，以至于比特币昨天跌至两年多来的最低点。据报道，OpenAI 本月早些时候限制了可能导致破坏加密的研究。"
+      },
+      {
+       "en": "Private Equity is pursuing Big Law: Law firms make a whole lot of money. But they're so fragmented! WSJ reportedhow private equity firms plan to lend a helping hand.",
+       "zh": "私募股权正在追逐大律所：律师事务所赚的钱非常多。但它们过于分散！《华尔街日报》报道了私募股权公司计划如何提供帮助。"
+      },
+      {
+       "en": "U.S. poised for historic population decline: Why? It rhymes with immigration crackdown under Trump. Alright, that's just what it is. Read on NPR why the U.S. population is likely to SHRINK this year for the first time ever.",
+       "zh": "美国正面临历史性人口下降：为什么？它与特朗普时期的移民打击押韵。好吧，这就是事实。在NPR上阅读美国人口为何今年可能首次出现下降。"
+      },
+      {
+       "en": "On average, sports bettors assume they're breaking even. They are not. More than a THIRD of people assume they're making money by betting, according to a recent paper. Once again, they are not. What actually happens? On average, participants lose 7.5 cents on the dollar.",
+       "zh": "平均而言，体育博彩者认为他们是在持平。他们并非如此。根据最近的一篇论文，超过三分之一的人认为他们通过投注在赚钱。再次提醒，他们并非如此。实际情况如何？平均而言，参与者每投注一美元会损失7.5美分。"
+      },
+      {
+       "en": "There's a weird thing that happens in sports betting where it feels like a skill. That feeling is (ideally) less present when we pull the lever on a slot machine or buy a lottery ticket.",
+       "zh": "在体育博彩中会发生一种奇怪的现象，让人感觉像是一种技能。在我们拉老虎机的杆子或买彩票时，这种感觉（理想情况下）会减少。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
+       "forms": []
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
+       "forms": []
+      },
+      {
+       "w": "chatbot",
+       "pos": "n.",
+       "zh": "聊天机器人",
+       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
+       "forms": []
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "Kingsland, Georgia's city manager Lee Spell handed over an export of his ChatGPT history covering three years of labor.",
+       "forms": []
+      },
+      {
+       "w": "history",
+       "pos": "n.",
+       "zh": "历史",
+       "ex": "Kingsland, Georgia's city manager Lee Spell handed over an export of his ChatGPT history covering three years of labor.",
+       "forms": []
+      },
+      {
+       "w": "data",
+       "pos": "n.",
+       "zh": "数据",
+       "ex": "He used the chatbot to help draft ordinances around data centers, tiny homes, and the city's actual anti-discrimination policy.",
+       "forms": []
+      },
+      {
+       "w": "policy",
+       "pos": "n.",
+       "zh": "政策；方针",
+       "ex": "He used the chatbot to help draft ordinances around data centers, tiny homes, and the city's actual anti-discrimination policy.",
+       "forms": []
+      },
+      {
+       "w": "internet",
+       "pos": "n.",
+       "zh": "互联网",
+       "ex": "could reach trade nirvana in a day Are AI's cryptography advances going to break the internet?: Anthropic announced a (theoretical) breakthrough in attacking cryptography this week.",
+       "forms": []
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "could reach trade nirvana in a day Are AI's cryptography advances going to break the internet?: Anthropic announced a (theoretical) breakthrough in attacking cryptography this week.",
+       "forms": [
+        "announced"
+       ]
+      },
+      {
+       "w": "encryption",
+       "pos": "n.",
+       "zh": "加密",
+       "ex": "The fear is that AI would become powerful enough to attack encryption protecting data on the internet like your WhatsApp messages or online banking.",
+       "forms": []
+      },
+      {
+       "w": "online",
+       "pos": "adj.",
+       "zh": "在线的",
+       "ex": "The fear is that AI would become powerful enough to attack encryption protecting data on the internet like your WhatsApp messages or online banking.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "journalist",
+      "public",
+      "local",
+      "chatbot",
+      "export"
+     ],
+     "keyVocab": [
+      "journalist",
+      "public",
+      "local",
+      "chatbot",
+      "export",
+      "history",
+      "data",
+      "policy"
+     ]
+    },
+    {
+     "id": "2026-12-05-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+     "dek": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+     "byline": "John Ruwitch",
+     "dateLabel": "2026-12-05",
+     "words": 368,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on December 1.",
+       "zh": "众议院外交事务委员会和众议院中国共产党特别委员会已经公布了陷入困境的英伟达首席执行官黄仁勋于12月1日在他们面前作证的记录。"
+      },
+      {
+       "en": "The original hearing was held behind closed doors and lasted nearly 12 hours, but much of the information was shared with the press later that evening by House members who attended the hearing — and similar information was later drawn out in a blistering livestreamed hearing on Dec. 3 before the Senate Banking Committee.",
+       "zh": "最初的听证会是在闭门状态下举行的，持续了将近12个小时，但听证会当晚出席的众议院议员向媒体分享了大量信息——类似的信息后来也在12月3日参议院银行委员会举行的一场激烈的直播听证会上被披露出来。"
+      },
+      {
+       "en": "As a result, much of the transcript recaps information that is by now familiar to followers of the Jensen Huang saga.",
+       "zh": "因此，大部分文字记录都回顾了对现在已经熟悉于黄仁勋传奇的追随者而言的信息。"
+      },
+      {
+       "en": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project. Rep. Gregory Meeks of New York, the top Democrat on the House Foreign Affairs Committee, needled Huang on the administration's decision a month later to allow Nvidia to sell its H200 chips to China. Huang said the two things were unrelated.",
+       "zh": "在会上，众议院议员就黄与特朗普政府的密切关系向他施压，包括英伟达为资助特朗普总统白宫舞厅项目捐赠的2500万美元。众议院外交事务委员会的首席民主党人、纽约州众议员格雷戈里·米克斯就政府一个月后允许英伟达向中国出售H200芯片的决定对黄进行了挑衅。黄表示，这两件事没有关联。"
+      },
+      {
+       "en": "The committee also asked Huang how often he communicated with the president and Commerce Secretary Howard Lutnick. Huang stated that he routinely deleted his messages, but when asked if he deleted his messages with the president, Huang said he couldn't recall.",
+       "zh": "委员会还问黄先生他多久与总统及商务部长霍华德·卢特尼克沟通一次。黄先生表示他通常会删除自己的信息，但在被问及是否删除与总统的消息时，黄先生表示他记不清了。"
+      },
+      {
+       "en": "Huang was asked if he had talked to President Trump between the time he was asked to appear before the committee and the day he did, and he said yes. But he added that the two did not discuss the fact that he was going to testify.",
+       "zh": "有人问黄在被要求出庭作证和实际出庭之间是否与特朗普总统进行了交谈，他说是。不过他补充说，两人并未讨论他将要作证的事实。"
+      },
+      {
+       "en": "The House committee members also pressed Huang on his relationship with former Megaspeed executive Alice Huang, whom U.S. officials say had contact with Chinese intelligence. Megaspeed is under investigation for smuggling chips to China but has denied any wrongdoing.",
+       "zh": "众议院委员会成员还就黄与前美速高管黄爱丽丝的关系向黄施压，美国官员称黄爱丽丝曾与中国情报机构有接触。美速公司因向中国走私芯片而受到调查，但否认有任何不当行为。"
+      },
+      {
+       "en": "Jensen Huang testified that they had both a business and an intimate relationship, and that he met with her a handful of times for sex. \"I'm not proud to say it. I regret it,\" he said. He said he never felt their relationship could be a national security risk. \"It never crossed my mind that she was a Chinese intelligence agent or asset or spy,\" he said.",
+       "zh": "黄仁勋作证说，他们既有商业关系，也有亲密关系，他与她见面过几次发生性关系。“我不为此感到自豪。我很后悔，”他说。他表示，他从未觉得他们的关系可能构成国家安全风险。“我从没想过她是中国情报人员、资产或间谍，”他说。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "foreign",
+       "pos": "adj.",
+       "zh": "外国的",
+       "ex": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on December 1.",
+       "forms": []
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on December 1.",
+       "forms": []
+      },
+      {
+       "w": "senate",
+       "pos": "n.",
+       "zh": "参议院",
+       "ex": "3 before the Senate Banking Committee.",
+       "forms": []
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "As a result, much of the transcript recaps information that is by now familiar to followers of the Jensen Huang saga.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
+       "forms": []
+      },
+      {
+       "w": "fund",
+       "pos": "n.",
+       "zh": "基金；资金",
+       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
+       "forms": []
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "Gregory Meeks of New York, the top Democrat on the House Foreign Affairs Committee, needled Huang on the administration's decision a month later to allow Nvidia to sell its H200 chips to China.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "discuss",
+       "pos": "v.",
+       "zh": "讨论",
+       "ex": "But he added that the two did not discuss the fact that he was going to testify.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "officials say had contact with Chinese intelligence.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "officials say had contact with Chinese intelligence.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "foreign",
+      "party",
+      "senate",
+      "result",
+      "administration"
+     ],
+     "keyVocab": [
+      "foreign",
+      "party",
+      "senate",
+      "result",
+      "administration",
+      "million",
+      "fund",
+      "president"
+     ]
+    },
+    {
+     "id": "2026-12-05-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "A new law promises speedy construction — but will it harm endangered species?",
+     "dek": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
+     "byline": "Sacha Pfeiffer",
+     "dateLabel": "2026-12-05",
+     "words": 383,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+       "zh": "我们与一位环境律师核实，新的《两党美国可负担性与就业法案》将对濒危物种产生什么影响。"
+      },
+      {
+       "en": "Cut all the red tape, build more and build faster - that's the goal of the recently passed Bipartisan American Affordability and Jobs Act, known as BAAJA. It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
+       "zh": "削减所有繁文缛节，多建并更快地建——这就是最近通过的两党美国可负担性与就业法案（Bipartisan American Affordability and Jobs Act，简称BAAJA）的目标。它旨在拆除建造各种基础设施和能源项目的障碍。"
+      },
+      {
+       "en": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction. That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
+       "zh": "但是为了简化新建工程的许可审批，该法案正在削减环境保护措施，例如《濒危物种法》，这是保护濒临灭绝的鱼类、野生动物和植物最重要的法律之一。该法案于1973年由理查德·尼克松总统签署成为法律，而今天，共和党人通常认为它是一种负担。"
+      },
+      {
+       "en": "How would the Endangered Species Act be affected by this permit reform bill? We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line. Professor Sivas, thanks for making time for us.",
+       "zh": "濒危物种法将如何受到这项许可改革法案的影响？我们将把这个问题交给斯坦福大学环境法教授黛博拉·西瓦斯，她现在在线。西瓦斯教授，感谢您抽出时间接受我们的采访。"
+      },
+      {
+       "en": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act. But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
+       "zh": "PFEIFFER：我假设作为一名环境法律专家，您通常支持《濒危物种法》。但您能向我们解释一下，它是如何因所施加的繁文缛节而被认为有些麻烦的吗？"
+      },
+      {
+       "en": "SIVAS: So the first thing to say is the statute only applies to a species that gets listed as endangered or threatened, so that's the first threshold. And if you're a species on that list and there's a project that's being proposed - a federal project, could be a state project - the first thing that you need to do as a developer is figure out, do you have endangered species on your property that could be affected by that project?",
+       "zh": "SIVAS：首先要说的是，该法规只适用于被列为濒危或受威胁的物种，所以这是第一个门槛。如果你的物种在这个名单上，并且有一个项目正在提出——可以是联邦项目，也可以是州项目——作为开发者，你首先需要做的就是弄清楚，你的物业上是否有可能受到该项目影响的濒危物种？"
+      },
+      {
+       "en": "And if the answer to that is yes, then you have to go to a federal agency - generally, the U.S. Fish and Wildlife Service - to get consultation with that agency to determine whether your project is going to have adverse impacts on the species. And I think that's where it gets its reputation as slowing things down.",
+       "zh": "如果答案是肯定的，那么你就必须去联邦机构——通常是美国鱼类和野生动物管理局——与该机构进行磋商，以确定你的项目是否会对该物种产生不利影响。我认为这就是它被认为会拖慢进程的原因。"
+      },
+      {
+       "en": "PFEIFFER: Well, we've all heard the uncharitable view - some little salamander ends up throwing off or slowing down a big project. But what is your view of the good that it does despite that slowing down?",
+       "zh": "PFEIFFER：嗯，我们都听过那种不太友善的看法——某个小小的蝾螈最终拖延或减缓了一个大项目。但你如何看待它即便减缓进度仍带来的好处呢？"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "impact",
+       "pos": "n.",
+       "zh": "影响；冲击",
+       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+       "forms": [
+        "impacts"
+       ]
+      },
+      {
+       "w": "species",
+       "pos": "n.",
+       "zh": "物种",
+       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+       "forms": []
+      },
+      {
+       "w": "infrastructure",
+       "pos": "n.",
+       "zh": "基础设施",
+       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "wildlife",
+       "pos": "n.",
+       "zh": "野生动物",
+       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
+       "forms": []
+      },
+      {
+       "w": "plant",
+       "pos": "n.",
+       "zh": "工厂；植物",
+       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
+       "forms": [
+        "plants"
+       ]
+      },
+      {
+       "w": "extinction",
+       "pos": "n.",
+       "zh": "灭绝",
+       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
+       "forms": []
+      },
+      {
+       "w": "reform",
+       "pos": "n.",
+       "zh": "改革",
+       "ex": "How would the Endangered Species Act be affected by this permit reform bill?",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act.",
+       "forms": []
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "impact",
+      "species",
+      "infrastructure",
+      "energy",
+      "wildlife"
+     ],
+     "keyVocab": [
+      "impact",
+      "species",
+      "infrastructure",
+      "energy",
+      "wildlife",
+      "plant",
+      "extinction",
+      "president"
+     ]
+    },
+    {
+     "id": "2026-12-05-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Hanukkah Lights 2026",
+     "dek": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community. This year, we invite some new friends into the…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/05/g-s1-157533/hanukkah-lights-2026",
+     "byline": "Murray Horwitz",
+     "dateLabel": "2026-12-05",
+     "words": 264,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community. This year, we invite some new friends into the mix, Susan's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny — plus one of Susan's favorite stories from the archives.",
+       "zh": "自1990年以来，穆雷·霍威茨和已故的苏珊·斯坦伯格一直通过关于家庭、信仰、友谊和社区的故事来庆祝光明节。今年，我们邀请了一些新朋友加入，包括苏珊的儿子、作家兼演员乔什·斯坦伯格，以及NPR教育记者埃丽莎·纳德沃尔尼——还有苏珊最喜欢的档案故事之一。"
+      },
+      {
+       "en": "One Hanukkah night, a lonely boy goes out searching for his parents who he suspects have been taken by the devil.",
+       "zh": "一个光棍节的夜晚，一个孤独的男孩出去寻找他怀疑被魔鬼带走的父母。"
+      },
+      {
+       "en": "A poor couple's life gets turned upside down as they come into a large amount of fortune after receiving a little Hanukkah lamp as a gift.",
+       "zh": "一对贫穷的夫妇的生活发生了翻天覆地的变化，因为他们在收到一盏小小的光明节灯作为礼物后，意外获得了一大笔财产。"
+      },
+      {
+       "en": "Based on a true story, we follow Rachel, who wants to honor her late mother by making latkes for the holiday, only to find the grocery store nearly out of potatoes—except for one misshapen potato that turns out to be just what she needs.",
+       "zh": "根据真实故事改编，我们跟随瑞秋的脚步，她想通过在节日期间制作土豆煎饼来纪念已故的母亲，结果却发现杂货店的土豆几乎卖完——除了一个形状奇怪的土豆，而这正好是她所需要的。"
+      },
+      {
+       "en": "A young boy with a passion for antiques moves to Iowa, and his grandmother comes to visit. They go antique shopping, and stumble across a Nazi flag.",
+       "zh": "一个热爱古董的小男孩搬到了爱荷华州，他的祖母来访。他们去逛古董店，偶然发现了一面纳粹旗。"
+      },
+      {
+       "en": "Old Reb Berish tells the story of a sick man named Falik and his three orphaned children, who sold everything and kept only an antique Hanukkah lamp, and were visited by a mysterious squire. After admiring the lamp and promising to buy it, he played dreidel with the children and lost all his gold. He then vanished without a trace in the snow and Falik woke up healed.",
+       "zh": "老拉比贝里什讲述了一个名叫法利克的病人和他三个孤儿孩子的故事，他们卖掉了一切，只保留了一盏古董哈努卡灯，随后一位神秘的侍从来访。在欣赏这盏灯并承诺购买后，他与孩子们玩陀螺，输了所有的金币。然后他在雪中消失得无影无踪，而法利克醒来时已经痊愈。"
+      },
+      {
+       "en": "Written in a traditional Jewish folk tale style, \"The Blue Wool Coat,\" reminds us that being selfless is the best way to show love.",
+       "zh": "以传统犹太民间故事风格写成的《蓝色羊毛外套》提醒我们，无私是表达爱意的最佳方式。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community.",
+       "forms": []
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community.",
+       "forms": []
+      },
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "This year, we invite some new friends into the mix, Susan's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny — plus one of Susan's favorite stories from the archives.",
+       "forms": []
+      },
+      {
+       "w": "education",
+       "pos": "n.",
+       "zh": "教育",
+       "ex": "This year, we invite some new friends into the mix, Susan's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny — plus one of Susan's favorite stories from the archives.",
+       "forms": []
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "A young boy with a passion for antiques moves to Iowa, and his grandmother comes to visit.",
+       "forms": []
+      },
+      {
+       "w": "vanish",
+       "pos": "v.",
+       "zh": "消失",
+       "ex": "He then vanished without a trace in the snow and Falik woke up healed.",
+       "forms": [
+        "vanished"
+       ]
+      }
+     ],
+     "homeWords": [
+      "family",
+      "community",
+      "actor",
+      "education",
+      "young"
+     ],
+     "keyVocab": [
+      "family",
+      "community",
+      "actor",
+      "education",
+      "young",
+      "vanish"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "articles": [
@@ -4584,708 +5320,6 @@
       "increase",
       "problem",
       "internet"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "articles": [
-    {
-     "id": "2026-11-27-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-     "dek": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday. He was 80.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-11-27",
-     "words": 284,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday. He was 80.",
-       "zh": "斯特罗布·塔尔博特，一位曾任《时代》杂志记者，后来在比尔·克林顿总统任内担任副国务卿，并随后领导布鲁金斯学会的人，于周四去世。他享年80岁。"
-      },
-      {
-       "en": "His son, Devin Talbott, confirmed he passed away peacefully after a long illness in his East Hampton, New York, home.",
-       "zh": "他的儿子德文·塔尔博特证实，他在纽约东汉普顿的家中，经过长期病痛后平静地去世。"
-      },
-      {
-       "en": "The elder Talbott was educated at Yale and Oxford, where he bunked with Clinton. While at the British university, after interning for Time in Moscow, the magazine asked Talbott to help translate the leaked memoirs of Nikita Khrushchev, the former first secretary of the Communist Party of the Soviet Union who was ousted in 1964.",
-       "zh": "年长的塔尔博特曾在耶鲁和牛津受教育，在那里他与克林顿同住宿舍。在英国大学期间，在莫斯科为《时代》杂志实习后，该杂志要求塔尔博特协助翻译尼基塔·赫鲁晓夫的泄露回忆录，赫鲁晓夫是苏联共产党前第一书记，1964年被免职。"
-      },
-      {
-       "en": "Talbott did, and it gave him some notoriety as a young man and a job at the magazine.",
-       "zh": "Talbott 确实这样做了，这让他作为一个年轻人获得了一些名声，也在那本杂志上找到了工作。"
-      },
-      {
-       "en": "After 21 years at Time, where he focused on Soviet-American relations and held positions including Washington bureau chief and a foreign-affairs columnist, according to his U.S. State Department biography, he received a call from the newly elected Clinton.",
-       "zh": "据美国国务院的简历，他在《时代》工作21年，专注于苏美关系，并担任包括华盛顿分社社长和外交事务专栏作家等职位，他接到了新当选的克林顿的电话。"
-      },
-      {
-       "en": "Talbott joined the U.S. State Department in 1994, swiftly becoming deputy secretary of state. In that role, he was the architect of the Clinton administration's approach to Russia and other formerly Soviet countries and conducted negotiations between the U.S. and India after the latter's nuclear tests in 1998.",
-       "zh": "塔尔博特于1994年加入美国国务院，很快就成为副国务卿。在这一职务上，他是克林顿政府对俄罗斯及其他前苏联国家政策的设计者，并在1998年印度进行核试验后主持了美印之间的谈判。"
-      },
-      {
-       "en": "\"Strobe was a good and brilliant man who made our world more peaceful and secure,\" said Clinton in a statement after Talbott's death. When Talbott was translating Khrushchev's memoirs while at Oxford, it was Clinton's job to make him breakfast every day, he said, adding, \"somehow, I got the better end of the deal.\"",
-       "zh": "“斯特罗布是一个善良而聪明的人，他让我们的世界更加和平与安全，”克林顿在塔尔博特去世后的一份声明中说。他表示，当塔尔博特在牛津翻译赫鲁晓夫的回忆录时，他的工作是每天为塔尔博特准备早餐，并补充道，“不知怎的，我在这笔交易中占了上风。”"
-      },
-      {
-       "en": "Both he and Hillary were \"deeply saddened\" by the passing of \"a wonderful friend, and a world-class human being,\" he said.",
-       "zh": "他说，他和希拉里都因“一位了不起的朋友和世界级的人”的去世而“深感悲痛”。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday.",
-       "forms": []
-      },
-      {
-       "w": "confirm",
-       "pos": "v.",
-       "zh": "证实；确认",
-       "ex": "His son, Devin Talbott, confirmed he passed away peacefully after a long illness in his East Hampton, New York, home.",
-       "forms": [
-        "confirmed"
-       ]
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "While at the British university, after interning for Time in Moscow, the magazine asked Talbott to help translate the leaked memoirs of Nikita Khrushchev, the former first secretary of the Communist Party of the Soviet Union who was ousted in 1964.",
-       "forms": []
-      },
-      {
-       "w": "memoir",
-       "pos": "n.",
-       "zh": "回忆录",
-       "ex": "While at the British university, after interning for Time in Moscow, the magazine asked Talbott to help translate the leaked memoirs of Nikita Khrushchev, the former first secretary of the Communist Party of the Soviet Union who was ousted in 1964.",
-       "forms": [
-        "memoirs"
-       ]
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "While at the British university, after interning for Time in Moscow, the magazine asked Talbott to help translate the leaked memoirs of Nikita Khrushchev, the former first secretary of the Communist Party of the Soviet Union who was ousted in 1964.",
-       "forms": []
-      },
-      {
-       "w": "union",
-       "pos": "n.",
-       "zh": "工会；联盟",
-       "ex": "While at the British university, after interning for Time in Moscow, the magazine asked Talbott to help translate the leaked memoirs of Nikita Khrushchev, the former first secretary of the Communist Party of the Soviet Union who was ousted in 1964.",
-       "forms": []
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "Talbott did, and it gave him some notoriety as a young man and a job at the magazine.",
-       "forms": []
-      },
-      {
-       "w": "biography",
-       "pos": "n.",
-       "zh": "传记",
-       "ex": "State Department biography, he received a call from the newly elected Clinton.",
-       "forms": []
-      },
-      {
-       "w": "negotiation",
-       "pos": "n.",
-       "zh": "谈判；协商",
-       "ex": "In that role, he was the architect of the Clinton administration's approach to Russia and other formerly Soviet countries and conducted negotiations between the U.S.",
-       "forms": [
-        "negotiations"
-       ]
-      },
-      {
-       "w": "nuclear",
-       "pos": "adj.",
-       "zh": "核的；核能的",
-       "ex": "and India after the latter's nuclear tests in 1998.",
-       "forms": []
-      },
-      {
-       "w": "statement",
-       "pos": "n.",
-       "zh": "声明；陈述",
-       "ex": "\"Strobe was a good and brilliant man who made our world more peaceful and secure,\" said Clinton in a statement after Talbott's death.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "confirm",
-      "university",
-      "memoir",
-      "party"
-     ],
-     "keyVocab": [
-      "president",
-      "confirm",
-      "university",
-      "memoir",
-      "party",
-      "union",
-      "young",
-      "biography"
-     ]
-    },
-    {
-     "id": "2026-11-27-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "How Jensen Huang's return as NVIDIA's CEO is going over in China",
-     "dek": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction – as Beijing weighs whether it wants the US company's chips at all.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6053915/how-jensen-huangs-return-as-nvidias-ceo-is-going-over-in-china",
-     "byline": "Jennifer Pak",
-     "dateLabel": "2026-11-27",
-     "words": 351,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction – as Beijing weighs whether it wants the US company's chips at all.",
-       "zh": "在中国，黄仁勋重返英伟达首席执行官一职的消息引起了复杂的反响——北京正在权衡是否真正需要这家美国公司的芯片。"
-      },
-      {
-       "en": "Jensen Huang now has his job back at NVIDIA. Whether China should have access to NVIDIA's best computer chips - that debate is now back, too. And how is all this playing out in China? Well, we've reached NPR's Jennifer Pak in Beijing. Hi there.",
-       "zh": "黄仁勋现在已经重新在英伟达上班了。关于中国是否应该能够使用英伟达最好的电脑芯片——这一争论现在也回来了。那这一切在中国的发展情况如何呢？我们现在连线到了在北京的NPR记者詹妮弗·帕克。你好。"
-      },
-      {
-       "en": "SUMMERS: Jennifer, you're there in Beijing. Tell us what you've been hearing from people.",
-       "zh": "萨默斯：詹妮弗，你现在在北京。告诉我们你从人们那里听到了什么。"
-      },
-      {
-       "en": "PAK: Well, from the general public, some say this whole saga of Jensen Huang's swift fall and sudden return is kind of like a microdrama. I don't know if you're familiar with these. These are super popular, kind of like soap operas. They're broken down into bite-size episodes, two to three minutes each, super fast pace. And just like a microdrama, this Huang scandal has had a lot of twists and turns.",
-       "zh": "PAK：嗯，从公众的角度来看，有人说黄仁勋迅速下台又突然复出的整个事件有点像一个微型剧。我不知道你是否熟悉这些东西。这些非常受欢迎，有点像肥皂剧。它们被分解成小片段，每集两到三分钟，节奏非常快。就像一部微型剧一样，这场黄氏丑闻也经历了很多曲折。"
-      },
-      {
-       "en": "In China's tech circles, the views are split. I spoke to Du Chen, a technology media editor at Ifanr in Beijing. He says one group believes Huang's conduct raises serious ethical violations and shouldn't be in charge. While the other group, he says, are ones who have had business dealings with NVIDIA or interacted with Huang directly and indirectly.",
-       "zh": "在中国的科技圈里，观点分歧。我在北京采访了爱范儿的科技媒体编辑杜晨。他表示，一部分人认为黄的行为涉及严重的道德违规，不应该担任领导职务。而另一部分人，他说，是那些与英伟达有过业务往来或直接、间接与黄有过接触的人。"
-      },
-      {
-       "en": "PAK: This group, he says, generally trusts Huang's ability as the company's CEO and believes he would return, just not as fast as it happened, like 11 days.",
-       "zh": "PAK：他说，这个团队通常信任黄作为公司首席执行官的能力，并且相信他会回来，只是不会像发生的那样快，比如11天。"
-      },
-      {
-       "en": "SUMMERS: It was really fast, yeah. Now, what about the allegation that China launched a spy operation targeting NVIDIA and Huang? Has there been much discussion about that?",
-       "zh": "萨默斯：真的很快，是的。那么，关于中国发起针对英伟达和黄的间谍行动的指控呢？对此有很多讨论吗？"
-      },
-      {
-       "en": "PAK: China's foreign ministry has denied these spy allegations. NPR has just heard that in the U.S., congressional staff have been briefed by American intelligence officials. And a person familiar with the matter said there is no evidence the woman who had an affair with NVIDIA chief Jensen Huang, named Alice Huang - of no relation - is a Chinese spy, though she is believed to have passed along information to the Chinese after the affair started.",
-       "zh": "巴基斯坦：中国外交部否认了这些间谍指控。NPR 刚获悉，在美国，国会工作人员已由美国情报官员进行了简报。一位知情人士表示，没有证据表明与英伟达首席执行官黄仁勋有婚外情的女性，名叫Alice Huang——与黄仁勋无亲属关系——是中国间谍，尽管据认为在婚外情开始后她曾向中国传递信息。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "In China, Jensen Huang's return as Nvidia CEO is being met with a mixed reaction – as Beijing weighs whether it wants the US company's chips at all.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "debate",
-       "pos": "n.",
-       "zh": "辩论；争论",
-       "ex": "Whether China should have access to NVIDIA's best computer chips - that debate is now back, too.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "PAK: Well, from the general public, some say this whole saga of Jensen Huang's swift fall and sudden return is kind of like a microdrama.",
-       "forms": []
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "PAK: Well, from the general public, some say this whole saga of Jensen Huang's swift fall and sudden return is kind of like a microdrama.",
-       "forms": []
-      },
-      {
-       "w": "scandal",
-       "pos": "n.",
-       "zh": "丑闻",
-       "ex": "And just like a microdrama, this Huang scandal has had a lot of twists and turns.",
-       "forms": []
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "I spoke to Du Chen, a technology media editor at Ifanr in Beijing.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "I spoke to Du Chen, a technology media editor at Ifanr in Beijing.",
-       "forms": []
-      },
-      {
-       "w": "charge",
-       "pos": "v.",
-       "zh": "指控；收费",
-       "ex": "He says one group believes Huang's conduct raises serious ethical violations and shouldn't be in charge.",
-       "forms": []
-      },
-      {
-       "w": "foreign",
-       "pos": "adj.",
-       "zh": "外国的",
-       "ex": "PAK: China's foreign ministry has denied these spy allegations.",
-       "forms": []
-      },
-      {
-       "w": "deny",
-       "pos": "v.",
-       "zh": "否认",
-       "ex": "PAK: China's foreign ministry has denied these spy allegations.",
-       "forms": [
-        "denied"
-       ]
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "NPR has just heard that in the U.S., congressional staff have been briefed by American intelligence officials.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "NPR has just heard that in the U.S., congressional staff have been briefed by American intelligence officials.",
-       "forms": [
-        "officials"
-       ]
-      }
-     ],
-     "homeWords": [
-      "chip",
-      "debate",
-      "public",
-      "fall",
-      "scandal"
-     ],
-     "keyVocab": [
-      "chip",
-      "debate",
-      "public",
-      "fall",
-      "scandal",
-      "technology",
-      "media",
-      "charge"
-     ]
-    },
-    {
-     "id": "2026-11-27-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "How to talk AI around the Thanksgiving table",
-     "dek": "You're gathered with family this Thanksgiving when the topic of AI comes up. How can you have a productive, fact-based conversation?",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6053216/how-to-talk-ai-around-the-thanksgiving-table",
-     "byline": "Kevin Roose",
-     "dateLabel": "2026-11-27",
-     "words": 364,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "You're gathered with family this Thanksgiving when the topic of AI comes up. How can you have a productive, fact-based conversation?",
-       "zh": "在这个感恩节，你和家人聚在一起时，话题转到了人工智能。你如何进行一次富有成效、基于事实的对话？"
-      },
-      {
-       "en": "Thanksgiving dinner conversations can be fraught in some families. It is best to avoid certain topics, like politics or religion, and 2026 has given us a new land mine of small talk - AI. Machine Gods is here to help. Machine Gods is the new podcast from NPR about the AI future. In this excerpt, hosts Kevin Roose and Casey Newton offer some friendly advice for how to navigate AI dinner table talk.",
-       "zh": "在一些家庭中，感恩节晚餐的对话可能会充满紧张气氛。最好避免某些话题，例如政治或宗教，而2026年又为闲聊带来了新的雷区——人工智能。Machine Gods 来帮忙。Machine Gods 是 NPR 关于人工智能未来的新播客。在这段摘录中，主持人 Kevin Roose 和 Casey Newton 提供了一些友好的建议，教你如何应对围绕人工智能的餐桌话题。"
-      },
-      {
-       "en": "CASEY NEWTON, BYLINE: Casey here with a quick disclosure at the top. As regular Machine Gods listeners know, my fiance works for Anthropic.",
-       "zh": "凯西·牛顿，署名：这里是凯西，先快速说明一下。如常听《机器之神》的听众所知，我的未婚夫在Anthropic工作。"
-      },
-      {
-       "en": "ROOSE: ...We wanted to do something a little seasonal. We wanted to help our listeners with their Thanksgivings.",
-       "zh": "ROOSE: ...我们想做一些应季的事情。我们想帮助我们的听众准备他们的感恩节。"
-      },
-      {
-       "en": "NEWTON: Yes. You know, many podcasts will do advice around the holidays, and we got a question that it felt like we might actually be in a good position to answer.",
-       "zh": "牛顿：是的。你知道，许多播客会在假期期间提供建议，我们收到一个问题，感觉我们实际上可能处于一个可以回答的好位置。"
-      },
-      {
-       "en": "ROOSE: So listener, Blythe (ph), wrote in to ask us, what are the three concise AI talking points you would have ready to share with your family at Thanksgiving, presumably, as we head into 2027? Let's first of all, start by examining the premise here.",
-       "zh": "ROOSE：所以听众 Blythe（音）写信来问我们，你会准备哪三条简明的人工智能讨论要点，在感恩节与家人分享，大概是在我们迎接 2027 年的时候？让我们首先从审视这里的前提开始。"
-      },
-      {
-       "en": "ROOSE: Is AI something you should be discussing with your family at Thanksgiving?",
-       "zh": "鲁斯：人工智能是你应该在感恩节与家人讨论的话题吗？"
-      },
-      {
-       "en": "NEWTON: (Laughter) Listen, when it comes to discussing AI, I try to operate in a consent-based culture. So I am not out there just volunteering my opinions about AI to people. Now, it so happens that it will often come up in conversation. So I have given this some thought, and the first thing I would suggest you might want to tell your family, Kevin, is to try it. And what I mean by that is, have you actually sat down in front of ChatGPT recently and asked it to do something? And I say all of this not as an unrelenting promoter of the AI industry, but because it remains the best way I know how to wrap your brain around what is happening.",
-       "zh": "牛顿：（笑声）听着，当谈到人工智能时，我尽量在一种基于同意的文化中运作。所以我不会去随便向别人提供关于人工智能的意见。现在，碰巧的是，这通常会在对话中出现。所以我考虑过这个问题，我首先会建议你可能想告诉你的家人，凯文，是去尝试它。我的意思是，你最近是否真的坐在ChatGPT面前，让它去做某件事情？我说这些话不是作为人工智能行业的无条件推广者，而是因为它仍然是我所知道的理解正在发生的事情的最好方式。"
-      },
-      {
-       "en": "ROOSE: Yes. That was my first piece of advice, too, is, like, show, don't tell.",
-       "zh": "鲁斯：是的。那也是我的第一个建议，就是，像是，展示，而不是讲述。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "You're gathered with family this Thanksgiving when the topic of AI comes up.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "It is best to avoid certain topics, like politics or religion, and 2026 has given us a new land mine of small talk - AI.",
-       "forms": []
-      },
-      {
-       "w": "future",
-       "pos": "n.",
-       "zh": "未来",
-       "ex": "Machine Gods is the new podcast from NPR about the AI future.",
-       "forms": []
-      },
-      {
-       "w": "discuss",
-       "pos": "v.",
-       "zh": "讨论",
-       "ex": "ROOSE: Is AI something you should be discussing with your family at Thanksgiving?",
-       "forms": [
-        "discussing"
-       ]
-      },
-      {
-       "w": "culture",
-       "pos": "n.",
-       "zh": "文化",
-       "ex": "NEWTON: (Laughter) Listen, when it comes to discussing AI, I try to operate in a consent-based culture.",
-       "forms": []
-      },
-      {
-       "w": "suggest",
-       "pos": "v.",
-       "zh": "表明；建议",
-       "ex": "So I have given this some thought, and the first thing I would suggest you might want to tell your family, Kevin, is to try it.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "And I say all of this not as an unrelenting promoter of the AI industry, but because it remains the best way I know how to wrap your brain around what is happening.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "family",
-      "land",
-      "future",
-      "discuss",
-      "culture"
-     ],
-     "keyVocab": [
-      "family",
-      "land",
-      "future",
-      "discuss",
-      "culture",
-      "suggest",
-      "industry"
-     ]
-    },
-    {
-     "id": "2026-11-27-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "A sweeping permitting reform bill is headed to the House. Critics want to stop it",
-     "dek": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6046134/a-sweeping-permitting-reform-bill-is-headed-to-the-house-critics-want-to-stop-it",
-     "byline": "Rachel Treisman",
-     "dateLabel": "2026-11-27",
-     "words": 277,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "zh": "特朗普总统支持一项两党法案，该法案将加快联邦基础设施和能源项目的批准。批评人士称，这样做会以气候、部落和公共土地为代价。"
-      },
-      {
-       "en": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations. The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects. But critics argue it will do so at the expense of the environment, tribes and public lands. They want the House to either fix or reject the bill before the year ends, as NPR's Rachel Treisman reports.",
-       "zh": "只剩下几个星期任期，国会可能会重塑国家的物理景观，影响几代人。参议院通过了一项两党共同支持的许可改革法案，支持者表示这将为急需的基础设施项目铺平道路。但批评者认为，这样做将以环境、部落和公共土地为代价。他们希望众议院在年底前要么修正这项法案，要么予以否决，正如NPR的Rachel Treisman报道的那样。"
-      },
-      {
-       "en": "RACHEL TREISMAN, BYLINE: Last week, the Senate passed a bill that aims to speed up the approval process for federal infrastructure and energy projects, from wind turbines to data centers. It's called the Bipartisan American Affordability and Jobs Act, or BAAJA, and it's nearly 500 pages long.",
-       "zh": "雷切尔·特雷斯曼，署名：上周，参议院通过了一项法案，旨在加快联邦基础设施和能源项目的审批流程，从风力涡轮机到数据中心。它被称为《两党美国可负担性与就业法案》（BAAJA），长达近500页。"
-      },
-      {
-       "en": "XAN FISHMAN: This isn't just, like, a mushy, middle, moderate, do-nothing bill. Like, it's actually a big-deal bill.",
-       "zh": "XAN FISHMAN：这不仅仅是那种柔软、中庸、无所作为的法案。它实际上是一个重要的法案。"
-      },
-      {
-       "en": "TREISMAN: Xan Fishman leads the energy program at the Bipartisan Policy Center.",
-       "zh": "特雷斯曼：扎恩·费什曼领导两党政策中心的能源项目。"
-      },
-      {
-       "en": "FISHMAN: At its heart, it's about trying to take a permitting system which has just grown out of proportion and make sure that it's protecting the environment but getting to a yes or no answer in a reasonable amount of time.",
-       "zh": "FISHMAN：归根结底，这关乎尝试将一个已经发展得失控的许可系统进行调整，确保它在保护环境的同时，也能在合理的时间内得出是或否的答案。"
-      },
-      {
-       "en": "TREISMAN: Supporters of the bill say it will improve America's aging grid while creating jobs and lowering electricity bills. But critics say it would weaken bedrock environmental and historic preservation laws, including by limiting input from tribes and the public.",
-       "zh": "特里斯曼：该法案的支持者表示，它将改善美国老化的电网，同时创造就业机会并降低电费。但批评者则表示，它将削弱基础的环境和历史保护法律，包括通过限制部落和公众的意见。"
-      },
-      {
-       "en": "WESLEY FURLONG: From our perspective, there are no pros. There are only cons.",
-       "zh": "韦斯利·富兰：从我们的角度来看，没有优点，只有缺点。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": [
-        "supports"
-       ]
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "critic",
-       "pos": "n.",
-       "zh": "评论家；批评家",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": [
-        "critics"
-       ]
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": []
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": [
-        "lands"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
-       "forms": []
-      },
-      {
-       "w": "generation",
-       "pos": "n.",
-       "zh": "一代人；世代",
-       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
-       "forms": [
-        "generations"
-       ]
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "support",
-      "federal",
-      "infrastructure",
-      "energy"
-     ],
-     "keyVocab": [
-      "president",
-      "support",
-      "federal",
-      "infrastructure",
-      "energy",
-      "critic",
-      "climate",
-      "public"
-     ]
-    },
-    {
-     "id": "2026-11-27-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "A dish with a story, Thanksgiving with culinary historian Michael Twitty",
-     "dek": "Culinary historian Michael Twitty on tracing familial connections through food",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6044602/michael-twitty-thanksgiving-food-culinary-history",
-     "byline": "Adriana Gallardo",
-     "dateLabel": "2026-11-27",
-     "words": 303,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Culinary historian Michael Twitty on tracing familial connections through food",
-       "zh": "美食历史学家迈克尔·特维通过食物追溯家庭联系"
-      },
-      {
-       "en": "This Thanksgiving, Morning Edition host Leila Fadel left the studio for her kitchen, where she was met by the two-time James Beard Award winner Michael Twitty, who came with a spice blend, fresh sage, fish peppers and onions from his garden.",
-       "zh": "这个感恩节，《早间版》主持人莱拉·法德尔离开了演播室，走进她的厨房，在那里她遇到了两届詹姆斯·比尔德奖得主迈克尔·特维蒂，他带来了自己调制的香料、 свеж鼠尾草、鱼椒和他花园里的洋葱。"
-      },
-      {
-       "en": "His book, The Cooking Gene, planted him as one of the nation's foremost chronologists tracing his ancestry through African American culinary history.",
-       "zh": "他的书《烹饪基因》使他成为全国最重要的编年史家之一，通过非裔美国人的烹饪历史追溯他的祖先。"
-      },
-      {
-       "en": "Kush is one of Twitty's most beloved Thanksgiving offerings and one he's been making since he was a teen. The name and the ingredients show the way food became a tool for the enslaved in the Americas to preserve their cultures.",
-       "zh": "Kush 是 Twitty 最受欢迎的感恩节美食之一，也是他从青少年时期就开始制作的菜肴。这个名字和食材展示了食物如何成为美洲被奴役者用来保存他们文化的工具。"
-      },
-      {
-       "en": "\"The name comes from Hausa, the language of West Africa. They are a predominantly Muslim people, but Muslim in the way that West Africans do Islam – which is Islam with a lot of the influence from the traditional culture and spirituality,\" he said on the origins of the side dish. \"And so the name Kush, it's like, couscous,\" he added.",
-       "zh": "他说起这道配菜的起源时表示：“这个名字来自西非的语言豪萨语。他们是以穆斯林为主的民族，但他们的穆斯林信仰方式是西非人的方式——也就是说，他们的伊斯兰教融入了很多传统文化和灵性影响。”他补充道：“所以名字 Kush，就像是库斯库斯一样。”"
-      },
-      {
-       "en": "\"There was a time when I couldn't tell you what particular African ethnic groups I came from, but now that I know that I'm part Wolof, Hausa, Fula, and Serer and so many others,\" he said. \"Now, I know this dish has a connection to who I am and my roots and where I came from.\"",
-       "zh": "“曾经我无法告诉你我来自哪些特定的非洲族群，但现在我知道我部分是沃洛夫族、豪萨族、富拉族和瑟雷族以及许多其他族群，”他说。“现在，我知道这道菜与我是谁、我的根源以及我来自哪里有联系。”"
-      },
-      {
-       "en": "In the making of this dish, Twitty also shared his work documenting the ways African American Jewish people create hybrid dishes in the kitchen.",
-       "zh": "在制作这道菜的过程中，特维蒂还分享了他记录非裔美国犹太人如何在厨房中制作混合菜肴的作品。"
-      },
-      {
-       "en": "\"It's Matzah ball gumbo, and it's black-eyed peas and quiche,\" he said of his Black and Jewish identity. \"It's a lot of dishes that were from North Africa or from Ethiopia, it's kosher jollof rice and Shito. Shito usually has shellfish in it – we don't put that.\"",
-       "zh": "“这是马扎球炖菜，还有黑眼豆和乳蛋饼，”他说到他的黑人和犹太身份时说。“有很多菜肴来自北非或埃塞俄比亚，是犹太洁食的焦洛夫米饭和Shito酱。Shito酱通常含有贝类——我们不放这个。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "Culinary historian Michael Twitty on tracing familial connections through food This Thanksgiving, Morning Edition host Leila Fadel left the studio for her kitchen, where she was met by the two-time James Beard Award winner Michael Twitty, who came with a spice blend, fresh sage, fish peppers and onions from his garden.",
-       "forms": []
-      },
-      {
-       "w": "gene",
-       "pos": "n.",
-       "zh": "基因",
-       "ex": "His book, The Cooking Gene, planted him as one of the nation's foremost chronologists tracing his ancestry through African American culinary history.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "His book, The Cooking Gene, planted him as one of the nation's foremost chronologists tracing his ancestry through African American culinary history.",
-       "forms": [
-        "planted"
-       ]
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "His book, The Cooking Gene, planted him as one of the nation's foremost chronologists tracing his ancestry through African American culinary history.",
-       "forms": []
-      },
-      {
-       "w": "culture",
-       "pos": "n.",
-       "zh": "文化",
-       "ex": "The name and the ingredients show the way food became a tool for the enslaved in the Americas to preserve their cultures.",
-       "forms": [
-        "cultures"
-       ]
-      }
-     ],
-     "homeWords": [
-      "food",
-      "gene",
-      "plant",
-      "history",
-      "culture"
-     ],
-     "keyVocab": [
-      "food",
-      "gene",
-      "plant",
-      "history",
-      "culture"
      ]
     }
    ]
