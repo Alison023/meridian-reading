@@ -1,6 +1,779 @@
 {
- "updated": "2026-12-05T08:10:34.960737+00:00",
+ "updated": "2026-12-06T07:55:35.517448+00:00",
  "days": [
+  {
+   "date": "2026-12-06",
+   "articles": [
+    {
+     "id": "2026-12-06-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+     "dek": "Four civilians and a member of Pakistan's security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-06",
+     "words": 243,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Four civilians and a member of Pakistan's security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top Pakistani government official said on Saturday.",
+       "zh": "一名巴基斯坦政府高官周六表示，在巴基斯坦西南部俾路支省的一处铜金矿开采项目的营地遭到枪手袭击后，四名平民和一名巴基斯坦安全部队成员被杀。"
+      },
+      {
+       "en": "About two dozen people, including several foreign nationals, were still held hostage. The Australian government was the first to report that two of its citizens were among the hostages.",
+       "zh": "大约有二十几人，包括几名外国公民，仍被扣为人质。澳大利亚政府首先报告说，其两名公民在被扣人质之列。"
+      },
+      {
+       "en": "In a post on X, Sarfraz Bugti, Balochistan's top provincial official, said security forces rescued 950 people, including foreign nationals, and cleared much of the camp in Chagai district. He said an operation was underway to free the remaining hostages, who were being held in one part of the camp.",
+       "zh": "Sarfraz Bugti，俾路支省最高省级官员，在X上发帖称，安全部队救出了950人，其中包括外国公民，并清理了查盖区营地的大部分区域。他表示，目前正在进行一项行动，以解救被关押在营地一部分的其余人质。"
+      },
+      {
+       "en": "Bugti said three militants were killed and 10 civilians and four members of the security forces were wounded in the attack and ensuing gunfire.",
+       "zh": "布格蒂表示，袭击及随后的枪击造成三名武装分子死亡，10名平民和4名安全部队成员受伤。"
+      },
+      {
+       "en": "Differing accounts of which separatist group was behind the attack",
+       "zh": "关于哪一分离主义组织发动袭击的说法不一"
+      },
+      {
+       "en": "Bugti identified the attackers as members of Fitna al Hindustan, a group he accused of acting as an Indian proxy, linked to the Baloch Liberation Army, or BLA, a separatist group blamed for other attacks in the province and which the United States has designated a terrorist organization.",
+       "zh": "布格蒂将袭击者认定为印度纷争组织（Fitna al Hindustan）的成员，他指责该组织充当印度代理，与俾路支解放军（BLA）有关，该分离主义组织被指责在该省发动其他袭击，美国已将其列为恐怖组织。"
+      },
+      {
+       "en": "\"The targeting of innocent workers and foreign nationals associated with the economic development of Balochistan underscores the true nature of these foreign-sponsored enemies of Balochistan,\" Bugti said.",
+       "zh": "布格蒂说：“针对无辜工人和与俾路支斯坦经济发展相关的外国人的袭击，凸显了这些受外国资助的俾路支斯坦敌人的真实本性。”"
+      },
+      {
+       "en": "Pakistan has long accused neighboring India of supporting separatist militants in Balochistan, an allegation New Delhi denies.",
+       "zh": "巴基斯坦长期指责邻国印度支持俾路支斯坦的分离主义武装分子，而新德里否认这一指控。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Four civilians and a member of Pakistan's security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top Pakistani government official said on Saturday.",
+       "forms": []
+      },
+      {
+       "w": "foreign",
+       "pos": "adj.",
+       "zh": "外国的",
+       "ex": "About two dozen people, including several foreign nationals, were still held hostage.",
+       "forms": []
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "About two dozen people, including several foreign nationals, were still held hostage.",
+       "forms": [
+        "nationals"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "The Australian government was the first to report that two of its citizens were among the hostages.",
+       "forms": []
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "\"The targeting of innocent workers and foreign nationals associated with the economic development of Balochistan underscores the true nature of these foreign-sponsored enemies of Balochistan,\" Bugti said.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "economic",
+       "pos": "adj.",
+       "zh": "经济的",
+       "ex": "\"The targeting of innocent workers and foreign nationals associated with the economic development of Balochistan underscores the true nature of these foreign-sponsored enemies of Balochistan,\" Bugti said.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "Pakistan has long accused neighboring India of supporting separatist militants in Balochistan, an allegation New Delhi denies.",
+       "forms": [
+        "supporting"
+       ]
+      },
+      {
+       "w": "deny",
+       "pos": "v.",
+       "zh": "否认",
+       "ex": "Pakistan has long accused neighboring India of supporting separatist militants in Balochistan, an allegation New Delhi denies.",
+       "forms": [
+        "denies"
+       ]
+      }
+     ],
+     "homeWords": [
+      "official",
+      "foreign",
+      "national",
+      "report",
+      "worker"
+     ],
+     "keyVocab": [
+      "official",
+      "foreign",
+      "national",
+      "report",
+      "worker",
+      "economic",
+      "support",
+      "deny"
+     ]
+    },
+    {
+     "id": "2026-12-06-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+     "dek": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+     "byline": "Scott Horsley",
+     "dateLabel": "2026-12-06",
+     "words": 307,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
+       "zh": "沃伦·巴菲特，本周去世，享年96岁，他将几乎所有的财富捐赠给了家族基金会。其中一个基金会已悄然成为全球计划生育的重要支持者。"
+      },
+      {
+       "en": "Warren Buffett had a remarkable talent for making money. He was also good at giving it away. The legendary investor who died this week at 96 has pledged to give away almost all of his fortune through family foundations. One of those foundations has quietly become one of the biggest funders of family planning efforts around the world. NPR's Scott Horsley reports.",
+       "zh": "沃伦·巴菲特有着惊人的赚钱才能。他也擅长捐赠财富。这位本周去世、享年96岁的传奇投资者承诺通过家族基金会捐出几乎所有的财富。其中一个基金会悄然成为全球计划生育工作的最大资助者之一。NPR的斯科特·霍斯利报道。"
+      },
+      {
+       "en": "SCOTT HORSLEY, BYLINE: About a decade and a half ago, the state of Colorado launched an experiment offering reliable, long-acting birth control, often for free. By 2015, then-Governor John Hickenlooper said the effort had produced a dramatic drop in the number of teenage pregnancies, along with significant savings for the government.",
+       "zh": "斯科特·霍斯利（SCOTT HORSLEY）报道：大约十五年前，科罗拉多州开展了一项实验，提供可靠的长期避孕措施，通常是免费的。到2015年，当时的州长约翰·希肯卢珀（John Hickenlooper）表示，这一努力导致青少年怀孕人数显著下降，同时为政府节省了大量开支。"
+      },
+      {
+       "en": "JOHN HICKENLOOPER: What greater gift can you give to a teenage, a potential mother, than the opportunity to plan her family so that when she has children, it's when they're wanted, when she can afford to care for them, and to do it at such a cost-effective way.",
+       "zh": "约翰·希肯卢珀：你能给一个青少年、一个潜在的母亲什么比计划她的家庭更伟大的礼物呢？这样当她有了孩子时，就是在她想要的时候，她有能力照顾他们，而且还能以如此具有成本效益的方式做到这一点。"
+      },
+      {
+       "en": "HORSLEY: When I checked back with him this week, Hickenlooper said the family planning project is one of his proudest accomplishments, but it almost didn't happen. The upfront cost was high, and there was no guarantee it would pay off.",
+       "zh": "霍斯利：当我本周回去和他核实时，希肯卢珀说家庭计划项目是他最自豪的成就之一，但它差点没能实现。前期成本很高，而且没有保证它会有回报。"
+      },
+      {
+       "en": "HICKENLOOPER: Our healthcare budget was stretched so thin, there was no money to take risk to try something like that.",
+       "zh": "希肯卢珀：我们的医疗保健预算被压得很紧，根本没有钱去冒险尝试那样的事情。"
+      },
+      {
+       "en": "HORSLEY: Hickenlooper says the Susan Thompson Buffett Foundation provided $23 million in critical seed money. Once the program was successful, the state government took it over.",
+       "zh": "霍斯利：希肯卢珀说，苏珊·汤普森·巴菲特基金会提供了2300万美元的重要启动资金。一旦该项目成功，州政府就接手了它。"
+      },
+      {
+       "en": "HICKENLOOPER: So often you have a great idea, and somebody funds it and it doesn't work as well as you hoped. And this actually was just the opposite. This went through the ceiling.",
+       "zh": "希肯卢珀：你常常会有一个很棒的想法，然后有人资助它，但它的效果却不如你所希望的。这个情况恰恰相反。这简直是飞涨。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "pledge",
+       "pos": "v.",
+       "zh": "承诺；保证",
+       "ex": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations.",
+       "forms": [
+        "pledged"
+       ]
+      },
+      {
+       "w": "wealth",
+       "pos": "n.",
+       "zh": "财富",
+       "ex": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations.",
+       "forms": []
+      },
+      {
+       "w": "global",
+       "pos": "adj.",
+       "zh": "全球的",
+       "ex": "One has quietly become a major backer of global family planning.",
+       "forms": []
+      },
+      {
+       "w": "remarkable",
+       "pos": "adj.",
+       "zh": "非凡的；引人注目的",
+       "ex": "Warren Buffett had a remarkable talent for making money.",
+       "forms": []
+      },
+      {
+       "w": "investor",
+       "pos": "n.",
+       "zh": "投资者",
+       "ex": "The legendary investor who died this week at 96 has pledged to give away almost all of his fortune through family foundations.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "NPR's Scott Horsley reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "experiment",
+       "pos": "n.",
+       "zh": "实验",
+       "ex": "SCOTT HORSLEY, BYLINE: About a decade and a half ago, the state of Colorado launched an experiment offering reliable, long-acting birth control, often for free.",
+       "forms": []
+      },
+      {
+       "w": "dramatic",
+       "pos": "adj.",
+       "zh": "戏剧性的；巨大的",
+       "ex": "By 2015, then-Governor John Hickenlooper said the effort had produced a dramatic drop in the number of teenage pregnancies, along with significant savings for the government.",
+       "forms": []
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "By 2015, then-Governor John Hickenlooper said the effort had produced a dramatic drop in the number of teenage pregnancies, along with significant savings for the government.",
+       "forms": []
+      },
+      {
+       "w": "significant",
+       "pos": "adj.",
+       "zh": "显著的；重要的",
+       "ex": "By 2015, then-Governor John Hickenlooper said the effort had produced a dramatic drop in the number of teenage pregnancies, along with significant savings for the government.",
+       "forms": []
+      },
+      {
+       "w": "opportunity",
+       "pos": "n.",
+       "zh": "机会",
+       "ex": "JOHN HICKENLOOPER: What greater gift can you give to a teenage, a potential mother, than the opportunity to plan her family so that when she has children, it's when they're wanted, when she can afford to care for them, and to do it at such a cost-effective way.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "pledge",
+      "wealth",
+      "family",
+      "global",
+      "remarkable"
+     ],
+     "keyVocab": [
+      "pledge",
+      "wealth",
+      "family",
+      "global",
+      "remarkable",
+      "investor",
+      "report",
+      "experiment"
+     ]
+    },
+    {
+     "id": "2026-12-06-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
+     "dek": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
+     "byline": "Felix Contreras",
+     "dateLabel": "2026-12-06",
+     "words": 428,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
+       "zh": "NPR的Felix Contreras与技术与国家工艺中心创始主任Saif Khan谈论本周在国会山举行的英伟达听证会。"
+      },
+      {
+       "en": "Nvidia CEO Jensen Huang was grilled during hearings this week on Capitol Hill. He was asked about his extramarital affair with Alice Huang, the technology executive who U.S. officials say had contact with Chinese intelligence. At the heart of the questioning was Jensen Huang's actions and how they may have jeopardized U.S. national security. Here he is in an exchange with Republican Senator John Kennedy of Louisiana.",
+       "zh": "英伟达首席执行官黄仁勋本周在国会山的听证会上受到严格盘问。他被问及与艾丽斯·黄的婚外情，艾丽斯·黄是美国官员称曾与中国情报机构有联系的科技高管。盘问的核心在于黄仁勋的行为以及这些行为可能如何危及美国国家安全。这里是他与路易斯安那州共和党参议员约翰·肯尼迪的交流。"
+      },
+      {
+       "en": "JENSEN HUANG: I needed to be more careful, and it is the exact reason...",
+       "zh": "黄仁勋：我需要更加小心，这正是原因……"
+      },
+      {
+       "en": "CONTRERAS: Alice Huang's company, Megaspeed, bought billions of dollars of chips from Nvidia. China got hold of lots of them, and that matters because the U.S. and China are racing each other to develop advanced AI. To discuss, we called Saif Khan. He's the founding director of the Center for Technology and Statecraft and worked on semiconductor policy for the Biden administration. And I began by asking him why the AI race between the U.S. and China is so important.",
+       "zh": "CONTRERAS：Alice Huang 的公司 Megaspeed 从 Nvidia 购买了数十亿美元的芯片。中国获得了其中的大量芯片，这很重要，因为美国和中国正在互相竞赛，开发先进的人工智能。为此，我们联系了 Saif Khan。他是技术与国策中心的创始主任，并曾在拜登政府负责半导体政策。我首先问他，为什么美中之间的人工智能竞赛如此重要。"
+      },
+      {
+       "en": "SAIF KHAN: AI is just going to be critical for economic growth and economic advantage for America in the U.S.-China AI competition. AI is really starting to prop up GDP growth. We want our industry to lead here, and so that means having the best chips and more of them.",
+       "zh": "赛义夫·汗：人工智能将在美国与中国的人工智能竞争中，对于美国的经济增长和经济优势至关重要。人工智能确实开始支撑国内生产总值的增长。我们希望我们的产业在这里领先，这意味着拥有最好的芯片以及更多的芯片。"
+      },
+      {
+       "en": "And then the second piece of it is national security. AI, I think we're seeing, is becoming increasingly crucial for military and national security advantage. We have these new AI models that have come out this year that now have incredible cyber capabilities. They're both good for hacking and also just for defense against that hacking.",
+       "zh": "然后第二个方面是国家安全。我认为我们正在看到，人工智能正变得对军事和国家安全优势越来越关键。今年出现的这些新的人工智能模型，现在具有令人难以置信的网络能力。它们既擅长黑客攻击，也擅长防御黑客攻击。"
+      },
+      {
+       "en": "And so we're entering a world where critical infrastructure, personal devices or even our bank accounts could become increasingly at risk due to the cyber capabilities of these AI systems. And so I think it's really imperative that we should have better AI systems so we can better defend ourselves against the hacking abilities of our adversaries.",
+       "zh": "因此，我们正进入一个关键基础设施、个人设备甚至我们的银行账户可能因这些人工智能系统的网络能力而面临越来越大风险的世界。因此，我认为我们必须拥有更好的人工智能系统，这样我们才能更好地防御对手的黑客能力。"
+      },
+      {
+       "en": "Maybe one quibble I would have with the concept of a U.S.-China AI race is a part of it is also a race to the bottom. There's lots of risks coming on the horizon. You know, we've had many in the industry and elsewhere sounding the alarm that AIs are getting better at designing bioweapons. We've had a recent incident at OpenAI where a set of AI models got so powerful that they actually hacked out of the company.",
+       "zh": "也许我对美中人工智能竞赛概念的一个小争议是，它的一部分也是一种向下竞争。未来有很多风险正在出现。你知道，我们行业内外的很多人都在发出警告，人工智能在制造生物武器方面变得越来越擅长。我们最近在OpenAI发生了一起事件，一组人工智能模型变得如此强大，竟然实际从公司系统中进行了黑客攻击。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "officials say had contact with Chinese intelligence.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "officials say had contact with Chinese intelligence.",
+       "forms": []
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "national security.",
+       "forms": []
+      },
+      {
+       "w": "reason",
+       "pos": "n.",
+       "zh": "原因；理由",
+       "ex": "JENSEN HUANG: I needed to be more careful, and it is the exact reason...",
+       "forms": []
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "CONTRERAS: Alice Huang's company, Megaspeed, bought billions of dollars of chips from Nvidia.",
+       "forms": [
+        "billions"
+       ]
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "CONTRERAS: Alice Huang's company, Megaspeed, bought billions of dollars of chips from Nvidia.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "discuss",
+       "pos": "v.",
+       "zh": "讨论",
+       "ex": "To discuss, we called Saif Khan.",
+       "forms": []
+      },
+      {
+       "w": "semiconductor",
+       "pos": "n.",
+       "zh": "半导体",
+       "ex": "He's the founding director of the Center for Technology and Statecraft and worked on semiconductor policy for the Biden administration.",
+       "forms": []
+      },
+      {
+       "w": "policy",
+       "pos": "n.",
+       "zh": "政策；方针",
+       "ex": "He's the founding director of the Center for Technology and Statecraft and worked on semiconductor policy for the Biden administration.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "He's the founding director of the Center for Technology and Statecraft and worked on semiconductor policy for the Biden administration.",
+       "forms": []
+      },
+      {
+       "w": "critical",
+       "pos": "adj.",
+       "zh": "关键的；批评的",
+       "ex": "SAIF KHAN: AI is just going to be critical for economic growth and economic advantage for America in the U.S.-China AI competition.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "technology",
+      "official",
+      "intelligence",
+      "national",
+      "reason"
+     ],
+     "keyVocab": [
+      "technology",
+      "official",
+      "intelligence",
+      "national",
+      "reason",
+      "billion",
+      "chip",
+      "discuss"
+     ]
+    },
+    {
+     "id": "2026-12-06-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "A sweeping permitting reform bill is headed to the House. Critics want to stop it",
+     "dek": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6046134/a-sweeping-permitting-reform-bill-is-headed-to-the-house-critics-want-to-stop-it",
+     "byline": "Rachel Treisman",
+     "dateLabel": "2026-12-06",
+     "words": 277,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "zh": "特朗普总统支持一项两党法案，该法案将加快联邦基础设施和能源项目的审批。批评人士称，这将以气候、部落和公共土地为代价。"
+      },
+      {
+       "en": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations. The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects. But critics argue it will do so at the expense of the environment, tribes and public lands. They want the House to either fix or reject the bill before the year ends, as NPR's Rachel Treisman reports.",
+       "zh": "距离任期结束仅剩数周，国会可能会在未来数代人内重塑国家的物理景观。参议院通过了一项两党允许改革法案，支持者称这将为急需的基础设施项目铺平道路。但批评者认为，这将以环境、部落和公共土地为代价。他们希望众议院在年底前要么修正该法案，要么予以否决，正如NPR的雷切尔·特里斯曼报道的那样。"
+      },
+      {
+       "en": "RACHEL TREISMAN, BYLINE: Last week, the Senate passed a bill that aims to speed up the approval process for federal infrastructure and energy projects, from wind turbines to data centers. It's called the Bipartisan American Affordability and Jobs Act, or BAAJA, and it's nearly 500 pages long.",
+       "zh": "瑞秋·特雷斯曼，署名：上周，参议院通过了一项法案，旨在加快联邦基础设施和能源项目的审批流程，从风力发电机到数据中心。它被称为两党美国可负担性与就业法案，简称 BAAJA，几乎有 500 页长。"
+      },
+      {
+       "en": "XAN FISHMAN: This isn't just, like, a mushy, middle, moderate, do-nothing bill. Like, it's actually a big-deal bill.",
+       "zh": "XAN FISHMAN：这不仅仅是那种软趴趴、中规中矩、没什么作为的法案。它实际上是一个很重要的法案。"
+      },
+      {
+       "en": "TREISMAN: Xan Fishman leads the energy program at the Bipartisan Policy Center.",
+       "zh": "特雷斯曼：Xan Fishman领导两党政策中心的能源项目。"
+      },
+      {
+       "en": "FISHMAN: At its heart, it's about trying to take a permitting system which has just grown out of proportion and make sure that it's protecting the environment but getting to a yes or no answer in a reasonable amount of time.",
+       "zh": "FISHMAN: 从本质上讲，这关乎尝试对一个已经失控膨胀的许可系统进行管理，确保它在保护环境的同时，也能够在合理的时间内得出同意或拒绝的答复。"
+      },
+      {
+       "en": "TREISMAN: Supporters of the bill say it will improve America's aging grid while creating jobs and lowering electricity bills. But critics say it would weaken bedrock environmental and historic preservation laws, including by limiting input from tribes and the public.",
+       "zh": "TREISMAN：该法案的支持者表示，它将改善美国老化的电网，同时创造就业机会并降低电费。但批评者表示，它会削弱基础的环境和历史保护法律，包括限制部落和公众的意见。"
+      },
+      {
+       "en": "WESLEY FURLONG: From our perspective, there are no pros. There are only cons.",
+       "zh": "韦斯利·弗尔朗：从我们的角度来看，没有任何好处，只有坏处。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": [
+        "supports"
+       ]
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "infrastructure",
+       "pos": "n.",
+       "zh": "基础设施",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "critic",
+       "pos": "n.",
+       "zh": "评论家；批评家",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": [
+        "critics"
+       ]
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": []
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": [
+        "lands"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
+       "forms": []
+      },
+      {
+       "w": "generation",
+       "pos": "n.",
+       "zh": "一代人；世代",
+       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
+       "forms": [
+        "generations"
+       ]
+      },
+      {
+       "w": "senate",
+       "pos": "n.",
+       "zh": "参议院",
+       "ex": "The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "president",
+      "support",
+      "federal",
+      "infrastructure",
+      "energy"
+     ],
+     "keyVocab": [
+      "president",
+      "support",
+      "federal",
+      "infrastructure",
+      "energy",
+      "critic",
+      "climate",
+      "public"
+     ]
+    },
+    {
+     "id": "2026-12-06-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+     "dek": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+     "byline": "Chandelis Duster",
+     "dateLabel": "2026-12-06",
+     "words": 317,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.",
+       "zh": "特朗普总统已将加利福尼亚的两个地标改名，以纪念约翰·韦恩，此前本周当地官员投票决定从奥兰治县机场移除这位演员的名字。"
+      },
+      {
+       "en": "Trump on Friday signed an executive order directing the Interior Department to change San Bernardino National Forest, east of Los Angeles, to \"John Wayne National Forest\" and Santiago Peak to \"John Wayne Peak.\" Wayne filmed two movies, \"North to Alaska\" and \"Shepherd of the Hills,\" in the forest. Santiago Peak is the highest point in Orange County, where Wayne lived.",
+       "zh": "特朗普周五签署了一项行政命令，指示内政部将位于洛杉矶以东的圣贝纳迪诺国家森林更名为“约翰·韦恩国家森林”，并将圣地亚哥峰更名为“约翰·韦恩峰”。韦恩在该森林拍摄了两部电影，《北上阿拉斯加》和《山丘牧羊人》。圣地亚哥峰是韦恩居住的橙县的最高点。"
+      },
+      {
+       "en": "The move follows a 3-2 vote on Tuesday by the Orange County Board of Supervisors to strip Wayne's name from the airport over racist comments made by the actor more than 50 years ago. The airport's name will be reverted back to Orange County Airport, which was changed in 1979 in memory of Wayne. The Academy Award-winning movie star, nicknamed \"Duke,\" was an icon of Hollywood's Golden Age when he was known for his roles in Westerns.",
+       "zh": "此举是在橙县监督委员会周二以3比2的投票决定将韦恩的名字从机场去除之后做出的，原因是该演员在50多年前发表的种族主义言论。机场的名称将恢复为橙县机场，该名称在1979年曾为纪念韦恩而更改。这位曾获奥斯卡奖的电影明星昵称为“公爵”，在好莱坞黄金时代是偶像，以出演西部片而闻名。"
+      },
+      {
+       "en": "During an interview with Playboy magazine in 1971, Wayne said he was supportive of white supremacy, used a homophobic word and derided indigenous land rights.",
+       "zh": "在1971年接受《花花公子》杂志的采访时，韦恩表示他支持白人至上主义，使用了一个恐同词汇，并嘲笑土著土地权利。"
+      },
+      {
+       "en": "\"I believe in white supremacy until the [B]lacks are educated to a point of responsibility. I don't believe in giving authority and positions of leadership and judgment to irresponsible people,\" Wayne said during the interview.",
+       "zh": "韦恩在采访中表示：“我相信白人至上，直到黑人受到教育，达到负责任的程度。我不相信把权力和领导及判断职位交给不负责任的人。”"
+      },
+      {
+       "en": "He also said he did not have remorse for native peoples losing their land in America.",
+       "zh": "他还说，他对美洲原住民失去土地没有感到悔恨。"
+      },
+      {
+       "en": "\"I don't feel we did wrong in taking this great country away from them, if that's what you're asking,\" Wayne said. \"Our so-called stealing of this country from them was just a matter of survival. There were great numbers of people who needed new land, and the Indians were selfishly trying to keep it for themselves.\"",
+       "zh": "韦恩说：“如果你是在问这个问题，我觉得我们夺走这个伟大国家并没有做错。我们所谓从他们手中‘偷取’这个国家，只不过是生存的问题。很多人需要新的土地，而印第安人自私地想要独占这些土地。”"
+      },
+      {
+       "en": "Speaking to reporters on Friday, the president criticized the decision to remove Wayne's name from the airport as \"terrible.\"",
+       "zh": "周五在接受记者采访时，总统批评将韦恩的名字从机场移除的决定是“糟糕的”。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.",
+       "forms": []
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.",
+       "forms": [
+        "voted"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "Trump on Friday signed an executive order directing the Interior Department to change San Bernardino National Forest, east of Los Angeles, to \"John Wayne National Forest\" and Santiago Peak to \"John Wayne Peak.\" Wayne filmed two movies, \"North to Alaska\" and \"Shepherd of the Hills,\" in the forest.",
+       "forms": [
+        "changed"
+       ]
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "Trump on Friday signed an executive order directing the Interior Department to change San Bernardino National Forest, east of Los Angeles, to \"John Wayne National Forest\" and Santiago Peak to \"John Wayne Peak.\" Wayne filmed two movies, \"North to Alaska\" and \"Shepherd of the Hills,\" in the forest.",
+       "forms": []
+      },
+      {
+       "w": "forest",
+       "pos": "n.",
+       "zh": "森林",
+       "ex": "Trump on Friday signed an executive order directing the Interior Department to change San Bernardino National Forest, east of Los Angeles, to \"John Wayne National Forest\" and Santiago Peak to \"John Wayne Peak.\" Wayne filmed two movies, \"North to Alaska\" and \"Shepherd of the Hills,\" in the forest.",
+       "forms": []
+      },
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "Trump on Friday signed an executive order directing the Interior Department to change San Bernardino National Forest, east of Los Angeles, to \"John Wayne National Forest\" and Santiago Peak to \"John Wayne Peak.\" Wayne filmed two movies, \"North to Alaska\" and \"Shepherd of the Hills,\" in the forest.",
+       "forms": [
+        "filmed"
+       ]
+      },
+      {
+       "w": "comment",
+       "pos": "n.",
+       "zh": "评论；意见",
+       "ex": "The move follows a 3-2 vote on Tuesday by the Orange County Board of Supervisors to strip Wayne's name from the airport over racist comments made by the actor more than 50 years ago.",
+       "forms": [
+        "comments"
+       ]
+      },
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.",
+       "forms": []
+      },
+      {
+       "w": "interview",
+       "pos": "n.",
+       "zh": "采访；面试",
+       "ex": "During an interview with Playboy magazine in 1971, Wayne said he was supportive of white supremacy, used a homophobic word and derided indigenous land rights.",
+       "forms": []
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "During an interview with Playboy magazine in 1971, Wayne said he was supportive of white supremacy, used a homophobic word and derided indigenous land rights.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "president",
+      "local",
+      "official",
+      "vote",
+      "change"
+     ],
+     "keyVocab": [
+      "president",
+      "local",
+      "official",
+      "vote",
+      "change",
+      "national",
+      "forest",
+      "film"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "articles": [
@@ -4611,715 +5384,6 @@
       "cite",
       "announce",
       "history"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "articles": [
-    {
-     "id": "2026-11-28-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "As UN Secretary General's last day approaches, search for his replacement continues",
-     "dek": "The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement. UN watchers worry that there will be little time to get up to speed.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
-     "byline": "Michele Kelemen",
-     "dateLabel": "2026-11-28",
-     "words": 378,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement. UN watchers worry that there will be little time to get up to speed.",
-       "zh": ""
-      },
-      {
-       "en": "It's crunch time for the U.N., as it looks to appoint its next secretary-general. Antonio Guterres is due to step down next month. But after nine rounds of straw polls in the Security Council, there's still no consensus on a successor. Here's NPR's Michele Kelemen.",
-       "zh": ""
-      },
-      {
-       "en": "MICHELE KELEMEN, BYLINE: The Trump administration has been tight-lipped about its preferences for a new secretary-general and had been holding out hope for new candidates to jump in the race. But time is running out, says former U.S. Ambassador Robert Wood.",
-       "zh": ""
-      },
-      {
-       "en": "ROBERT WOOD: I think it's too late, and I'm not sure anybody would want to enter the race at this particular point.",
-       "zh": ""
-      },
-      {
-       "en": "WOOD: Given the turmoil that we have in the world, all these raging wars, the bad need for the U.N. to be reformed, confidence in the U.N. at an all-time low, we need to get this decision right. It has to be the right person.",
-       "zh": ""
-      },
-      {
-       "en": "KELEMEN: Wood sees this mostly as a race between two candidates - Rebeca Grynspan, a former vice president of Costa Rica who's led the U.N.'s Trade and Development Organization, and Italian Argentinian Rafael Grossi, who heads the U.N.'s nuclear watchdog. Guyana's former foreign minister and U.N. ambassador, Carolyn Rodrigues-Burkett, is also in the mix. A former ambassador from the United Arab Emirates, Lana Nusseibeh, is, too, though she's facing opposition from activists because of her country's support for a militia carrying out atrocities in Sudan. Latin American countries also say that this is their region's turn to lead the U.N., according to U.N. traditions of regional rotations.",
-       "zh": ""
-      },
-      {
-       "en": "ELIZABETH COUSENS: It's a confounding process at this point because it is a very strong field.",
-       "zh": ""
-      },
-      {
-       "en": "KELEMEN: That's Elizabeth Cousens, president of the U.N. Foundation, which advocates for a strong U.S. presence at the U.N. In the straw polls, all four of these top candidates have faced opposition from two or more permanent Security Council members. Cousens says it's time for the council to rally behind someone to get the candidate to the General Assembly floor before the year is up.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement.",
-       "forms": [
-        "powers"
-       ]
-      },
-      {
-       "w": "poll",
-       "pos": "n.",
-       "zh": "民意调查",
-       "ex": "But after nine rounds of straw polls in the Security Council, there's still no consensus on a successor.",
-       "forms": [
-        "polls"
-       ]
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "MICHELE KELEMEN, BYLINE: The Trump administration has been tight-lipped about its preferences for a new secretary-general and had been holding out hope for new candidates to jump in the race.",
-       "forms": []
-      },
-      {
-       "w": "candidate",
-       "pos": "n.",
-       "zh": "候选人",
-       "ex": "MICHELE KELEMEN, BYLINE: The Trump administration has been tight-lipped about its preferences for a new secretary-general and had been holding out hope for new candidates to jump in the race.",
-       "forms": [
-        "candidates"
-       ]
-      },
-      {
-       "w": "ambassador",
-       "pos": "n.",
-       "zh": "大使",
-       "ex": "Ambassador Robert Wood.",
-       "forms": []
-      },
-      {
-       "w": "reform",
-       "pos": "n.",
-       "zh": "改革",
-       "ex": "to be reformed, confidence in the U.N.",
-       "forms": [
-        "reformed"
-       ]
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "KELEMEN: Wood sees this mostly as a race between two candidates - Rebeca Grynspan, a former vice president of Costa Rica who's led the U.N.'s Trade and Development Organization, and Italian Argentinian Rafael Grossi, who heads the U.N.'s nuclear watchdog.",
-       "forms": []
-      },
-      {
-       "w": "nuclear",
-       "pos": "adj.",
-       "zh": "核的；核能的",
-       "ex": "KELEMEN: Wood sees this mostly as a race between two candidates - Rebeca Grynspan, a former vice president of Costa Rica who's led the U.N.'s Trade and Development Organization, and Italian Argentinian Rafael Grossi, who heads the U.N.'s nuclear watchdog.",
-       "forms": []
-      },
-      {
-       "w": "foreign",
-       "pos": "adj.",
-       "zh": "外国的",
-       "ex": "Guyana's former foreign minister and U.N.",
-       "forms": []
-      },
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "Guyana's former foreign minister and U.N.",
-       "forms": []
-      },
-      {
-       "w": "opposition",
-       "pos": "n.",
-       "zh": "反对派；反对",
-       "ex": "A former ambassador from the United Arab Emirates, Lana Nusseibeh, is, too, though she's facing opposition from activists because of her country's support for a militia carrying out atrocities in Sudan.",
-       "forms": []
-      },
-      {
-       "w": "activist",
-       "pos": "n.",
-       "zh": "活动家；积极分子",
-       "ex": "A former ambassador from the United Arab Emirates, Lana Nusseibeh, is, too, though she's facing opposition from activists because of her country's support for a militia carrying out atrocities in Sudan.",
-       "forms": [
-        "activists"
-       ]
-      }
-     ],
-     "homeWords": [
-      "power",
-      "poll",
-      "administration",
-      "candidate",
-      "ambassador"
-     ],
-     "keyVocab": [
-      "power",
-      "poll",
-      "administration",
-      "candidate",
-      "ambassador",
-      "reform",
-      "president",
-      "nuclear"
-     ]
-    },
-    {
-     "id": "2026-11-28-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Can luxury save Macy's?",
-     "dek": "Leaving the Macy's flagship store in New York, the Niesig family visiting from Germany sizes up their loot: a pair of sweatpants for mom, a Hurley jacket for dad, Ugg boots for their daughter. Son…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-     "byline": "Alina Selyukh",
-     "dateLabel": "2026-11-28",
-     "words": 281,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Leaving the Macy's flagship store in New York, the Niesig family visiting from Germany sizes up their loot: a pair of sweatpants for mom, a Hurley jacket for dad, Ugg boots for their daughter. Son Mika, 16, is the only one empty-handed.",
-       "zh": ""
-      },
-      {
-       "en": "\"I like zipper hoodies, and there was one zipper from Levi's that was pretty cool,\" he says. \"But in the end, I didn't buy it because it was just a little boring.\"",
-       "zh": ""
-      },
-      {
-       "en": "As Macy's this week celebrates the 100th edition of its Thanksgiving Day Parade, the department store finds itself at a turning point. After years of questionable financial prospects, Macy's is trying to reinvent — as a luxury destination.",
-       "zh": ""
-      },
-      {
-       "en": "The retailer's gambit is to keep its old shoppers while also attracting new customers, who will perhaps pay more for real leather and upscale brands.",
-       "zh": ""
-      },
-      {
-       "en": "Long before the pandemic, Macy's was grappling with America's shrinking middle class — and its own lack of fresh vision.",
-       "zh": ""
-      },
-      {
-       "en": "The department store business, to begin with, has become challenging. Big store space is expensive. Online competition is stiff. Shoppers are increasingly buying directly from their favorite brands.",
-       "zh": ""
-      },
-      {
-       "en": "And Macy's faces its own struggle. The chain is neither a discounter like Kohl's or T.J.Maxx, nor an upscale store like Bergdorf Goodman or Nordstrom. Macy's has languished in between.",
-       "zh": ""
-      },
-      {
-       "en": "\"They were kind of like right in the middle,\" says Michael Prendergast, who advises retailers and brands at the consulting firm Alvarez & Marsal. \"Now over time, that middle tier basically got crushed.\"",
-       "zh": ""
-      },
-      {
-       "en": "When the pandemic hit, store closures had Macy's forecasting an estimated $1.1 billion in losses. Its stock value dropped so low that the company was kicked off the big-league index, the S&P 500.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "Leaving the Macy's flagship store in New York, the Niesig family visiting from Germany sizes up their loot: a pair of sweatpants for mom, a Hurley jacket for dad, Ugg boots for their daughter.",
-       "forms": []
-      },
-      {
-       "w": "financial",
-       "pos": "adj.",
-       "zh": "金融的；财务的",
-       "ex": "After years of questionable financial prospects, Macy's is trying to reinvent — as a luxury destination.",
-       "forms": []
-      },
-      {
-       "w": "customer",
-       "pos": "n.",
-       "zh": "顾客；客户",
-       "ex": "The retailer's gambit is to keep its old shoppers while also attracting new customers, who will perhaps pay more for real leather and upscale brands.",
-       "forms": [
-        "customers"
-       ]
-      },
-      {
-       "w": "pandemic",
-       "pos": "n.",
-       "zh": "大流行病",
-       "ex": "Long before the pandemic, Macy's was grappling with America's shrinking middle class — and its own lack of fresh vision.",
-       "forms": []
-      },
-      {
-       "w": "shrink",
-       "pos": "v.",
-       "zh": "缩小；萎缩",
-       "ex": "Long before the pandemic, Macy's was grappling with America's shrinking middle class — and its own lack of fresh vision.",
-       "forms": [
-        "shrinking"
-       ]
-      },
-      {
-       "w": "challenge",
-       "pos": "n.",
-       "zh": "挑战",
-       "ex": "The department store business, to begin with, has become challenging.",
-       "forms": [
-        "challenging"
-       ]
-      },
-      {
-       "w": "online",
-       "pos": "adj.",
-       "zh": "在线的",
-       "ex": "Online competition is stiff.",
-       "forms": []
-      },
-      {
-       "w": "forecast",
-       "pos": "n.",
-       "zh": "预测；预报",
-       "ex": "\"Now over time, that middle tier basically got crushed.\" When the pandemic hit, store closures had Macy's forecasting an estimated $1.1 billion in losses.",
-       "forms": [
-        "forecasting"
-       ]
-      },
-      {
-       "w": "estimate",
-       "pos": "n.",
-       "zh": "估计；估算",
-       "ex": "\"Now over time, that middle tier basically got crushed.\" When the pandemic hit, store closures had Macy's forecasting an estimated $1.1 billion in losses.",
-       "forms": [
-        "estimated"
-       ]
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "\"Now over time, that middle tier basically got crushed.\" When the pandemic hit, store closures had Macy's forecasting an estimated $1.1 billion in losses.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "family",
-      "financial",
-      "customer",
-      "pandemic",
-      "shrink"
-     ],
-     "keyVocab": [
-      "family",
-      "financial",
-      "customer",
-      "pandemic",
-      "shrink",
-      "challenge",
-      "online",
-      "forecast"
-     ]
-    },
-    {
-     "id": "2026-11-28-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Screen-free tweens try their hand at Dungeons & Dragons",
-     "dek": "Dungeons & Dragons has captivated players for more than 50 years.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-     "byline": "Sequoia Carrillo",
-     "dateLabel": "2026-11-28",
-     "words": 287,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Dungeons & Dragons has captivated players for more than 50 years.",
-       "zh": ""
-      },
-      {
-       "en": "In its early days, some parents complained that the role-playing game kept kids holed up inside for hours at a time. NPR even did a 10-minute piece on it in 1979.",
-       "zh": ""
-      },
-      {
-       "en": "More recently, D&D has come back into popular culture through shows including Stranger Things, a 2023 blockbuster movie and an influx of interest during the COVID-19 lockdowns.",
-       "zh": ""
-      },
-      {
-       "en": "Now, what was once a nerdy pastime has become a screen-free parent's dream — a game that relies on imagination, a role of the dice and in-person communication.",
-       "zh": ""
-      },
-      {
-       "en": "\"It's a great concoction,\" Ted Fair says. He's the (grown-up) Dungeon Master for a group of 9- to 12-year-old kids in Washington Heights in New York. \"When you're able to sit down with … other people and harmonize like that.\"",
-       "zh": ""
-      },
-      {
-       "en": "Fair's group is part of Tweens Without Screens, a parent collective that focuses on providing technology-free activities for kids. They host events like knitting clubs and urban hikes. They have multiple D&D groups that meet monthly.",
-       "zh": ""
-      },
-      {
-       "en": "\"I feel like part of what's kind of fun about it is we're trying to figure it out as we go along,\" said Rose Watson, a 12-year-old member of Fair's D&D crew.",
-       "zh": ""
-      },
-      {
-       "en": "In their most recent session, the group explored a cave and discovered a mysterious egg. Possibly a dragon egg? They didn't get a chance to find out! A low roll of the dice meant that instead of successfully stealing the egg, it crashed into pieces on the floor.",
-       "zh": ""
-      },
-      {
-       "en": "\"It's like painting a picture in your mind,\" said Watson. She likes the in-person nature of the game. \"A big part of it is getting together with other people and friendship and making jokes.\"",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "culture",
-       "pos": "n.",
-       "zh": "文化",
-       "ex": "More recently, D&D has come back into popular culture through shows including Stranger Things, a 2023 blockbuster movie and an influx of interest during the COVID-19 lockdowns.",
-       "forms": []
-      },
-      {
-       "w": "crash",
-       "pos": "n.",
-       "zh": "崩盘；暴跌",
-       "ex": "A low roll of the dice meant that instead of successfully stealing the egg, it crashed into pieces on the floor.",
-       "forms": [
-        "crashed"
-       ]
-      }
-     ],
-     "homeWords": [
-      "culture",
-      "crash"
-     ],
-     "keyVocab": [
-      "culture",
-      "crash"
-     ]
-    },
-    {
-     "id": "2026-11-28-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "EPA testing for lead contamination after lead azide detonation in Iowa",
-     "dek": "The Army detonated the country's stockpile of lead azide. Now EPA teams are testing the soil, air and water for any lead contamination.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6054149/epa-testing-for-lead-contamination-after-lead-azide-detonation-in-iowa",
-     "byline": "A Martínez",
-     "dateLabel": "2026-11-28",
-     "words": 359,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "The Army detonated the country's stockpile of lead azide. Now EPA teams are testing the soil, air and water for any lead contamination.",
-       "zh": ""
-      },
-      {
-       "en": "Federal scientists are testing the air, soil and water in eastern Iowa for lead contamination. The Army detonated thousands of pounds of lead azide on Wednesday. That's the stuff bombs are made with. The Army said it was unstable and a controlled explosion would've been the only way to get rid of it.",
-       "zh": ""
-      },
-      {
-       "en": "Iowa Public Radio's Eliza Billingham is now with us. So, Eliza, let's start with the explosion itself and why the Army is calling it a success.",
-       "zh": ""
-      },
-      {
-       "en": "ELIZA BILLINGHAM, BYLINE: Of course. The detonation took place at the Iowa Army Ammunition Plant in Middletown, Iowa, and the major concern around this detonation was how much lead would be released in the air when this lead azide exploded. The Army worked to mitigate the explosion. The barrels were already underground, and then those bunkers were covered with tarps, water, and particle-collecting foam. And the EPA has been running tests ever since the explosion, and so far, it has not found any lead in the air. Shortly after the detonation, Major General Eric Shirley said the results exceeded his expectations.",
-       "zh": ""
-      },
-      {
-       "en": "ERIC SHIRLEY: Every indication is that all of the munitions that were employed absolutely reduced the lead azide threat.",
-       "zh": ""
-      },
-      {
-       "en": "MARTÍNEZ: All right. So tell us about the testing that's going on. How's it happening?",
-       "zh": ""
-      },
-      {
-       "en": "BILLINGHAM: The EPA says it has about 300 people sampling the air, ground and nearby surface water for lead contamination. Lead is dangerous because it's a neurotoxin. It's especially dangerous to children and people who are pregnant because of how it can inhibit childhood development. The EPA has set legal limits for how much lead can be on windowsills and floors of houses, for example, so it and the Army are watching for lead levels on surfaces near the detonation zone to see if they exceed those limits, but so far, the EPA says its measurements haven't shown any lead dust.",
-       "zh": ""
-      },
-      {
-       "en": "MARTÍNEZ: Now, what's been the reaction from residents? Because - I don't know - I'd be worried if I were there.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "stockpile",
-       "pos": "v.",
-       "zh": "囤积；储备",
-       "ex": "The Army detonated the country's stockpile of lead azide.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "Now EPA teams are testing the soil, air and water for any lead contamination.",
-       "forms": []
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Federal scientists are testing the air, soil and water in eastern Iowa for lead contamination.",
-       "forms": []
-      },
-      {
-       "w": "scientist",
-       "pos": "n.",
-       "zh": "科学家",
-       "ex": "Federal scientists are testing the air, soil and water in eastern Iowa for lead contamination.",
-       "forms": [
-        "scientists"
-       ]
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "Iowa Public Radio's Eliza Billingham is now with us.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "The detonation took place at the Iowa Army Ammunition Plant in Middletown, Iowa, and the major concern around this detonation was how much lead would be released in the air when this lead azide exploded.",
-       "forms": []
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "Shortly after the detonation, Major General Eric Shirley said the results exceeded his expectations.",
-       "forms": [
-        "results"
-       ]
-      },
-      {
-       "w": "exceed",
-       "pos": "v.",
-       "zh": "超过",
-       "ex": "Shortly after the detonation, Major General Eric Shirley said the results exceeded his expectations.",
-       "forms": [
-        "exceeded"
-       ]
-      },
-      {
-       "w": "threat",
-       "pos": "n.",
-       "zh": "威胁",
-       "ex": "ERIC SHIRLEY: Every indication is that all of the munitions that were employed absolutely reduced the lead azide threat.",
-       "forms": []
-      },
-      {
-       "w": "level",
-       "pos": "n.",
-       "zh": "水平；层级",
-       "ex": "The EPA has set legal limits for how much lead can be on windowsills and floors of houses, for example, so it and the Army are watching for lead levels on surfaces near the detonation zone to see if they exceed those limits, but so far, the EPA says its measurements haven't shown any lead dust.",
-       "forms": [
-        "levels"
-       ]
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "MARTÍNEZ: Now, what's been the reaction from residents?",
-       "forms": [
-        "residents"
-       ]
-      }
-     ],
-     "homeWords": [
-      "stockpile",
-      "water",
-      "federal",
-      "scientist",
-      "public"
-     ],
-     "keyVocab": [
-      "stockpile",
-      "water",
-      "federal",
-      "scientist",
-      "public",
-      "plant",
-      "result",
-      "exceed"
-     ]
-    },
-    {
-     "id": "2026-11-28-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Contrary to popular belief, foot traffic and spending at malls is up",
-     "dek": "This is the biggest shopping weekend for the American mall, which — despite widespread belief to the contrary — is not dying. One reason? Teens and tweens have rediscovered the hangout.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/27/nx-s1-6026490/contrary-to-popular-belief-foot-traffic-and-spending-at-malls-is-up",
-     "byline": "Alina Selyukh",
-     "dateLabel": "2026-11-28",
-     "words": 313,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "This is the biggest shopping weekend for the American mall, which — despite widespread belief to the contrary — is not dying. One reason? Teens and tweens have rediscovered the hangout.",
-       "zh": ""
-      },
-      {
-       "en": "Today, the day after Thanksgiving, is the biggest shopping day of the year. It is a huge day for American malls. Now, you might be thinking, aren't shopping malls dying out? NPR's retail correspondent Alina Selyukh gets this question a lot.",
-       "zh": ""
-      },
-      {
-       "en": "ALINA SELYUKH, BYLINE: The idea of ailing malls comes up constantly. I was recently interviewing holiday shoppers in Manhattan, talking to cousins Chelsea Bates and Sawyer Hunley, visiting from Tennessee, and they brought it up.",
-       "zh": ""
-      },
-      {
-       "en": "SELYUKH: And of course, like any conventional wisdom, there is truth to it. Lots of malls have died, says Michael Brown, who advises retailers at Carney Consulting.",
-       "zh": ""
-      },
-      {
-       "en": "SELYUKH: Because they were small, outdated, boring. But here's what's also happening. Shopping malls today are one of the most valuable property types of all commercial real estate. Last month, visits to indoor malls increased 4% from a year ago, according to foot traffic tracking firm Placer.ai. Visits to outdoor malls grew almost 6%.",
-       "zh": ""
-      },
-      {
-       "en": "BROWN: Malls are not dying. The moles are alive and prospering.",
-       "zh": ""
-      },
-      {
-       "en": "SELYUKH: Even if we're far from their heyday. That was in the '80s and the '90s, when any teenager would tell you it was the place to go. America had built so much retail space, more than any other country, and that became an expensive problem when people began to shop on the internet. Add to that the 2008 recession, then came the fallout from private equity buying up so many retailers, then the COVID pandemic. This long shake-up claimed legendary victims, like Sears and Toys \"R\" Us and Forever 21. The American Mall was gutted.",
-       "zh": ""
-      },
-      {
-       "en": "MOLLY MORGAN: I stopped coming, I think, a lot to do in part with the department stores closing.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "widespread",
-       "pos": "adj.",
-       "zh": "广泛的；普遍的",
-       "ex": "This is the biggest shopping weekend for the American mall, which — despite widespread belief to the contrary — is not dying.",
-       "forms": []
-      },
-      {
-       "w": "reason",
-       "pos": "n.",
-       "zh": "原因；理由",
-       "ex": "One reason?",
-       "forms": []
-      },
-      {
-       "w": "retail",
-       "pos": "n.",
-       "zh": "零售",
-       "ex": "NPR's retail correspondent Alina Selyukh gets this question a lot.",
-       "forms": []
-      },
-      {
-       "w": "interview",
-       "pos": "n.",
-       "zh": "采访；面试",
-       "ex": "I was recently interviewing holiday shoppers in Manhattan, talking to cousins Chelsea Bates and Sawyer Hunley, visiting from Tennessee, and they brought it up.",
-       "forms": [
-        "interviewing"
-       ]
-      },
-      {
-       "w": "conventional",
-       "pos": "adj.",
-       "zh": "传统的；常规的",
-       "ex": "SELYUKH: And of course, like any conventional wisdom, there is truth to it.",
-       "forms": []
-      },
-      {
-       "w": "increase",
-       "pos": "v.",
-       "zh": "增加",
-       "ex": "Last month, visits to indoor malls increased 4% from a year ago, according to foot traffic tracking firm Placer.ai.",
-       "forms": [
-        "increased"
-       ]
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "America had built so much retail space, more than any other country, and that became an expensive problem when people began to shop on the internet.",
-       "forms": []
-      },
-      {
-       "w": "internet",
-       "pos": "n.",
-       "zh": "互联网",
-       "ex": "America had built so much retail space, more than any other country, and that became an expensive problem when people began to shop on the internet.",
-       "forms": []
-      },
-      {
-       "w": "recession",
-       "pos": "n.",
-       "zh": "经济衰退",
-       "ex": "Add to that the 2008 recession, then came the fallout from private equity buying up so many retailers, then the COVID pandemic.",
-       "forms": []
-      },
-      {
-       "w": "private",
-       "pos": "adj.",
-       "zh": "私人的；私营的",
-       "ex": "Add to that the 2008 recession, then came the fallout from private equity buying up so many retailers, then the COVID pandemic.",
-       "forms": []
-      },
-      {
-       "w": "equity",
-       "pos": "n.",
-       "zh": "股权；股票",
-       "ex": "Add to that the 2008 recession, then came the fallout from private equity buying up so many retailers, then the COVID pandemic.",
-       "forms": []
-      },
-      {
-       "w": "pandemic",
-       "pos": "n.",
-       "zh": "大流行病",
-       "ex": "Add to that the 2008 recession, then came the fallout from private equity buying up so many retailers, then the COVID pandemic.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "widespread",
-      "reason",
-      "retail",
-      "interview",
-      "conventional"
-     ],
-     "keyVocab": [
-      "widespread",
-      "reason",
-      "retail",
-      "interview",
-      "conventional",
-      "increase",
-      "problem",
-      "internet"
      ]
     }
    ]
