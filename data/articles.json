@@ -1,6 +1,782 @@
 {
- "updated": "2026-12-06T07:55:35.517448+00:00",
+ "updated": "2026-12-07T08:48:44.179151+00:00",
  "days": [
+  {
+   "date": "2026-12-07",
+   "articles": [
+    {
+     "id": "2026-12-07-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Israel's Gadi Eisenkot announces formation of government",
+     "dek": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "byline": "Daniel Estrin",
+     "dateLabel": "2026-12-07",
+     "words": 524,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+       "zh": ""
+      },
+      {
+       "en": "Israeli opposition leader Gadi Eisenkot says he has secured enough support to form a new government that would end Benjamin Netanyahu's time as prime minister. With just hours remaining before a midnight deadline, Eisenkot called Israel's president to say he had the numbers to put together a governing coalition.",
+       "zh": ""
+      },
+      {
+       "en": "CONTRERAS: In a video statement, Eisenkot said Israel's current leadership is, quote, \"dangerous. It cannot continue. It's time to pull the emergency brakes.\" NPR's Daniel Estrin has the latest. Welcome.",
+       "zh": ""
+      },
+      {
+       "en": "CONTRERAS: OK. This seems like a dramatic moment in Israeli politics. Explain what just happened.",
+       "zh": ""
+      },
+      {
+       "en": "ESTRIN: It is very dramatic. Center-right leader Gadi Eisenkot called up Israel's president and said that he had succeeded in reaching enough deals with other parties to be able to form a governing coalition. And he calls it an emergency government because it is a slim minority coalition of just 47 lawmakers in a 120-seat Parliament. So it's not the broader, more stable kind of coalition that he would like. But it's an emergency in another way, he says in a video, very blunt, that it's necessary to form a new government in Israel because he called it a time of emergency. And without naming Netanyahu, he strongly suggested that it was Netanyahu who is seeking, in recent weeks, to attack Iran in order to help him retain power and stay in office.",
+       "zh": ""
+      },
+      {
+       "en": "So what happens next is that Israel's Parliament will be holding a vote of confidence in a matter of days, likely on Wednesday, and it is expected to pass a vote to support this new governing coalition. And that day, the government would be sworn in, and Eisenkot would become Israel's next prime minister replacing Netanyahu. He would be the leader of the opposition.",
+       "zh": ""
+      },
+      {
+       "en": "CONTRERAS: Tell us what kind of new Israeli government is being formed with this.",
+       "zh": ""
+      },
+      {
+       "en": "ESTRIN: It's actually not finalized. So far, Eisenkot's government is this slim minority coalition made up of the core group of Jewish opposition parties. This is a very diverse group. There are leftists. There's the center right. There's the hard right. And Eisenkot is holding negotiations with another party, an ultra-Orthodox Jewish party, for them to join the government by the time it's sworn in in a matter of days or even sometime later. The ultra-Orthodox party's one condition for joining the government is they want to ensure that young, ultra-Orthodox, devout, religious men can be exempted from Israeli military service, and Eisenkot is offering them a deal that they're now considering.",
+       "zh": ""
+      },
+      {
+       "en": "What's also interesting, Felix, is that Arab parties representing Palestinian citizens of Israel are going to be supporting this emerging government. They're going to be preventing votes of no confidence. And Netanyahu, tonight, called this emerging government supported by, quote, \"enemies of the state.\" He's referring to those Arab parties. And this is part of Netanyahu's campaign of late - delegitimizing Arab citizens and their elected officials. He is vowing to do everything he can to bring down Eisenkot's government.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+       "forms": []
+      },
+      {
+       "w": "coalition",
+       "pos": "n.",
+       "zh": "联合政府；联盟",
+       "ex": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+       "forms": []
+      },
+      {
+       "w": "minister",
+       "pos": "n.",
+       "zh": "部长；大臣",
+       "ex": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+       "forms": []
+      },
+      {
+       "w": "opposition",
+       "pos": "n.",
+       "zh": "反对派；反对",
+       "ex": "Israeli opposition leader Gadi Eisenkot says he has secured enough support to form a new government that would end Benjamin Netanyahu's time as prime minister.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "Israeli opposition leader Gadi Eisenkot says he has secured enough support to form a new government that would end Benjamin Netanyahu's time as prime minister.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "Israeli opposition leader Gadi Eisenkot says he has secured enough support to form a new government that would end Benjamin Netanyahu's time as prime minister.",
+       "forms": [
+        "supported",
+        "supporting"
+       ]
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "With just hours remaining before a midnight deadline, Eisenkot called Israel's president to say he had the numbers to put together a governing coalition.",
+       "forms": [
+        "numbers"
+       ]
+      },
+      {
+       "w": "statement",
+       "pos": "n.",
+       "zh": "声明；陈述",
+       "ex": "CONTRERAS: In a video statement, Eisenkot said Israel's current leadership is, quote, \"dangerous.",
+       "forms": []
+      },
+      {
+       "w": "dramatic",
+       "pos": "adj.",
+       "zh": "戏剧性的；巨大的",
+       "ex": "This seems like a dramatic moment in Israeli politics.",
+       "forms": []
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "Explain what just happened.",
+       "forms": []
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "Center-right leader Gadi Eisenkot called up Israel's president and said that he had succeeded in reaching enough deals with other parties to be able to form a governing coalition.",
+       "forms": [
+        "parties"
+       ]
+      },
+      {
+       "w": "minority",
+       "pos": "n.",
+       "zh": "少数；少数族裔",
+       "ex": "And he calls it an emergency government because it is a slim minority coalition of just 47 lawmakers in a 120-seat Parliament.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "president",
+      "coalition",
+      "minister",
+      "opposition",
+      "leader"
+     ],
+     "keyVocab": [
+      "president",
+      "coalition",
+      "minister",
+      "opposition",
+      "leader",
+      "support",
+      "number",
+      "statement"
+     ]
+    },
+    {
+     "id": "2026-12-07-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Legendary investor Warren Buffett dies",
+     "dek": "Warren Buffett, the man called the world's greatest investor and the \"Oracle of Omaha,\" died on Tuesday the age of 96.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+     "byline": "Maria Aspan",
+     "dateLabel": "2026-12-07",
+     "words": 360,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Warren Buffett, the man called the world's greatest investor and the \"Oracle of Omaha,\" died on Tuesday the age of 96.",
+       "zh": ""
+      },
+      {
+       "en": "Berkshire Hathaway, the company that he helped build over decades, announced his death in a statement.",
+       "zh": ""
+      },
+      {
+       "en": "During his long career, Buffett amassed a fortune and became one of the most powerful men in business and Wall Street along with his longtime partner Charlie Munger, who died in 2023. He spent six decades running Berkshire Hathaway, a once-failing textile business that's now one of the world's largest companies. He only stepped down as CEO at the end of 2025, at age 95 and as chair earlier this year.",
+       "zh": ""
+      },
+      {
+       "en": "But until the end, Buffett remained an unpretentious son of Omaha, Nebraska, who arranged to give away much of his fortune before he died.",
+       "zh": ""
+      },
+      {
+       "en": "Unlike other business legends such as Henry Ford or Steve Jobs, Buffett never invented anything. He didn't change how people played, or worked, or moved around. He simply made money — and a lot of it.",
+       "zh": ""
+      },
+      {
+       "en": "Buffett was an extraordinarily astute stock picker who took over Berkshire Hathaway in 1965 and turned it into a conglomerate. Today it's one of the largest companies in the world, operating businesses ranging from insurance and railroads to Dairy Queen and Duracell batteries. It's also a powerful investor in other companies, owning shares in Coca-Cola, Apple, American Express, and other big businesses.",
+       "zh": ""
+      },
+      {
+       "en": "\"Because of its breadth and its depth … it really is sort of a microcosm for the broader economy,\" Cathy Seifert, an analyst who covers Berkshire for CFRA Research, told NPR last year.",
+       "zh": ""
+      },
+      {
+       "en": "Soon he became world-famous — but Buffett typically downplayed his success. He said he was simply in the right place at the right time.",
+       "zh": ""
+      },
+      {
+       "en": "\"When I was born in 1930, the odds were fifty-to-one against me even being born in the United States, and I was lucky enough to be born here,\" Buffett once said. \"I was lucky enough to be born with a talent — capital allocation — that's worth a whole lot of money in this economy, but it wouldn't be worth much in Bangladesh and it wouldn't have been worth much 300 years ago.\"",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "investor",
+       "pos": "n.",
+       "zh": "投资者",
+       "ex": "Warren Buffett, the man called the world's greatest investor and the \"Oracle of Omaha,\" died on Tuesday the age of 96.",
+       "forms": []
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "Berkshire Hathaway, the company that he helped build over decades, announced his death in a statement.",
+       "forms": [
+        "announced"
+       ]
+      },
+      {
+       "w": "statement",
+       "pos": "n.",
+       "zh": "声明；陈述",
+       "ex": "Berkshire Hathaway, the company that he helped build over decades, announced his death in a statement.",
+       "forms": []
+      },
+      {
+       "w": "career",
+       "pos": "n.",
+       "zh": "职业；生涯",
+       "ex": "During his long career, Buffett amassed a fortune and became one of the most powerful men in business and Wall Street along with his longtime partner Charlie Munger, who died in 2023.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "He didn't change how people played, or worked, or moved around.",
+       "forms": []
+      },
+      {
+       "w": "battery",
+       "pos": "n.",
+       "zh": "电池",
+       "ex": "Today it's one of the largest companies in the world, operating businesses ranging from insurance and railroads to Dairy Queen and Duracell batteries.",
+       "forms": [
+        "batteries"
+       ]
+      },
+      {
+       "w": "economy",
+       "pos": "n.",
+       "zh": "经济",
+       "ex": "\"Because of its breadth and its depth … it really is sort of a microcosm for the broader economy,\" Cathy Seifert, an analyst who covers Berkshire for CFRA Research, told NPR last year.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "\"Because of its breadth and its depth … it really is sort of a microcosm for the broader economy,\" Cathy Seifert, an analyst who covers Berkshire for CFRA Research, told NPR last year.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "investor",
+      "announce",
+      "statement",
+      "career",
+      "change"
+     ],
+     "keyVocab": [
+      "investor",
+      "announce",
+      "statement",
+      "career",
+      "change",
+      "battery",
+      "economy",
+      "research"
+     ]
+    },
+    {
+     "id": "2026-12-07-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Inside a tech rehab center",
+     "dek": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist, about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
+     "byline": "Felix Contreras",
+     "dateLabel": "2026-12-07",
+     "words": 530,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist, about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
+       "zh": ""
+      },
+      {
+       "en": "Do you feel addicted to your tech? If so, you're not alone. In fact, there's a niche industry emerging to deal with it - tech rehab centers. Now, these are places that offer people the opportunity to disconnect from their devices and to deal with the underlying issues that may be driving their addiction. Caitlin Talbot recently visited one. She's the digital culture correspondent for The Economist and joins us now to talk about what she saw. Caitlin, welcome.",
+       "zh": ""
+      },
+      {
+       "en": "CONTRERAS: OK. We should be clear that tech addiction isn't an official diagnosis, but you spoke with practitioners who help people deal with unhealthy tech habits. How do they define tech addiction?",
+       "zh": ""
+      },
+      {
+       "en": "TALBOT: Yes. So it's not something that's currently listed in the kind of big diagnostic manuals, as you mentioned. But they think about it in a kind of surprisingly simple way. And that's if technology is harming your quality of life, you might need some help. They use, you know, the four C's, which are used to diagnose other addictions, which are compulsive use, cravings, continued use despite consequences and a loss of control. One of the clients that I met at the tech rehab was using his phone and his computer for 16 to 20 hours a day. So this is a really severe and extreme addiction, which can have really negative impacts.",
+       "zh": ""
+      },
+      {
+       "en": "CONTRERAS: Are there key signs that they look for to assess if someone has it that isn't so extreme - the one you just indicated?",
+       "zh": ""
+      },
+      {
+       "en": "TALBOT: So there are various tests and assessments, and there's one on, you know, the Omega's website, which asks things like, do you sleep with your phone under your pillow? Do you feel that you can't leave it? So there are various signs. But I think that what they are looking for, really, is if someone feels that tech is stopping them from continuing a healthy and normal life.",
+       "zh": ""
+      },
+      {
+       "en": "CONTRERAS: So you mentioned Omega, that would be the Omega Recovery, a facility that you visited. Tell us a little bit more about it.",
+       "zh": ""
+      },
+      {
+       "en": "TALBOT: Yes. So I visited Omega Recovery. It's one of the first to specialize in tech and kind of the complex issues that arise from it. So it's in Austin in Texas, and it has a kind of relaxed, clinical feel. There are murals of mountains on the walls. There's fish tanks. There are quotes like, find your bliss. When I was there, I met various clients. There was mostly young men when I was visiting, and they do say they see this a lot. There was one young woman, as well. And, you know, you'll see the clients doing various what the therapists call tech-free activities, staying off the devices, detoxing. And in therapy rooms, you know, with the lights turned low and the chairs in a circle, they're discussing, you know, staying sober from tech and relapsing and using kind of language that you might not expect to be used around technology.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "device",
+       "pos": "n.",
+       "zh": "设备；装置",
+       "ex": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist, about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
+       "forms": [
+        "devices"
+       ]
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "In fact, there's a niche industry emerging to deal with it - tech rehab centers.",
+       "forms": []
+      },
+      {
+       "w": "emerge",
+       "pos": "v.",
+       "zh": "出现；浮现",
+       "ex": "In fact, there's a niche industry emerging to deal with it - tech rehab centers.",
+       "forms": [
+        "emerging"
+       ]
+      },
+      {
+       "w": "opportunity",
+       "pos": "n.",
+       "zh": "机会",
+       "ex": "Now, these are places that offer people the opportunity to disconnect from their devices and to deal with the underlying issues that may be driving their addiction.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "Now, these are places that offer people the opportunity to disconnect from their devices and to deal with the underlying issues that may be driving their addiction.",
+       "forms": [
+        "issues"
+       ]
+      },
+      {
+       "w": "digital",
+       "pos": "adj.",
+       "zh": "数字的",
+       "ex": "She's the digital culture correspondent for The Economist and joins us now to talk about what she saw.",
+       "forms": []
+      },
+      {
+       "w": "culture",
+       "pos": "n.",
+       "zh": "文化",
+       "ex": "She's the digital culture correspondent for The Economist and joins us now to talk about what she saw.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "We should be clear that tech addiction isn't an official diagnosis, but you spoke with practitioners who help people deal with unhealthy tech habits.",
+       "forms": []
+      },
+      {
+       "w": "diagnosis",
+       "pos": "n.",
+       "zh": "诊断",
+       "ex": "We should be clear that tech addiction isn't an official diagnosis, but you spoke with practitioners who help people deal with unhealthy tech habits.",
+       "forms": []
+      },
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "And that's if technology is harming your quality of life, you might need some help.",
+       "forms": []
+      },
+      {
+       "w": "severe",
+       "pos": "adj.",
+       "zh": "严重的；严峻的",
+       "ex": "So this is a really severe and extreme addiction, which can have really negative impacts.",
+       "forms": []
+      },
+      {
+       "w": "impact",
+       "pos": "n.",
+       "zh": "影响；冲击",
+       "ex": "So this is a really severe and extreme addiction, which can have really negative impacts.",
+       "forms": [
+        "impacts"
+       ]
+      }
+     ],
+     "homeWords": [
+      "device",
+      "industry",
+      "emerge",
+      "opportunity",
+      "issue"
+     ],
+     "keyVocab": [
+      "device",
+      "industry",
+      "emerge",
+      "opportunity",
+      "issue",
+      "digital",
+      "culture",
+      "official"
+     ]
+    },
+    {
+     "id": "2026-12-07-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "EPA testing for lead contamination after lead azide detonation in Iowa",
+     "dek": "The Army detonated the country's stockpile of lead azide. Now EPA teams are testing the soil, air and water for any lead contamination.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6054149/epa-testing-for-lead-contamination-after-lead-azide-detonation-in-iowa",
+     "byline": "A Martínez",
+     "dateLabel": "2026-12-07",
+     "words": 359,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "The Army detonated the country's stockpile of lead azide. Now EPA teams are testing the soil, air and water for any lead contamination.",
+       "zh": ""
+      },
+      {
+       "en": "Federal scientists are testing the air, soil and water in eastern Iowa for lead contamination. The Army detonated thousands of pounds of lead azide on Wednesday. That's the stuff bombs are made with. The Army said it was unstable and a controlled explosion would've been the only way to get rid of it.",
+       "zh": ""
+      },
+      {
+       "en": "Iowa Public Radio's Eliza Billingham is now with us. So, Eliza, let's start with the explosion itself and why the Army is calling it a success.",
+       "zh": ""
+      },
+      {
+       "en": "ELIZA BILLINGHAM, BYLINE: Of course. The detonation took place at the Iowa Army Ammunition Plant in Middletown, Iowa, and the major concern around this detonation was how much lead would be released in the air when this lead azide exploded. The Army worked to mitigate the explosion. The barrels were already underground, and then those bunkers were covered with tarps, water, and particle-collecting foam. And the EPA has been running tests ever since the explosion, and so far, it has not found any lead in the air. Shortly after the detonation, Major General Eric Shirley said the results exceeded his expectations.",
+       "zh": ""
+      },
+      {
+       "en": "ERIC SHIRLEY: Every indication is that all of the munitions that were employed absolutely reduced the lead azide threat.",
+       "zh": ""
+      },
+      {
+       "en": "MARTÍNEZ: All right. So tell us about the testing that's going on. How's it happening?",
+       "zh": ""
+      },
+      {
+       "en": "BILLINGHAM: The EPA says it has about 300 people sampling the air, ground and nearby surface water for lead contamination. Lead is dangerous because it's a neurotoxin. It's especially dangerous to children and people who are pregnant because of how it can inhibit childhood development. The EPA has set legal limits for how much lead can be on windowsills and floors of houses, for example, so it and the Army are watching for lead levels on surfaces near the detonation zone to see if they exceed those limits, but so far, the EPA says its measurements haven't shown any lead dust.",
+       "zh": ""
+      },
+      {
+       "en": "MARTÍNEZ: Now, what's been the reaction from residents? Because - I don't know - I'd be worried if I were there.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "stockpile",
+       "pos": "v.",
+       "zh": "囤积；储备",
+       "ex": "The Army detonated the country's stockpile of lead azide.",
+       "forms": []
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Now EPA teams are testing the soil, air and water for any lead contamination.",
+       "forms": []
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "Federal scientists are testing the air, soil and water in eastern Iowa for lead contamination.",
+       "forms": []
+      },
+      {
+       "w": "scientist",
+       "pos": "n.",
+       "zh": "科学家",
+       "ex": "Federal scientists are testing the air, soil and water in eastern Iowa for lead contamination.",
+       "forms": [
+        "scientists"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "Iowa Public Radio's Eliza Billingham is now with us.",
+       "forms": []
+      },
+      {
+       "w": "plant",
+       "pos": "n.",
+       "zh": "工厂；植物",
+       "ex": "The detonation took place at the Iowa Army Ammunition Plant in Middletown, Iowa, and the major concern around this detonation was how much lead would be released in the air when this lead azide exploded.",
+       "forms": []
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "Shortly after the detonation, Major General Eric Shirley said the results exceeded his expectations.",
+       "forms": [
+        "results"
+       ]
+      },
+      {
+       "w": "exceed",
+       "pos": "v.",
+       "zh": "超过",
+       "ex": "Shortly after the detonation, Major General Eric Shirley said the results exceeded his expectations.",
+       "forms": [
+        "exceeded"
+       ]
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "ERIC SHIRLEY: Every indication is that all of the munitions that were employed absolutely reduced the lead azide threat.",
+       "forms": []
+      },
+      {
+       "w": "level",
+       "pos": "n.",
+       "zh": "水平；层级",
+       "ex": "The EPA has set legal limits for how much lead can be on windowsills and floors of houses, for example, so it and the Army are watching for lead levels on surfaces near the detonation zone to see if they exceed those limits, but so far, the EPA says its measurements haven't shown any lead dust.",
+       "forms": [
+        "levels"
+       ]
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "MARTÍNEZ: Now, what's been the reaction from residents?",
+       "forms": [
+        "residents"
+       ]
+      }
+     ],
+     "homeWords": [
+      "stockpile",
+      "water",
+      "federal",
+      "scientist",
+      "public"
+     ],
+     "keyVocab": [
+      "stockpile",
+      "water",
+      "federal",
+      "scientist",
+      "public",
+      "plant",
+      "result",
+      "exceed"
+     ]
+    },
+    {
+     "id": "2026-12-07-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "It's not easy being Mr. Darcy",
+     "dek": "When, in the original book, Pride and Prejudice's Mr. Darcy finally declares his love to Lizzie in his first (terrible) proposal, Jane Austen withholds most of his words. He begins with, \"In vain…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/05/nx-s1-6065799/netflix-pride-and-prejudice-review",
+     "byline": "Linda Holmes",
+     "dateLabel": "2026-12-07",
+     "words": 614,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "When, in the original book, Pride and Prejudice's Mr. Darcy finally declares his love to Lizzie in his first (terrible) proposal, Jane Austen withholds most of his words. He begins with, \"In vain I have struggled. It will not do. My feelings will not be repressed. You must allow me to tell you how ardently I admire and love you.\" And then Austen describes the proposal through Lizzie's eyes, saying, \"the avowal of all that he felt, and had long felt for her, immediately followed.\"",
+       "zh": ""
+      },
+      {
+       "en": "Think about what a wild choice this is: A character finally releases a gush of feelings that are crucial to the story, but you don't actually tell the reader what he said.",
+       "zh": ""
+      },
+      {
+       "en": "Netflix's brings Jane Austen's 'Pride & Prejudice' to streaming with new adaptation",
+       "zh": ""
+      },
+      {
+       "en": "The resonance of this story — one that a lot of people would consider a classic romance, just remade by Netflix as a six-episode series — necessarily involves much that goes unsaid. And one of the reasons why Darcy is a challenge to get right in an adaptation is that his feelings are so opaque for so long in the book. Not just to Lizzie Bennet, but even to the reader. For any adaptation of Pride and Prejudice to work, you have to first believe that Darcy has passionate feelings he is repressing. A convincing Pride and Prejudice adaptation comes down to a convincing Darcy.",
+       "zh": ""
+      },
+      {
+       "en": "Actors who play him have dealt with Darcy's reticence in different ways. What made Colin Firth such a good Darcy in the 1995 BBC series is that he is an excellent smolderer. Watching him in the first part of the story, his frustration is evident, but so are some fantastic gazes at Lizzie that betray his feelings. In Joe Wright's 2005 film, Matthew Macfadyen goes in a more emo direction, considerably less stoic and irritated than Firth's Darcy, but more awash in misery over his unwelcome emotions.",
+       "zh": ""
+      },
+      {
+       "en": "As it turns out, while the Netflix adaptation has some things to recommend it, this is where it falls short. While Jack Lowden has been so good and so expressive in other things, including Slow Horses, his take on Darcy is so reserved that he ends up falling a little flat. There's no real spark to his interactions with Lizzie until the very end.",
+       "zh": ""
+      },
+      {
+       "en": "In the new adaptation, Jack Lowden's Darcy offers that initial proposal with none of the genuine irritation of Firth's and none of the pitiable trembling of Macfadyen's. He keeps it brief and says at one point, \"Your family are not the people I ever imagined I'd find myself regarding as intimate connections,\" and then chuckles, almost as if he kind of likes them, in spite of himself. It's a more straightforward, less off-putting way for Darcy to behave, and a less brutal insult, but he doesn't quite seem overwhelmed with emotion as much as he is getting over an ordinary bout of nerves. And so Emma Corrin's Lizzie swatting away the proposal, infuriated, doesn't land the same way, either.",
+       "zh": ""
+      },
+      {
+       "en": "By the time Darcy and Lizzie find their way to a more conventional romantic conclusion in the last episode — again, one that, in its specifics, writer Dolly Alderton created for this adaptation — Lowden finds his feet. When he's able to say to Lizzie, \"I would not alter a single thing about you,\" and then kiss her, he does seem romantic, and he does seem dashing. After they marry, Lizzie and Darcy have a scene lying on the roof of her house, looking up at the sky, and it's very sweet, even if it doesn't seem to entirely belong in this series given its tone up to this point.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "You must allow me to tell you how ardently I admire and love you.\" And then Austen describes the proposal through Lizzie's eyes, saying, \"the avowal of all that he felt, and had long felt for her, immediately followed.\" Think about what a wild choice this is: A character finally releases a gush of feelings that are crucial to the story, but you don't actually tell the reader what he said.",
+       "forms": [
+        "describes"
+       ]
+      },
+      {
+       "w": "crucial",
+       "pos": "adj.",
+       "zh": "至关重要的",
+       "ex": "You must allow me to tell you how ardently I admire and love you.\" And then Austen describes the proposal through Lizzie's eyes, saying, \"the avowal of all that he felt, and had long felt for her, immediately followed.\" Think about what a wild choice this is: A character finally releases a gush of feelings that are crucial to the story, but you don't actually tell the reader what he said.",
+       "forms": []
+      },
+      {
+       "w": "streaming",
+       "pos": "n.",
+       "zh": "流媒体",
+       "ex": "Netflix's brings Jane Austen's 'Pride & Prejudice' to streaming with new adaptation The resonance of this story — one that a lot of people would consider a classic romance, just remade by Netflix as a six-episode series — necessarily involves much that goes unsaid.",
+       "forms": []
+      },
+      {
+       "w": "adaptation",
+       "pos": "n.",
+       "zh": "改编；适应",
+       "ex": "Netflix's brings Jane Austen's 'Pride & Prejudice' to streaming with new adaptation The resonance of this story — one that a lot of people would consider a classic romance, just remade by Netflix as a six-episode series — necessarily involves much that goes unsaid.",
+       "forms": []
+      },
+      {
+       "w": "reason",
+       "pos": "n.",
+       "zh": "原因；理由",
+       "ex": "And one of the reasons why Darcy is a challenge to get right in an adaptation is that his feelings are so opaque for so long in the book.",
+       "forms": [
+        "reasons"
+       ]
+      },
+      {
+       "w": "challenge",
+       "pos": "n.",
+       "zh": "挑战",
+       "ex": "And one of the reasons why Darcy is a challenge to get right in an adaptation is that his feelings are so opaque for so long in the book.",
+       "forms": []
+      },
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "Actors who play him have dealt with Darcy's reticence in different ways.",
+       "forms": [
+        "actors"
+       ]
+      },
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "In Joe Wright's 2005 film, Matthew Macfadyen goes in a more emo direction, considerably less stoic and irritated than Firth's Darcy, but more awash in misery over his unwelcome emotions.",
+       "forms": []
+      },
+      {
+       "w": "fall",
+       "pos": "n.",
+       "zh": "下降；下跌",
+       "ex": "As it turns out, while the Netflix adaptation has some things to recommend it, this is where it falls short.",
+       "forms": [
+        "falling",
+        "falls"
+       ]
+      },
+      {
+       "w": "spark",
+       "pos": "v.",
+       "zh": "引发；点燃",
+       "ex": "There's no real spark to his interactions with Lizzie until the very end.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "He keeps it brief and says at one point, \"Your family are not the people I ever imagined I'd find myself regarding as intimate connections,\" and then chuckles, almost as if he kind of likes them, in spite of himself.",
+       "forms": []
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "And so Emma Corrin's Lizzie swatting away the proposal, infuriated, doesn't land the same way, either.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "describe",
+      "crucial",
+      "streaming",
+      "adaptation",
+      "reason"
+     ],
+     "keyVocab": [
+      "describe",
+      "crucial",
+      "streaming",
+      "adaptation",
+      "reason",
+      "challenge",
+      "actor",
+      "film"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "articles": [
@@ -4562,828 +5338,6 @@
       "change",
       "describe",
       "opportunity"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "articles": [
-    {
-     "id": "2026-11-29-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Why Spain's upcoming election matters to the world",
-     "dek": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-     "byline": "Miguel Macias",
-     "dateLabel": "2026-11-29",
-     "words": 330,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-       "zh": "西班牙人将于周日投票，这是近年来最具争议和分裂的选举之一。"
-      },
-      {
-       "en": "Spaniards go to the polls tomorrow in one of the tightest elections there in recent memory. Immigration issues and affordable housing have been at the core of the contest as they have been elsewhere around the world this year. This election is being seen as a test of not just whether a far-right party can win in Spain for the first time since dictator Francisco Franco, but also what it might signal for other European countries with increasingly popular nationalist movements like France, Italy and Germany.",
-       "zh": "西班牙人明天将前往投票站，参加近年来最激烈的选举之一。移民问题和可负担住房一直是这场竞选的核心议题，就像今年世界其他地方的情况一样。这次选举被视为不仅是对极右翼政党自独裁者弗朗西斯科·佛朗哥以来在西班牙能否首次获胜的考验，同时也可能预示着对于法国、意大利和德国等拥有日益受欢迎的民族主义运动的其他欧洲国家的影响。"
-      },
-      {
-       "en": "PRIME MINISTER PEDRO SANCHEZ: (Non-English language spoken).",
-       "zh": "首相佩德罗·桑切斯：（讲非英语语言）。"
-      },
-      {
-       "en": "CONTRERAS: \"These elections are about you, your rights and your freedoms.\" That's what Prime Minister Pedro Sanchez told supporters on Friday, as he promised them that he would secure a majority for his left-wing party in the Snap election, despite polls showing his opposition with the advantage. Sanchez has clashed repeatedly with President Trump over the war in Iran, Gaza and defense spending, and a political reset could move Spain closer to Washington. NPR's Miguel Macias reports.",
-       "zh": "孔特雷拉斯：“这些选举关乎你们，你们的权利和自由。”这是首相佩德罗·桑切斯周五对支持者说的话，他向他们承诺，尽管民调显示他的反对派占优势，他仍将确保他的左翼政党在突发选举中获得多数。桑切斯在伊朗战争、加沙局势和国防开支问题上与特朗普总统多次发生冲突，而政治重置可能会使西班牙更接近华盛顿。NPR的米格尔·马西亚斯报道。"
-      },
-      {
-       "en": "MIGUEL MACIAS, BYLINE: Let's start with the main players. On one side, Prime Minister Pedro Sanchez, leader of the Spanish Socialist Party, is fighting for his reelection.",
-       "zh": "米格尔·马西亚斯，署名：让我们从主要参与者开始。一方面，西班牙社会党领导人、首相佩德罗·桑切斯正在为连任而奋斗。"
-      },
-      {
-       "en": "MACIAS: On the other side, the opposition leader, Alberto Nunez Feijoo of the conservative Partido Popular, who's best positioned to become the next prime minister.",
-       "zh": "马西亚斯：另一方面，反对派领导人、保守党人民党成员阿尔贝托·努涅斯·费伊霍最有可能成为下一任首相。"
-      },
-      {
-       "en": "MACIAS: Santiago Abascal, of the rising far-right Vox Party, has emerged as a potential kingmaker. That's because neither of the two main parties is expected to secure a majority to form a government.",
-       "zh": "MACIAS：新兴的极右翼政党Vox的圣地亚哥·阿巴斯卡尔已成为潜在的关键人物。这是因为预计两大主要政党都无法获得组建政府的多数席位。"
-      },
-      {
-       "en": "MARIA RAMIREZ: What seems more likely is a coalition between the conservative Partido Popular and the far-right party, Vox.",
-       "zh": "玛丽亚·拉米雷斯：看起来更有可能的是保守的人民党与极右翼政党Vox之间的联盟。"
-      },
-      {
-       "en": "MACIAS: That is Maria Ramirez, deputy managing editor of the online news site eldiario.es. She says that with polls signaling a win for the right, Prime Minister Sanchez took a gamble when he called snap elections.",
-       "zh": "MACIAS：那是Maria Ramirez，在线新闻网站eldiario.es的副主编。她说，由于民意调查显示右翼可能获胜，桑切斯总理在宣布提前大选时是一次赌博。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "poll",
-       "pos": "n.",
-       "zh": "民意调查",
-       "ex": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-       "forms": [
-        "polls"
-       ]
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-       "forms": [
-        "elections"
-       ]
-      },
-      {
-       "w": "immigration",
-       "pos": "n.",
-       "zh": "移民（入境）",
-       "ex": "Immigration issues and affordable housing have been at the core of the contest as they have been elsewhere around the world this year.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "Immigration issues and affordable housing have been at the core of the contest as they have been elsewhere around the world this year.",
-       "forms": [
-        "issues"
-       ]
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "This election is being seen as a test of not just whether a far-right party can win in Spain for the first time since dictator Francisco Franco, but also what it might signal for other European countries with increasingly popular nationalist movements like France, Italy and Germany.",
-       "forms": [
-        "parties"
-       ]
-      },
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "PRIME MINISTER PEDRO SANCHEZ: (Non-English language spoken).",
-       "forms": []
-      },
-      {
-       "w": "majority",
-       "pos": "n.",
-       "zh": "多数；大多数",
-       "ex": "CONTRERAS: \"These elections are about you, your rights and your freedoms.\" That's what Prime Minister Pedro Sanchez told supporters on Friday, as he promised them that he would secure a majority for his left-wing party in the Snap election, despite polls showing his opposition with the advantage.",
-       "forms": []
-      },
-      {
-       "w": "opposition",
-       "pos": "n.",
-       "zh": "反对派；反对",
-       "ex": "CONTRERAS: \"These elections are about you, your rights and your freedoms.\" That's what Prime Minister Pedro Sanchez told supporters on Friday, as he promised them that he would secure a majority for his left-wing party in the Snap election, despite polls showing his opposition with the advantage.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Sanchez has clashed repeatedly with President Trump over the war in Iran, Gaza and defense spending, and a political reset could move Spain closer to Washington.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "NPR's Miguel Macias reports.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "On one side, Prime Minister Pedro Sanchez, leader of the Spanish Socialist Party, is fighting for his reelection.",
-       "forms": []
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "MACIAS: Santiago Abascal, of the rising far-right Vox Party, has emerged as a potential kingmaker.",
-       "forms": [
-        "rising"
-       ]
-      }
-     ],
-     "homeWords": [
-      "poll",
-      "election",
-      "immigration",
-      "issue",
-      "party"
-     ],
-     "keyVocab": [
-      "poll",
-      "election",
-      "immigration",
-      "issue",
-      "party",
-      "minister",
-      "majority",
-      "opposition"
-     ]
-    },
-    {
-     "id": "2026-11-29-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-     "dek": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S. bank failure in more…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-     "byline": "Chandelis Duster",
-     "dateLabel": "2026-11-29",
-     "words": 365,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S. bank failure in more than two years.",
-       "zh": "联邦监管机构已接管并关闭联合诚信银行，因为发现位于印第安纳州埃文斯维尔的这家机构已无法维持运营，这标志着美国两年多来最大的银行倒闭事件。"
-      },
-      {
-       "en": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
-       "zh": "联邦存款保险公司周五表示，First Citizens Bank将接管United Fidelity近60亿美元资产中的“绝大部分”。"
-      },
-      {
-       "en": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\"",
-       "zh": "货币监理署（Treasury Department 的独立部门）星期五表示，在发现该银行“可能无法在正常营业过程中支付其债务或满足存款人的要求”后，它任命联邦存款保险公司（FDIC）为该银行基金的接管人。"
-      },
-      {
-       "en": "The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
-       "zh": "联邦存款保险公司（FDIC）周五建议联合信托银行的客户继续使用该银行的分行，直到收到First Citizens通知其已完成系统变更。"
-      },
-      {
-       "en": "The bank's collapse is the seventh U.S. bank failure this year, according to the FDIC. It is also the largest bank failure since 2024. That April, Republic First Bank was closed by the Pennsylvania Department of Banking and Securities for being in \"unsafe and unsound condition.\" The bank at the time had $6 billion in assets and $4 billion in deposits, according to the FDIC.",
-       "zh": "根据美国联邦存款保险公司（FDIC）的数据，这家银行的倒闭是今年美国第七家破产的银行。这也是自2024年以来规模最大的银行倒闭。2024年4月，宾夕法尼亚州银行与证券部门因其“不安全且不稳健的状况”关闭了第一共和国银行。根据FDIC的数据，当时该银行拥有60亿美元的资产和40亿美元的存款。"
-      },
-      {
-       "en": "United Fidelity Bank had $5.9 billion in total assets and $5.4 billion in total deposits as of Sept. 30, 2026, according to the FDIC. The failure will cost an estimated $1.83 billion to the Deposit Insurance Fund, which protects banks when they close. The bank said in a message on its website that all deposits have been transferred to First-Citizens Bank & Trust Company, known as First Citizens Bank, which will acquire 20 branches across four U.S. states and two in the Virgin Islands.",
-       "zh": "根据联邦存款保险公司（FDIC）的数据，截至2026年9月30日，联合诚信银行（United Fidelity Bank）的总资产为59亿美元，总存款为54亿美元。此次倒闭预计将使保护银行关闭的存款保险基金损失约18.3亿美元。该银行在其网站上的一则信息中表示，所有存款已转至First-Citizens Bank & Trust Company（简称First Citizens Bank），该银行将收购分布在美国四个州的20家分行以及维京群岛的两家分行。"
-      },
-      {
-       "en": "Frank B. Holding, Jr., chairman and CEO of First Citizens Bank, said Friday that the transaction was \"financially and strategically compelling.\" Holding, Jr. also said they \"look forward to welcoming our new customers, earning their trust and positioning our company for continued success.\"",
-       "zh": "First Citizens银行的董事长兼首席执行官Frank B. Holding Jr.周五表示，这笔交易“在财务上和战略上都是令人信服的。”Holding Jr.还表示，他们“期待欢迎我们的新客户，赢得他们的信任，并将我们的公司定位于持续成功。”"
-      },
-      {
-       "en": "First Citizens, based in Raleigh, N.C., previously acquired Silicon Valley Bank after the tech industry-focused lender in 2023 became one of the largest banks to fail in the country since the 2008 financial crisis.",
-       "zh": "总部位于北卡罗来纳州罗利的First Citizens，此前收购了硅谷银行，该银行专注于科技行业，在2023年成为自2008年金融危机以来美国倒闭的最大银行之一。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S.",
-       "forms": []
-      },
-      {
-       "w": "regulator",
-       "pos": "n.",
-       "zh": "监管机构",
-       "ex": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations, marking the largest U.S.",
-       "forms": [
-        "regulators"
-       ]
-      },
-      {
-       "w": "deposit",
-       "pos": "n.",
-       "zh": "矿床；存款",
-       "ex": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
-       "forms": [
-        "deposits"
-       ]
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
-       "forms": []
-      },
-      {
-       "w": "asset",
-       "pos": "n.",
-       "zh": "资产",
-       "ex": "The Federal Deposit Insurance Corporation said Friday that First Citizens Bank will take over \"substantially all\" of United Fidelity's nearly $6 billion in assets.",
-       "forms": [
-        "assets"
-       ]
-      },
-      {
-       "w": "currency",
-       "pos": "n.",
-       "zh": "货币",
-       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
-       "forms": []
-      },
-      {
-       "w": "fund",
-       "pos": "n.",
-       "zh": "基金；资金",
-       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
-       "forms": []
-      },
-      {
-       "w": "demand",
-       "pos": "n.",
-       "zh": "需求",
-       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
-       "forms": [
-        "demands"
-       ]
-      },
-      {
-       "w": "customer",
-       "pos": "n.",
-       "zh": "顾客；客户",
-       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
-       "forms": [
-        "customers"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "The Office of the Comptroller of the Currency, an independent arm of the Treasury Department, said Friday that it appointed the FDIC as the receiver of the bank's fund after it found that the bank was \"likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business.\" The FDIC on Friday advised United Fidelity Bank customers to continue using the bank's branches until they have been notified by First Citizens that it has completed system changes.",
-       "forms": [
-        "changes"
-       ]
-      },
-      {
-       "w": "collapse",
-       "pos": "v.",
-       "zh": "崩溃；倒塌",
-       "ex": "The bank's collapse is the seventh U.S.",
-       "forms": []
-      },
-      {
-       "w": "total",
-       "pos": "n.",
-       "zh": "总数",
-       "ex": "United Fidelity Bank had $5.9 billion in total assets and $5.4 billion in total deposits as of Sept.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "federal",
-      "regulator",
-      "deposit",
-      "billion",
-      "asset"
-     ],
-     "keyVocab": [
-      "federal",
-      "regulator",
-      "deposit",
-      "billion",
-      "asset",
-      "currency",
-      "fund",
-      "demand"
-     ]
-    },
-    {
-     "id": "2026-11-29-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
-     "dek": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next week facing tough questions from lawmakers.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
-     "byline": "Maham Javaid",
-     "dateLabel": "2026-11-29",
-     "words": 534,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington, D.C., next week facing tough questions from lawmakers.",
-       "zh": "英伟达新恢复任职的首席执行官黄仁勋下周将前往华盛顿特区，面对议员们的尖锐提问。"
-      },
-      {
-       "en": "Jensen Huang will be in Washington, D.C., next week and face tough questions from lawmakers of both parties. It'll be one of his first appearances as the newly reinstated CEO of Nvidia. For 11 days, the chipmaker was under interim leadership after reports that Huang had had multiple affairs. Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials. NPR's Maham Javaid joins us in our studios. Maham, thanks so much for being with us.",
-       "zh": "黄仁勋下周将前往华盛顿特区，面对来自两党议员的尖锐提问。这将是他作为新恢复任命的英伟达首席执行官的首次亮相之一。在有关黄仁勋有多次婚外情的报道出来后，这家芯片制造商曾在临时领导下运作了11天。现在国会正在调查指控，称他的一位合作者与中国情报官员有接触。NPR的马哈姆·贾维德（Maham Javaid）加入我们的演播室。马哈姆，非常感谢你与我们在一起。"
-      },
-      {
-       "en": "JAVAID: Well, it feels like they've been emboldened by his return. Congress had already asked Huang, his general counsel and the commerce secretary, Howard Lutnick, to appear for hearings. But since Huang's return, lawmakers on both sides of the aisle have really spoken out about their concerns. They say that when Huang resigned, there were outstanding questions about whether Nvidia was involved in chip smuggling, questions about the company compromising U.S. national security and about the Chinese ability to spy on U.S. technology. There's been no answers to these questions from the Trump administration or the company, and yet Huang is back.",
-       "zh": "JAVAID：嗯，感觉他们因为他的回归而变得更加大胆了。国会已经要求黄及其总法律顾问和商务部长霍华德·卢特尼克出席听证会。但自从黄回归以来，两党议员都对他们的担忧发表了明确的意见。他们表示，当黄辞职时，有一些未解答的问题，包括英伟达是否涉及芯片走私、公司是否威胁美国国家安全，以及中国是否有能力监控美国技术。特朗普政府或公司对这些问题都没有给出答案，而黄却回来了。"
-      },
-      {
-       "en": "SIMON: And President Trump has taken credit for convincing Nvidia's board to bring back Huang. How's Congress responded to that?",
-       "zh": "西蒙：特朗普总统声称是他说服英伟达董事会让黄仁勋回来。国会对此有何回应？"
-      },
-      {
-       "en": "JAVAID: Well, The New York Times reported that Huang told his staff that the president did not pressure the board to bring him back, but President Trump says he intervened. Several House Democratic committee leaders wrote a letter to the president this week questioning whether he's prioritizing friends and allies over the country's economic and national security. Remember, the president owns shares of Nvidia. They gave Trump until December 8 to respond to their questions. Separately, U.S. Senate Minority Leader Chuck Schumer says Democrats will do everything in their power to investigate any wrongdoing by Huang, Nvidia and anyone else found to be bypassing export controls for financial gain.",
-       "zh": "JAVAID：好吧，《纽约时报》报道称，黄告诉他的员工，总统并未施压董事会让他回归，但特朗普总统表示他曾干预过。几位众议院民主党委员会领导本周给总统写了一封信，质疑他是否将朋友和盟友置于国家经济和国家安全之上。记住，总统持有英伟达的股份。他们给特朗普直到12月8日来回应他们的问题。此外，美国参议院少数党领袖查克·舒默表示，民主党将尽其所能调查黄、英伟达以及任何被发现为了财务利益而规避出口管制的人士的不当行为。"
-      },
-      {
-       "en": "JAVAID: OK. So as soon as they come back from Thanksgiving, Huang will sit in for a closed-door transcribed interview before three House panels. The next day, the same House members will interview Nvidia's general counsel. Then Huang will appear in a public hearing in front of the Senate Banking Committee. That one is going to get a lot of attention.",
-       "zh": "JAVAID：好的。所以一旦他们从感恩节回来，黄将参加三委员会的闭门录音采访。第二天，同一批众议院成员将采访英伟达的总法律顾问。然后黄将在参议院银行委员会的公开听证会上出席。那次听证会将会引起很多关注。"
-      },
-      {
-       "en": "SIMON: And, Maham, do you have any idea of what lawmakers are going to ask Huang, and others, for that matter?",
-       "zh": "西蒙：马哈姆，你是否知道立法者打算问黄以及其他人什么？"
-      },
-      {
-       "en": "JAVAID: The hearings are going to focus on trying to determine who knew what and when and if Huang's behavior posed any risks to the U.S. We should expect a lot of focus on Alice Huang, one of the women Jensen Huang had an affair with. Congressional staff were briefed this week about Ms. Huang. Officials say there's no evidence that she's a Chinese spy, and there's no proof that she began the affair to gather intelligence for the Chinese government. But there are signs pointing to a man who has ties to China's Ministry of State Security. He's been described as her husband and/or her business partner. So it's possible that she may have passed along information after the affair began.",
-       "zh": "JAVAID：听证会将重点尝试确定谁知道了什么以及何时知道，以及黄先生的行为是否对美国构成任何风险。我们应该预计会有大量关注聚焦于Alice Huang，也就是黄仁勋曾经有婚外情的女性之一。国会工作人员本周收到了关于黄女士的简报。官员们表示，没有证据表明她是中国间谍，也没有证据证明她开始这段婚外情是为了为中国政府收集情报。但有迹象指向一名与中国国家安全部有联系的男子。他被描述为她的丈夫和/或商业伙伴。因此，有可能她在婚外情开始后传递了信息。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "Jensen Huang will be in Washington, D.C., next week and face tough questions from lawmakers of both parties.",
-       "forms": [
-        "parties"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "For 11 days, the chipmaker was under interim leadership after reports that Huang had had multiple affairs.",
-       "forms": [
-        "reported",
-        "reports"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "Now Congress is investigating allegations that one of his partners had contact with Chinese intelligence officials.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "They say that when Huang resigned, there were outstanding questions about whether Nvidia was involved in chip smuggling, questions about the company compromising U.S.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "national security and about the Chinese ability to spy on U.S.",
-       "forms": []
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "technology.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "There's been no answers to these questions from the Trump administration or the company, and yet Huang is back.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "SIMON: And President Trump has taken credit for convincing Nvidia's board to bring back Huang.",
-       "forms": []
-      },
-      {
-       "w": "credit",
-       "pos": "n.",
-       "zh": "信贷；信用",
-       "ex": "SIMON: And President Trump has taken credit for convincing Nvidia's board to bring back Huang.",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "Several House Democratic committee leaders wrote a letter to the president this week questioning whether he's prioritizing friends and allies over the country's economic and national security.",
-       "forms": [
-        "leaders"
-       ]
-      }
-     ],
-     "homeWords": [
-      "party",
-      "report",
-      "congress",
-      "intelligence",
-      "official"
-     ],
-     "keyVocab": [
-      "party",
-      "report",
-      "congress",
-      "intelligence",
-      "official",
-      "chip",
-      "national",
-      "technology"
-     ]
-    },
-    {
-     "id": "2026-11-29-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Trump's impact on an Ohio steel plant",
-     "dek": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution — and greenhouse gas emissions. But that…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/20/nx-s1-5860971/trumps-impact-on-ohio-steel-plant",
-     "byline": "Reid Frazier",
-     "dateLabel": "2026-11-29",
-     "words": 354,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution — and greenhouse gas emissions. But that plan has changed under President Trump",
-       "zh": "俄亥俄州米德尔敦的大型钢铁厂计划停止使用焦炭，这是一种精炼的煤炭形式。此举本可以减少有害空气污染——以及温室气体排放。但在特朗普总统执政下，这一计划已经发生了变化。"
-      },
-      {
-       "en": "In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution. Under the Biden administration, the mill had planned to clean up its operations by shifting away from coal, but that has changed under President Trump. Middletown is now one example of the administration's efforts to boost fossil fuels. The Allegheny Front's Reid Frazier reports.",
-       "zh": "在俄亥俄州的米德尔敦，一家大型钢铁厂是该市最大的雇主，也是当地空气污染的最大来源。在拜登政府期间，该钢铁厂计划通过减少使用煤炭来清理其运营，但在特朗普总统执政下，这一计划发生了变化。米德尔敦现在是政府努力推动化石燃料的一个例子。阿勒格尼前线的里德·弗雷泽报道。"
-      },
-      {
-       "en": "REID FRAZIER, BYLINE: Donna Ballinger stands outside her house in Middletown, Ohio.",
-       "zh": "REID FRAZIER，署名：唐娜·巴林格站在她位于俄亥俄州米德尔敦的房子外面。"
-      },
-      {
-       "en": "FRAZIER: Through a thicket of trees, she points to the Middletown Works, a steel mill which rises several stories above her home.",
-       "zh": "弗雷泽：透过一片树丛，她指向米德尔顿工厂，一座比她家高出好几层的钢铁厂。"
-      },
-      {
-       "en": "FRAZIER: The plant makes steel the traditional way - using coke, a refined form of coal. That process emits a lot of air pollution, including carbon dioxide, which contributes to climate change. It also releases lots of soot, which drifts down onto Ballinger's neighborhood.",
-       "zh": "弗雷泽：这家工厂以传统方式生产钢铁——使用焦炭，一种精炼的煤形式。这个过程会排放大量空气污染物，包括导致气候变化的二氧化碳。它还会释放大量烟尘，飘落到巴林格的社区中。"
-      },
-      {
-       "en": "BALLINGER: It's the fallout that's on everything we own, cars, property, kids' toys. You can't touch anything. You can't open your windows.",
-       "zh": "巴林格：到处都是落下的辐射，我们拥有的一切，汽车、房产、孩子的玩具。你什么都不能碰。你不能开窗户。"
-      },
-      {
-       "en": "FRAZIER: That soot is bad for human health. According to the EPA, the tiny particles are linked to higher rates of heart and lung problems, including asthma. Ballinger eventually got so fed up with the air quality, she began working with the local Sierra Club to try to force the plant to clean up.",
-       "zh": "FRAZIER：那种烟尘对人体健康有害。根据美国环保署的数据，这些微小颗粒与心脏和肺部问题的发病率升高有关，包括哮喘。Ballinger 最终对空气质量感到非常不满，她开始与当地的塞拉俱乐部合作，试图迫使工厂进行清理。"
-      },
-      {
-       "en": "Then a few years ago, the steel mill did announce plans to cut its air pollution. Its owner, Cleveland-Cliffs, said it would convert to a new steelmaking process that doesn't use coal. Instead, it would switch to using natural gas or hydrogen. That would cut both the plant's local air pollution and its carbon footprint. That's important because the steel industry is a major source of climate pollution. CEO Lourenco Goncalves told investors at the time, hydrogen was the solution.",
-       "zh": "几年前，这家钢铁厂确实宣布了减少空气污染的计划。其所有者克利夫兰-克利夫斯公司表示，他们将转换为一种不使用煤的新炼钢工艺。相反，改用天然气或氢气。这将减少工厂的本地空气污染和碳足迹。这很重要，因为钢铁行业是产生气候污染的主要来源。当时，首席执行官洛伦索·贡萨尔维斯告诉投资者，氢气就是解决方案。"
-      },
-      {
-       "en": "LAURENCO GONCALVES: We believe hydrogen will be the true game changer for the decarbonization of steel.",
-       "zh": "劳伦科·贡萨尔维斯：我们相信氢气将成为钢铁脱碳的真正游戏改变者。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal.",
-       "forms": []
-      },
-      {
-       "w": "pollution",
-       "pos": "n.",
-       "zh": "污染",
-       "ex": "The switch would have cut hazardous air pollution — and greenhouse gas emissions.",
-       "forms": []
-      },
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "The switch would have cut hazardous air pollution — and greenhouse gas emissions.",
-       "forms": []
-      },
-      {
-       "w": "emission",
-       "pos": "n.",
-       "zh": "排放；排放物",
-       "ex": "The switch would have cut hazardous air pollution — and greenhouse gas emissions.",
-       "forms": [
-        "emissions"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "But that plan has changed under President Trump In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution.",
-       "forms": [
-        "changed"
-       ]
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "But that plan has changed under President Trump In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution.",
-       "forms": []
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "But that plan has changed under President Trump In Middletown, Ohio, a big steel mill is the city's largest employer and the biggest source of local air pollution.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "Under the Biden administration, the mill had planned to clean up its operations by shifting away from coal, but that has changed under President Trump.",
-       "forms": []
-      },
-      {
-       "w": "shift",
-       "pos": "n.",
-       "zh": "转变；转移",
-       "ex": "Under the Biden administration, the mill had planned to clean up its operations by shifting away from coal, but that has changed under President Trump.",
-       "forms": [
-        "shifting"
-       ]
-      },
-      {
-       "w": "boost",
-       "pos": "v.",
-       "zh": "提振；推动",
-       "ex": "Middletown is now one example of the administration's efforts to boost fossil fuels.",
-       "forms": []
-      },
-      {
-       "w": "fossil",
-       "pos": "n.",
-       "zh": "化石",
-       "ex": "Middletown is now one example of the administration's efforts to boost fossil fuels.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "The Allegheny Front's Reid Frazier reports.",
-       "forms": [
-        "reports"
-       ]
-      }
-     ],
-     "homeWords": [
-      "plant",
-      "pollution",
-      "gas",
-      "emission",
-      "change"
-     ],
-     "keyVocab": [
-      "plant",
-      "pollution",
-      "gas",
-      "emission",
-      "change",
-      "president",
-      "local",
-      "administration"
-     ]
-    },
-    {
-     "id": "2026-11-29-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-     "dek": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-     "byline": "Jasmine Garsd",
-     "dateLabel": "2026-11-29",
-     "words": 364,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America. Within roughly 48 hours, donors had answered with more than a million dollars.",
-       "zh": "纽约——当纽约官员推迟了第100届梅西感恩节游行时，数百名参加活动的学生音乐家面临一个问题：如何支付在美国最昂贵城市中多停留两天的费用。在大约48小时内，捐助者已经捐赠了超过一百万美元。"
-      },
-      {
-       "en": "Citing safety concerns during a powerful storm system that hit the city on Thursday, city officials, the NYPD and Macy's announced that the parade would not go on as planned. It was rescheduled for Saturday, the first postponement in the event's century-long history.",
-       "zh": "由于周四袭击该市的强烈风暴系统涉及安全问题，市政府官员、纽约警察局和梅西百货宣布游行将不会按计划进行。游行已改期至周六，这是该活动百年历史上的首次推迟。"
-      },
-      {
-       "en": "For the marching bands, many with hundreds of members, that meant a financial scramble: lodging for a couple more nights, meals, and transportation. The University of Alabama's Million Dollar Band was among the seven bands that had to withdraw, and individual performers elsewhere also dropped out because they could not change their plans on short notice.",
-       "zh": "对于那些有数百名成员的行进乐队来说，这意味着一场经济上的奔波：多住几晚的住宿、餐饮以及交通费。阿拉巴马大学的百万美元乐队是七个不得不撤出的乐队之一，而其他地方的个别表演者也因为无法在短时间内改变计划而退出了。"
-      },
-      {
-       "en": "The University of Illinois' band, named the Marching Illini, due to make only their second appearance in the parade, announced Thursday that they needed $175,000 to cover the unexpected costs of keeping their 410 student performers in the city.",
-       "zh": "伊利诺伊大学的乐队，名为 Marching Illini，将仅第二次出现在游行中，于周四宣布，他们需要 175,000 美元来支付让他们的 410 名学生表演者留在城市的意外费用。"
-      },
-      {
-       "en": "By Friday, the band confirmed it had hit that goal, and ended up receiving over $350,000.",
-       "zh": "到星期五，乐队确认他们已经达到了那个目标，并最终获得了超过 35 万美元。"
-      },
-      {
-       "en": "Other bands raised even more. Pearland High School's marching band from Texas told CBS News that it had collected about $350,000 to keep its roughly 500 members in New York.",
-       "zh": "其他乐队筹集的更多。来自德克萨斯州的皮尔兰高中行进乐队告诉 CBS 新闻，他们已经筹集了大约 35 万美元，以维持其约 500 名成员在纽约的活动。"
-      },
-      {
-       "en": "According to a New York Post report, four bands - Pearland High, the Hawaii All-State Marching Band, Tennessee-based Dobyns-Bennett High School and the James F. Byrnes Rebel Regiment from South Carolina raised a total of $1.2 million to stay for the parade.",
-       "zh": "根据《纽约邮报》的报道，四支乐队——皮尔兰高中、夏威夷全州行进乐队、位于田纳西的多宾斯-贝内特高中以及来自南卡罗来纳州的詹姆斯·F·伯恩斯叛军团——筹集了总计120万美元以参加游行。"
-      },
-      {
-       "en": "Some bands also received an unexpected boost from airlines. In a statement to NPR, Bradford Yamamoto, the executive director of Nā Koa Aliʻi Hawaiʻi All-State Marching Band said: \"we met our goal and because of the support of our community and the help of companies like Alaska/Hawaiian Airlines, the Macy's Foundation, and American Savings Bank. But, it was really the grassroots support of everyday people donating on an average of $65. This immense effort by everyone ensured we could stay, march, and get home.\"",
-       "zh": "一些乐队也意外地得到了航空公司的支持。在接受NPR采访时，Nā Koa Aliʻi Hawaiʻi全州行进乐队执行董事布拉德福德·山本（Bradford Yamamoto）表示：“我们达到了目标，这要归功于我们社区的支持以及像阿拉斯加/夏威夷航空公司、梅西基金会和美国储蓄银行等公司的帮助。但真正让我们得以实现的，是日常人们平均捐赠65美元的基层支持。这种每个人的巨大努力确保了我们能够留下来、行进并安全回家。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "student",
-       "pos": "n.",
-       "zh": "学生",
-       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
-       "forms": []
-      },
-      {
-       "w": "musician",
-       "pos": "n.",
-       "zh": "音乐家",
-       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
-       "forms": [
-        "musicians"
-       ]
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "NEW YORK — When New York officials postponed the 100th Macy's Thanksgiving Day Parade, hundreds of student musicians participating in the event were left with a problem: how to pay for two extra days in the most expensive city in America.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "Within roughly 48 hours, donors had answered with more than a million dollars.",
-       "forms": []
-      },
-      {
-       "w": "cite",
-       "pos": "v.",
-       "zh": "引用；援引",
-       "ex": "Citing safety concerns during a powerful storm system that hit the city on Thursday, city officials, the NYPD and Macy's announced that the parade would not go on as planned.",
-       "forms": [
-        "citing"
-       ]
-      },
-      {
-       "w": "announce",
-       "pos": "v.",
-       "zh": "宣布；公布",
-       "ex": "Citing safety concerns during a powerful storm system that hit the city on Thursday, city officials, the NYPD and Macy's announced that the parade would not go on as planned.",
-       "forms": [
-        "announced"
-       ]
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "It was rescheduled for Saturday, the first postponement in the event's century-long history.",
-       "forms": []
-      },
-      {
-       "w": "financial",
-       "pos": "adj.",
-       "zh": "金融的；财务的",
-       "ex": "For the marching bands, many with hundreds of members, that meant a financial scramble: lodging for a couple more nights, meals, and transportation.",
-       "forms": []
-      },
-      {
-       "w": "scramble",
-       "pos": "n.",
-       "zh": "争抢；仓促应对",
-       "ex": "For the marching bands, many with hundreds of members, that meant a financial scramble: lodging for a couple more nights, meals, and transportation.",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "The University of Alabama's Million Dollar Band was among the seven bands that had to withdraw, and individual performers elsewhere also dropped out because they could not change their plans on short notice.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "The University of Alabama's Million Dollar Band was among the seven bands that had to withdraw, and individual performers elsewhere also dropped out because they could not change their plans on short notice.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "official",
-      "student",
-      "musician",
-      "problem",
-      "million"
-     ],
-     "keyVocab": [
-      "official",
-      "student",
-      "musician",
-      "problem",
-      "million",
-      "cite",
-      "announce",
-      "history"
      ]
     }
    ]
