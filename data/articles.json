@@ -1,6 +1,819 @@
 {
- "updated": "2026-12-07T08:48:44.179151+00:00",
+ "updated": "2026-12-08T11:05:17.319686+00:00",
  "days": [
+  {
+   "date": "2026-12-08",
+   "articles": [
+    {
+     "id": "2026-12-08-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+     "dek": "Opponents of Germany's far-right AfD mobilize to stand up to new government",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+     "byline": "Esme Nicholson",
+     "dateLabel": "2026-12-08",
+     "words": 292,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Opponents of Germany's far-right AfD mobilize to stand up to new government",
+       "zh": "德国极右翼另类选择党(AfD)的反对者动员起来反对新政府"
+      },
+      {
+       "en": "HALLE, Germany — On a medieval market square in the small city of Halle, a crowd is gathering. The throng has three things in common. They are all local business owners, they are all immigrants — some first-generation, others second or third — and they have all shut up shop for the day.",
+       "zh": "德国哈雷——在哈雷这座小城市的一个中世纪市场广场上，人群正在聚集。这个人群有三点共同之处。他们都是当地商户，他们都是移民——有些是第一代，有些是第二代或第三代——而且他们今天都关门歇业了。"
+      },
+      {
+       "en": "They are here to show how reliant the eastern state of Saxony-Anhalt is on immigrant workers to offset its aging population. But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
+       "zh": "他们来到这里是为了展示东部的萨克森-安哈尔特州在多大程度上依赖移民工人来抵消其老龄化人口。但在今年秋天早些时候的州选举中，极右翼的德国选择党（AfD）以承诺大规模驱逐的竞选活动赢得了压倒性胜利。"
+      },
+      {
+       "en": "As Ulrich Siegmund, the party's leader in Saxony-Anhalt, hopes to become Germany's first AfD state premier this week, those who didn't vote for the AfD are mobilizing.",
+       "zh": "随着萨克森-安哈尔特州党的领导人乌尔里希·西格蒙德希望本周成为德国首位民盟州长，那些没有投票给民盟的人正在动员起来。"
+      },
+      {
+       "en": "Among them is 42-year-old Wassem al-Eed. He came straight to the market square instead of opening his business, a vocational training center for adults. He fled Syria 11 years ago — at a time when Germans applauded refugees as they arrived. Under former Chancellor Angela Merkel, Germany welcomed more than a million asylum seekers, many from Syria. Another million Ukrainian refugees have come to Germany since the start of Russia's full-scale invasion in 2022.",
+       "zh": "其中有42岁的瓦塞姆·艾德。他没有去开他为成年人开设的职业培训中心，而是直接来到市场广场。他在11年前逃离叙利亚——那时德国人欢迎难民到来并为他们鼓掌。在前总理安格拉·默克尔任内，德国接纳了超过一百万寻求庇护者，其中许多人来自叙利亚。自2022年俄罗斯全面入侵以来，又有一百万乌克兰难民来到德国。"
+      },
+      {
+       "en": "Eed is now a German citizen. He says everyday racism is now much more brazen than when he arrived and describes how his nine-year-old daughter keeps getting told by other kids at school that \"all Arabs have to go home now.\"",
+       "zh": "伊德现在是德国公民。他说，如今日常的种族主义比他刚到时更加肆无忌惮，并描述了他九岁的女儿如何不断被学校里的其他孩子告诉“所有阿拉伯人现在都必须回家了”。"
+      },
+      {
+       "en": "Eed adds that he's alarmed by Siegmund's recent remarks on how the AfD plans to fulfill its central election pledge.",
+       "zh": "Eed补充说，他对Siegmund最近关于AfD计划如何履行其核心选举承诺的言论感到震惊。"
+      },
+      {
+       "en": "Siegmund suggested to reporters that the weapons industry would be among the \"necessary tools for future 'remigration' efforts and large-scale deportations.\"",
+       "zh": "Siegmund向记者暗示，武器工业将成为未来“重新移民”努力和大规模驱逐行动的“必要工具”之一。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "Opponents of Germany's far-right AfD mobilize to stand up to new government HALLE, Germany — On a medieval market square in the small city of Halle, a crowd is gathering.",
+       "forms": []
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "They are all local business owners, they are all immigrants — some first-generation, others second or third — and they have all shut up shop for the day.",
+       "forms": []
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "They are here to show how reliant the eastern state of Saxony-Anhalt is on immigrant workers to offset its aging population.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
+       "forms": [
+        "elections"
+       ]
+      },
+      {
+       "w": "fall",
+       "pos": "n.",
+       "zh": "下降；下跌",
+       "ex": "But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
+       "forms": []
+      },
+      {
+       "w": "campaign",
+       "pos": "n.",
+       "zh": "竞选；运动",
+       "ex": "But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "As Ulrich Siegmund, the party's leader in Saxony-Anhalt, hopes to become Germany's first AfD state premier this week, those who didn't vote for the AfD are mobilizing.",
+       "forms": []
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "As Ulrich Siegmund, the party's leader in Saxony-Anhalt, hopes to become Germany's first AfD state premier this week, those who didn't vote for the AfD are mobilizing.",
+       "forms": []
+      },
+      {
+       "w": "refugee",
+       "pos": "n.",
+       "zh": "难民",
+       "ex": "He fled Syria 11 years ago — at a time when Germans applauded refugees as they arrived.",
+       "forms": [
+        "refugees"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Under former Chancellor Angela Merkel, Germany welcomed more than a million asylum seekers, many from Syria.",
+       "forms": []
+      },
+      {
+       "w": "asylum",
+       "pos": "n.",
+       "zh": "庇护；避难",
+       "ex": "Under former Chancellor Angela Merkel, Germany welcomed more than a million asylum seekers, many from Syria.",
+       "forms": []
+      },
+      {
+       "w": "invasion",
+       "pos": "n.",
+       "zh": "入侵；侵略",
+       "ex": "Another million Ukrainian refugees have come to Germany since the start of Russia's full-scale invasion in 2022.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "market",
+      "local",
+      "worker",
+      "election",
+      "fall"
+     ],
+     "keyVocab": [
+      "market",
+      "local",
+      "worker",
+      "election",
+      "fall",
+      "campaign",
+      "leader",
+      "vote"
+     ]
+    },
+    {
+     "id": "2026-12-08-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Inside one company's plans to mass-produce nuclear power",
+     "dek": "On the outskirts of Austin, Texas, on a road next to the highway, sits a large, beige building. From the outside, it looks like it could be just another local business — perhaps an HVAC company or…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+     "byline": "Geoff Brumfiel",
+     "dateLabel": "2026-12-08",
+     "words": 387,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "On the outskirts of Austin, Texas, on a road next to the highway, sits a large, beige building. From the outside, it looks like it could be just another local business — perhaps an HVAC company or electrical supplier.",
+       "zh": "在德克萨斯州奥斯汀的郊区，一条靠近高速公路的道路旁，坐落着一栋大型米色建筑。从外观上看，它看起来可能只是另一家本地企业——也许是一家暖通空调公司或电气供应商。"
+      },
+      {
+       "en": "But the front office hints at something else. Bench-like desks are crammed with rows of computers. Engineers are sitting elbow-to-elbow, and on one wall is a poster of a nuclear reactor.",
+       "zh": "但前台暗示着别的东西。长凳式的办公桌上挤满了成排的电脑。工程师们肩并肩地坐着，墙上挂着一张核反应堆的海报。"
+      },
+      {
+       "en": "This is Aalo Atomics, one of more than a dozen nuclear startup companies around the country. In the early morning hours of July 4, at a separate facility in Idaho, its first test reactor switched on (or \"reached criticality\" in nuclear-speak) — meeting a Trump administration goal of doing so by the nation's 250th birthday.",
+       "zh": "这是 Aalo Atomics，全国十几家核能初创公司之一。在7月4日清晨，在爱达荷州的另一个设施中，其第一个试验反应堆启动（或者用核工业的说法“达到临界”）——实现了特朗普政府在国家250周年生日之前达成这一目标。"
+      },
+      {
+       "en": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
+       "zh": "像Aalo这样的公司建设反应堆的速度已经让一些安全倡导者感到担忧，部分原因是特朗普政府削减了能源部的监管，以确保该项目能够成功。"
+      },
+      {
+       "en": "But in the coming years, Aalo hopes to move even faster. The company's ambition is to soon begin mass-production of nuclear reactors and deploy them around the country. The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
+       "zh": "但在未来几年，Aalo希望加快步伐。公司雄心勃勃，计划很快开始核反应堆的大规模生产，并在全国范围内部署。Aalo的创始人认为，这一策略可能会大幅降低核电成本，为包括数据中心在内的其他行业提供廉价电力。"
+      },
+      {
+       "en": "\"By 2030, we want to get to a point where we can make 100 reactors a year,\" Yasir Arafat, Aalo's cofounder and president, told NPR during a visit this fall.",
+       "zh": "阿洛的联合创始人兼总裁亚西尔·阿拉法特在今年秋天访问期间告诉NPR：“到2030年，我们希望达到每年生产100个反应堆的水平。”"
+      },
+      {
+       "en": "America is seeing a surge of interest in nuclear power. The Trump administration is pushing hard for more, and the tech industry wants it for data centers. A recent government study projects that data center energy consumption will more than triple in coming years, gobbling up roughly 12% of America's electricity by 2030. Tech firms want electricity that doesn't contribute to global warming — and that, in turn, has sparked renewed investment in nuclear energy.",
+       "zh": "美国正在经历对核能兴趣的激增。特朗普政府正在大力推动核能的发展，科技行业也希望用于数据中心。最近一项政府研究预测，未来几年数据中心的能源消耗将增加三倍多，到2030年将消耗美国约12%的电力。科技公司希望获得不导致全球变暖的电力——而这反过来又引发了对核能的新一轮投资。"
+      },
+      {
+       "en": "Test reactors are popping up in Idaho, Wyoming and Utah, each with a promise of supplying cheap, limitless energy to data centers and other industries.",
+       "zh": "试验反应堆正在爱达荷州、怀俄明州和犹他州涌现，每一个都承诺为数据中心和其他行业提供廉价、无限的能源。"
+      },
+      {
+       "en": "Arafat, a trim nuclear engineer in a grey double-breasted blazer, is the face of this nuclear revival. Raised in Bangladesh, he became interested in nuclear power when he came to the U.S. for college. Then shortly before graduating in 2011 came the nuclear disaster in Fukushima, Japan.",
+       "zh": "阿拉法特，一位身材匀称、穿着灰色双排扣西装的核工程师，是这场核能复兴的代表人物。他在孟加拉国长大，来到美国上大学时开始对核能产生兴趣。然后在2011年即将毕业之前，日本福岛发生了核灾难。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "From the outside, it looks like it could be just another local business — perhaps an HVAC company or electrical supplier.",
+       "forms": []
+      },
+      {
+       "w": "nuclear",
+       "pos": "adj.",
+       "zh": "核的；核能的",
+       "ex": "Engineers are sitting elbow-to-elbow, and on one wall is a poster of a nuclear reactor.",
+       "forms": []
+      },
+      {
+       "w": "reactor",
+       "pos": "n.",
+       "zh": "反应堆",
+       "ex": "Engineers are sitting elbow-to-elbow, and on one wall is a poster of a nuclear reactor.",
+       "forms": [
+        "reactors"
+       ]
+      },
+      {
+       "w": "startup",
+       "pos": "n.",
+       "zh": "初创公司",
+       "ex": "This is Aalo Atomics, one of more than a dozen nuclear startup companies around the country.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "In the early morning hours of July 4, at a separate facility in Idaho, its first test reactor switched on (or \"reached criticality\" in nuclear-speak) — meeting a Trump administration goal of doing so by the nation's 250th birthday.",
+       "forms": []
+      },
+      {
+       "w": "advocate",
+       "pos": "v.",
+       "zh": "倡导；拥护",
+       "ex": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
+       "forms": [
+        "advocates"
+       ]
+      },
+      {
+       "w": "regulation",
+       "pos": "n.",
+       "zh": "监管；法规",
+       "ex": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
+       "forms": [
+        "regulations"
+       ]
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
+       "forms": []
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
+       "forms": []
+      },
+      {
+       "w": "electricity",
+       "pos": "n.",
+       "zh": "电力",
+       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
+       "forms": [
+        "industries"
+       ]
+      }
+     ],
+     "homeWords": [
+      "local",
+      "nuclear",
+      "reactor",
+      "startup",
+      "administration"
+     ],
+     "keyVocab": [
+      "local",
+      "nuclear",
+      "reactor",
+      "startup",
+      "administration",
+      "advocate",
+      "regulation",
+      "energy"
+     ]
+    },
+    {
+     "id": "2026-12-08-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Tesla and SpaceX call off a merger — at least for now",
+     "dek": "A deal between the two companies would have consolidated Elon Musk's power — he is CEO of both companies. And it would have made one business out of making a wide variety of technologies including…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+     "byline": "Willa Rubin",
+     "dateLabel": "2026-12-08",
+     "words": 327,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "A deal between the two companies would have consolidated Elon Musk's power — he is CEO of both companies. And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
+       "zh": "两家公司之间的交易本可以巩固埃隆·马斯克的权力——他是两家公司的首席执行官。而且这将使在包括人工智能、电动汽车、火箭和卫星在内的各种技术领域的业务合并为一家企业。"
+      },
+      {
+       "en": "In October, in back-to-back earnings calls for Tesla and SpaceX, Musk said that the companies had formed special committees to discuss the idea. (He was not included on them, to avoid a conflict of interest.)",
+       "zh": "十月，在特斯拉和SpaceX连续进行的财报电话会议上，马斯克表示公司已成立特别委员会来讨论这个想法。（他没有被包括在内，以避免利益冲突。）"
+      },
+      {
+       "en": "But he expressed his support on SpaceX's earnings call, saying: \"Do I think it would be a good idea? Yes. But at the end of the day, the shareholders have to be supportive of this.\"",
+       "zh": "但他在SpaceX的盈利电话会议上表达了支持，他说：“你问我是否认为这是个好主意？是的。但归根结底，股东必须对此表示支持。”"
+      },
+      {
+       "en": "Shareholders from both companies would have had to vote in favor of a merger. That was expected to be especially challenging for Tesla shareholders. A majority of them would have had to approve, and taking a stake in a company with very different lines of business — including the X social media platform and the Grok chatbot — could have been an unappealing offer for investors who bought into a company that once focused only on electric vehicles.",
+       "zh": "两家公司的股东都必须投票赞成合并。这对特斯拉股东尤其具有挑战性。大多数股东必须同意，而投资于一个业务线截然不同的公司——包括 X 社交媒体平台和 Grok 聊天机器人——可能对那些曾经只关注电动车的公司的投资者来说是一个不具吸引力的提议。"
+      },
+      {
+       "en": "Tesla also has bigger revenues than SpaceX — but those would be diluted in a combined company.",
+       "zh": "特斯拉的收入也比SpaceX高——但在合并公司中这些收入将会被稀释。"
+      },
+      {
+       "en": "And a deal could have faced regulatory hurdles: SpaceX works with the Pentagon, and Tesla manufactures cars in China. Analysts have said the U.S. government might not like the idea of working with a contractor that has operations in China.",
+       "zh": "而一笔交易可能会面临监管障碍：SpaceX 与五角大楼合作，特斯拉在中国生产汽车。分析人士表示，美国政府可能不喜欢与在中国有业务的承包商合作的想法。"
+      },
+      {
+       "en": "Now, in filings to the U.S. Securities and Exchange Commission, both companies said they've ended their discussions and dissolved the special committees looking into the merger. SpaceX's filing cited their inability to reach agreement on pricing and other terms — Tesla's specifically noted an inability to agree on valuation.",
+       "zh": "现在，在提交给美国证券交易委员会的文件中，两家公司都表示他们已结束讨论并解散了负责审查合并的特别委员会。SpaceX 的文件提到他们无法就定价和其他条款达成一致——特斯拉的文件特别指出无法就估值达成一致。"
+      },
+      {
+       "en": "Tesla's share price slumped on the news, dropping some 11% on Monday in early trading.",
+       "zh": "特斯拉的股价在这一消息传出后下跌，周一早盘交易中下跌约11%."
+      },
+      {
+       "en": "For what it's worth, Monday's decision doesn't rule out the possibility of merging in the future.",
+       "zh": "无论价值几何，星期一的决定并不排除将来合并的可能性。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "A deal between the two companies would have consolidated Elon Musk's power — he is CEO of both companies.",
+       "forms": []
+      },
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
+       "forms": [
+        "technologies"
+       ]
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
+       "forms": []
+      },
+      {
+       "w": "satellite",
+       "pos": "n.",
+       "zh": "卫星",
+       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
+       "forms": [
+        "satellites"
+       ]
+      },
+      {
+       "w": "discuss",
+       "pos": "v.",
+       "zh": "讨论",
+       "ex": "In October, in back-to-back earnings calls for Tesla and SpaceX, Musk said that the companies had formed special committees to discuss the idea.",
+       "forms": []
+      },
+      {
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "(He was not included on them, to avoid a conflict of interest.) But he expressed his support on SpaceX's earnings call, saying: \"Do I think it would be a good idea?",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "(He was not included on them, to avoid a conflict of interest.) But he expressed his support on SpaceX's earnings call, saying: \"Do I think it would be a good idea?",
+       "forms": []
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "But at the end of the day, the shareholders have to be supportive of this.\" Shareholders from both companies would have had to vote in favor of a merger.",
+       "forms": []
+      },
+      {
+       "w": "merger",
+       "pos": "n.",
+       "zh": "合并；并购",
+       "ex": "But at the end of the day, the shareholders have to be supportive of this.\" Shareholders from both companies would have had to vote in favor of a merger.",
+       "forms": []
+      },
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "That was expected to be especially challenging for Tesla shareholders.",
+       "forms": [
+        "expected"
+       ]
+      },
+      {
+       "w": "challenge",
+       "pos": "n.",
+       "zh": "挑战",
+       "ex": "That was expected to be especially challenging for Tesla shareholders.",
+       "forms": [
+        "challenging"
+       ]
+      }
+     ],
+     "homeWords": [
+      "power",
+      "technology",
+      "artificial",
+      "intelligence",
+      "satellite"
+     ],
+     "keyVocab": [
+      "power",
+      "technology",
+      "artificial",
+      "intelligence",
+      "satellite",
+      "discuss",
+      "conflict",
+      "support"
+     ]
+    },
+    {
+     "id": "2026-12-08-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "These deer walk 300 miles a year. The race is on to save their migration",
+     "dek": "On a spring morning, a mule deer and her fawn follow a well-worn trail through the Wyoming sagebrush. They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6022517/wildlife-migration-wyoming-deer-yellowstone",
+     "byline": "Lauren Sommer",
+     "dateLabel": "2026-12-08",
+     "words": 366,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "On a spring morning, a mule deer and her fawn follow a well-worn trail through the Wyoming sagebrush. They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
+       "zh": "在一个春天的早晨，一只骡鹿和它的小鹿沿着怀俄明州鼠尾草丛中的一条常走小径前行。它们正在进行一段150英里的旅程，这是美利坚合众国本土48州中最长的陆地迁徙之一。"
+      },
+      {
+       "en": "Like many other migrations in the U.S., the mule deer's epic journey is hidden in plain sight. Mule deer move in small groups instead of large herds, following pathways likely used for millennia. They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
+       "zh": "像美国的许多其他迁徙一样，骡鹿的史诗般旅程也隐藏在显眼之处。骡鹿以小群体而非大群体活动，沿着可能使用了几千年的路径迁徙。它们是怀俄明州西部大黄石生态系统的一部分，在那里，麋鹿、鹿和叉角羚仍然有空间在广阔的土地上活动。"
+      },
+      {
+       "en": "They migrate with careful seasonal choreography, timed to reach the best feeding grounds in summer and avoid the harshest winter weather. Still, as the climate gets hotter, that timing is being tested.",
+       "zh": "它们以谨慎的季节性节奏迁徙，时间安排在夏季到达最佳觅食地，并避开最恶劣的冬季天气。然而，随着气候变得更热，这种时机正在受到考验。"
+      },
+      {
+       "en": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer. Their migrations are also being constricted by development, forcing them to navigate a complex maze of fences, roads and subdivisions. Research shows mule deer may be able to adapt to increasingly unpredictable seasons, but development is limiting that ability.",
+       "zh": "干旱在美国西部越来越严重，限制了鹿的食物供应。它们的迁徙也受到开发的限制，被迫在复杂的围栏、道路和住宅区迷宫中穿行。研究表明，骡鹿可能能够适应日益不可预测的季节变化，但开发正在限制这种能力。"
+      },
+      {
+       "en": "Wyoming is working to keep migration routes from being severed. It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths. Landowners and conservation groups are also permanently preserving open lands and working ranches.",
+       "zh": "怀俄明州正在努力防止迁徙路线被切断。它是少数几个为野生动物保护迁徙走廊的州之一，在最关键的路径上限制开发。土地所有者和保护团体也在永久性地保护开放土地和运作中的牧场。"
+      },
+      {
+       "en": "The question is whether that work can keep pace with growth. Wyoming's migratory wildlife are on the decline. The state's mule deer population was more than 500,000 in 1990. It's now half of that number.",
+       "zh": "问题在于这些工作是否能够跟上增长的步伐。怀俄明州的迁徙野生动物正在减少。该州的骡鹿数量在1990年超过50万。现在只有一半。"
+      },
+      {
+       "en": "\"The history of wildlife migration is one of loss – we've lost migrations around the world,\" says Matt Kauffman, wildlife biologist with the U.S. Geological Survey and the University of Wyoming. \"We are in this little race to map the migrations and figure out what tools we need to keep those landscapes open, as the American West continues to change.\"",
+       "zh": "“野生动物迁徙的历史是一个失落的历史——我们在世界各地失去了迁徙，”美国地质调查局和怀俄明大学的野生动物生物学家马特·考夫曼说。“在美国西部不断变化的过程中，我们正进行一场小竞赛，以绘制迁徙路线，并找出保持这些景观开放所需的工具。”"
+      },
+      {
+       "en": "In the foothills outside Pinedale, Wyoming, Kauffman and research associate Ashley Townsend make their way through the sagebrush, scanning for a radio signal. They pick one up – a beep, beep, beep – from a mule deer with a tracking collar, which the team put on months earlier.",
+       "zh": "在怀俄明州派恩戴尔郊外的山麓，考夫曼和研究助理阿什利·汤森穿过鼠尾草，扫描无线电信号。他们接收到一个信号——滴答、滴答、滴答——来自一只戴追踪项圈的骡鹿，这是团队几个月前给它戴上的。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
+       "forms": [
+        "lands"
+       ]
+      },
+      {
+       "w": "ecosystem",
+       "pos": "n.",
+       "zh": "生态系统",
+       "ex": "They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
+       "forms": []
+      },
+      {
+       "w": "vast",
+       "pos": "adj.",
+       "zh": "巨大的；广阔的",
+       "ex": "They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
+       "forms": []
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "Still, as the climate gets hotter, that timing is being tested.",
+       "forms": []
+      },
+      {
+       "w": "drought",
+       "pos": "n.",
+       "zh": "干旱",
+       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
+       "forms": [
+        "droughts"
+       ]
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
+       "forms": []
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
+       "forms": [
+        "supplies"
+       ]
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "Research shows mule deer may be able to adapt to increasingly unpredictable seasons, but development is limiting that ability.",
+       "forms": []
+      },
+      {
+       "w": "severe",
+       "pos": "adj.",
+       "zh": "严重的；严峻的",
+       "ex": "Wyoming is working to keep migration routes from being severed.",
+       "forms": [
+        "severed"
+       ]
+      },
+      {
+       "w": "wildlife",
+       "pos": "n.",
+       "zh": "野生动物",
+       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
+       "forms": []
+      },
+      {
+       "w": "restrict",
+       "pos": "v.",
+       "zh": "限制",
+       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
+       "forms": [
+        "restricting"
+       ]
+      },
+      {
+       "w": "crucial",
+       "pos": "adj.",
+       "zh": "至关重要的",
+       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "land",
+      "ecosystem",
+      "vast",
+      "climate",
+      "drought"
+     ],
+     "keyVocab": [
+      "land",
+      "ecosystem",
+      "vast",
+      "climate",
+      "drought",
+      "food",
+      "supply",
+      "research"
+     ]
+    },
+    {
+     "id": "2026-12-08-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Trump celebrates Kennedy Center Honors that was moved across town",
+     "dek": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-08",
+     "words": 360,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "zh": "华盛顿——美国总统唐纳德·特朗普周一出席观众席，帮助庆祝五位肯尼迪艺术中心荣誉奖得主，他们在电影、电视、戏剧和音乐领域的职业生涯获得认可。这几天，他刚在一场关于该场馆未来的法律斗争中获胜，一位联邦法官裁定该中心可以关闭进行翻新。"
+      },
+      {
+       "en": "The John F. Kennedy Center for the Performing Arts is surrounded by fencing and closed, and Trump says the planned work could begin soon. That forced the 49th annual Kennedy Center Honors — recognizing Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell — to be moved to Capital One Arena, about 2 miles (3 kilometers) away, where Washington's professional basketball and hockey teams play.",
+       "zh": "约翰·F·肯尼迪表演艺术中心被围栏包围并关闭，特朗普表示计划中的工作可能很快开始。这迫使第 49 届肯尼迪中心荣誉奖——表彰保罗·安卡、大卫·福斯特、安迪·加西亚、大卫·马梅特和芭芭拉·曼德里尔——被移至距离约 2 英里（3 公里）的凯普特尔一号竞技场举行，这是华盛顿职业篮球和冰球队的比赛场地。"
+      },
+      {
+       "en": "It's the first time that the Kennedy Center Honors have been held off-site, but won't be the last. A judge ruled Friday that the iconic building along the Potomac River can be closed for two years for renovations that the Republican president has said are necessary.",
+       "zh": "这是肯尼迪艺术中心荣誉首次在外地举行，但不会是最后一次。一名法官周五裁定，这座位于波托马克河沿岸的标志性建筑可以关闭两年进行翻修，共和党总统表示这些翻修是必要的。"
+      },
+      {
+       "en": "The program will be broadcast by CBS on Dec. 27. Capital One Arena was transformed with a stage and a glitzy backdrop that said \"The Kennedy Center Honors.\" Guests sat at round tables draped in white tablecloths, while others sat in the stands.",
+       "zh": "该节目将于12月27日由CBS播出。首都一号竞技场被改造成一个舞台，背景华丽，上面写着“肯尼迪中心荣誉”。宾客们坐在铺着白色桌布的圆桌旁，而其他人则坐在看台上。"
+      },
+      {
+       "en": "The ceremony used to be largely apolitical, with presidents of both major political parties traditionally attending — even when they disagreed politically with a given recipient.",
+       "zh": "这一仪式过去大多是非政治性的，两大主要政党的总统传统上都会出席——即使他们在政治上与某位获奖者意见不合。"
+      },
+      {
+       "en": "But that has changed under Trump and his campaign to overhaul the storied performing arts venue, one of many projects meant to leave his mark on the nation's capital.",
+       "zh": "但在特朗普及其改造这座著名表演艺术场所的运动下，这一切已经发生了变化，这是他众多旨在在国家首都留下印记的项目之一。"
+      },
+      {
+       "en": "Trump hosted last year's ceremony. As he walked the red carpet before Monday's ceremony, the president said he didn't host this time because, \"Frankly, it was not until we won the case that I felt like hosting,\" referencing Friday's ruling.",
+       "zh": "特朗普主持了去年的仪式。在周一的仪式前走红地毯时，总统表示这次没有主持，因为“坦白说，直到我们赢得案件，我才觉得自己应该主持”，指的是周五的裁决。"
+      },
+      {
+       "en": "In his second term, Trump ousted the center's leadership and stacked the board of trustees with supporters, who then elected him chair. The board voted to add his name to the white Carrara marble building along the Potomac, but that was ultimately blocked by a federal judge and has been tied up in legal battles for months.",
+       "zh": "在他的第二任期内，特朗普罢免了该中心的领导层，并在董事会中安插了支持者，这些支持者随后选他为主席。董事会投票决定将他的名字刻在波托马克河沿岸的白色卡拉拉大理石建筑上，但最终被一名联邦法官阻止，并且已经在法律争斗中缠绕了数月。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": [
+        "presidents"
+       ]
+      },
+      {
+       "w": "audience",
+       "pos": "n.",
+       "zh": "观众；受众",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": []
+      },
+      {
+       "w": "career",
+       "pos": "n.",
+       "zh": "职业；生涯",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": [
+        "careers"
+       ]
+      },
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": []
+      },
+      {
+       "w": "theater",
+       "pos": "n.",
+       "zh": "剧院；戏剧",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": []
+      },
+      {
+       "w": "future",
+       "pos": "n.",
+       "zh": "未来",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": []
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": []
+      },
+      {
+       "w": "judge",
+       "pos": "n.",
+       "zh": "法官",
+       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
+       "forms": []
+      },
+      {
+       "w": "broadcast",
+       "pos": "n.",
+       "zh": "广播；播出",
+       "ex": "The program will be broadcast by CBS on Dec.",
+       "forms": []
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "The ceremony used to be largely apolitical, with presidents of both major political parties traditionally attending — even when they disagreed politically with a given recipient.",
+       "forms": [
+        "parties"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "But that has changed under Trump and his campaign to overhaul the storied performing arts venue, one of many projects meant to leave his mark on the nation's capital.",
+       "forms": [
+        "changed"
+       ]
+      },
+      {
+       "w": "campaign",
+       "pos": "n.",
+       "zh": "竞选；运动",
+       "ex": "But that has changed under Trump and his campaign to overhaul the storied performing arts venue, one of many projects meant to leave his mark on the nation's capital.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "president",
+      "audience",
+      "career",
+      "film",
+      "theater"
+     ],
+     "keyVocab": [
+      "president",
+      "audience",
+      "career",
+      "film",
+      "theater",
+      "future",
+      "federal",
+      "judge"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "articles": [
@@ -4655,689 +5468,6 @@
       "risk",
       "memoir",
       "family"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "articles": [
-    {
-     "id": "2026-11-30-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Communities say race for Congo's cobalt is poisoning their lives",
-     "dek": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
-     "byline": "Emmet Livingstone",
-     "dateLabel": "2026-11-30",
-     "words": 338,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-       "zh": "随着全球大国争夺刚果的钴，生活在矿区阴影下的社区正在为正义而斗争，他们称有毒污染正在破坏他们的健康并夺走生命。"
-      },
-      {
-       "en": "Dozens of people in the Democratic Republic of Congo are suing a Chinese mining company. They blame the multinational firm for serious health problems caused by mining pollution. Congo produces more than 70% of the world's cobalt to make rechargeable batteries. Local residents say they are paying the price. Emmet Livingstone reports.",
-       "zh": "在刚果民主共和国，数十人正在起诉一家中国矿业公司。他们指责这家跨国公司因采矿污染导致严重的健康问题。刚果生产全球超过70%的钴，用于制造可充电电池。当地居民表示，他们正在为此付出代价。埃米特·利文斯通报道。"
-      },
-      {
-       "en": "EMMET LIVINGSTONE, BYLINE: Kolwezi is a boom town in a country better known for its poverty. On the road out of town, there are endless trucks weighed down with cobalt and copper beginning a journey that, for the most part, ends in China.",
-       "zh": "埃米特·利文斯通，署名：科尔韦齐是一个繁荣的城镇，而这个国家更以贫困闻名。在出城的路上，排满了装载着钴和铜的卡车，开始一段旅程，而大部分的旅程最终都将抵达中国。"
-      },
-      {
-       "en": "LIVINGSTONE: But behind the frenetic industrial activity is toxic pollution, and in Kolwezi, you can taste it in the air.",
-       "zh": "利文斯通：但是在狂热的工业活动背后，是有毒的污染，在科尔韦齐，你甚至可以在空气中尝到它。"
-      },
-      {
-       "en": "LIVINGSTONE: This man is among 27 people who have taken a mining company and the Congolese government to court, accusing both of responsibility for the environmental damage. He lives in a small community next to COMMUS, a copper and cobalt mine owned by the Chinese multinational Zijin.",
-       "zh": "利文斯通：这个人是27人中的一员，他们将一家采矿公司和刚果政府告上法庭，指责双方对环境破坏负有责任。他住在COMMUS旁边的一个小社区，该矿是由中国跨国公司紫金集团拥有的铜钴矿。"
-      },
-      {
-       "en": "LIVINGSTONE: He says that people often break out in itchy hives and that children suffer from headaches and nosebleeds. Like other claimants, he has asked NPR not to identify him, fearing retribution from the company or government. Although their names are public in court documents, the claimants want to avoid further exposure.",
-       "zh": "利文斯通：他说人们经常出现瘙痒的荨麻疹，孩子们还会头痛和流鼻血。像其他索赔人一样，他要求 NPR 不透露他的身份，担心公司或政府的报复。尽管他们的名字在法庭文件中是公开的，索赔人仍希望避免进一步曝光。"
-      },
-      {
-       "en": "LIVINGSTONE: According to research published in June by the organization Source International, the area around the COMMUS mine has double the recommended levels of fine particulate matter in the air. This is particularly dangerous to pregnant women and young children. Local nurse Heritier Bukassa practices in a clinic right below a towering mountain of mine tailings. He says health problems are ubiquitous.",
-       "zh": "利文斯通：根据国际组织Source International在六月发布的研究，COMMUS矿周围地区的空气中细颗粒物含量是推荐水平的两倍。这对孕妇和幼儿尤其危险。当地护士赫里蒂耶·布卡萨在一个位于高耸矿渣山脚下的诊所工作。他说健康问题普遍存在。"
-      },
-      {
-       "en": "LIVINGSTONE: \"You'll see people using knives to scratch themselves to relieve the itching,\" he says. Bukassa also points to frequent miscarriages, as well as babies who are born with cleft palates.",
-       "zh": "利文斯通：“你会看到有人用刀子挠自己以缓解瘙痒，”他说。布卡萨还提到频繁的流产，以及出生时有腭裂的婴儿。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "global",
-       "pos": "adj.",
-       "zh": "全球的",
-       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-       "forms": [
-        "powers"
-       ]
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-       "forms": [
-        "communities"
-       ]
-      },
-      {
-       "w": "pollution",
-       "pos": "n.",
-       "zh": "污染",
-       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-       "forms": []
-      },
-      {
-       "w": "health",
-       "pos": "n.",
-       "zh": "健康；卫生",
-       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-       "forms": []
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-       "forms": [
-        "claiming"
-       ]
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "They blame the multinational firm for serious health problems caused by mining pollution.",
-       "forms": [
-        "problems"
-       ]
-      },
-      {
-       "w": "battery",
-       "pos": "n.",
-       "zh": "电池",
-       "ex": "Congo produces more than 70% of the world's cobalt to make rechargeable batteries.",
-       "forms": [
-        "batteries"
-       ]
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "Local residents say they are paying the price.",
-       "forms": []
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "Local residents say they are paying the price.",
-       "forms": [
-        "residents"
-       ]
-      },
-      {
-       "w": "price",
-       "pos": "n.",
-       "zh": "价格",
-       "ex": "Local residents say they are paying the price.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Emmet Livingstone reports.",
-       "forms": [
-        "reports"
-       ]
-      }
-     ],
-     "homeWords": [
-      "global",
-      "power",
-      "community",
-      "pollution",
-      "health"
-     ],
-     "keyVocab": [
-      "global",
-      "power",
-      "community",
-      "pollution",
-      "health",
-      "claim",
-      "problem",
-      "battery"
-     ]
-    },
-    {
-     "id": "2026-11-30-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-     "dek": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-     "byline": "Emily Feng",
-     "dateLabel": "2026-11-30",
-     "words": 240,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
-       "zh": "许多购物者在这个节日期间通过在二手店购物来应对高物价。NPR的艾米莉·冯与《邮报》记者玛吉·彭曼一起访问了华盛顿特区的菲亚·托马斯的二手商店。"
-      },
-      {
-       "en": "Shopping during the holiday season doesn't have to mean something new. Thrift stores and secondhand sellers are trying to turn Christmas into Thriftmas.",
-       "zh": "在假日季节购物并不一定意味着购买全新的东西。二手商店和二手卖家正试图将圣诞节变成“节省圣诞”."
-      },
-      {
-       "en": "FENG: And we are hanging out among the racks at Fia's Fabulous Finds, a thrift shop right here in Washington, D.C. Owner Fia Thomas fills up her shop from yard sales and estate sales, and she's right here next to me. Fia...",
-       "zh": "FENG：我们正在华盛顿特区这家名为 Fia's Fabulous Finds 的二手商店里逛店。店主 Fia Thomas 会从庭院甩卖和遗产甩卖中补充她的商店，而她就坐在我旁边。Fia…"
-      },
-      {
-       "en": "FENG: ...Tell me, is secondhand shopping getting more popular?",
-       "zh": "FENG: ...告诉我，二手购物越来越流行了吗？"
-      },
-      {
-       "en": "THOMAS: Shopping is definitely getting more popular. People are really trying to find economical ways to find good-quality pieces. But honestly, it is just the right thing to do from a sustainability standpoint. I'm finding it to be trending right now - thrifting, secondhand flea markets, estate sales, buying on Vinted and Poshmark and all those other platforms.",
-       "zh": "托马斯：购物确实越来越受欢迎。人们真的在努力寻找经济实惠又高质量的商品。不过，说实话，从可持续性的角度来看，这确实是正确的做法。我发现这现在很流行——二手店、电跳蚤市场、遗产拍卖，在 Vinted 和 Poshmark 以及所有其他平台上购物。"
-      },
-      {
-       "en": "THOMAS: Oh, my goodness. I did. I have to even mention that? It is so much more.",
-       "zh": "托马斯：哦，我的天哪。我真的说了。我甚至需要提到这个吗？这远不止如此。"
-      },
-      {
-       "en": "THOMAS: And it's my therapy. It's so much fun because you never know what you're going to find. It's always like going on a treasure hunt, and it's always something that could possibly be the most unique thing you've ever - you saw.",
-       "zh": "托马斯：这是我的疗法。这太有趣了，因为你永远不知道会发现什么。总是像在进行一次寻宝探险，而且总可能是你见过的最独特的东西。"
-      },
-      {
-       "en": "FENG: We have thrifter and Washington Post reporter Maggie Penman here. I hear you are a fellow thrifter.",
-       "zh": "FENG：我们这里有省钱达人和《华盛顿邮报》记者玛吉·彭曼。我听说你也是个省钱达人。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "price",
-       "pos": "n.",
-       "zh": "价格",
-       "ex": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores.",
-       "forms": [
-        "prices"
-       ]
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "I'm finding it to be trending right now - thrifting, secondhand flea markets, estate sales, buying on Vinted and Poshmark and all those other platforms.",
-       "forms": [
-        "markets"
-       ]
-      },
-      {
-       "w": "platform",
-       "pos": "n.",
-       "zh": "平台",
-       "ex": "I'm finding it to be trending right now - thrifting, secondhand flea markets, estate sales, buying on Vinted and Poshmark and all those other platforms.",
-       "forms": [
-        "platforms"
-       ]
-      },
-      {
-       "w": "therapy",
-       "pos": "n.",
-       "zh": "治疗；疗法",
-       "ex": "THOMAS: And it's my therapy.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "price",
-      "market",
-      "platform",
-      "therapy"
-     ],
-     "keyVocab": [
-      "price",
-      "market",
-      "platform",
-      "therapy"
-     ]
-    },
-    {
-     "id": "2026-11-30-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Why women in tech are reluctant to talk about Nvidia boss's conduct",
-     "dek": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct,…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
-     "byline": "Alejandra Marquez Janse",
-     "dateLabel": "2026-11-30",
-     "words": 598,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
-       "zh": "NPR的Andrea Hsu谈到，在科技行业的女性中，有一种不愿意讨论Nvidia首席执行官黄仁勋在违反公司行为准则后重新就任的情况的倾向，包括与直接下属发生婚外情。"
-      },
-      {
-       "en": "NVIDIA CEO Jensen Huang will testify before Congress this week, answering tough questions from lawmakers in what will amount to a test for its stock as well as its boss. NPR labor and workplace correspondent Andrea Hsu has been covering the NVIDIA story from the perspective of its workforce. One of the hardest jobs for a reporter is getting people to talk about important issues when they think their jobs or reputations may be on the line. Here's Andrea on ALL THINGS CONSIDERED last year, talking about how hard it was reporting on federal workers who had been laid off when Elon Musk's DOGE team slashed hundreds of thousands of jobs.",
-       "zh": "NVIDIA首席执行官黄仁勋本周将出席国会作证，回答议员们的尖锐问题，这将成为一次对其股票及其老板的考验。NPR劳工与职场记者许安德烈亚一直从员工的角度报道NVIDIA的相关故事。对于记者来说，最难的工作之一是让人们谈论重要问题，尤其当他们觉得自己的工作或声誉可能受到威胁时。去年，在《万事皆考》中，安德烈亚谈到了报道联邦工作人员被裁时的艰难经历，当时埃隆·马斯克的DOGE团队裁掉了数十万个职位。"
-      },
-      {
-       "en": "ANDREA HSU, BYLINE: People worry that, you know, if they're seen speaking to NPR, being critical of this administration somehow, that they will be targeted. I think there's a real fear of that right now.",
-       "zh": "安德里亚·许 报道：人们担心，如果别人看到他们在接受 NPR 采访时对本届政府提出批评，他们可能会成为攻击的目标。我认为现在确实存在这种担忧。"
-      },
-      {
-       "en": "CONTRERAS: Now she's finding a similar silence among women who work in tech. For the past week, she has been reporting on what women in the tech industry think about the Jensen Huang scandal. Huang was reappointed CEO of chipmaker NVIDIA last week, even though he violated the company's code conduct, including by having an affair with a direct report. And NVIDIA is still investigating his relationship with a woman who the U.S. government says was in contact with Chinese intelligence. Still, Andrea's reporting has been hard going.",
-       "zh": "CONTRERAS：现在，她在科技行业工作的女性中也发现了类似的沉默。在过去的一周里，她一直在报道科技行业女性对黄仁勋丑闻的看法。上周，黄仁勋再次被任命为芯片制造商NVIDIA的首席执行官，尽管他违反了公司的行为准则，包括与一名直接下属有婚外情。而NVIDIA仍在调查他与一名美国政府称曾与中国情报接触的女性的关系。不过，安德烈亚的报道过程一直很艰难。"
-      },
-      {
-       "en": "HSU: I started reaching out to women's groups in Silicon Valley and, you know, individuals who have been outspoken before about the tech bro culture. You know, a handful of people did write back and declined to speak, but, you know, a lot of people just didn't respond at all.",
-       "zh": "许：我开始联系硅谷的女性团体，以及那些以前就对科技兄弟文化直言不讳的个人。你知道，有少数人确实回信了，但拒绝发言，不过，也有很多人根本没有回应。"
-      },
-      {
-       "en": "CONTRERAS: So for today's Reporter's Notebook, I ask Andrea how she's been approaching women who she hopes will go on the record for this story.",
-       "zh": "CONTRERAS：所以在今天的记者笔记中，我问安德里亚她是如何接触那些她希望在这篇报道中出面受访的女性的。"
-      },
-      {
-       "en": "HSU: Yeah. Well, I try to make clear right off the bat that I realize it's not easy, that this is a sensitive issue, and I understand, you know, if they don't want to speak publicly. I usually tell people, you know, ideally, I'd love to speak on tape, but I'm also open to talking off tape because, regardless, it's helpful for me to just have these conversations. And, you know, I should explain NPR, as you know, is very strict about anonymous sources. We try to only use them in extraordinary situations. And so for example, I have spoken with an NVIDIA employee, and that person didn't want me to use their name out of fear of retaliation.",
-       "zh": "HSU：是的。嗯，我尽量一开始就说明我意识到这并不容易，这是一个敏感的问题，我也理解，如果他们不想公开发言。我通常会告诉人们，理想情况下，我很希望能录音采访，但我也愿意在不录音的情况下交谈，因为无论如何，能进行这些对话对我来说都是有帮助的。你知道，我还应该解释一下NPR，正如你知道的那样，NPR 对匿名消息来源非常严格。我们尽量只在特殊情况下使用匿名来源。例如，我曾经与一位NVIDIA的员工交谈过，那个人因为担心报复，不希望我使用他们的名字。"
-      },
-      {
-       "en": "And, you know, so we are not naming them, but I will share that I learned quite a bit about what things have been like at NVIDIA from this person since the scandal broke. And I learned how there is this group of extreme loyalists at NVIDIA, people who see the CEO, Jensen Huang, as this genius founder - that's a phrase that I've heard a lot in recent weeks - they believe he can do no wrong. And then I also learned that there are people at the company who think his behavior is problematic, and they question the NVIDIA board's decision to bring him back, and they're trying to figure out how they might raise their complaints in a way that doesn't create problems for them at work.",
-       "zh": "你知道的，所以我们没有点名，但我会分享自从丑闻爆发以来，我从这个人那里学到的一些关于 NVIDIA 情况的事情。我了解到 NVIDIA 有一群极端的忠实拥护者，这些人把 CEO 黄仁勋视为天才创始人——这是我最近几周经常听到的一个说法——他们相信他不会犯错。同时我还了解到，公司里也有人认为他的行为存在问题，他们质疑 NVIDIA 董事会让他回来的决定，并且他们正在努力寻找一种方式来提出自己的抱怨，同时不让自己在工作中遇到麻烦。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "discuss",
-       "pos": "v.",
-       "zh": "讨论",
-       "ex": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
-       "forms": []
-      },
-      {
-       "w": "violate",
-       "pos": "v.",
-       "zh": "违反；侵犯",
-       "ex": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
-       "forms": [
-        "violated"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
-       "forms": [
-        "reporting"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "NVIDIA CEO Jensen Huang will testify before Congress this week, answering tough questions from lawmakers in what will amount to a test for its stock as well as its boss.",
-       "forms": []
-      },
-      {
-       "w": "workforce",
-       "pos": "n.",
-       "zh": "劳动力；员工总数",
-       "ex": "NPR labor and workplace correspondent Andrea Hsu has been covering the NVIDIA story from the perspective of its workforce.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "One of the hardest jobs for a reporter is getting people to talk about important issues when they think their jobs or reputations may be on the line.",
-       "forms": [
-        "issues"
-       ]
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Here's Andrea on ALL THINGS CONSIDERED last year, talking about how hard it was reporting on federal workers who had been laid off when Elon Musk's DOGE team slashed hundreds of thousands of jobs.",
-       "forms": []
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "Here's Andrea on ALL THINGS CONSIDERED last year, talking about how hard it was reporting on federal workers who had been laid off when Elon Musk's DOGE team slashed hundreds of thousands of jobs.",
-       "forms": [
-        "workers"
-       ]
-      },
-      {
-       "w": "critical",
-       "pos": "adj.",
-       "zh": "关键的；批评的",
-       "ex": "ANDREA HSU, BYLINE: People worry that, you know, if they're seen speaking to NPR, being critical of this administration somehow, that they will be targeted.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "ANDREA HSU, BYLINE: People worry that, you know, if they're seen speaking to NPR, being critical of this administration somehow, that they will be targeted.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "For the past week, she has been reporting on what women in the tech industry think about the Jensen Huang scandal.",
-       "forms": []
-      },
-      {
-       "w": "scandal",
-       "pos": "n.",
-       "zh": "丑闻",
-       "ex": "For the past week, she has been reporting on what women in the tech industry think about the Jensen Huang scandal.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "discuss",
-      "violate",
-      "report",
-      "congress",
-      "workforce"
-     ],
-     "keyVocab": [
-      "discuss",
-      "violate",
-      "report",
-      "congress",
-      "workforce",
-      "issue",
-      "federal",
-      "worker"
-     ]
-    },
-    {
-     "id": "2026-11-30-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Senate permitting bill speeds up renewables, divides greens over oil and gas",
-     "dek": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/21/nx-s1-6046482/senate-permitting-bill-speeds-up-renewables-divides-greens-over-oil-and-gas",
-     "byline": "Matthew Brown",
-     "dateLabel": "2026-11-30",
-     "words": 355,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "zh": "参议院的一项许可改革法案可能有助于加快可再生能源项目的发展，但其中有些有利于石油和天然气行业的条款却让环保人士产生分歧。"
-      },
-      {
-       "en": "This week, the Senate passed a bipartisan bill that's meant to speed up construction of new energy infrastructure projects. It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters. But this bill divides Democrats and some of their key allies. NPR political reporter Matthew Brown joins us now. Matthew, thanks so much for being with us.",
-       "zh": "本周，参议院通过了一项两党法案，旨在加快新型能源基础设施项目的建设。这发生在中期选举之后，当时许多选民最关心的就是负担能力和不断上涨的能源成本。但这项法案在民主党内部以及一些关键盟友之间存在分歧。NPR政治记者马修·布朗现在加入我们。马修，非常感谢你与我们同在。"
-      },
-      {
-       "en": "SIMON: So this bill is a rare example of bipartisan support. How did it come together?",
-       "zh": "西蒙：所以这项法案是罕见的两党支持的例子。它是如何形成的？"
-      },
-      {
-       "en": "BROWN: Well, lawmakers say they heard loud and clear that cost-of-living concerns are a top priority for Americans. This bill was co-sponsored by two Democrats and two Republicans and seeks to address those concerns by cutting or streamlining a lot of the regulations that many projects have to go through before they can be built. These are really complicated projects and can take years, sometimes even more than a decade, before they're finished. The idea is that if Congress cuts a lot of the red tape here, then more of these projects will be built, more energy will be produced and prices would then hopefully go down for Americans.",
-       "zh": "布朗：嗯，立法者表示，他们听得很清楚，生活成本问题是美国人的首要关注。这项法案由两名民主党人和两名共和党人共同发起，旨在通过削减或简化许多项目在建造前必须经历的法规，从而应对这些关切。这些项目真的很复杂，有时甚至需要十年以上才能完成。其想法是，如果国会在这里削减大量繁文缛节，那么将有更多这些项目被建成，产生更多能源，并希望价格对美国人来说会下降。"
-      },
-      {
-       "en": "Here's one of the bill's authors, West Virginia Republican Shelley Moore Capito, talking up the bill on the Senate floor ahead of its final passage.",
-       "zh": "这是该法案的其中一位作者，来自西弗吉尼亚州的共和党人谢利·摩尔·卡皮托，在法案最终通过前在参议院发言宣传该法案。"
-      },
-      {
-       "en": "SHELLEY MOORE CAPITO: American people have used their voices, and they've made them clear. And we must listen. They deserve bipartisan solutions that make life more affordable. That's what this bill does.",
-       "zh": "谢莉·摩尔·卡皮托：美国人民已经发出他们的声音，并且表达得很清楚。我们必须倾听。他们应得到能够让生活更实惠的两党解决方案。这就是这项法案所做的事情。"
-      },
-      {
-       "en": "SIMON: But, Matthew, how would this bill make life more affordable?",
-       "zh": "西蒙：但是，马修，这项法案如何让生活更负担得起呢？"
-      },
-      {
-       "en": "BROWN: Well, this would rewrite some of the nation's most important environmental laws - things like the National Environmental Policy Act, the Clean Water Act and the Endangered Species Act. It's really worth emphasizing these are bedrock protections that have been on the books for decades, and they were designed to make sure that things like animal species, local ecosystems and archaeological sites aren't damaged by development.",
-       "zh": "布朗：嗯，这将重写一些国家最重要的环境法律——比如《国家环境政策法》、《清洁水法》和《濒危物种法》。真的值得强调的是，这些是几十年来的基础性保护措施，它们的目的是确保像动物物种、当地生态系统和考古遗址这样的东西不会因开发而受到破坏。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "reform",
-       "pos": "n.",
-       "zh": "改革",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "renewable",
-       "pos": "adj.",
-       "zh": "可再生的",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "A permitting reform bill in the Senate could help speed the development of renewable energy projects, but it's splitting environmentalists over other provisions that help the oil and gas industry.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "This week, the Senate passed a bipartisan bill that's meant to speed up construction of new energy infrastructure projects.",
-       "forms": []
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
-       "forms": [
-        "elections"
-       ]
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
-       "forms": [
-        "rising"
-       ]
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "It comes after midterm elections, when affordability and rising energy costs were top of the mind for many voters.",
-       "forms": [
-        "costs"
-       ]
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "SIMON: So this bill is a rare example of bipartisan support.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "reform",
-      "senate",
-      "renewable",
-      "energy",
-      "oil"
-     ],
-     "keyVocab": [
-      "reform",
-      "senate",
-      "renewable",
-      "energy",
-      "oil",
-      "gas",
-      "industry",
-      "infrastructure"
-     ]
-    },
-    {
-     "id": "2026-11-30-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "'Horizontal Crocodile' is a kids' book that is loooong on both jokes and heart",
-     "dek": "Author Scott Rothman and illustrator Brian Won first worked together on the 2025 picture book Warm and Fuzzy. They had such a nice time, Rothman says, that he wanted to keep it going. So he…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/29/nx-s1-5907875/picture-this-horizontal-crocodile-scott-rothman-brian-won",
-     "byline": "Samantha Balaban",
-     "dateLabel": "2026-11-30",
-     "words": 478,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Author Scott Rothman and illustrator Brian Won first worked together on the 2025 picture book Warm and Fuzzy. They had such a nice time, Rothman says, that he wanted to keep it going. So he emailed Won \"and asked him if he had any sketches or doodles or characters that he was thinking about.\"",
-       "zh": "作者斯科特·罗斯曼和插画家布赖恩·温首次合作是在2025年的绘本《温暖而模糊》中。罗斯曼说，他们合作得非常愉快，他想继续合作。因此，他给温发了封电子邮件，“问他是否有任何正在考虑的素描、涂鸦或角色。”"
-      },
-      {
-       "en": "\"I had this drawing of a crocodile that I really loved,\" says Won. \"I just didn't know what to do with it. I sent that drawing to Scott.\" It had something to do, maybe, with the tooth fairy or the crocodile losing its teeth. \"It was going nowhere real fast.\"",
-       "zh": "“我有一幅我非常喜欢的鳄鱼画，”Won 说。 “我只是不知道该怎么处理它。我把那幅画寄给了 Scott。” 这可能和牙仙或者鳄鱼掉牙有关。 “它进展得非常慢。”"
-      },
-      {
-       "en": "Rothman countered with what he calls a \"terrible\" idea about a crocodile who has to go shopping for couches. \"Because couches are also horizontal,\" explains Rothman. And then Won, Rothman remembers, responded \"'Yeah, and then we can fill it with all these horizontal things.'\" A long toothbrush, a long sandwich, a long screwdriver — you get the idea.",
-       "zh": "罗斯曼反驳说了一个他称之为“可怕”的想法，关于一只不得不去购买沙发的鳄鱼。“因为沙发也是水平的，”罗斯曼解释道。然后罗斯曼记得，溫回答说：“是啊，然后我们可以把它填满所有这些水平的东西。”一把长牙刷、一条长三明治、一把长螺丝刀——你明白意思了。"
-      },
-      {
-       "en": "\"I think I even sent you the Elvis Presley song 'Long Black Limousine,'\" remembers Won, \"and that was kind of a soundtrack for us as we were trying to figure this out.\"",
-       "zh": "“我记得我甚至还给你发过埃尔维斯·普雷斯利的歌曲《长黑轿车》，”温回忆道，“那在某种程度上成了我们的配乐，当时我们正试着弄清楚这一切。”"
-      },
-      {
-       "en": "The Elvis Presley song is not about a crocodile — it's about a funeral procession — but a crocodile riding in the back of a long black limousine (driven by a lizard) was the first image that Won drew for the story that became his second book with Rothman, Horizontal Crocodile.",
-       "zh": "埃尔维斯·普雷斯利的歌曲不是关于鳄鱼的——它是关于葬礼队伍的——但一只鳄鱼坐在一辆长黑色豪华轿车的后排（由一只蜥蜴驾驶）却是温为他与罗斯曼合作的第二本书《水平鳄鱼》所绘的故事的第一个形象。"
-      },
-      {
-       "en": "\"That was kind of our North Star,\" says Rothman. \"We needed to always think of the length and the — for lack of a better word — horizontal-ness. Then it was up to me to try to figure out a story.\"",
-       "zh": "罗思曼说：“那在某种程度上是我们的北极星。我们需要时刻考虑长度和——找不到更好的词——水平性。然后就轮到我尝试去构思一个故事了。”"
-      },
-      {
-       "en": "Horizontal Crocodile is about a very long crocodile who lives in a very long house. One day his friend, Horizontal Alligator, calls and says he wants to come over for a playdate. Oh, and also, Horizontal Alligator has changed his name. While Horizontal Crocodile is getting ready for his friend's visit, he accidentally breaks his couch. Thus, he calls a limousine to take him couch shopping. Comedy ensues and we follow Horizontal Crocodile on a series of misadventures until Horizontal Alligator — or whatever his new name is — arrives.",
-       "zh": "《水平鳄鱼》讲述的是一只住在很长房子里的非常长的鳄鱼的故事。一天，他的朋友水平短吻鳄打电话来说他想来玩。哦，对了，水平短吻鳄也改了名字。当水平鳄鱼为朋友的到来做准备时，他不小心弄坏了沙发。因此，他叫了一辆豪华轿车去买沙发。由此引发了一连串的喜剧事件，我们跟随水平鳄鱼经历了一系列的冒险，直到水平短吻鳄——或者说现在的新名字——到来。"
-      },
-      {
-       "en": "\"I gave Horizontal Crocodile a very ribbon-like body shape,\" says Won. \"By doing so, that made Horizontal Crocodile not only longer, but he could fill up different parts of the screen.\" Won used a lot of earth-toned colors and what he describes as an I Dream of Jeannie palette — a lot of pinks and blues. He made all the illustrations digitally, on an iPad Pro. \"Working digitally gives me that opportunity to go back a couple steps if I need to,\" Won explains. \"Whereas if I was really committing with a brush, it takes a much stronger person than I am.\"",
-       "zh": "沃恩说：“我给横向鳄鱼设计了一个非常丝带状的身体形状。通过这样做，横向鳄鱼不仅变得更长，还可以填满屏幕的不同部分。”沃恩使用了大量土色调和他所描述的《我梦到珍妮》的调色板——大量的粉色和蓝色。他所有的插图都是在 iPad Pro 上数字制作的。沃恩解释说：“数字创作让我有机会在需要时回退几步，而如果是真正用画笔作画，那就需要比我更强的人才能做到。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "\"Because couches are also horizontal,\" explains Rothman.",
-       "forms": [
-        "explains"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "Oh, and also, Horizontal Alligator has changed his name.",
-       "forms": [
-        "changed"
-       ]
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "\"By doing so, that made Horizontal Crocodile not only longer, but he could fill up different parts of the screen.\" Won used a lot of earth-toned colors and what he describes as an I Dream of Jeannie palette — a lot of pinks and blues.",
-       "forms": [
-        "describes"
-       ]
-      },
-      {
-       "w": "opportunity",
-       "pos": "n.",
-       "zh": "机会",
-       "ex": "\"Working digitally gives me that opportunity to go back a couple steps if I need to,\" Won explains.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "explain",
-      "change",
-      "describe",
-      "opportunity"
-     ],
-     "keyVocab": [
-      "explain",
-      "change",
-      "describe",
-      "opportunity"
      ]
     }
    ]
