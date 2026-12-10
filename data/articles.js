@@ -1,6 +1,770 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-09T11:47:52.805786+00:00",
+ "updated": "2026-12-10T14:41:57.628975+00:00",
  "days": [
+  {
+   "date": "2026-12-10",
+   "articles": [
+    {
+     "id": "2026-12-10-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "dek": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-10",
+     "words": 330,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "zh": "莫斯科——总统弗拉基米尔·普京在周四全国电视新闻发布会上吹嘘说，俄罗斯拥有的战场核武器远多于北约，并声称他的部队在乌克兰取得了进展，即使这场近五年的冲突对俄罗斯经济造成了越来越大的影响。"
+      },
+      {
+       "en": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
+       "zh": "现年74岁的普京领导该国已超过四分之一世纪，他利用每年的年终活动来展示实力，并表达他对国内和全球事务的看法，既尖锐批评西方，又承诺增加社会福利支付。"
+      },
+      {
+       "en": "In addition to featuring questions from journalists, the highly orchestrated program also offers ordinary Russians across the country the opportunity to ask him questions by phone, video or email about their everyday concerns or problems.",
+       "zh": "除了包括记者的问题之外，这个高度策划的节目还为全国各地的普通俄罗斯人提供了通过电话、视频或电子邮件向他询问关于日常关心或问题的机会。"
+      },
+      {
+       "en": "Unlike previous broadcasts, when he started the event by highlighting Russia's economic performance, Putin began Thursday by speaking about the fighting in Ukraine, declaring that Moscow's forces have the \"strategic initiative\" on the battlefield even though the tempo of Russian advances has been slow and the situation along the 1,200-kilometer (about 750-mile) front line has been widely described in the West as a virtual stalemate.",
+       "zh": "与以往的演讲不同，他在以往的演讲中通常是先强调俄罗斯的经济表现，而普京周四则从乌克兰的战斗开始讲话，宣称尽管俄罗斯的推进速度缓慢，而且西方普遍将这条1200公里（约750英里）前线的局势描述为实际上僵局，莫斯科的部队在战场上仍然掌握“战略主动权”。"
+      },
+      {
+       "en": "Putin demands stronger denial over a purported call between French and British leaders",
+       "zh": "普京要求对法国和英国领导人之间所谓的通话作出更强烈的否认"
+      },
+      {
+       "en": "Putin also referred to what Moscow claimed was a transcript of a conversation between the leaders of France and Britain about prolonging the fighting.",
+       "zh": "普京还提到了莫斯科声称的一份法国和英国领导人关于延长战斗的对话记录。"
+      },
+      {
+       "en": "French President Emmanuel Macron and U.K. Prime Minister Andy Burnham have issued a joint statement, saying they \"vehemently deny the existence of this call and all the accusations relating to this crude attempt at disinformation.\" Burnham also denounced the transcript as \"entirely fake\" in the House of Commons.",
+       "zh": "法国总统埃马纽埃尔·马克龙和英国首相安迪·伯纳姆发表联合声明，称他们“强烈否认此通话的存在，以及与这一粗俗的虚假信息尝试相关的所有指控。”伯纳姆还在下议院谴责该通话记录是“完全假的”。"
+      },
+      {
+       "en": "But the Russian leader shrugged off the denials as \"sluggish\" and pushed for more — an apparent attempt to keep the issue alive. Some Western analysts see this as a Russian attempt to further its own aims, saying Moscow doesn't want European countries involved in negotiations on Ukraine because they are financing and supplying Kyiv's military effort.",
+       "zh": "但是俄罗斯领导人对这些否认置之不理，称其为“迟缓”，并推动更多——显然是试图保持这一问题的热度。一些西方分析人士认为，这是俄罗斯试图推进自身目标的举动，他们表示，莫斯科不希望欧洲国家参与乌克兰的谈判，因为这些国家正在资助和供应基辅的军事行动。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "forms": []
+      },
+      {
+       "w": "news",
+       "pos": "n.",
+       "zh": "新闻",
+       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "forms": []
+      },
+      {
+       "w": "nuclear",
+       "pos": "adj.",
+       "zh": "核的；核能的",
+       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "forms": []
+      },
+      {
+       "w": "claim",
+       "pos": "v.",
+       "zh": "声称；主张",
+       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "forms": [
+        "claimed"
+       ]
+      },
+      {
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "forms": []
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "forms": [
+        "increasing"
+       ]
+      },
+      {
+       "w": "economy",
+       "pos": "n.",
+       "zh": "经济",
+       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+       "forms": []
+      },
+      {
+       "w": "domestic",
+       "pos": "adj.",
+       "zh": "国内的；家庭的",
+       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
+       "forms": []
+      },
+      {
+       "w": "global",
+       "pos": "adj.",
+       "zh": "全球的",
+       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
+       "forms": []
+      },
+      {
+       "w": "sharp",
+       "pos": "adj.",
+       "zh": "急剧的；锋利的",
+       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
+       "forms": []
+      },
+      {
+       "w": "social",
+       "pos": "adj.",
+       "zh": "社会的；社交的",
+       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
+       "forms": []
+      },
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "In addition to featuring questions from journalists, the highly orchestrated program also offers ordinary Russians across the country the opportunity to ask him questions by phone, video or email about their everyday concerns or problems.",
+       "forms": [
+        "journalists"
+       ]
+      }
+     ],
+     "homeWords": [
+      "president",
+      "news",
+      "nuclear",
+      "claim",
+      "conflict"
+     ],
+     "keyVocab": [
+      "president",
+      "news",
+      "nuclear",
+      "claim",
+      "conflict",
+      "increase",
+      "economy",
+      "domestic"
+     ]
+    },
+    {
+     "id": "2026-12-10-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+     "dek": "Americans have enjoyed some savings at the gas pump in recent weeks. But the overall cost of living is still up sharply from a year ago.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+     "byline": "Scott Horsley",
+     "dateLabel": "2026-12-10",
+     "words": 298,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Americans have enjoyed some savings at the gas pump in recent weeks. But the overall cost of living is still up sharply from a year ago.",
+       "zh": "近年来，汽油价格有所下降，美国人享受了一些油价节省。但与去年相比，整体生活成本仍然大幅上升。"
+      },
+      {
+       "en": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago. Prices have been climbing faster than the Federal Reserve would like, and the central bank tried to tap the brakes this week by raising interest rates by a quarter percentage point.",
+       "zh": "劳工部周四表示，11月份的消费者价格比一年前上涨了3.7%。价格上涨速度比联邦储备委员会希望的要快，本周央行试图通过将利率提高四分之一个百分点来踩刹车。"
+      },
+      {
+       "en": "Annual inflation in November was little changed from September. The government was unable to calculate the annual inflation rate in October because last year's government shutdown prevented workers from conducting their usual price checks that month.",
+       "zh": "十一月的年度通胀率与九月相比几乎没有变化。由于去年的政府停摆阻止了工作人员在那个月进行通常的价格检查，政府无法计算十月的年度通胀率。"
+      },
+      {
+       "en": "The cost of living fell slightly between October and November of this year, led by a sharp drop in gasoline prices. AAA says the average price of gasoline has fallen more than 50 cents a gallon in the last month, but remains 48 cents higher than it was before the U.S. launched its war with Iran.",
+       "zh": "今年十月到十一月之间，生活成本略有下降，主要原因是汽油价格大幅下跌。AAA表示，过去一个月汽油平均价格下降了超过每加仑50美分，但仍比美国对伊朗发动战争前高出48美分。"
+      },
+      {
+       "en": "Prices for groceries, rent and auto insurance rose last month while the price of used cars fell.",
+       "zh": "上个月，杂货、房租和汽车保险的价格上涨，而二手车的价格下降。"
+      },
+      {
+       "en": "Diesel fuel prices have also fallen in recent weeks but remain elevated compared to their prewar level. The cost of diesel fuel can affect the price of other goods that have to be transported by truck or train.",
+       "zh": "柴油燃料价格在最近几周也有所下降，但与战争前的水平相比仍然偏高。柴油燃料的成本可能会影响必须通过卡车或火车运输的其他商品的价格。"
+      },
+      {
+       "en": "\"Mother Nature is doing a lot of heavy lifting when it comes to diesel,\" says petroleum analyst Patrick De Haan from GasBuddy. \"It's been a fairly warm start to the winter, and that's helping very much on the heating oil and diesel aspect of things.\"",
+       "zh": "石油分析师Patrick De Haan（来自GasBuddy）表示：“在柴油方面，大自然母亲正在承担大量工作。这个冬天的开端相当温暖，这在取暖油和柴油方面起到了很大帮助。”"
+      },
+      {
+       "en": "Diesel fuel and home heating oil are closely related, and their prices tend to move in tandem. Above-average temperatures in the Northeast have limited demand for heating oil so far this season.",
+       "zh": "柴油和家庭供暖油密切相关，它们的价格往往同步变动。今年季节以来，东北地区的气温高于平均水平，限制了对供暖油的需求。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "Americans have enjoyed some savings at the gas pump in recent weeks.",
+       "forms": []
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "But the overall cost of living is still up sharply from a year ago.",
+       "forms": []
+      },
+      {
+       "w": "consumer",
+       "pos": "n.",
+       "zh": "消费者",
+       "ex": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago.",
+       "forms": []
+      },
+      {
+       "w": "price",
+       "pos": "n.",
+       "zh": "价格",
+       "ex": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago.",
+       "forms": [
+        "prices"
+       ]
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "Prices have been climbing faster than the Federal Reserve would like, and the central bank tried to tap the brakes this week by raising interest rates by a quarter percentage point.",
+       "forms": []
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "Prices have been climbing faster than the Federal Reserve would like, and the central bank tried to tap the brakes this week by raising interest rates by a quarter percentage point.",
+       "forms": [
+        "rates"
+       ]
+      },
+      {
+       "w": "inflation",
+       "pos": "n.",
+       "zh": "通货膨胀",
+       "ex": "Annual inflation in November was little changed from September.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "Annual inflation in November was little changed from September.",
+       "forms": [
+        "changed"
+       ]
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "The government was unable to calculate the annual inflation rate in October because last year's government shutdown prevented workers from conducting their usual price checks that month.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "sharp",
+       "pos": "adj.",
+       "zh": "急剧的；锋利的",
+       "ex": "The cost of living fell slightly between October and November of this year, led by a sharp drop in gasoline prices.",
+       "forms": []
+      },
+      {
+       "w": "average",
+       "pos": "n.",
+       "zh": "平均值",
+       "ex": "AAA says the average price of gasoline has fallen more than 50 cents a gallon in the last month, but remains 48 cents higher than it was before the U.S.",
+       "forms": []
+      },
+      {
+       "w": "level",
+       "pos": "n.",
+       "zh": "水平；层级",
+       "ex": "Diesel fuel prices have also fallen in recent weeks but remain elevated compared to their prewar level.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "gas",
+      "cost",
+      "consumer",
+      "price",
+      "federal"
+     ],
+     "keyVocab": [
+      "gas",
+      "cost",
+      "consumer",
+      "price",
+      "federal",
+      "rate",
+      "inflation",
+      "change"
+     ]
+    },
+    {
+     "id": "2026-12-10-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+     "dek": "The embattled chipmaker Nvidia slashed CEO Jensen Huang's base salary to $1 when the board reinstated him last month, according to new securities filings.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+     "byline": "John Ruwitch",
+     "dateLabel": "2026-12-10",
+     "words": 420,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "The embattled chipmaker Nvidia slashed CEO Jensen Huang's base salary to $1 when the board reinstated him last month, according to new securities filings.",
+       "zh": "根据新的证券备案资料，这家陷入困境的芯片制造商英伟达在董事会上个月恢复任命首席执行官黄仁勋时，将他的基本工资削减至1美元。"
+      },
+      {
+       "en": "Jensen Huang briefly resigned last month over an affair with former Megaspeed executive Alice Huang, who is suspected of being linked to Chinese intelligence, and a second extramarital relationship with an Nvidia executive who reported to him. But the company's board reinstated him after lobbying from the White House. Megaspeed is suspected of facilitating access to Nvidia's most advanced AI chips to China despite U.S. export control rules. Megaspeed has denied any wrongdoing.",
+       "zh": "黄仁勋上个月因与前Megaspeed高管黄爱丽的恋情而短暂辞职，黄爱丽被怀疑与中国情报机构有关，此外他还与一名向他汇报的Nvidia高管有第二段婚外情。但公司董事会在白宫游说后恢复了他的职务。尽管美国有出口管制规定，Megaspeed被怀疑协助向中国提供Nvidia最先进的人工智能芯片。Megaspeed否认有任何不当行为。"
+      },
+      {
+       "en": "Nvidia, one of the world's most valuable companies, made the disclosure in financial filings with the Securities and Exchange Commission on Wednesday afternoon. It said Huang forfeited $189 million in share awards when he stepped down. Nvidia offered multimillion-dollar retention bonuses to other executives at the time, including chief financial officer Colette Kress, who stepped in as interim CEO.",
+       "zh": "Nvidia，作为世界上最有价值的公司之一，于周三下午在向美国证券交易委员会提交的财务文件中披露了这一消息。文件显示，黄在辞职时放弃了1.89亿美元的股票奖励。Nvidia 当时向其他高管提供了数百万美元的留任奖金，包括首席财务官科莱特·克雷斯，她接任了临时首席执行官一职。"
+      },
+      {
+       "en": "Earlier filings show that Huang's base salary was $1.5 million in 2026, with a total pay package of more than $35 million, including stock and bonuses. Nvidia said he wouldn't receive any cash incentives or new equity awards through the beginning of 2028. As a founder of the company, Huang also holds a substantial stake in Nvidia that is worth more than $100 billion, according to the Bloomberg Billionaires Index.",
+       "zh": "早期的备案显示，黄在2026年的基本工资为150万美元，总薪酬超过3500万美元，包括股票和奖金。英伟达表示，他在2028年初之前不会获得任何现金激励或新股权奖励。作为公司的创始人，黄还持有英伟达的大量股份，根据彭博亿万富翁指数，这些股份价值超过1000亿美元。"
+      },
+      {
+       "en": "In one of the regulatory filings, Nvidia said agencies including the Securities and Exchange Commission, the Justice and Commerce Departments and multiple state authorities \"are investigating matters related to Megaspeed, or other former or current Nvidia customers, export control compliance, Mr. Huang's relationships, decisions, and actions, our internal controls, our Board of Directors' decisions with regard to Mr. Huang and its oversight of Nvidia and/or our public disclosures.\"",
+       "zh": "在一份监管文件中，英伟达表示，包括证券交易委员会、司法部和商务部以及多个州当局在内的机构“正在调查与Megaspeed或其他前任或现任英伟达客户、出口管制合规、黄先生的关系、决策和行为、我们的内部控制、董事会就黄先生的决策及其对英伟达的监督和/或我们的公开披露相关的事项。”"
+      },
+      {
+       "en": "The company disclosed that it also faces a number of shareholder lawsuits related to Huang's affairs, the board's decision to reinstate him and its actions with Megaspeed.",
+       "zh": "公司披露，它还面临多起与黄先生事务、董事会决定恢复其职务以及与Megaspeed相关的行动有关的股东诉讼。"
+      },
+      {
+       "en": "Nvidia's share price has fallen by more than 40% since the beginning of October. The turmoil at the top led the company to delay its required quarterly filing with the SEC and to declare that certain prior financial reports may not be relied upon.",
+       "zh": "自十月初以来，英伟达的股价已下跌超过40%。高层的动荡导致公司推迟提交必需的季度文件给美国证券交易委员会，并宣布某些以前的财务报告可能不可靠。"
+      },
+      {
+       "en": "Huang is set to make a third appearance this month on Capitol Hill on Thursday in a closed-door, classified hearing before the House Intelligence Committee as the national security scandal expands. The company said the turmoil could affect employee retention and that the lack of a succession plan for Huang could hurt it going forward.",
+       "zh": "随着国家安全丑闻的扩大，黄计划本月第三次出现在国会山，周四将在众议院情报委员会进行一次闭门、机密听证会。公司表示，这场动荡可能影响员工留任，并且缺乏对黄的接班人计划可能会对公司未来造成伤害。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Jensen Huang briefly resigned last month over an affair with former Megaspeed executive Alice Huang, who is suspected of being linked to Chinese intelligence, and a second extramarital relationship with an Nvidia executive who reported to him.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Jensen Huang briefly resigned last month over an affair with former Megaspeed executive Alice Huang, who is suspected of being linked to Chinese intelligence, and a second extramarital relationship with an Nvidia executive who reported to him.",
+       "forms": [
+        "reported",
+        "reports"
+       ]
+      },
+      {
+       "w": "lobby",
+       "pos": "v.",
+       "zh": "游说",
+       "ex": "But the company's board reinstated him after lobbying from the White House.",
+       "forms": [
+        "lobbying"
+       ]
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "Megaspeed is suspected of facilitating access to Nvidia's most advanced AI chips to China despite U.S.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "export control rules.",
+       "forms": []
+      },
+      {
+       "w": "deny",
+       "pos": "v.",
+       "zh": "否认",
+       "ex": "Megaspeed has denied any wrongdoing.",
+       "forms": [
+        "denied"
+       ]
+      },
+      {
+       "w": "financial",
+       "pos": "adj.",
+       "zh": "金融的；财务的",
+       "ex": "Nvidia, one of the world's most valuable companies, made the disclosure in financial filings with the Securities and Exchange Commission on Wednesday afternoon.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "It said Huang forfeited $189 million in share awards when he stepped down.",
+       "forms": []
+      },
+      {
+       "w": "total",
+       "pos": "n.",
+       "zh": "总数",
+       "ex": "Earlier filings show that Huang's base salary was $1.5 million in 2026, with a total pay package of more than $35 million, including stock and bonuses.",
+       "forms": []
+      },
+      {
+       "w": "equity",
+       "pos": "n.",
+       "zh": "股权；股票",
+       "ex": "Nvidia said he wouldn't receive any cash incentives or new equity awards through the beginning of 2028.",
+       "forms": []
+      },
+      {
+       "w": "substantial",
+       "pos": "adj.",
+       "zh": "大量的；可观的",
+       "ex": "As a founder of the company, Huang also holds a substantial stake in Nvidia that is worth more than $100 billion, according to the Bloomberg Billionaires Index.",
+       "forms": []
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "As a founder of the company, Huang also holds a substantial stake in Nvidia that is worth more than $100 billion, according to the Bloomberg Billionaires Index.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "intelligence",
+      "report",
+      "lobby",
+      "chip",
+      "export"
+     ],
+     "keyVocab": [
+      "intelligence",
+      "report",
+      "lobby",
+      "chip",
+      "export",
+      "deny",
+      "financial",
+      "million"
+     ]
+    },
+    {
+     "id": "2026-12-10-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
+     "dek": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
+     "byline": "Julie Grant",
+     "dateLabel": "2026-12-10",
+     "words": 426,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
+       "zh": "宾夕法尼亚州大约有 27,000 口废弃的石油和天然气井，这些井可能会污染空气和水。每个月都有更多的井被废弃，其速度超过各州封堵它们的速度。"
+      },
+      {
+       "en": "When companies stop using oil and gas wells, they are supposed to plug them. But plugging can cost tens of thousands of dollars per well. So sometimes companies just walk away. Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane. As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
+       "zh": "当公司停止使用石油和天然气井时，他们应该把井封闭。但封闭每口井可能花费数万美元。因此，有时公司干脆离开。这些未封闭的油井会泄漏有害化学物质到空气和水中，以及像甲烷这样的导致地球变暖的温室气体。正如阿勒格尼前线的朱莉·格兰特报道的那样，每个月都有更多的油井被遗弃。"
+      },
+      {
+       "en": "JULIE GRANT, BYLINE: At a summer camp in western Pennsylvania, operations manager Jeff Hand walks past the cabins to where, until recently, there was an old, unplugged oil well.",
+       "zh": "朱莉·格兰特，署名：在宾夕法尼亚州西部的一个夏令营，运营经理杰夫·汉德走过小屋，走向直到最近还有一口旧的、未接通电源的油井的地方。"
+      },
+      {
+       "en": "GRANT: Hand didn't even know it was there, hidden in the woods for decades, until the Well Done Foundation, a nonprofit that plugs abandoned oil and gas wells nationwide, told them about it. The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
+       "zh": "格兰特：汉德甚至不知道它的存在，它在树林中隐藏了几十年，直到全国性封堵废弃油气井的非营利组织——Well Done Foundation告诉他们这件事。该基金会的柯蒂斯·沙克表示，宾夕法尼亚州的监管机构之所以发现这个油井，是因为它在湿地的高质量溪流附近泄漏天然气和井水。"
+      },
+      {
+       "en": "CURTIS SHUCK: It was an open well bore, so there was no well control at the top. And so it was just a hot mess.",
+       "zh": "柯蒂斯·沙克：那是一个开放式井眼，所以井口没有井控。结果就是一团乱麻。"
+      },
+      {
+       "en": "GRANT: To plug the well, Shuck's team cleared the woods and cleaned out the well bore - that's the hole where the oil is extracted from deep underground - and filled it with cement. With 27,000 documented abandoned wells, Pennsylvania has more than most states. Shuck says the number of abandoned wells nationwide is daunting. By some counts, there are millions of them. They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change. Shuck, who used to work in the oil and gas industry, started the Well Done Foundation in 2019 after seeing oil field trash on farms in northern Montana. He could smell gas from old wells and saw rods, tubing and pump jacks littering the ground.",
+       "zh": "授予：为了封井，Shuck的团队清理了树林并清理了井眼——那是从地下深处抽取石油的洞——并填充了水泥。宾夕法尼亚州有2.7万个有记录的废弃油井，比大多数州都多。Shuck说，全国废弃油井的数量令人望而生畏。据一些统计，它们有数百万之多。它们可能向地下水和空气泄漏有毒化学物质，包括甲烷，这是一种强效的温室气体，会促使气候变化。Shuck曾在石油和天然气行业工作，他在2019年看到蒙大拿州北部农场上的油田垃圾后，创立了Well Done基金会。他能闻到旧油井的天然气味，还看到杆子、管道和抽油机散落在地面上。"
+      },
+      {
+       "en": "SHUCK: It was really like, this is an embarrassment for the industry. And I'm really surprised that nobody had, like, really taken these guys to task over it because it was such a wreck.",
+       "zh": "SHUCK：这真的就像，这是对整个行业的耻辱。我真的很惊讶居然没有人真的去追究这些家伙的责任，因为这实在是一团糟。"
+      },
+      {
+       "en": "GRANT: The federal government estimates that of the millions of abandoned oil and gas wells, there are as many as 800,000 with no known owner. Typically, those are called orphan wells. Taxpayers are on the hook for cleaning those up. During the Biden administration, Congress approved $4.7 billion to plug orphan wells through the bipartisan infrastructure law.",
+       "zh": "授予：联邦政府估计，在数百万废弃的油气井中，多达80万口没有已知的所有者。通常，这些被称为孤井。清理这些井的费用由纳税人承担。在拜登政府期间，国会通过两党支持的基础设施法批准了47亿美元用于封闭孤井。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": []
+      },
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": [
+        "gases"
+       ]
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": []
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "More are abandoned every month, at a rate faster than states can plug them.",
+       "forms": []
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "But plugging can cost tens of thousands of dollars per well.",
+       "forms": []
+      },
+      {
+       "w": "methane",
+       "pos": "n.",
+       "zh": "甲烷",
+       "ex": "Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "regulator",
+       "pos": "n.",
+       "zh": "监管机构",
+       "ex": "The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
+       "forms": [
+        "regulators"
+       ]
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "Shuck says the number of abandoned wells nationwide is daunting.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "By some counts, there are millions of them.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "oil",
+      "gas",
+      "water",
+      "rate",
+      "cost"
+     ],
+     "keyVocab": [
+      "oil",
+      "gas",
+      "water",
+      "rate",
+      "cost",
+      "methane",
+      "report",
+      "regulator"
+     ]
+    },
+    {
+     "id": "2026-12-10-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "10 creative cookbooks of 2026 — and a book of cocktails, too",
+     "dek": "Guess who never got the memo about the death of print media? The cookbook industry! It continues to release titles with almost comic speed and profusion. 2026's legion offerings are exuberant,…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/10/nx-s1-6044788/best-cookbooks-2026",
+     "byline": "T. Susan Chang",
+     "dateLabel": "2026-12-10",
+     "words": 451,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Guess who never got the memo about the death of print media? The cookbook industry! It continues to release titles with almost comic speed and profusion. 2026's legion offerings are exuberant, colorful — and sometimes barely tested.",
+       "zh": "猜猜谁从未收到关于印刷媒体消亡的通知？烹饪书行业！它继续以几乎喜剧般的速度和大量出版新书。2026年的大量新作充满活力、色彩丰富——有时甚至几乎没有经过测试。"
+      },
+      {
+       "en": "The most reliable of the lot come from veteran food writers, working chefs, established food periodicals and yes — a couple faces familiar from TV kitchens. Beyond recipes that work, the year's best cookbooks display astonishing culinary creativity; they're border-crossing, genre-smashing, ingenious with technique. It's a great time to be a home cook (one job AI still can't do!), and an even better time to have a good appetite.",
+       "zh": "最可靠的信息来自经验丰富的美食作家、在职厨师、知名美食期刊，以及——是的——几位来自电视厨房的熟面孔。除了有效的食谱外，今年最优秀的烹饪书展现了令人惊叹的烹饪创意；它们跨越边界、打破类别、在烹饪技巧上独具匠心。对于家庭厨师来说，这是一个绝佳的时期（AI仍然无法胜任的工作！），而拥有良好的食欲则更加美好。"
+      },
+      {
+       "en": "Food writers like Colu Henry make for impressively persuasive cookbook authors – they cook for love, and they know how to hustle. The result? A killer combination of invention and efficiency. You can pull off Roast Chicken with Lemon, Fennel, and Crispy Pecorino Potatoes in a single skillet in under an hour. Or plop generously herbed lamb-feta meatballs over saucy couscous for a dinner that took 40 minutes but tastes like a whole afternoon. Drizzle miso-honey dressing over avocado-pistachio salad to cap it off, and even though you still can't afford to dine out, you'll feel like you're winning inflation.",
+       "zh": "像 Colu Henry 这样的美食作家是非常有说服力的烹饪书作者——他们为爱而做饭，也知道如何努力。结果是什么？一种发明力与效率的完美结合。你可以在不到一小时的时间里，用一口平底锅完成柠檬茴香烤鸡和酥脆佩科里诺土豆。或者，把充分加香料的羊肉-菲达奶酪丸子放在调味库斯库斯上，一顿只花40分钟的晚餐，却尝起来像整个下午的心血。最后在牛油果开心果沙拉上淋上味噌蜂蜜酱，即使你仍然负担不起外出就餐，也会觉得自己在应对通胀方面很成功。"
+      },
+      {
+       "en": "The Big Book of Dinner: Recipes and Rules (and How to Break Them), by Melissa Clark",
+       "zh": "《晚餐大百科：食谱与规矩（以及如何打破它们）》，作者：梅丽莎·克拉克"
+      },
+      {
+       "en": "The New York Times' veteran food columnist Melissa Clark has nothing to prove. Yet here she is again, saving our proverbial bacon at 6 p.m. on a weekday. The thing about these recipes isn't that they're easy and delicious (though they are), but that they're reliably better than they need to be. A caper aioli turns your roasted lemony fish and potatoes into an event. A shrimp-and-chorizo paella doppelgänger develops its signature crust in the oven, all by itself. Plain old roasted eggplant pasta, festooned with lemon-thyme panko, transforms into a sly stunner. You too can solve dinner in style, even on a Tuesday.",
+       "zh": "《纽约时报》的资深美食专栏作家梅丽莎·克拉克无需证明自己。然而，她又来了，在平日的晚上六点，拯救我们的所谓“晚餐困境”。这些食谱的特别之处，不在于它们简单美味（虽然确实如此），而在于它们一如既往地超出预期。一份刺山柑蒜泥蛋黄酱就能让你的烤柠檬鱼和土豆成为一场盛宴。一道虾仁与西班牙辣香肠的“仿巴埃利亚饭”在烤箱中就能自己形成标志性的酥脆表面。普通的烤茄子意面，撒上柠檬百里香面包屑后，就能瞬间变成令人惊艳的佳肴。即使在周二，你也能优雅地解决晚餐问题。"
+      },
+      {
+       "en": "The Milk Street Cookbook: Every Recipe from the TV Show, 2017-2027, by Christopher Kimball",
+       "zh": "《牛奶街烹饪书：电视节目中的每一道菜，2017-2027》，作者：克里斯托弗·金博"
+      },
+      {
+       "en": "Each year, Milk Street compiles all its TV recipes into a single, gradually expanding volume. This year's 10th-anniversary edition, at 750 recipes and as many pages, strikes a judicious compromise between indispensable reference and hazardous doorstop. In it you'll find impossibly Crisp-Skinned Broiled Salmon with Cucumber-Sesame Salad, fall-apart Austrian Beef Stew with Paprika and Caraway, messily addictive Garlic-Lemon Grass Chicken Wings – each presented on a single, concise, colorful, action-packed page. The Milk Street team never saw a technique it couldn't improve, a flavor it couldn't intensify – give them a chance, and they'll optimize your next meal too.",
+       "zh": "每年，Milk Street 都会将其电视节目中的所有食谱汇编成一本不断扩展的合集。今年的十周年纪念版，有 750 道食谱和同样多的页面，在不可或缺的参考书与危险的门挡之间取得了明智的平衡。在书中，你会找到难以置信的酥脆皮烤三文鱼配黄瓜芝麻沙拉、易于分叉的奥地利红椒孜然炖牛肉、令人上瘾的蒜香柠檬草鸡翅——每道菜都呈现在一页简明、色彩丰富、操作性强的页面上。Milk Street 团队从未遇到过无法改进的技巧，也没有增强不了的风味——给他们一个机会，他们也会优化你的下一顿餐点。"
+      },
+      {
+       "en": "My Jamaican Table: Vibrant Recipes from a Sun-Drenched Island, by Andre Fowles",
+       "zh": "《我的牙买加餐桌：阳光岛屿上的多彩食谱》，作者：安德烈·福尔斯"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "Guess who never got the memo about the death of print media?",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "The cookbook industry!",
+       "forms": []
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "The most reliable of the lot come from veteran food writers, working chefs, established food periodicals and yes — a couple faces familiar from TV kitchens.",
+       "forms": []
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "The result?",
+       "forms": []
+      },
+      {
+       "w": "inflation",
+       "pos": "n.",
+       "zh": "通货膨胀",
+       "ex": "Drizzle miso-honey dressing over avocado-pistachio salad to cap it off, and even though you still can't afford to dine out, you'll feel like you're winning inflation.",
+       "forms": []
+      },
+      {
+       "w": "expand",
+       "pos": "v.",
+       "zh": "扩大；扩张",
+       "ex": "The Milk Street Cookbook: Every Recipe from the TV Show, 2017-2027, by Christopher Kimball Each year, Milk Street compiles all its TV recipes into a single, gradually expanding volume.",
+       "forms": [
+        "expanding"
+       ]
+      },
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "This year's 10th-anniversary edition, at 750 recipes and as many pages, strikes a judicious compromise between indispensable reference and hazardous doorstop.",
+       "forms": [
+        "strikes"
+       ]
+      }
+     ],
+     "homeWords": [
+      "media",
+      "industry",
+      "food",
+      "result",
+      "inflation"
+     ],
+     "keyVocab": [
+      "media",
+      "industry",
+      "food",
+      "result",
+      "inflation",
+      "expand",
+      "strike"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "articles": [
@@ -4654,819 +5418,6 @@ window.__MERIDIAN_DATA__ = {
       "administration",
       "future",
       "statement"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "articles": [
-    {
-     "id": "2026-12-03-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-     "dek": "BEIJING — China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-03",
-     "words": 327,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "BEIJING — China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
-       "zh": "北京——在朝鲜领导人金正恩首次访华的第二天，中国和朝鲜周三赞扬了双方日益加深的合作，因为北京和平壤关系日益紧密。"
-      },
-      {
-       "en": "Beijing has long been Pyongyang's main diplomatic backer and economic lifeline, and this is Kim's seventh visit to China since taking office in late 2011. But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
-       "zh": "长期以来，北京一直是平壤的主要外交支持者和经济命脉，而这是金正恩自2011年末上任以来第七次访问中国。但近年来，随着金正恩将重点放在与俄罗斯的关系上，向其提供武器和军队以支持其对乌克兰的战争，人们对他们之间的关系产生了疑问。"
-      },
-      {
-       "en": "Chinese President Xi Jinping, Kim and their wives Peng Liyuan and Ri Sol Ju chatted over tea at Zhongnanhai, a former imperial garden that now serves as headquarters of China's top leadership, state broadcaster CCTV reported. Xi said he and Kim had fruitful talks the day before.",
-       "zh": "据国家广播公司央视报道，中国国家主席习近平、金正恩及他们的夫人彭丽媛和李雪主在中南海——一个曾经的皇家花园，现在作为中国最高领导层总部——边喝茶边聊天。习近平表示，他和金正恩前一天进行了富有成果的会谈。"
-      },
-      {
-       "en": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
-       "zh": "报道称，他被引用的话说：“我们就继续保持高质量、高水平交流，深化和拓展务实合作，加强人民和文化交流以增进人民之间的联系，达成了新的重要共识。”"
-      },
-      {
-       "en": "According to the report, Kim said he had in-depth exchanges with Xi, and said he hoped to strengthen exchanges with China through party-to-party and local channels.",
-       "zh": "根据报告，金正恩表示他与习近平进行了深入交流，并表示希望通过党对党和地方渠道加强与中国的交流。"
-      },
-      {
-       "en": "Kim arrived in Beijing Tuesday aboard his private train and received a lavish welcome ceremony before sitting down for talks with Xi. It is unclear what his itinerary is in China, though CCTV said Xi and Peng held a luncheon for Kim and his wife on Wednesday after the tea gathering.",
-       "zh": "金正恩周二乘坐他的私人列车抵达北京，并在举行盛大的欢迎仪式后与习近平会谈。他在中国的行程尚不清楚，但央视报道称，在茶叙之后，习近平和彭丽媛周三为金正恩及其夫人举办了午宴。"
-      },
-      {
-       "en": "China's official Xinhua News Agency reported that Kim also visited the Party School of the ruling Chinese Communist Party's Central Committee, where he said he hopes party schools in the two nations would strengthen cooperation.",
-       "zh": "中国官方新华社报道，金正恩还访问了中国共产党中央委员会的党校，他表示希望两国的党校能够加强合作。"
-      },
-      {
-       "en": "Relations between China and North Korea appeared to be warming. Xi made a rare trip to North Korea in June. Four months later, a new bridge linking the two nations opened, and Kim later made a one-day trip to China via that crossing.",
-       "zh": "中朝关系似乎正在升温。习近平在六月罕见地访问了朝鲜。四个月后，一座连接两国的新桥梁开放，随后金正恩通过该通道对中国进行了为期一天的访问。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "BEIJING — China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
-       "forms": []
-      },
-      {
-       "w": "economic",
-       "pos": "adj.",
-       "zh": "经济的",
-       "ex": "Beijing has long been Pyongyang's main diplomatic backer and economic lifeline, and this is Kim's seventh visit to China since taking office in late 2011.",
-       "forms": []
-      },
-      {
-       "w": "emerge",
-       "pos": "v.",
-       "zh": "出现；浮现",
-       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
-       "forms": [
-        "emerged"
-       ]
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
-       "forms": [
-        "supplying"
-       ]
-      },
-      {
-       "w": "troops",
-       "pos": "n.",
-       "zh": "部队；军队",
-       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "But questions about their ties have emerged in recent years as Kim has prioritized relations with Russia, supplying weapons and troops to support its war against Ukraine.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Chinese President Xi Jinping, Kim and their wives Peng Liyuan and Ri Sol Ju chatted over tea at Zhongnanhai, a former imperial garden that now serves as headquarters of China's top leadership, state broadcaster CCTV reported.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Chinese President Xi Jinping, Kim and their wives Peng Liyuan and Ri Sol Ju chatted over tea at Zhongnanhai, a former imperial garden that now serves as headquarters of China's top leadership, state broadcaster CCTV reported.",
-       "forms": [
-        "reported"
-       ]
-      },
-      {
-       "w": "expand",
-       "pos": "v.",
-       "zh": "扩大；扩张",
-       "ex": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
-       "forms": [
-        "expanding"
-       ]
-      },
-      {
-       "w": "strengthen",
-       "pos": "v.",
-       "zh": "加强",
-       "ex": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
-       "forms": [
-        "strengthening"
-       ]
-      },
-      {
-       "w": "bond",
-       "pos": "n.",
-       "zh": "债券",
-       "ex": "\"We reached a new and important consensus on continuing to maintain high-quality, high-level exchanges, deepening and expanding practical cooperation and strengthening people-to-people and cultural exchanges to foster bonds between the peoples,\" he was quoted as saying in the report.",
-       "forms": [
-        "bonds"
-       ]
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "According to the report, Kim said he had in-depth exchanges with Xi, and said he hoped to strengthen exchanges with China through party-to-party and local channels.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "leader",
-      "economic",
-      "emerge",
-      "supply",
-      "troops"
-     ],
-     "keyVocab": [
-      "leader",
-      "economic",
-      "emerge",
-      "supply",
-      "troops",
-      "support",
-      "president",
-      "report"
-     ]
-    },
-    {
-     "id": "2026-12-03-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
-     "dek": "In the age of artificial intelligence, U.S. employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-     "byline": "Cory Turner",
-     "dateLabel": "2026-12-03",
-     "words": 296,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "In the age of artificial intelligence, U.S. employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools.",
-       "zh": "在人工智能时代，美国雇主压倒性地表示，他们在新入职的初级员工中更看重老式的沟通和批判性思维能力，而不是使用人工智能工具的能力。"
-      },
-      {
-       "en": "That's according to the results of a new poll of 2,500 employers who make hiring decisions in the U.S.",
-       "zh": "根据对美国2,500名做出招聘决策的雇主进行的新民意调查的结果显示。"
-      },
-      {
-       "en": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll. And, the report went on, AI hasn't weakened employers' confidence in higher education or their preference for candidates with a degree.",
-       "zh": "“尽管人工智能正在改变雇主所寻找的技能，但它并没有取代雇主历来重视的持久的人类技能，”由卢米纳基金会和盖洛普合作进行的调查发布的《雇主重视什么》报告周三表示。报告还指出，人工智能并没有削弱雇主对高等教育的信心，也没有改变他们对拥有学位候选人的偏好。"
-      },
-      {
-       "en": "1. Communication and critical thinking matter more than AI skills.",
-       "zh": "1. 沟通和批判性思维比人工智能技能更重要。"
-      },
-      {
-       "en": "When it comes to the skills employers value most in first-time hires, communication skills top the list, with 83% of employers rating them \"very important.\" It was a phenomenon that held true across industries, including construction, utilities and financial activities.",
-       "zh": "谈到雇主在首次雇用人员中最看重的技能时，沟通能力名列榜首，83%的雇主认为其“非常重要”。这一现象在各个行业都适用，包括建筑、公共事业和金融活动。"
-      },
-      {
-       "en": "Next on the list of \"very important\" skills: Employers value a worker's ability to engage in civil discourse (69%), think critically (68%) and adapt (65%).",
-       "zh": "接下来要列出的“非常重要”的技能：雇主重视员工进行文明讨论的能力（69%）、批判性思维能力（68%）以及适应能力（65%）。"
-      },
-      {
-       "en": "\"We're hearing all this stuff about AI and how it's changing work,\" says Courtney Brown at Lumina Foundation, which focuses on higher education and workforce training. \"But what this poll found is, employers still want people who can think critically, communicate clearly and exercise judgment. And I think that's really important.\"",
-       "zh": "“我们听到很多关于人工智能以及它如何改变工作的消息，”专注于高等教育和劳动力培训的卢米纳基金会（Lumina Foundation）的科特妮·布朗（Courtney Brown）说。“但是这项民意调查发现，雇主们仍然希望员工具备批判性思维、清晰沟通以及判断力。我认为这真的非常重要。”"
-      },
-      {
-       "en": "Just over half of employers consider it \"very important\" that new hires have technical or job-specific knowledge, while just 30% think facility with AI tools is crucial. One caveat, though: It's not that employers don't expect their new hires to use AI; it's that they think employees who have strong critical-thinking skills are well-suited to keep up with the rapidly changing technology.",
-       "zh": "刚刚超过一半的雇主认为，新员工具备技术或具体工作知识“非常重要”，而只有30%的人认为熟练使用人工智能工具至关重要。不过，有一点需要注意：并不是说雇主不期望新员工使用人工智能，而是他们认为具备强大批判性思维能力的员工能够很好地跟上快速变化的技术。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "In the age of artificial intelligence, U.S.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "In the age of artificial intelligence, U.S.",
-       "forms": []
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "That's according to the results of a new poll of 2,500 employers who make hiring decisions in the U.S.",
-       "forms": [
-        "results"
-       ]
-      },
-      {
-       "w": "poll",
-       "pos": "n.",
-       "zh": "民意调查",
-       "ex": "That's according to the results of a new poll of 2,500 employers who make hiring decisions in the U.S.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll.",
-       "forms": [
-        "changing"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll.",
-       "forms": []
-      },
-      {
-       "w": "collaborate",
-       "pos": "v.",
-       "zh": "合作；协作",
-       "ex": "\"While AI is changing the skills employers look for, it has not displaced the durable, human skills that they have historically valued,\" says the \"What Employers Value\" report, released Wednesday by Lumina Foundation and Gallup, who collaborated on the poll.",
-       "forms": [
-        "collaborated"
-       ]
-      },
-      {
-       "w": "education",
-       "pos": "n.",
-       "zh": "教育",
-       "ex": "And, the report went on, AI hasn't weakened employers' confidence in higher education or their preference for candidates with a degree.",
-       "forms": []
-      },
-      {
-       "w": "candidate",
-       "pos": "n.",
-       "zh": "候选人",
-       "ex": "And, the report went on, AI hasn't weakened employers' confidence in higher education or their preference for candidates with a degree.",
-       "forms": [
-        "candidates"
-       ]
-      },
-      {
-       "w": "critical",
-       "pos": "adj.",
-       "zh": "关键的；批评的",
-       "ex": "employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools.",
-       "forms": []
-      },
-      {
-       "w": "rate",
-       "pos": "n.",
-       "zh": "比率；速度",
-       "ex": "When it comes to the skills employers value most in first-time hires, communication skills top the list, with 83% of employers rating them \"very important.\" It was a phenomenon that held true across industries, including construction, utilities and financial activities.",
-       "forms": [
-        "rating"
-       ]
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "When it comes to the skills employers value most in first-time hires, communication skills top the list, with 83% of employers rating them \"very important.\" It was a phenomenon that held true across industries, including construction, utilities and financial activities.",
-       "forms": [
-        "industries"
-       ]
-      }
-     ],
-     "homeWords": [
-      "artificial",
-      "intelligence",
-      "result",
-      "poll",
-      "change"
-     ],
-     "keyVocab": [
-      "artificial",
-      "intelligence",
-      "result",
-      "poll",
-      "change",
-      "report",
-      "collaborate",
-      "education"
-     ]
-    },
-    {
-     "id": "2026-12-03-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
-     "dek": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-     "byline": "Michel Martin",
-     "dateLabel": "2026-12-03",
-     "words": 244,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill",
-       "zh": "人工智能政策分析师对英伟达黄仁勋在国会山作证作出反应"
-      },
-      {
-       "en": "As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
-       "zh": "随着美国寻求保持其在技术上的优势，英伟达正面临日益严格的审查，原因是其努力防止先进的人工智能芯片落入中国军方手中。"
-      },
-      {
-       "en": "In a nearly 12-hour closed-door session with lawmakers Tuesday, Nvidia CEO Jensen Huang maintained that his company had not knowingly sold restricted chips to customers who would divert them to China.",
-       "zh": "周二，在与立法者举行的近12小时闭门会议上，英伟达首席执行官黄仁勋坚持表示，他的公司并未有意向会将受限芯片转卖给会将其转移到中国的客户。"
-      },
-      {
-       "en": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
-       "zh": "但科技分析公司决策树研究的创始人格雷戈里·艾伦告诉《晨间编辑》，价值数十亿美元的英伟达先进芯片已经运往中国，包括军事人工智能研究机构。"
-      },
-      {
-       "en": "The technology is particularly valuable to China, Allen said, given the difficulty of reproducing advanced American chips domestically. U.S. export restrictions have limited China's access to the specialized equipment needed to manufacture advanced chips.",
-       "zh": "艾伦表示，这项技术对中国特别有价值，因为在国内重现先进美国芯片非常困难。美国的出口限制限制了中国获取制造先进芯片所需的专用设备的渠道。"
-      },
-      {
-       "en": "\"Both the United States and China agree that this is foundational to the future of military superiority,\" said Allen, who helped develop AI weapons at the Department of Defense.",
-       "zh": "“美国和中国都同意，这是未来军事优势的基础，”艾伦说，他曾在国防部参与开发人工智能武器。"
-      },
-      {
-       "en": "Allen's concerns about Nvidia's safeguards date back to a 2025 conversation with the company's export control executives. Despite assurances that they took compliance seriously, Allen said, executives acknowledged they had not read news reports documenting smuggling tactics that could circumvent their safeguards. He described the company's efforts as \"embarrassing.\"",
-       "zh": "艾伦对英伟达防护措施的担忧可以追溯到2025年他与公司出口管制高管的谈话。尽管他们保证会认真对待合规问题，艾伦表示，高管们承认他们并没有阅读报道走私手段的新闻，这些手段可能绕过公司的防护措施。他形容公司的努力为“令人尴尬”。"
-      },
-      {
-       "en": "Congress is weighing further restrictions on chip exports to China, and Huang is scheduled to testify publicly before the Senate Banking Committee on Thursday.",
-       "zh": "国会正在权衡对华芯片出口的进一步限制，黄定于周四在参议院银行委员会公开作证。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "policy",
-       "pos": "n.",
-       "zh": "政策；方针",
-       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
-       "forms": []
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
-       "forms": []
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "AI policy analyst reacts to Nvidia's Jensen Huang testimony on Capitol Hill As the United States seeks to maintain its technological edge over China, Nvidia is facing intensifying scrutiny over its efforts to keep advanced artificial intelligence chips out of the hands of the Chinese military.",
-       "forms": []
-      },
-      {
-       "w": "restrict",
-       "pos": "v.",
-       "zh": "限制",
-       "ex": "In a nearly 12-hour closed-door session with lawmakers Tuesday, Nvidia CEO Jensen Huang maintained that his company had not knowingly sold restricted chips to customers who would divert them to China.",
-       "forms": [
-        "restricted"
-       ]
-      },
-      {
-       "w": "customer",
-       "pos": "n.",
-       "zh": "顾客；客户",
-       "ex": "In a nearly 12-hour closed-door session with lawmakers Tuesday, Nvidia CEO Jensen Huang maintained that his company had not knowingly sold restricted chips to customers who would divert them to China.",
-       "forms": [
-        "customers"
-       ]
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
-       "forms": []
-      },
-      {
-       "w": "analysis",
-       "pos": "n.",
-       "zh": "分析",
-       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
-       "forms": []
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
-       "forms": []
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "But Gregory Allen, founder of technology analysis firm Decision Tree Research, told Morning Edition that billions of dollars' worth of Nvidia's advanced chips have reached China, including military AI research organizations.",
-       "forms": [
-        "billions"
-       ]
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "export restrictions have limited China's access to the specialized equipment needed to manufacture advanced chips.",
-       "forms": [
-        "exports"
-       ]
-      }
-     ],
-     "homeWords": [
-      "policy",
-      "artificial",
-      "intelligence",
-      "chip",
-      "military"
-     ],
-     "keyVocab": [
-      "policy",
-      "artificial",
-      "intelligence",
-      "chip",
-      "military",
-      "restrict",
-      "customer",
-      "technology"
-     ]
-    },
-    {
-     "id": "2026-12-03-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Meet Colombia's fuzzy 'water guardians'",
-     "dek": "MONGUÍ, Colombia — Moisés Moreno greets visitors at his greenhouse 10,000 feet high in the Andes Mountains. Underneath the plastic roof, he nurtures tiny seedlings that can grow to be 30-feet tall.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6038806/colombia-water-plants-frailejons",
-     "byline": "John Otis",
-     "dateLabel": "2026-12-03",
-     "words": 292,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "MONGUÍ, Colombia — Moisés Moreno greets visitors at his greenhouse 10,000 feet high in the Andes Mountains. Underneath the plastic roof, he nurtures tiny seedlings that can grow to be 30-feet tall.",
-       "zh": "哥伦比亚蒙圭 — 莫伊塞斯·莫雷诺在安第斯山脉海拔一万英尺的温室中迎接访客。在塑料屋顶下，他培育着能长到30英尺高的小苗。"
-      },
-      {
-       "en": "\"Do you know anything about frailejons?\" Moreno asks his visitors, who are mostly clueless.",
-       "zh": "“你对狐尾菜了解多少？”莫雷诺问他的访客们，他们大多一无所知。"
-      },
-      {
-       "en": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "zh": "与向日葵相关，火炬花是哥伦比亚高山湿地（称为帕拉莫斯）的标志性植物，对该国的供水至关重要。"
-      },
-      {
-       "en": "The wooly fuzz on their leaves protect frailejons from the cold and absorb water from the cloud cover. This helps maintain moisture in the páramos, which are the source of major rivers, and much of Colombia's water.",
-       "zh": "它们叶子上的毛茸茸的绒毛保护高山菊免受寒冷，并从云雾中吸收水分。这有助于保持高山湿地的水分，高山湿地是主要河流的源头，也是哥伦比亚大部分水源的来源。"
-      },
-      {
-       "en": "But frailejons and the páramos where they grow face a growing array of threats, including farmers, cattle ranchers and coal miners who are gradually pushing higher into the Andes. In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "zh": "但是熔毛菊和它们生长的高山草甸面临越来越多的威胁，包括逐渐向安第斯山脉高处推进的农民、养牛者和煤矿开采者。此外，气候变化正在使山脉变暖，使入侵物种能够在更高的海拔生存并扰乱它们脆弱的生态系统。"
-      },
-      {
-       "en": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
-       "zh": "哥伦比亚植物专家、纽约植物园首席科学官毛里西奥·迪亚兹格拉纳多斯表示，在近150种玻利维亚火绒草中，有三分之二面临风险，其中17种濒临灭绝。"
-      },
-      {
-       "en": "\"They are a keystone species for maintaining the páramos and play a key role in water production,\" he says. \"But most frailejons are in trouble,\"",
-       "zh": "“它们是维持高山草甸生态系统的关键物种，在水资源生产中起着重要作用，”他说。“但大多数Frailejons正面临困境。”"
-      },
-      {
-       "en": "When explorers first spotted the shrubs mysteriously protruding from the mountain fog centuries ago, they reminded them of hooded monks. Hence the name frailejon, which is Spanish for \"big friar.\"",
-       "zh": "几个世纪前，当探险者首次发现灌木神秘地从山雾中突出来时，它们让人想起戴帽僧侣。因此得名 frailejon，在西班牙语中意为“大修士”。"
-      },
-      {
-       "en": "The long, thin leaves of some species bend toward the sky and resemble palm fronds. Many are stout in the middle because, rather than falling to the ground, their dying leaves slump down to form a brownish outer shell to their trunks.",
-       "zh": "一些物种的长而细的叶子向天空弯曲，类似棕榈叶。许多植物的中部很粗，因为它们的枯叶不是落到地面，而是下垂，形成树干的棕色外壳。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "vital",
-       "pos": "adj.",
-       "zh": "至关重要的",
-       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "Related to the sunflower, frailejons are the iconic flora of Colombia's high mountain wetlands, which are known as páramos, and are vital for the country's water supply.",
-       "forms": []
-      },
-      {
-       "w": "cloud",
-       "pos": "n.",
-       "zh": "云（计算）；云",
-       "ex": "The wooly fuzz on their leaves protect frailejons from the cold and absorb water from the cloud cover.",
-       "forms": []
-      },
-      {
-       "w": "threat",
-       "pos": "n.",
-       "zh": "威胁",
-       "ex": "But frailejons and the páramos where they grow face a growing array of threats, including farmers, cattle ranchers and coal miners who are gradually pushing higher into the Andes.",
-       "forms": [
-        "threats"
-       ]
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "species",
-       "pos": "n.",
-       "zh": "物种",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "fragile",
-       "pos": "adj.",
-       "zh": "脆弱的",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": []
-      },
-      {
-       "w": "ecosystem",
-       "pos": "n.",
-       "zh": "生态系统",
-       "ex": "In addition, climate change is warming the mountains, allowing invasive species to survive at higher altitudes and disrupt their fragile ecosystems.",
-       "forms": [
-        "ecosystems"
-       ]
-      },
-      {
-       "w": "risk",
-       "pos": "n.",
-       "zh": "风险",
-       "ex": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "Of the nearly 150 species of frailejons, two-thirds are at risk and 17 are endangered, says Mauricio Diazgranados, a Colombian expert on the plant who is chief science officer at the New York Botanical Garden.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "vital",
-      "water",
-      "supply",
-      "cloud",
-      "threat"
-     ],
-     "keyVocab": [
-      "vital",
-      "water",
-      "supply",
-      "cloud",
-      "threat",
-      "climate",
-      "change",
-      "species"
-     ]
-    },
-    {
-     "id": "2026-12-03-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
-     "dek": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-     "byline": "Dave Davies",
-     "dateLabel": "2026-12-03",
-     "words": 661,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
-       "zh": "《60分钟》的制片人迈克尔·雷和奥丽安娜·齐尔·德·格拉纳多斯解释了外国特工如何使用专门的能量武器对全球的美国人员造成永久性伤害。"
-      },
-      {
-       "en": "This is FRESH AIR. I'm Dave Davies. You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome. And you could be forgiven if you have the impression that the health issues were vague and transient and that nobody really figured out the cause. Our guests today, veteran journalists Michael Rey and Oriana Zill de Granados, would tell you those impressions are the result of a deliberate effort by parts of the U.S. government to downplay the harm inflicted on those personnel and to cover up growing evidence of the kind of weapon employed against them and the foreign actor responsible for those attacks.",
-       "zh": "这里是《新鲜空气》。我是戴夫·戴维斯。你可能记得几年前曾听说过困扰美国驻古巴外交官的神秘健康问题，这一现象后来被称为“哈瓦那综合症”。如果你觉得这些健康问题模糊而短暂，而且没人真正搞清楚原因，也不足为奇。我们今天的嘉宾，资深记者迈克尔·雷和奥丽安娜·齐尔·德·格拉纳多斯，会告诉你，这种印象实际上是美国政府部分机构有意削弱对相关人员伤害的严重性的结果，同时也是为了掩盖针对他们所使用的武器类型以及负责这些攻击的外国行为者的越来越多的证据。"
-      },
-      {
-       "en": "Rey and Zill de Granados are award-winning producers on CBS's program \"60 Minutes,\" and they've been reporting on the attacks for 10 years. In a gripping new book, they detail the serious and permanent injuries inflicted on U.S. personnel in Cuba and around the world. They also provide convincing evidence of the kind of high-tech, directed energy beam used in the attacks and of the foreign adversary behind them. Their reporting, revealed in segments on \"60 Minutes\" and in the book, includes on-the-record accounts from survivors of the attacks and government employees who investigated them. Their new book is \"The Havana Syndrome: Secret Weapons, A Government Cover-Up, And The Greatest Spy Mystery Of Our Time.\"",
-       "zh": "Rey 和 Zill de Granados 是 CBS 节目《60 分钟》的获奖制片人，他们已经报道这些袭击事件达十年之久。在一本引人入胜的新书中，他们详述了在古巴及全球各地对美国人员造成的严重和永久性伤害。他们还提供了令人信服的证据，说明这种袭击使用了高科技定向能束，并指出了背后的外国对手。他们的报道，通过《60 分钟》的节目片段以及书中内容，包含了袭击幸存者和参与调查的政府工作人员的在案陈述。他们的新书名为《哈瓦那综合症：秘密武器、政府掩盖与我们时代最伟大的间谍谜案》。"
-      },
-      {
-       "en": "DAVIES: I want to begin with one of these attacks, and this is a woman - this was in 2021 in Tbilisi, Georgia, not Cuba. She was the wife of a Justice Department employee, and you eventually got her to agree to an on-camera interview for 60 minutes. And this is what she says happened when she was doing laundry in her house in a room that has a window facing the street.",
-       "zh": "戴维斯：我想从其中一次袭击开始讲起，这是发生在一名女性身上的——这是2021年在格鲁吉亚的第比利斯，而不是古巴。她是司法部一名员工的妻子，你最终让她同意接受《60分钟》的镜头采访。她说自己在家里洗衣服时发生了什么，当时她所在的房间有一扇窗户朝向街道。"
-      },
-      {
-       "en": "JOY: As I'm reaching into the dryer, I am completely consumed by a piercing sound that I can only describe as when you listen to a movie, and the main character is also consumed by the sound after a bomb goes off, that is similar to the sound that I heard. And it just pierced my ears, came in my left side, felt like it came through the window into my left ear. I immediately felt fullness in my head and just a piercing headache. And when I realized that I needed to get out of the laundry room, I left the room and went into our bedroom next door and projectile vomited in our bathroom.",
-       "zh": "JOY：当我伸手去拿烘干机里的东西时，我完全被一种刺耳的声音吞没了，这种声音我只能形容为你在看电影时，主角在炸弹爆炸后也被声音吞没的那种感觉，这种声音类似于我听到的声音。它直刺我的耳朵，从左侧传来，感觉像是从窗户传进左耳。我立刻感到头部充满不适，还有强烈的头痛。当我意识到自己需要离开洗衣房时，我就离开了房间，走到隔壁的卧室，然后在浴室里剧烈呕吐。"
-      },
-      {
-       "en": "DAVIES: And that's from the \"60 Minutes\" interview with a woman who was afflicted by one of these attacks. You know, Michael Rey, you wrote about this, I believe. What we heard there really doesn't begin to describe the damage that this attack did to her. How bad was it?",
-       "zh": "DAVIES：那是来自《60分钟》的采访，采访对象是一位遭受过这些攻击的女性。你知道，Michael Rey，我相信你写过这方面的内容。我们在那里听到的，根本无法开始描述这次攻击对她造成的伤害。情况有多严重？"
-      },
-      {
-       "en": "REY: No. So we were fortunate enough to get in touch with Joy (ph) early on in our process. And she agreed to tell us her whole story with candor that surprised us. So, Joy, which is not her name - we agreed not to use her full name - is what's often called a trailing spouse in the State Department and government circles, and that's the civilian spouse of a government employee. So she was in Tbilisi, Georgia, where her husband was posted at the embassy. They had an 8 or 9-year-old son there, and she had come home to pick up her son from the school bus and had gone up to her second-floor laundry room, as she said in that clip, to do her laundry and had this shocking experience of a force of energy, of pain. She actually described it in person as being hit in the head with a solid object out of nowhere.",
-       "zh": "REY：不。所以我们很幸运能够在早期阶段联系到乔伊（音），她同意坦率地讲述她的整个故事，这让我们感到吃惊。所以，乔伊，这不是她的真名——我们约定不使用她的全名——在国务院和政府圈子里通常被称为“随行配偶”，也就是政府雇员的平民配偶。她当时在格鲁吉亚第比利斯，她的丈夫被派驻在大使馆。他们在那里有一个八九岁的儿子，她回家是为了接儿子放学上校车，然后去了她所说的那段视频中提到的二楼洗衣房去洗衣服，却经历了这一令人震惊的经历——一股能量的冲击和疼痛。她实际上当面描述这件事时说，就像是突然被一件实物打在头上。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S.",
-       "forms": []
-      },
-      {
-       "w": "foreign",
-       "pos": "adj.",
-       "zh": "外国的",
-       "ex": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S.",
-       "forms": []
-      },
-      {
-       "w": "health",
-       "pos": "n.",
-       "zh": "健康；卫生",
-       "ex": "You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome.",
-       "forms": [
-        "problems"
-       ]
-      },
-      {
-       "w": "diplomat",
-       "pos": "n.",
-       "zh": "外交官",
-       "ex": "You might remember hearing some years back of mysterious health problems afflicting American diplomats in Cuba, a phenomenon that came to be known as the Havana syndrome.",
-       "forms": [
-        "diplomats"
-       ]
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "And you could be forgiven if you have the impression that the health issues were vague and transient and that nobody really figured out the cause.",
-       "forms": [
-        "issues"
-       ]
-      },
-      {
-       "w": "journalist",
-       "pos": "n.",
-       "zh": "记者；新闻工作者",
-       "ex": "Our guests today, veteran journalists Michael Rey and Oriana Zill de Granados, would tell you those impressions are the result of a deliberate effort by parts of the U.S.",
-       "forms": [
-        "journalists"
-       ]
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "Our guests today, veteran journalists Michael Rey and Oriana Zill de Granados, would tell you those impressions are the result of a deliberate effort by parts of the U.S.",
-       "forms": []
-      },
-      {
-       "w": "evidence",
-       "pos": "n.",
-       "zh": "证据",
-       "ex": "government to downplay the harm inflicted on those personnel and to cover up growing evidence of the kind of weapon employed against them and the foreign actor responsible for those attacks.",
-       "forms": []
-      },
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "government to downplay the harm inflicted on those personnel and to cover up growing evidence of the kind of weapon employed against them and the foreign actor responsible for those attacks.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Rey and Zill de Granados are award-winning producers on CBS's program \"60 Minutes,\" and they've been reporting on the attacks for 10 years.",
-       "forms": [
-        "reporting"
-       ]
-      }
-     ],
-     "homeWords": [
-      "explain",
-      "foreign",
-      "energy",
-      "health",
-      "problem"
-     ],
-     "keyVocab": [
-      "explain",
-      "foreign",
-      "energy",
-      "health",
-      "problem",
-      "diplomat",
-      "issue",
-      "journalist"
      ]
     }
    ]
