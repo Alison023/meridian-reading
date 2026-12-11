@@ -1,6 +1,811 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-10T14:41:57.628975+00:00",
+ "updated": "2026-12-11T15:31:17.963545+00:00",
  "days": [
+  {
+   "date": "2026-12-11",
+   "articles": [
+    {
+     "id": "2026-12-11-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Indonesia elects new vice president as authorities probe alleged plot",
+     "dek": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-11",
+     "words": 324,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "zh": "印度尼西亚雅加达——印度尼西亚议会周五选举农业部长为普拉博沃·苏比安托总统的副总统，这是普拉博沃在当局调查破坏其政府阴谋指控之际，寻求巩固权力的更广泛政治重组的一部分。"
+      },
+      {
+       "en": "Andi Amran Sulaiman, 58, was chosen by 715 out of 727 members of the People's Consultative Assembly. He succeeded Gibran Rakabuming Raka, the son of former President Joko Widodo. Several senior Widodo allies are being investigated over allegations they spied on Prabowo's telephone calls, which the president has said was part of a plot to bring down his government.",
+       "zh": "安迪·阿姆兰·苏莱曼（Andi Amran Sulaiman），58岁，被人民协商会议727名成员中的715人选中。他接替了前总统佐科·维多多之子吉布兰·拉卡布明·拉卡（Gibran Rakabuming Raka）的职位。维多多的几位高级盟友因涉嫌监听普拉博沃的电话而接受调查，总统表示这是颠覆他政府阴谋的一部分。"
+      },
+      {
+       "en": "Sulaiman, a wealthy entrepreneur who also served as agriculture minister under Widodo, was one of two candidates handpicked by Prabowo. Sulaiman is considered closer to Prabowo than to Widodo, but is seen more as a technocrat than a political operator. His election further strengthens Prabowo's position as he reshapes the government and security establishment, moving allies into key positions.",
+       "zh": "Sulaiman 是一位富有的企业家，也曾在佐科·维多多（Widodo）任内担任农业部长，他是普拉博沃（Prabowo）亲自挑选的两位候选人之一。Sulaiman 被认为与普拉博沃的关系比与维多多更紧密，但更多被视为技术官僚而非政治操盘手。他的当选进一步巩固了普拉博沃的地位，因为普拉博沃正在重塑政府和安全机构，将盟友安排到关键职位。"
+      },
+      {
+       "en": "Widodo has not been implicated in the investigation. His son resigned Nov. 12 over unrelated questions about his eligibility for office following court rulings disputing his educational credentials.",
+       "zh": "维多多没有被牵涉到调查中。他的儿子在11月12日因为与他的任职资格无关的问题而辞职，此前法院对他的学历资历提出异议并作出裁决。"
+      },
+      {
+       "en": "Addressing lawmakers, Sulaiman called for greater food and energy self-sufficiency, stronger law enforcement and faster development of industries that process Indonesia's raw materials. He highlighted the government's agricultural reforms as central to strengthening national food security.",
+       "zh": "Sulaiman在向立法者发表讲话时呼吁提高食品和能源的自给自足能力，加强执法，并加快印尼原材料加工产业的发展。他强调政府的农业改革是增强国家粮食安全的核心。"
+      },
+      {
+       "en": "\"A great nation must be able to safeguard its own sovereignty,\" Sulaiman said, warning that geopolitical tensions, extreme weather and disruptions to global supply chains had made food and energy security increasingly critical.",
+       "zh": "苏莱曼说：“一个伟大的国家必须能够维护自身的主权，”他警告称，地缘政治紧张局势、极端天气和全球供应链的中断已经使粮食和能源安全变得越来越重要。"
+      },
+      {
+       "en": "The session was interrupted by a senator from West Papua, where recent unrest linked to a separatist conflict killed 64 people. Filep Wamafma criticized both candidates for overlooking the humanitarian crisis in Papua.",
+       "zh": "会议被来自西巴布亚的一名参议员打断，西巴布亚最近的动荡与分离主义冲突有关，造成64人死亡。菲列普·瓦马夫马批评两位候选人忽视了巴布亚的人道主义危机。"
+      },
+      {
+       "en": "Wamafma said Papuans cared little who became vice president if their longstanding grievances remained unsolved. He argued that military approaches had failed to bring peace and urged the government to adopt more humane and just policies.",
+       "zh": "Wamafma 说，如果长期以来的 grievances 未得到解决，巴布亚人并不在意谁成为副总统。他认为军事手段未能带来和平，并敦促政府采取更人道和公正的政策。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "parliament",
+       "pos": "n.",
+       "zh": "议会",
+       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "forms": []
+      },
+      {
+       "w": "minister",
+       "pos": "n.",
+       "zh": "部长；大臣",
+       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "forms": []
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "forms": [
+        "authorities"
+       ]
+      },
+      {
+       "w": "undermine",
+       "pos": "v.",
+       "zh": "削弱；破坏",
+       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
+       "forms": []
+      },
+      {
+       "w": "entrepreneur",
+       "pos": "n.",
+       "zh": "企业家；创业者",
+       "ex": "Sulaiman, a wealthy entrepreneur who also served as agriculture minister under Widodo, was one of two candidates handpicked by Prabowo.",
+       "forms": []
+      },
+      {
+       "w": "candidate",
+       "pos": "n.",
+       "zh": "候选人",
+       "ex": "Sulaiman, a wealthy entrepreneur who also served as agriculture minister under Widodo, was one of two candidates handpicked by Prabowo.",
+       "forms": [
+        "candidates"
+       ]
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "His election further strengthens Prabowo's position as he reshapes the government and security establishment, moving allies into key positions.",
+       "forms": []
+      },
+      {
+       "w": "strengthen",
+       "pos": "v.",
+       "zh": "加强",
+       "ex": "His election further strengthens Prabowo's position as he reshapes the government and security establishment, moving allies into key positions.",
+       "forms": [
+        "strengthening",
+        "strengthens"
+       ]
+      },
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "Widodo has not been implicated in the investigation.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "parliament",
+      "minister",
+      "president",
+      "power",
+      "authority"
+     ],
+     "keyVocab": [
+      "parliament",
+      "minister",
+      "president",
+      "power",
+      "authority",
+      "undermine",
+      "administration",
+      "entrepreneur"
+     ]
+    },
+    {
+     "id": "2026-12-11-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Will this law lower your electricity bill?",
+     "dek": "In the age of AI, there is still plenty of hand-crafted crime. A family farm in the French Alps woke up to 300 kilograms of missing premium cheese. Thieves broke open the farm's door and took only…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+     "byline": "Cooper Katz McKim",
+     "dateLabel": "2026-12-11",
+     "words": 479,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "In the age of AI, there is still plenty of hand-crafted crime. A family farm in the French Alps woke up to 300 kilograms of missing premium cheese. Thieves broke open the farm's door and took only the ripest, most mature cheese. I don't think of criminals as having a nose for Tomme de Savoie, but to each their own. The Telegraph reported the incident, saying dairy thefts are on the rise across Europe given cheese is relatively high-value and hard to trace. In France, it's the most stolen food product! One trade organization in Italy says cheese thefts have amounted to $3 million in annual losses. If you're buying cheese from markets this holiday season, keep your eye out for weirdly affordable Tomme de Savoie.",
+       "zh": "在人工智能时代，仍然有大量手工犯罪发生。法国阿尔卑斯山的一个家庭农场醒来时发现有300公斤优质奶酪失踪了。小偷撬开了农场的门，只拿走了最熟、最成熟的奶酪。我不认为犯罪分子对萨瓦干酪有特殊嗅觉，但各有所好。《每日电讯报》报道了这一事件，称由于奶酪价值相对较高且难以追踪，欧洲各地的奶酪盗窃案正在增加。在法国，它是被盗的最多的食品！意大利的一个行业组织表示，奶酪盗窃每年的损失额已达到300万美元。如果你在这个假日季节从市场上购买奶酪，注意那些价格异常便宜的萨瓦干酪。"
+      },
+      {
+       "en": "- Why the New England Patriots pay you to park at their stadium",
+       "zh": "- 为什么新英格兰爱国者队会付钱让你在他们的体育场停车"
+      },
+      {
+       "en": "Baseball Lockout Updates (ESPN): The MLB is in a lockout over how much teams can spend after the collective bargaining agreement expired earlier this month. The MLB wants a hard cap and floor on team payrolls as a means to fix competitive balance. See: Dodgers spending $433 million on payroll this year compared to the Marlins at $84.4 million. The players union says the move limits how much stars can make.",
+       "zh": "棒球封锁更新（ESPN）：由于本月初集体谈判协议到期， MLB 正在就球队开支金额进行封锁。 MLB 希望对球队工资设定上限和下限，以此来修复竞争平衡。比如：道奇队今年工资开支为4.33亿美元，而马林鱼队为8440万美元。球员工会表示，这一举动限制了明星球员的收入。"
+      },
+      {
+       "en": "Tesla/Space X Mega Merger (NPR): The merger of two companies owned by Elon Musk is OFF … for now. While it may seem obvious to combo-smash the two companies, it's not that easy. For one, Tesla shareholders aren't thrilled to scoop up a company that also owns X and the Grok chatbot. After all, they bought into EVs!",
+       "zh": "特斯拉/Space X 巨型合并（NPR）：由埃隆·马斯克拥有的两家公司合并暂时中止……目前如此。虽然将两家公司合并看似显而易见，但事情并不那么简单。首先，特斯拉股东对收购一家也拥有 X 和 Grok 聊天机器人的公司并不感到兴奋。毕竟，他们投资的是电动车！"
+      },
+      {
+       "en": "Emissions Transparency (Politico): The standard system for major emitters to report their greenhouse gas emissions could soon end. The EPA submitted a rule to the White House that would stop big emitters from formally counting their emissions. A Biden-era EPA person told Politico the rule would leave the public in complete darkness.",
+       "zh": "排放透明度（Politico）：主要排放者报告温室气体排放的标准系统可能很快就会终止。环保署向白宫提交了一项规则，旨在停止大型排放者正式计算其排放量。一位拜登时期的环保署人士告诉Politico，这条规则将使公众完全处于信息盲区。"
+      },
+      {
+       "en": "As data centers pop up across the country, and demand for electricity skyrockets, the federal government has created a new framework for how projects will get greenlit or… not!",
+       "zh": "随着数据中心在全国各地涌现，以及对电力的需求急剧上升，联邦政府已经制定了一个新的框架，决定项目将如何获得批准或…不批准！"
+      },
+      {
+       "en": "Normally, a high-voltage interstate transmission line takes about a decade to complete. More than two terawatts of power is just waiting to be connected to the grid (some of which is speculative). The Bipartisan American Affordability and Jobs Act (BAAJA) hopes to change that. President Trump signed it into law Dec. 3.",
+       "zh": "通常，高压州际输电线路需要大约十年才能完成。超过两太瓦的电力正等待接入电网（其中一些尚属推测）。《两党美国可负担性与就业法案》(BAAJA) 希望改变这一状况。特朗普总统于12月3日签署了该法案成为法律。"
+      },
+      {
+       "en": "Let's say the new bill DOES allow new transmission and energy projects to come online faster, will any of it matter for your electricity bill?",
+       "zh": "假设新法案确实允许新的输电和能源项目更快上线，这对你的电费账单有影响吗？"
+      },
+      {
+       "en": "Ben King, a director at Rhodium Group, an energy and climate research firm, put together analysis on the bill. He's confident with the answer. \"In all cases, we find that the bill reduces electricity bills… we find somewhere between $50 and about $80 a year in 2040 in reduced electricity bills from BAAJA.\"",
+       "zh": "本·金（Ben King）是罗迪姆集团（Rhodium Group，一家能源与气候研究公司）的董事，他整理了关于该法案的分析。他对结果很有信心。“在所有情况下，我们发现该法案能够降低电费……我们发现到2040年，通过BAAJA，电费可降低约每年50美元到80美元。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "A family farm in the French Alps woke up to 300 kilograms of missing premium cheese.",
+       "forms": []
+      },
+      {
+       "w": "premium",
+       "pos": "n.",
+       "zh": "溢价；保险费",
+       "ex": "A family farm in the French Alps woke up to 300 kilograms of missing premium cheese.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "The Telegraph reported the incident, saying dairy thefts are on the rise across Europe given cheese is relatively high-value and hard to trace.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "rise",
+       "pos": "n.",
+       "zh": "上升；上涨",
+       "ex": "The Telegraph reported the incident, saying dairy thefts are on the rise across Europe given cheese is relatively high-value and hard to trace.",
+       "forms": []
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "In France, it's the most stolen food product!",
+       "forms": []
+      },
+      {
+       "w": "product",
+       "pos": "n.",
+       "zh": "产品",
+       "ex": "In France, it's the most stolen food product!",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "One trade organization in Italy says cheese thefts have amounted to $3 million in annual losses.",
+       "forms": []
+      },
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "If you're buying cheese from markets this holiday season, keep your eye out for weirdly affordable Tomme de Savoie.",
+       "forms": [
+        "markets"
+       ]
+      },
+      {
+       "w": "park",
+       "pos": "n.",
+       "zh": "公园；园区",
+       "ex": "- Why the New England Patriots pay you to park at their stadium Baseball Lockout Updates (ESPN): The MLB is in a lockout over how much teams can spend after the collective bargaining agreement expired earlier this month.",
+       "forms": []
+      },
+      {
+       "w": "union",
+       "pos": "n.",
+       "zh": "工会；联盟",
+       "ex": "The players union says the move limits how much stars can make.",
+       "forms": []
+      },
+      {
+       "w": "merger",
+       "pos": "n.",
+       "zh": "合并；并购",
+       "ex": "Tesla/Space X Mega Merger (NPR): The merger of two companies owned by Elon Musk is OFF … for now.",
+       "forms": []
+      },
+      {
+       "w": "chatbot",
+       "pos": "n.",
+       "zh": "聊天机器人",
+       "ex": "For one, Tesla shareholders aren't thrilled to scoop up a company that also owns X and the Grok chatbot.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "family",
+      "premium",
+      "report",
+      "rise",
+      "food"
+     ],
+     "keyVocab": [
+      "family",
+      "premium",
+      "report",
+      "rise",
+      "food",
+      "product",
+      "million",
+      "market"
+     ]
+    },
+    {
+     "id": "2026-12-11-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+     "dek": "Lawmakers said they have more questions than answers about what Nvidia and the U.S. government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+     "byline": "Shannon Bond",
+     "dateLabel": "2026-12-11",
+     "words": 313,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Lawmakers said they have more questions than answers about what Nvidia and the U.S. government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's third appearance before Congress this month.",
+       "zh": "立法者表示，在英伟达首席执行官黄仁勋本月第三次出席国会后，他们对英伟达和美国政府在防止中国获得先进技术方面所做的工作有更多疑问而非答案。"
+      },
+      {
+       "en": "\"From start to finish, this is a counterintelligence catastrophe,\" Rep. Jim Himes of Connecticut, the top Democrat on the House Intelligence Committee, told reporters after a two-and-a-half-hour classified hearing with Huang on Thursday.",
+       "zh": "康涅狄格州众议员、众议院情报委员会的最高民主党成员吉姆·海姆斯在周四与黄进行两个半小时的机密听证会后告诉记者：“从头到尾，这是一场反情报灾难。”"
+      },
+      {
+       "en": "Huang and Nvidia are facing intense scrutiny over the company's security practices and compliance with U.S. export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S. officials say had contact with a Chinese spy agency.",
+       "zh": "黄和英伟达正面临关于公司安全做法和遵守美国对其用于训练和运行尖端人工智能模型的高端芯片出口管制的激烈审查，此前首席执行官承认与前Megaspeed高管Alice Huang有婚外情，美国官员称Alice Huang曾与中国间谍机构接触。"
+      },
+      {
+       "en": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China. Megaspeed has denied wrongdoing.",
+       "zh": "Megaspeed，一家总部位于新加坡的云计算公司，为其在东南亚的数据中心购买了英伟达芯片，涉嫌将芯片非法转移到中国。Megaspeed 已否认有不当行为。"
+      },
+      {
+       "en": "Republican Rep. Pat Fallon of Texas said after Thursday's hearing he was left asking \"whether it was criminal activity or just incredible negligence\" on Huang's part. \"It's just nothing good.\"",
+       "zh": "德克萨斯州共和党众议员帕特·法伦在周四听证会后表示，他不禁要问“黄的行为是犯罪活动还是仅仅是极度疏忽”。“这简直一点好处都没有。”"
+      },
+      {
+       "en": "\"I was hoping to come out of this and be less concerned, and I'm not less concerned,\" said Rep. Dan Crenshaw, R-Texas. \"We have a lot of unanswered questions that I think require just a more in-depth debrief of him and understanding of what that relationship was.\"",
+       "zh": "“我原本希望经历这一切后能少一些担忧，但我并没有少些担忧，”德克萨斯州共和党众议员丹·克伦肖说。 “我们有很多未解的问题，我认为这需要对他进行更深入的汇报，并了解那种关系到底是什么。”"
+      },
+      {
+       "en": "In his opening statement at the closed-door hearing, Huang told lawmakers the affair was \"a serious personal mistake\" that \"also reflected poor judgment about security,\" according to a copy of his prepared remarks shared by Nvidia.",
+       "zh": "根据英伟达分享的一份他准备好的发言稿副本，黄在闭门听证会的开场陈述中告诉立法者，这件事是“一个严重的个人错误”，同时“也反映了对安全判断不佳”。"
+      },
+      {
+       "en": "Huang also apologized for leaving his devices unmonitored with Alice Huang. \"I have seen no evidence that they were compromised, but that is not the standard,\" the CEO said. \"The standard is that it should never have been a question. I should have been more careful.\"",
+       "zh": "黄还为将他的设备无人看管地留给Alice Huang而道歉。首席执行官说：“我没有看到它们被破坏的证据，但那不是标准。标准是这本不该成为问题。我本应该更小心。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's third appearance before Congress this month.",
+       "forms": []
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's third appearance before Congress this month.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Jim Himes of Connecticut, the top Democrat on the House Intelligence Committee, told reporters after a two-and-a-half-hour classified hearing with Huang on Thursday.",
+       "forms": []
+      },
+      {
+       "w": "compliance",
+       "pos": "n.",
+       "zh": "合规；遵从",
+       "ex": "Huang and Nvidia are facing intense scrutiny over the company's security practices and compliance with U.S.",
+       "forms": []
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S.",
+       "forms": []
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "admit",
+       "pos": "v.",
+       "zh": "承认；准许进入",
+       "ex": "export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S.",
+       "forms": [
+        "admitted"
+       ]
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "officials say had contact with a Chinese spy agency.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "agency",
+       "pos": "n.",
+       "zh": "机构；代理",
+       "ex": "officials say had contact with a Chinese spy agency.",
+       "forms": []
+      },
+      {
+       "w": "cloud",
+       "pos": "n.",
+       "zh": "云（计算）；云",
+       "ex": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China.",
+       "forms": []
+      },
+      {
+       "w": "computing",
+       "pos": "n.",
+       "zh": "计算；计算技术",
+       "ex": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China.",
+       "forms": []
+      },
+      {
+       "w": "data",
+       "pos": "n.",
+       "zh": "数据",
+       "ex": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "technology",
+      "congress",
+      "intelligence",
+      "compliance",
+      "export"
+     ],
+     "keyVocab": [
+      "technology",
+      "congress",
+      "intelligence",
+      "compliance",
+      "export",
+      "chip",
+      "admit",
+      "official"
+     ]
+    },
+    {
+     "id": "2026-12-11-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
+     "dek": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
+     "byline": "Jason Fuller",
+     "dateLabel": "2026-12-11",
+     "words": 535,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+       "zh": "NPR的艾尔莎·张（Ailsa Chang）与雅各布·马戈利斯（Jacob Margolis）讨论他为LAist和ProPublica进行的新调查，关于洛杉矶郊外莫哈维沙漠的非法倾倒行为。"
+      },
+      {
+       "en": "So an illegal trash dump the size of Dodger Stadium is smothering the desert just outside LA. Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air. These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents. But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist. Reporter Jacob Margolis spent two years digging into all of this and joins us now. Hi, Jacob.",
+       "zh": "所以一个非法垃圾场，其规模相当于道奇体育场，正在窒息洛杉矶郊外的沙漠。另一个附近的垃圾场，被昵称为阿多比山，堆高达30英尺。这些非法垃圾场正在破坏莫哈韦沙漠的自然土地，并让当地居民生病。但是，根据ProPublica与LAist合作进行的一项新调查，州和地方当局干预的速度一直很慢。记者雅各布·马戈利斯花了两年时间深入调查这一切，现在加入我们。你好，雅各布。"
+      },
+      {
+       "en": "CHANG: OK. So for people to better picture this in their minds, these dumps, they're, like, way, way out in the desert, right? Like, how did you first find out they were even there?",
+       "zh": "CHANG: 好的。为了让大家更好地在脑海中想象这些地方，这些垃圾场，它们真的在沙漠里，远得要命，对吧？你是怎么第一次发现它们存在的？"
+      },
+      {
+       "en": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here. There are these massive sites popping up. And eventually, we were able to go to the area of the Adobe Mountain site that you mentioned, as well as the Three Sisters site, which is the Dodger Stadium site. And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes. You know, there was a used catheter bag out there.",
+       "zh": "马戈利斯：哦，几年前，有一位社区成员名叫克里斯蒂娜·布朗来找我，她在那一带有房子，然后跟我说，嘿，提醒一下，这里有一个大问题。这些巨大的场地正在涌现。后来，我们终于能够去到你提到的阿多比山（Adobe Mountain）地点，以及三姐妹（Three Sisters）地点，也就是道奇体育场（Dodger Stadium）所在地。通过无人机拍摄的画面，以及我们还获得的调查照片，我们看到的只是堆积如山的木材、水泥、医用废物箱。你知道的，那里甚至还有一个用过的导尿管袋。"
+      },
+      {
+       "en": "MARGOLIS: And, you know, used oil filters, what have you. It looks like there's a potential that there is hazardous waste at some of these sites as well, though that needs to be tested for and has not been. And then you have the sites that are catching on fire. And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
+       "zh": "马戈利斯：你知道的，像用过的机油滤清器之类的东西。看起来在这些地点中也可能存在危险废物，但这需要进行检测，而目前还没有进行。然后还有那些着火的地点。当这些地点着火时，烟雾会升入空气，吹过羚羊谷，人们会吸入这些烟雾，并抱怨恶心、流鼻血、头痛以及各种健康问题。"
+      },
+      {
+       "en": "CHANG: OK. Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
+       "zh": "CHANG: 好的。嗯，根据你的报告，你的调查，谁应该为所有这些非法倾倒负责？"
+      },
+      {
+       "en": "MARGOLIS: We specifically looked at two sites. And one company came up repeatedly as being referenced in investigative notes again and again that we obtained from the county. And that company was called First Stop Recycling. Now, First Stop Recycling, I will say, did not respond to request for comment. They have since shut down. The ownership is in dispute. And no fines or charges have been issued by the county against them. But we do know that multiple truckers told sheriff's deputy that that's where they had come from. And the one trucker had been followed from the facility in LA city to the Adobe Mountain, the 30-foot wall of trash dump site. And, you know, nothing happened there.",
+       "zh": "MARGOLIS：我们特别查看了两个现场。有一家公司的名字在我们从县里获得的调查笔记中一次又一次被提及。那家公司叫 First Stop Recycling。我得说，First Stop Recycling 并没有回应评论请求。它们后来已经关闭。所有权存在争议。县里也没有对他们开出任何罚款或指控。但我们确实知道，多名卡车司机告诉治安官助理，他们就是从那里来的。其中一名卡车司机甚至被跟踪，从洛杉矶市的设施到 Adobe Mountain 那个30英尺高的垃圾倾倒场。而且，你知道，那里什么事都没有发生。"
+      },
+      {
+       "en": "CHANG: Well, yeah. You say in your piece, more broadly, that there have hardly ever been any penalties, fines or citations, imposed on any alleged dumper, even though law enforcement officers know this is happening. They've seen this happen. And there's been almost no enforcement of antidumping laws. Why is that?",
+       "zh": "CHANG：嗯，是的。你在文章里更广泛地提到，几乎从未对任何所谓的倾倒者处以任何处罚、罚款或罚单，尽管执法人员知道这种情况正在发生。他们亲眼见过这种事情。而且几乎没有执行反倾倒法。为什么会这样？"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+       "forms": []
+      },
+      {
+       "w": "soar",
+       "pos": "v.",
+       "zh": "飙升；猛涨",
+       "ex": "Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air.",
+       "forms": [
+        "soars"
+       ]
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": [
+        "lands"
+       ]
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": [
+        "residents"
+       ]
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist.",
+       "forms": [
+        "authorities"
+       ]
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
+       "forms": []
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
+       "forms": []
+      },
+      {
+       "w": "drone",
+       "pos": "n.",
+       "zh": "无人机",
+       "ex": "And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes.",
+       "forms": []
+      },
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "MARGOLIS: And, you know, used oil filters, what have you.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
+       "forms": [
+        "issued",
+        "issues"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
+       "forms": [
+        "reporting"
+       ]
+      }
+     ],
+     "homeWords": [
+      "investigation",
+      "soar",
+      "land",
+      "local",
+      "resident"
+     ],
+     "keyVocab": [
+      "investigation",
+      "soar",
+      "land",
+      "local",
+      "resident",
+      "authority",
+      "community",
+      "problem"
+     ]
+    },
+    {
+     "id": "2026-12-11-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "In 'The Debut,' middling musical theater proves magical",
+     "dek": "Let's face it, reader: Making fun of theater people — the literally performative emotions, the balloon-like self-regard (read: inflated; easily punctured), the backrubs, oy, the backrubs — is fun.…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6071887/the-debut-review",
+     "byline": "Glen Weldon",
+     "dateLabel": "2026-12-11",
+     "words": 574,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Let's face it, reader: Making fun of theater people — the literally performative emotions, the balloon-like self-regard (read: inflated; easily punctured), the backrubs, oy, the backrubs — is fun. And god knows it's easy, practically a lay-up — they go around heedlessly exposing their bellies, practically inviting the rest of us to get a few cheap shots in.",
+       "zh": "面对现实吧，读者：取笑戏剧界的人——那种字面上表演出来的情绪、像气球般的自我欣赏（换句话说：膨胀的；容易被戳破的）、背部按摩，哎呀，背部按摩——很有趣。老天知道这很容易，几乎是轻而易举——他们到处无忧无虑地露出弱点，几乎是在邀请我们随便出几招小把戏。"
+      },
+      {
+       "en": "But it's a vanishingly small patch of narrative real estate to build a movie on, and one upon which many satirists have already staked a seemingly definitive claim. Christopher Guest planted his flag here with Waiting for Guffman. The \"Co-op\" episode of the mockumentary series Documentary Now! covered this same ground, as did the 2023 film Theater Camp. There was that 2016 SNL sketch, \"Crucible Cast Party,\" in which a massage train figured prominently, because how could it not? Over the years, there've been a surprising number of movies and shows only too happy to vivisect the blithe pretensions of those who trod the boards, from Bullets Over Broadway to The Producers to Hamlet 2.",
+       "zh": "但这是电影叙事领域中极其微小的一块土地，而许多讽刺作家似乎早已在这块土地上打下了标记。克里斯托弗·盖斯特在《等待古夫曼》中就在这里插下了他的旗帜。《假纪录片》系列的“合作社”那一集也涉及了同样的题材，2023年的电影《剧场夏令营》也是如此。还有2016年的《周六夜现场》短剧《炼狱剧团派对》，其中一个按摩列车占据了显著位置，因为它不可能缺席。多年来，有相当多的电影和节目乐于剖析那些踏上舞台者轻率的自命不凡，从《百威广场枪声》到《制作人》再到《哈姆雷特2》都是如此。"
+      },
+      {
+       "en": "So it's only natural to ask yourself, before settling in to watch The Debut, writer/director/lyricist(!) Jesse Eisenberg's lacerating but loving look at community theater, if there's any comedic meat left on this particular bone, which was pretty tiny to begin with. (One of the ear ones, maybe. The anvil, or the stapes? One of those.)",
+       "zh": "所以，在坐下来观看《初登场》之前，你自然而然会问自己，这部由编剧/导演/作词家(!)杰西·艾森伯格呈现的对社区戏剧既尖锐又充满爱的作品，这块本来就非常小的骨头上，是否还有任何喜剧的“肉”。（也许是耳朵上的其中一块。铁砧，还是镫骨？就是其中一块。）"
+      },
+      {
+       "en": "Turns out? When you got Julianne Moore and Paul Giamatti on hand, they can flesh out even the leanest cut. So go ahead and tuck in.",
+       "zh": "结果呢？当你手上有朱莉安·摩尔和保罗·贾玛提时，他们甚至可以充实最精简的剧情。所以尽管享受吧。"
+      },
+      {
+       "en": "Moore is Mona, a timid New Jersey housewife ignored by her friends and family. On a whim, she tries out for a local community theater's production of the hilariously forgettable musical, Nosy Neighbors. It's a tiny part — an apartment building's sassy-broad superintendent — but she gets it, albeit by default.",
+       "zh": "摩尔是莫娜，一个胆小的新泽西州家庭主妇，常被朋友和家人忽视。她一时兴起，参加了当地社区剧院的演出，演出的是一部令人捧腹却易被遗忘的音乐剧《多管闲事的邻居》。这个角色很小——一个公寓大楼的泼辣女管理员——但她得到了这个角色，尽管是通过默认方式获得的。"
+      },
+      {
+       "en": "Suddenly, she enters a world unlike the gray, undifferentiated one's she's known — a world full of colorful, wide-eyed, demonstrative women and men who express sincere curiosity about her, her (still purely notional) talent, and her entire deal. It's intoxicating stuff, and Moore lets us see Mona gulping it down greedily, gratefully, incredulously.",
+       "zh": "突然，她进入了一个与她所熟知的灰色、无差别的世界截然不同的世界——一个充满五彩斑斓、目光炯炯有神、表现力丰富的男女的世界，他们对她、她（仍然完全是假想的）才能以及她的一切都表现出真诚的好奇。这种感觉令人陶醉，而摩尔让我们看到莫娜贪婪、感激、难以置信地吞咽着这种体验。"
+      },
+      {
+       "en": "The director Jerry (Giamatti) is the musical's petty despot. He actually believes in his perfectly mid little show, and lords over it with a mix of charm, smarm and light cruelty. The cruelty, early on, is aimed at poor Mona, who's admittedly pretty lousy. The genius of Eisenberg's script, and Moore's performance, is that Jerry's never anything less than entirely correct in his critiques of Mona. He may not be kind, but he's right; she needs work.",
+       "zh": "导演杰瑞（吉亚马提）是这部音乐剧的小气暴君。他实际上相信自己这部平平无奇的小作品，并以一种魅力、油滑和轻微残酷的混合态度统治着它。早期，这种残酷主要针对可怜的莫娜，她确实很糟糕。艾森伯格剧本的天才之处，以及摩尔的表演之妙，在于杰瑞对莫娜的批评从未有一丝不正确。他可能不善良，但他是对的；她确实需要改进。"
+      },
+      {
+       "en": "Which is exactly what she gets, in a barn-burner of a scene between the two, when Jerry takes Mona aside and demands that she dig deeper into the character. The transformation that follows as Mona finally taps into her character's vast reserves of anger — a change we watch happening in a single take that feels at once messy and precise, organic and calibrated — is Moore at her most astonishing.",
+       "zh": "这正是她得到的，在两人之间一场激烈的戏中，当杰瑞将莫娜拉到一边，要求她更深入地挖掘角色时。随后发生的变化，当莫娜最终触及她角色庞大的愤怒储备——这一转变我们在单个镜头中目睹其发生，既显得凌乱又精准，自然而又精心——就是摩尔最令人惊叹的时刻。"
+      },
+      {
+       "en": "Actually, wait — there's another scene, later, where a by now fully Method Mona shares the stage with two of her fellow performers. They're up there giving adenoidal high school seniors mugging for the audience; she's giving raw, unfiltered, exposed. They're Kiss Me, Kate, she's A Woman Under the Influence. That's Moore digging deep, finding what's funny in Mona's desperate passion, and daring us to laugh at her.",
+       "zh": "实际上，等等——后来还有一个场景，这时完全进入方法派的莫娜与她的两位同台表演者同台。她们在台上为观众做着腺样体式的高中生表演；而她则是原始、未经过滤、暴露无遗的。她们是《吻我，凯特》，她是《影响下的女人》。那是摩尔深入挖掘，发掘莫娜绝望激情中的幽默，并敢于让我们嘲笑她。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "theater",
+       "pos": "n.",
+       "zh": "剧院；戏剧",
+       "ex": "Let's face it, reader: Making fun of theater people — the literally performative emotions, the balloon-like self-regard (read: inflated; easily punctured), the backrubs, oy, the backrubs — is fun.",
+       "forms": []
+      },
+      {
+       "w": "narrative",
+       "pos": "n.",
+       "zh": "叙事；叙述",
+       "ex": "But it's a vanishingly small patch of narrative real estate to build a movie on, and one upon which many satirists have already staked a seemingly definitive claim.",
+       "forms": []
+      },
+      {
+       "w": "claim",
+       "pos": "v.",
+       "zh": "声称；主张",
+       "ex": "But it's a vanishingly small patch of narrative real estate to build a movie on, and one upon which many satirists have already staked a seemingly definitive claim.",
+       "forms": []
+      },
+      {
+       "w": "plant",
+       "pos": "n.",
+       "zh": "工厂；植物",
+       "ex": "Christopher Guest planted his flag here with Waiting for Guffman.",
+       "forms": [
+        "planted"
+       ]
+      },
+      {
+       "w": "documentary",
+       "pos": "n.",
+       "zh": "纪录片",
+       "ex": "The \"Co-op\" episode of the mockumentary series Documentary Now!",
+       "forms": []
+      },
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "covered this same ground, as did the 2023 film Theater Camp.",
+       "forms": []
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "There was that 2016 SNL sketch, \"Crucible Cast Party,\" in which a massage train figured prominently, because how could it not?",
+       "forms": []
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "Over the years, there've been a surprising number of movies and shows only too happy to vivisect the blithe pretensions of those who trod the boards, from Bullets Over Broadway to The Producers to Hamlet 2.",
+       "forms": []
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "So it's only natural to ask yourself, before settling in to watch The Debut, writer/director/lyricist(!) Jesse Eisenberg's lacerating but loving look at community theater, if there's any comedic meat left on this particular bone, which was pretty tiny to begin with.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "Moore is Mona, a timid New Jersey housewife ignored by her friends and family.",
+       "forms": []
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "On a whim, she tries out for a local community theater's production of the hilariously forgettable musical, Nosy Neighbors.",
+       "forms": []
+      },
+      {
+       "w": "default",
+       "pos": "n.",
+       "zh": "违约；拖欠",
+       "ex": "It's a tiny part — an apartment building's sassy-broad superintendent — but she gets it, albeit by default.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "theater",
+      "narrative",
+      "claim",
+      "plant",
+      "documentary"
+     ],
+     "keyVocab": [
+      "theater",
+      "narrative",
+      "claim",
+      "plant",
+      "documentary",
+      "film",
+      "party",
+      "number"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "articles": [
@@ -4653,771 +5458,6 @@ window.__MERIDIAN_DATA__ = {
       "education",
       "young",
       "vanish"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "articles": [
-    {
-     "id": "2026-12-04-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-     "dek": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-04",
-     "words": 298,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
-       "zh": "新德里——总理纳伦德拉·莫迪已经启动了印度几十年来最具影响力的选举改革之一，为在2029年大选之前大规模扩大议会和重新划定选区铺平了道路。在那次选举中，他预计将寻求创纪录的第四个任期。"
-      },
-      {
-       "en": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
-       "zh": "这项由国会两院通过的立法，将把直接选举产生的下议院议员人数从543席增加到最多850席，这是五十多年来的首次，同时在长期由男性主导的立法机构中为女性保留更多席位。"
-      },
-      {
-       "en": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
-       "zh": "对于莫迪来说，这为他提供了一个机会，将具有里程碑意义的选举改革转化为政治资本，通过在关键的州选举前增强他的印度教民族主义的印度人民党在女性选民中的吸引力。"
-      },
-      {
-       "en": "But the implications go beyond increased representation for women. The expansion of Parliament will follow the redrawing of parliamentary voting boundaries, a politically sensitive exercise that could reshape India's political landscape. Opposition parties have warned that the process could tilt the playing field in favor of Modi's BJP, raising concerns about political gerrymandering and the concentration of power.",
-       "zh": "但其影响不仅限于提高女性的代表性。议会的扩张将伴随议会选区边界的重新划定，这是一个政治上敏感的操作，可能重塑印度的政治格局。反对党警告称，这一过程可能使选举环境倾向莫迪的人民党，从而引发对政治划分选区和权力集中化的担忧。"
-      },
-      {
-       "en": "India has one of the world's highest ratios of people to national legislators. Each member of Parliament now represents an average of 2.7 million people, up from 1.7 million in 2004, according to official estimates.",
-       "zh": "印度的人均国会议员比例位居世界前列。根据官方估计，现在每位议员平均代表270万人，而2004年为170万。"
-      },
-      {
-       "en": "The legislation provides for a uniform 50% increase in parliamentary seats, with one-third reserved for women. The expansion will improve women's representation in the world's most populous country, where they remain poorly represented in politics.",
-       "zh": "该立法规定议会席位统一增加50%，其中三分之一保留给女性。这一扩展将改善世界上人口最多国家女性的代表性，而她们在政治领域仍然代表性不足。"
-      },
-      {
-       "en": "\"They will collectively force the Parliament to work better,\" said Ranjana Kumari, a women's rights advocate.",
-       "zh": "女性权利倡导者兰贾纳·库玛里说：“他们将共同迫使议会更好地工作。”"
-      },
-      {
-       "en": "But political experts say a larger Parliament and more women in the lower house will not necessarily make the institution more effective.",
-       "zh": "但政治专家表示，议会规模扩大以及下议院女性增多并不一定会使该机构更有效。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
-       "forms": []
-      },
-      {
-       "w": "parliament",
-       "pos": "n.",
-       "zh": "议会",
-       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
-       "forms": [
-        "voting"
-       ]
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
-       "forms": [
-        "elections"
-       ]
-      },
-      {
-       "w": "expect",
-       "pos": "v.",
-       "zh": "预期；期待",
-       "ex": "NEW DELHI — Prime Minister Narendra Modi has set in motion one of India's most consequential electoral overhauls in decades, paving the way for a major expansion of Parliament and a redrawing of voting boundaries ahead of the 2029 general election, in which he is expected to seek a record fourth term.",
-       "forms": [
-        "expected"
-       ]
-      },
-      {
-       "w": "legislation",
-       "pos": "n.",
-       "zh": "立法；法规",
-       "ex": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
-       "forms": []
-      },
-      {
-       "w": "increase",
-       "pos": "v.",
-       "zh": "增加",
-       "ex": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
-       "forms": [
-        "increased"
-       ]
-      },
-      {
-       "w": "dominate",
-       "pos": "v.",
-       "zh": "主导；支配",
-       "ex": "The legislation, passed by both Houses of Parliament, would increase the strength of the directly elected lower house from 543 seats to as many as 850 for the first time in more than five decades, while reserving more seats for women in a legislature long dominated by men.",
-       "forms": [
-        "dominated"
-       ]
-      },
-      {
-       "w": "opportunity",
-       "pos": "n.",
-       "zh": "机会",
-       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
-       "forms": []
-      },
-      {
-       "w": "reform",
-       "pos": "n.",
-       "zh": "改革",
-       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
-       "forms": []
-      },
-      {
-       "w": "bolster",
-       "pos": "v.",
-       "zh": "支撑；增强",
-       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
-       "forms": [
-        "bolstering"
-       ]
-      },
-      {
-       "w": "appeal",
-       "pos": "n.",
-       "zh": "上诉；呼吁",
-       "ex": "For Modi, it offers an opportunity to turn a landmark electoral reform into political capital by bolstering his Hindu nationalist Bharatiya Janata Party's appeal among women voters ahead of crucial state elections.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "minister",
-      "parliament",
-      "vote",
-      "election",
-      "expect"
-     ],
-     "keyVocab": [
-      "minister",
-      "parliament",
-      "vote",
-      "election",
-      "expect",
-      "legislation",
-      "increase",
-      "dominate"
-     ]
-    },
-    {
-     "id": "2026-12-04-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-     "dek": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-     "byline": "Shannon Bond",
-     "dateLabel": "2026-12-04",
-     "words": 305,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
-       "zh": "Nvidia 首席执行官黄仁勋在周四与参议院银行委员会的激烈听证会上首次公开承认，他公司的芯片被走私到中国，这也是他长期否认的事情。"
-      },
-      {
-       "en": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S. officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
-       "zh": "黄面对关于英伟达最先进的人工智能芯片如何流入中国的广泛提问，以及他与Alice Huang的关系问题。Alice Huang是英伟达一位客户的高管，美国官员称她曾与中国间谍机构有联系，她的公司正在因向中国走私芯片而接受调查。"
-      },
-      {
-       "en": "Over roughly three hours, lawmakers from both parties lit into Huang, questioning his judgement and fitness to lead the world's largest chipmaker, and expressing deep skepticism of his claims that he didn't understand Nvidia's geopolitical significance and the national security risks it faces.",
-       "zh": "在大约三个小时的时间里，两党的立法者对黄进行了猛攻，质疑他的判断力和领导世界最大芯片制造商的能力，并对他声称自己不理解英伟达的地缘政治重要性及其面临的国家安全风险表示深刻怀疑。"
-      },
-      {
-       "en": "\"Your judgment, your trustworthiness, your truthfulness, is coming into serious doubt today,\" said Democratic Sen. Catherine Cortez Masto of Nevada. \"And I don't know honestly whether it is willful blindness or just plain incompetence, as you sit here today, that you do not know what's going on in your company.\"",
-       "zh": "内华达州民主党参议员凯瑟琳·科尔特斯·马斯托说：“今天，你的判断力、可靠性和诚信正在受到严重质疑。我实话实说，我不知道这是否是故意的盲目无知，还是单纯的无能，因为你今天坐在这里，却不知道你的公司里发生了什么。”"
-      },
-      {
-       "en": "Republican Sen. Tim Scott of South Carolina, the committee chairman, told Huang he had a choice: \"If national security was jeopardized, wittingly or unwittingly, you can be part of the cleanup crew or the cover-up crew.\"",
-       "zh": "南卡罗来纳州的共和党参议员、委员会主席蒂姆·斯科特告诉黄，他有一个选择：“如果国家安全受到威胁，无论是有意还是无意，你可以成为清理队的一员，也可以成为掩盖队的一员。”"
-      },
-      {
-       "en": "Unsatisfied with Huang's answers, senators made calls to subpoena Nvidia's board of directors and Commerce Secretary Howard Lutnick to testify about what they knew, and when, about Huang's affair and how Nvidia's chips wound up in China.",
-       "zh": "对黄的回答不满意，参议员们呼吁传唤英伟达董事会和商务部长霍华德·卢特尼克作证，说明他们何时知道黄的婚外情，以及英伟达的芯片是如何流入中国的。"
-      },
-      {
-       "en": "Top Nvidia chips went to China, in violation of U.S. export laws",
-       "zh": "顶级英伟达芯片流向中国，违反了美国出口法"
-      },
-      {
-       "en": "Huang and Nvidia long maintained the company's most advanced chips, which are used to train and run cutting-edge AI models and are seen as a powerful asset in the U.S.-China AI race, were not being smuggled into or otherwise diverted to China.",
-       "zh": "黄仁勋和英伟达长期坚持该公司最先进的芯片——这些芯片用于训练和运行前沿人工智能模型，并被视为美中人工智能竞争中的一项重要资产——并未被走私入境或以其他方式转移到中国。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "acknowledge",
-       "pos": "v.",
-       "zh": "承认",
-       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
-       "forms": [
-        "acknowledged"
-       ]
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "deny",
-       "pos": "v.",
-       "zh": "否认",
-       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
-       "forms": [
-        "denied"
-       ]
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "Nvidia CEO Jensen Huang publicly acknowledged for the first time that his company's chips have been smuggled into China, something he long denied, during a contentious hearing with the Senate Banking Committee on Thursday.",
-       "forms": []
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S.",
-       "forms": []
-      },
-      {
-       "w": "customer",
-       "pos": "n.",
-       "zh": "顾客；客户",
-       "ex": "Huang faced extensive questions about how Nvidia's most advanced artificial intelligence chips are reaching China, as well as his relationship with Alice Huang, an executive at an Nvidia customer whom U.S.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
-       "forms": []
-      },
-      {
-       "w": "investigation",
-       "pos": "n.",
-       "zh": "调查",
-       "ex": "officials say had contact with a Chinese spy agency and whose company is under investigation for smuggling chips to China.",
-       "forms": []
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "Over roughly three hours, lawmakers from both parties lit into Huang, questioning his judgement and fitness to lead the world's largest chipmaker, and expressing deep skepticism of his claims that he didn't understand Nvidia's geopolitical significance and the national security risks it faces.",
-       "forms": [
-        "parties"
-       ]
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "Over roughly three hours, lawmakers from both parties lit into Huang, questioning his judgement and fitness to lead the world's largest chipmaker, and expressing deep skepticism of his claims that he didn't understand Nvidia's geopolitical significance and the national security risks it faces.",
-       "forms": [
-        "claims"
-       ]
-      }
-     ],
-     "homeWords": [
-      "acknowledge",
-      "chip",
-      "deny",
-      "senate",
-      "artificial"
-     ],
-     "keyVocab": [
-      "acknowledge",
-      "chip",
-      "deny",
-      "senate",
-      "artificial",
-      "intelligence",
-      "customer",
-      "official"
-     ]
-    },
-    {
-     "id": "2026-12-04-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "There's a better way to FaceTime with your grandkids",
-     "dek": "I have a confession to make. I sometimes dread when my parents ask to video chat with my three-year-old.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-     "byline": "Malaka Gharib",
-     "dateLabel": "2026-12-04",
-     "words": 328,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "I have a confession to make. I sometimes dread when my parents ask to video chat with my three-year-old.",
-       "zh": "我有一个要坦白的事情。我有时候会害怕当我的父母要求和我三岁的孩子视频聊天时。"
-      },
-      {
-       "en": "I have to chase my kid around the house while my mom repeats the question, \"How are you, bud?\" over and over again. Or keep the phone away from my kid (who desperately wants to press the \"big red button\") as my dad tries to \"tickle\" him through the phone.",
-       "zh": "我得在屋子里追着我的孩子跑，而我妈妈一遍又一遍地重复问：“你好吗，孩子？”或者我得把手机从想要按“红色大按钮”的孩子手中拿开，而我爸爸则试图通过电话“挠他痒痒”。"
-      },
-      {
-       "en": "It's very sweet that my parents want to stay connected and I'm grateful that they make the effort — but it's stressful on my part, and I'm not sure what my kid (or my parents) are getting out of it.",
-       "zh": "我父母想保持联系非常贴心，我也很感激他们付出努力——但对我来说这很有压力，而且我不确定我的孩子（或我的父母）能从中得到什么。"
-      },
-      {
-       "en": "Thankfully, my colleague Andee Tagle thought of doing an episode on this very topic. She spoke to developmental psychologist Lauren Myers, who has studied how children communicate with adults through video chat.",
-       "zh": "谢天谢地，我的同事安迪·塔格尔想到了做一期关于这个话题的节目。她采访了发展心理学家劳伦·迈尔斯，劳伦研究了儿童如何通过视频聊天与成人沟通。"
-      },
-      {
-       "en": "Video chatting can bring kids and loved ones closer together. Unlike other types of traditional screen time, like watching a television show, virtual communication can build relationships. \"It stands apart because there's a person on the other end responding to you in real time,\" she says.",
-       "zh": "视频聊天可以让孩子和亲人彼此更加亲近。与看电视节目等其他类型的传统屏幕时间不同，虚拟交流可以建立关系。“它与众不同，因为另一端有人在实时回应你，”她说。"
-      },
-      {
-       "en": "Myers shares tips to help your family have a less chaotic and more meaningful FaceTime session.",
-       "zh": "迈尔斯分享了帮助你的家庭进行更有意义、少些混乱的FaceTime通话的小贴士。"
-      },
-      {
-       "en": "It's tempting to hand your 18-month-old the phone when his auntie calls so you can get your laundry done — but resist the urge. In a 2018 study, Myers found that kids \"really rely on the person in the room to try to figure out\" what to do in a video chat.",
-       "zh": "当你的小孩18个月大时，如果他的姑姑打电话来，你可能会想把手机递给他以便完成洗衣工作——但要抵制这种冲动。在2018年的一项研究中，Myers发现，孩子们“真的依赖房间里的人来尝试搞清楚”在视频聊天中该做什么。"
-      },
-      {
-       "en": "If you aren't engaged on the call, your kid won't be either. But Myers' research suggests if you are responding to questions and exchanging pleasantries, chances are your kid will follow your lead.",
-       "zh": "如果你在通话中不参与，你的孩子也不会参与。但迈尔斯的研究表明，如果你在回答问题和进行寒暄，你的孩子很可能会跟随你的做法。"
-      },
-      {
-       "en": "They're more engaging than unstructured activities, according to Myers' research. Chitchatting with a three-year-old about how preschool is going, for example, won't lead to an engaging back and forth. \"That's how you'd have a conversation with an adult,\" Myers says.",
-       "zh": "根据迈尔斯的研究，它们比无结构的活动更有吸引力。例如，和一个三岁的孩子闲聊幼儿园的情况，不会引发有趣的互动。\"那是你和成年人交谈的方式，\"迈尔斯说。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "study",
-       "pos": "n.",
-       "zh": "研究；学习",
-       "ex": "She spoke to developmental psychologist Lauren Myers, who has studied how children communicate with adults through video chat.",
-       "forms": [
-        "studied"
-       ]
-      },
-      {
-       "w": "virtual",
-       "pos": "adj.",
-       "zh": "虚拟的",
-       "ex": "Unlike other types of traditional screen time, like watching a television show, virtual communication can build relationships.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "Myers shares tips to help your family have a less chaotic and more meaningful FaceTime session.",
-       "forms": []
-      },
-      {
-       "w": "urge",
-       "pos": "v.",
-       "zh": "敦促；力劝",
-       "ex": "It's tempting to hand your 18-month-old the phone when his auntie calls so you can get your laundry done — but resist the urge.",
-       "forms": []
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "But Myers' research suggests if you are responding to questions and exchanging pleasantries, chances are your kid will follow your lead.",
-       "forms": []
-      },
-      {
-       "w": "suggest",
-       "pos": "v.",
-       "zh": "表明；建议",
-       "ex": "But Myers' research suggests if you are responding to questions and exchanging pleasantries, chances are your kid will follow your lead.",
-       "forms": [
-        "suggests"
-       ]
-      }
-     ],
-     "homeWords": [
-      "study",
-      "virtual",
-      "family",
-      "urge",
-      "research"
-     ],
-     "keyVocab": [
-      "study",
-      "virtual",
-      "family",
-      "urge",
-      "research",
-      "suggest"
-     ]
-    },
-    {
-     "id": "2026-12-04-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Oil slicks in the Strait of Hormuz are harming the environment",
-     "dek": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
-     "byline": "Aya Batrawy",
-     "dateLabel": "2026-12-04",
-     "words": 409,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "zh": "霍尔木兹海峡的600多片油污正在威胁海洋生物，因为战争和油轮袭击使这一重要水域变成了环境灾难。"
-      },
-      {
-       "en": "Iran's Revolutionary Guard Corps has been attacking oil tankers at a record pace. The IRGC says it's hitting several tankers a day. That's despite U.S. military efforts to guide ships through the Strait of Hormuz. NPR's Aya Batrawy saw oil washing ashore in the nearby United Arab Emirates.",
-       "zh": "伊朗革命卫队一直以创纪录的速度袭击油轮。伊朗革命卫队表示，它每天打击多艘油轮。尽管美国军方努力引导船只通过霍尔木兹海峡，袭击仍在发生。NPR的Aya Batrawy在邻近的阿拉伯联合酋长国看到了石油被冲上岸。"
-      },
-      {
-       "en": "AYA BATRAWY, BYLINE: It's a bright and sunny day here in Khor Fakkan in the United Arab Emirates. And this beach is open, there's families here, the water is clear. But there are several stretches of the beach in the United Arab Emirates that are now closed because of oil spills because Iran continues to attack oil tankers trying to go in or out of the Strait of Hormuz.",
-       "zh": "阿亚·巴特拉维，署名：在阿拉伯联合酋长国的霍尔法坎，今天阳光明媚。这片海滩对公众开放，这里有家庭，水很清澈。但阿拉伯联合酋长国有几处海滩现在因石油泄漏而关闭，因为伊朗继续攻击试图进出霍尔木兹海峡的油轮。"
-      },
-      {
-       "en": "BATRAWY: The U.N. has tracked around 150 attacks on ships since the start of the war. Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles. Inesaf Benzaki is a campaigner with Greenpeace Middle East and North Africa.",
-       "zh": "巴特拉维：联合国自战争开始以来已经追踪到大约150起针对船只的攻击。绿色和平组织表示，其卫星监测已经在波斯湾水域发现了600多处可能的油污，这些都是由这些攻击和战争造成的，总面积约为8,000平方英里。伊内萨夫·本扎基是绿色和平中东和北非的活动人员。"
-      },
-      {
-       "en": "INESAF BENZAKI: It is really the repeated aspect of it in such a small area that compounds the scale of the damage. And yes, of course long-term monitoring, environmental monitoring is essential. But we can gauge that recovery will need a lot of time.",
-       "zh": "INESAF BENZAKI：就是在这么小的区域内反复发生，使得损害的规模加剧。是的，当然，长期监测、环境监测是必不可少的。但我们可以判断，恢复将需要很长时间。"
-      },
-      {
-       "en": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on. One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude. That oil washed up on the UAE's shores a couple weeks later. The entire coast of the emirate of Umm Al Quwain has been closed to the public ever since. The sand has dark brown hues, and the smell of oil permeates the air.",
-       "zh": "巴特拉维：她说，这些反复发生的石油泄漏造成的损害不仅伤害了海洋生物和像红树林这样的敏感生态系统，而且还影响了海湾依赖的食物链和饮用水供应。伊朗在10月2日的一次攻击击中了一艘运输200万桶原油的船只。几周后，这些石油冲上了阿联酋的海岸。从那以后，乌姆盖万酋长国的整个海岸线都已向公众关闭。沙子呈深棕色，空气中弥漫着石油的气味。"
-      },
-      {
-       "en": "I can see a clean-up crew. I can see men in, you know, these hazard outfits cleaning up the coast. There's some kind of generator running and a hose to sort of suck, I guess, the oil, the petrol out of the water.",
-       "zh": "我能看到一队清理队。我能看到一些穿着防护服的男人在清理海岸。有某种发电机在运行，还有一根软管，用来吸出水里的石油，汽油之类的东西。我猜是这样。"
-      },
-      {
-       "en": "To draw attention to the environmental costs of the war, British endurance swimmer Lewis Pugh swam in the Strait of Hormuz this month. Pugh describes the experience for The Associated Press.",
-       "zh": "为了引起人们对战争环境代价的关注，英国耐力泳者刘易斯·普夫本月在霍尔木兹海峡游泳。普夫向美联社描述了这一经历。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": []
-      },
-      {
-       "w": "vital",
-       "pos": "adj.",
-       "zh": "至关重要的",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": [
-        "waters"
-       ]
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "military efforts to guide ships through the Strait of Hormuz.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "And this beach is open, there's families here, the water is clear.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "satellite",
-       "pos": "n.",
-       "zh": "卫星",
-       "ex": "Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles.",
-       "forms": []
-      },
-      {
-       "w": "essential",
-       "pos": "adj.",
-       "zh": "必不可少的",
-       "ex": "And yes, of course long-term monitoring, environmental monitoring is essential.",
-       "forms": []
-      },
-      {
-       "w": "recovery",
-       "pos": "n.",
-       "zh": "复苏；恢复",
-       "ex": "But we can gauge that recovery will need a lot of time.",
-       "forms": []
-      },
-      {
-       "w": "ecosystem",
-       "pos": "n.",
-       "zh": "生态系统",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": [
-        "ecosystems"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": [
-        "supplies"
-       ]
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "oil",
-      "vital",
-      "water",
-      "military",
-      "family"
-     ],
-     "keyVocab": [
-      "oil",
-      "vital",
-      "water",
-      "military",
-      "family",
-      "satellite",
-      "essential",
-      "recovery"
-     ]
-    },
-    {
-     "id": "2026-12-04-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-     "dek": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture. The Smithsonian Institution announced Thursday that Brackett will begin this role…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
-     "byline": "Jennifer Vanasco",
-     "dateLabel": "2026-12-04",
-     "words": 305,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture. The Smithsonian Institution announced Thursday that Brackett will begin this role officially on Dec. 14.",
-       "zh": "Shanita Brackett 将成为国家非裔美国人历史与文化博物馆的新馆长。史密森学会周四宣布，Brackett 将于 12 月 14 日正式开始担任这一职务。"
-      },
-      {
-       "en": "The appointment comes as the institution faces unprecedented scrutiny from the Trump administration.",
-       "zh": "这一任命是在该机构面临特朗普政府前所未有的审查之际进行的。"
-      },
-      {
-       "en": "Brackett has been serving as the acting director since 2025 and has been at the museum for a decade.",
-       "zh": "布拉克特自2025年以来一直担任代理馆长，并且在博物馆工作了十年。"
-      },
-      {
-       "en": "\"As someone who helped build this museum from the ground up, I know how important leadership continuity is to its future,\" said Lonnie G. Bunch III, Secretary of the Smithsonian Institution, in a statement. He was the founding director of the African American history museum. \"Shanita has played a critical role in the museum's success and growth. She brings the vision, experience and commitment necessary to lead it into its next chapter. I have every confidence that she will continue to deepen the museum's impact and inspire audiences around the world.\"",
-       "zh": "史密森学会秘书隆尼·G·邦奇三世在一份声明中表示：“作为曾从零开始帮助建立这座博物馆的人，我深知领导层的连续性对其未来的重要性。” 他是非洲裔美国人历史博物馆的创始馆长。“Shanita 在博物馆的成功和发展中发挥了关键作用。她具备引领博物馆进入下一个阶段所需的远见、经验和承诺。我完全相信，她将继续加深博物馆的影响力，并激励全世界的观众。”"
-      },
-      {
-       "en": "The museum is one of eight that were ordered to undergo a \"comprehensive internal review\" by the president in a March 2025 executive order; Trump has said the institution is under the influence of a \"divisive, race-centered ideology.\"",
-       "zh": "根据2025年3月的一项总统行政命令，该博物馆是八个被要求进行“全面内部审查”的博物馆之一；特朗普曾表示，该机构受到一种“分裂性的、以种族为中心的意识形态”的影响。"
-      },
-      {
-       "en": "The previous director, Kevin Young, had gone on personal leave before the order was issued. He stepped down in April 2025.",
-       "zh": "前任主管凯文·杨在命令发布前已经请了私人假。他于2025年4月辞职。"
-      },
-      {
-       "en": "Bunch announced in September that he would retire at the end of this December, after 38 years at the Smithsonian. He was named secretary in June 2019 and was the first African American and first historian to serve in the role.",
-       "zh": "班奇在九月份宣布，他将在今年十二月底退休，在史密森学会工作了38年。他于2019年6月被任命为秘书，是第一位担任这一职务的非裔美国人和第一位历史学家。"
-      },
-      {
-       "en": "The Smithsonian has continued to feel pressure from the Trump Administration. In November, media reports said a Trump aide had been photographed on the Washington, D.C. metro with a laptop screen outlining plans to review everything from its exhibition pipeline to its Equal Employment Opportunity Commission compliance plan.",
-       "zh": "史密森学会继续感受到来自特朗普政府的压力。去年十一月，媒体报道称，一名特朗普助手在华盛顿特区地铁上被拍到，其笔记本电脑屏幕上显示了审查从展览计划到平等就业机会委员会合规计划等各方面的计划。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
-       "forms": []
-      },
-      {
-       "w": "museum",
-       "pos": "n.",
-       "zh": "博物馆",
-       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
-       "forms": []
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
-       "forms": []
-      },
-      {
-       "w": "culture",
-       "pos": "n.",
-       "zh": "文化",
-       "ex": "Shanita Brackett is set to become the new director of the National Museum of African American History and Culture.",
-       "forms": []
-      },
-      {
-       "w": "announce",
-       "pos": "v.",
-       "zh": "宣布；公布",
-       "ex": "The Smithsonian Institution announced Thursday that Brackett will begin this role officially on Dec.",
-       "forms": [
-        "announced"
-       ]
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "The appointment comes as the institution faces unprecedented scrutiny from the Trump administration.",
-       "forms": []
-      },
-      {
-       "w": "future",
-       "pos": "n.",
-       "zh": "未来",
-       "ex": "\"As someone who helped build this museum from the ground up, I know how important leadership continuity is to its future,\" said Lonnie G.",
-       "forms": []
-      },
-      {
-       "w": "statement",
-       "pos": "n.",
-       "zh": "声明；陈述",
-       "ex": "Bunch III, Secretary of the Smithsonian Institution, in a statement.",
-       "forms": []
-      },
-      {
-       "w": "critical",
-       "pos": "adj.",
-       "zh": "关键的；批评的",
-       "ex": "\"Shanita has played a critical role in the museum's success and growth.",
-       "forms": []
-      },
-      {
-       "w": "growth",
-       "pos": "n.",
-       "zh": "增长",
-       "ex": "\"Shanita has played a critical role in the museum's success and growth.",
-       "forms": []
-      },
-      {
-       "w": "impact",
-       "pos": "n.",
-       "zh": "影响；冲击",
-       "ex": "I have every confidence that she will continue to deepen the museum's impact and inspire audiences around the world.\" The museum is one of eight that were ordered to undergo a \"comprehensive internal review\" by the president in a March 2025 executive order; Trump has said the institution is under the influence of a \"divisive, race-centered ideology.\" The previous director, Kevin Young, had gone on personal leave before the order was issued.",
-       "forms": []
-      },
-      {
-       "w": "audience",
-       "pos": "n.",
-       "zh": "观众；受众",
-       "ex": "I have every confidence that she will continue to deepen the museum's impact and inspire audiences around the world.\" The museum is one of eight that were ordered to undergo a \"comprehensive internal review\" by the president in a March 2025 executive order; Trump has said the institution is under the influence of a \"divisive, race-centered ideology.\" The previous director, Kevin Young, had gone on personal leave before the order was issued.",
-       "forms": [
-        "audiences"
-       ]
-      }
-     ],
-     "homeWords": [
-      "national",
-      "museum",
-      "history",
-      "culture",
-      "announce"
-     ],
-     "keyVocab": [
-      "national",
-      "museum",
-      "history",
-      "culture",
-      "announce",
-      "administration",
-      "future",
-      "statement"
      ]
     }
    ]
