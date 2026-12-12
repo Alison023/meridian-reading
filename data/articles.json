@@ -1,6 +1,731 @@
 {
- "updated": "2026-12-11T15:31:17.963545+00:00",
+ "updated": "2026-12-12T14:58:24.413992+00:00",
  "days": [
+  {
+   "date": "2026-12-12",
+   "articles": [
+    {
+     "id": "2026-12-12-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+     "dek": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-12",
+     "words": 257,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest.",
+       "zh": "西班牙巴塞罗那——卡尔莱斯·普伊格德蒙特在近十年前领导加泰罗尼亚谋求脱离西班牙独立的失败行动后逃往比利时，于周六回到家园，此前多年来一直寻求引渡他的法官撤销了对他的逮捕令。"
+      },
+      {
+       "en": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently. He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia's 2017 declaration of independence failed.",
+       "zh": "普伊格德蒙特，这位63岁的前西班牙东北部地区总统，在最近之前一直是西班牙司法的逃犯。他住在比利时滑铁卢，并自称在加泰罗尼亚2017年独立宣言失败后成为政治流亡者。"
+      },
+      {
+       "en": "He arrived at Barcelona's El Prat airport on a flight from Brussels. About 200 supporters traveling with Puigdemont sang the Catalan anthem as the plane landed.",
+       "zh": "他乘坐从布鲁塞尔来的航班抵达巴塞罗那的埃尔普拉特机场。大约200名随普伊格德蒙特旅行的支持者在飞机降落时高唱加泰罗尼亚国歌。"
+      },
+      {
+       "en": "Puigdemont told reporters on the plane that he kept his promise \"to never give up, never surrender, and (continue) fighting despite all difficulties.\"",
+       "zh": "普伊格德蒙特在飞机上告诉记者，他信守了自己的承诺：“永不放弃，永不投降，并且尽管面临各种困难仍继续战斗。”"
+      },
+      {
+       "en": "Reviled by many Spaniards, Puigdemont inspired fierce loyalty among Catalan separatists.",
+       "zh": "普伊格德蒙特被许多西班牙人所痛斥，但在加泰罗尼亚分裂主义者中激发了强烈的忠诚。"
+      },
+      {
+       "en": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
+       "zh": "马克·文图拉，一名62岁的纺织行业工人，是数百名在普伊格德蒙特走进加泰罗尼亚议会时为他欢呼的人之一，他表示，当他看到媒体拍到普伊格德蒙特在飞机上的画面时，他流泪了，并希望他的回归能振兴独立运动。"
+      },
+      {
+       "en": "\"It's an inflection point … where I hope people will be together again, to try again,\" he said in English.",
+       "zh": "“这是一个转折点……我希望人们能够再次聚在一起，再次尝试，”他用英语说。"
+      },
+      {
+       "en": "Puigdemont returned to a country whose political climate has drastically shifted in his absence. Separatist sentiment is on the wane, his party no longer retains its role of kingmaker in the Spanish parliament in Madrid, and it is unrealistic to expect he could lead a fresh push for independence anytime soon.",
+       "zh": "普伊格德蒙特回到了一个在他缺席期间政治气候发生了剧变的国家。分裂主义情绪正在减弱，他的政党在马德里西班牙议会中不再扮演国王制造者的角色，而且指望他很快领导一场新的独立推动是不现实的。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "judge",
+       "pos": "n.",
+       "zh": "法官",
+       "ex": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest.",
+       "forms": []
+      },
+      {
+       "w": "arrest",
+       "pos": "v.",
+       "zh": "逮捕",
+       "ex": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently.",
+       "forms": []
+      },
+      {
+       "w": "region",
+       "pos": "n.",
+       "zh": "地区；区域",
+       "ex": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently.",
+       "forms": []
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia's 2017 declaration of independence failed.",
+       "forms": [
+        "described"
+       ]
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "About 200 supporters traveling with Puigdemont sang the Catalan anthem as the plane landed.",
+       "forms": [
+        "landed"
+       ]
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
+       "forms": []
+      },
+      {
+       "w": "parliament",
+       "pos": "n.",
+       "zh": "议会",
+       "ex": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
+       "forms": []
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
+       "forms": []
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "Puigdemont returned to a country whose political climate has drastically shifted in his absence.",
+       "forms": []
+      },
+      {
+       "w": "shift",
+       "pos": "n.",
+       "zh": "转变；转移",
+       "ex": "Puigdemont returned to a country whose political climate has drastically shifted in his absence.",
+       "forms": [
+        "shifted"
+       ]
+      },
+      {
+       "w": "party",
+       "pos": "n.",
+       "zh": "政党；一方",
+       "ex": "Separatist sentiment is on the wane, his party no longer retains its role of kingmaker in the Spanish parliament in Madrid, and it is unrealistic to expect he could lead a fresh push for independence anytime soon.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "judge",
+      "arrest",
+      "president",
+      "region",
+      "describe"
+     ],
+     "keyVocab": [
+      "judge",
+      "arrest",
+      "president",
+      "region",
+      "describe",
+      "land",
+      "worker",
+      "parliament"
+     ]
+    },
+    {
+     "id": "2026-12-12-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Data centers are eyesores. Better design could help more than just their looks",
+     "dek": "The Washington and Old Dominion Trail in Northern Virginia is a haven for walkers and bikers. The bucolic 45-mile thoroughfare lined with tangled vines, elderberry bushes, maples and oaks is also…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+     "byline": "Chloe Veltman",
+     "dateLabel": "2026-12-12",
+     "words": 439,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "The Washington and Old Dominion Trail in Northern Virginia is a haven for walkers and bikers. The bucolic 45-mile thoroughfare lined with tangled vines, elderberry bushes, maples and oaks is also lined with data centers. Dozens of the hulking structures flank the trail on both sides, only partially masked by the trees.",
+       "zh": "位于北弗吉尼亚的华盛顿和旧道明小径是步行者和骑行者的乐园。这条郁郁葱葱的45英里长小径两旁缠绕着藤蔓、接骨木灌木、槭树和橡树，同时沿线也有数据中心。数十座庞大的建筑物沿小径两侧矗立，仅被树木部分遮盖。"
+      },
+      {
+       "en": "Washington D.C.-based editorial photographer Stephen Voss has made many trips to this trail over the past three years with his camera and drone to take photos of the data centers. The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
+       "zh": "总部位于华盛顿特区的编辑摄影师Stephen Voss在过去三年里多次带着他的相机和无人机前往这条小径，为数据中心拍照。这位《纽约时报杂志》和《时代》杂志的撰稿人正在创作一本关于这些建筑的书，他表示自己被拍摄它们所吸引，是因为它们所代表的意义：这些中心由于近年来人工智能的繁荣，其规模和数量不断增长，“让我们能够拥有如此小巧的手机，因为所有这些都由庞大的物理基础设施支撑。”但是，Voss表示，他希望这些庞大的建筑外观能更具吸引力。"
+      },
+      {
+       "en": "\"They're so boring, right? They're truly building[s] purpose-built for machines,\" said Voss. \"I think if you live in these places, you want to look at buildings that have some thought put into the design, right? \"",
+       "zh": "“他们真无聊，对吧？它们真的是为了机器而建造的建筑，”沃斯说。“我觉得如果你住在这些地方，你会想看一些在设计上有用心的建筑，对吧？”"
+      },
+      {
+       "en": "The fact that the massive, faceless structures are not great to look at might seem to be a lesser concern than the noise they emit, the air pollution they cause, and their heavy energy usage. But architects and other experts say the design of these buildings matters.",
+       "zh": "这些庞大而无面孔的建筑物外观不佳这一事实，似乎比它们产生的噪音、造成的空气污染以及高能耗问题要次要。然而，建筑师和其他专家表示，这些建筑的设计很重要。"
+      },
+      {
+       "en": "\"These are very strange buildings. They are kind of inhuman. The scale is distorted. They emit sound. Things come and go from them in a very impersonal way,\" said Kate Wagner, The Nation magazine's architecture critic.",
+       "zh": "《国家》杂志的建筑评论家凯特·瓦格纳说：“这些建筑非常奇怪。它们有点不近人情。比例扭曲。它们会发出声音。东西以非常冷漠的方式从它们那里来来去去。”"
+      },
+      {
+       "en": "Wagner, who is working on a book about the built environment, said most people don't even think of these structures as being \"architectural.\" \"They're considered infrastructural,\" Wagner said. \"And so they belong to the same category as highways, power plants, what have you.\"",
+       "zh": "瓦格纳正在撰写一本关于建成环境的书，他说大多数人甚至都不会认为这些结构是“建筑”的。“它们被认为是基础设施，”瓦格纳说。“因此，它们属于与高速公路、发电厂等同一类别。”"
+      },
+      {
+       "en": "The critic said history shows that even a most seemingly-insignificant piece of infrastructure is capable of having architectural clout if designed more thoughtfully. \"No one is looking at data centers in the same way that a Le Corbusier would look at a grain silo,\" she said. (The pioneering French-Swiss designer Le Corbusier famously praised silos in his 1923 book Vers une architecture [Toward a New Architecture] as \"the magnificent first-fruits of the new age.\")",
+       "zh": "评论家表示，历史表明，即使是看似微不足道的基础设施，如果设计得更周到，也能够具有建筑影响力。她说：“没有人会像勒·柯布西耶看待谷仓那样看待数据中心。”（这位开创性的法裔瑞士设计师勒·柯布西耶在1923年出版的《走向新建筑》一书中曾著名地赞美谷仓，称其为“新时代的壮丽首果”。）"
+      },
+      {
+       "en": "Wagner said the design of data centers is not a primary concern because of the tech developers' rush to fling the infrastructure up. \"The primary concern is cashing in as quickly as possible, and so that's antithetical to good design thinking,\" she said.",
+       "zh": "瓦格纳表示，由于技术开发者急于快速搭建基础设施，数据中心的设计不是主要关注点。“主要关注点是尽快赚取现金，因此这与良好的设计思维背道而驰，”她说。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "data",
+       "pos": "n.",
+       "zh": "数据",
+       "ex": "The bucolic 45-mile thoroughfare lined with tangled vines, elderberry bushes, maples and oaks is also lined with data centers.",
+       "forms": []
+      },
+      {
+       "w": "drone",
+       "pos": "n.",
+       "zh": "无人机",
+       "ex": "Washington D.C.-based editorial photographer Stephen Voss has made many trips to this trail over the past three years with his camera and drone to take photos of the data centers.",
+       "forms": []
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
+       "forms": []
+      },
+      {
+       "w": "boom",
+       "pos": "n.",
+       "zh": "繁荣；激增",
+       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
+       "forms": []
+      },
+      {
+       "w": "enormous",
+       "pos": "adj.",
+       "zh": "巨大的；庞大的",
+       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
+       "forms": []
+      },
+      {
+       "w": "infrastructure",
+       "pos": "n.",
+       "zh": "基础设施",
+       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
+       "forms": []
+      },
+      {
+       "w": "curb",
+       "pos": "v.",
+       "zh": "抑制；遏制",
+       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
+       "forms": []
+      },
+      {
+       "w": "appeal",
+       "pos": "n.",
+       "zh": "上诉；呼吁",
+       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
+       "forms": []
+      },
+      {
+       "w": "pollution",
+       "pos": "n.",
+       "zh": "污染",
+       "ex": "\" The fact that the massive, faceless structures are not great to look at might seem to be a lesser concern than the noise they emit, the air pollution they cause, and their heavy energy usage.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "\" The fact that the massive, faceless structures are not great to look at might seem to be a lesser concern than the noise they emit, the air pollution they cause, and their heavy energy usage.",
+       "forms": []
+      },
+      {
+       "w": "critic",
+       "pos": "n.",
+       "zh": "评论家；批评家",
+       "ex": "Things come and go from them in a very impersonal way,\" said Kate Wagner, The Nation magazine's architecture critic.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "\"And so they belong to the same category as highways, power plants, what have you.\" The critic said history shows that even a most seemingly-insignificant piece of infrastructure is capable of having architectural clout if designed more thoughtfully.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "data",
+      "drone",
+      "number",
+      "boom",
+      "enormous"
+     ],
+     "keyVocab": [
+      "data",
+      "drone",
+      "number",
+      "boom",
+      "enormous",
+      "infrastructure",
+      "curb",
+      "appeal"
+     ]
+    },
+    {
+     "id": "2026-12-12-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Australia's social media ban shows modest effects",
+     "dek": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
+     "byline": "Rhitu Chatterjee",
+     "dateLabel": "2026-12-12",
+     "words": 256,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
+       "zh": "澳大利亚在一年前禁止所有16岁以下的儿童使用社交媒体。政府发布的数据显示影响适中。"
+      },
+      {
+       "en": "Australia is measuring how effective its year-old ban on social media has been for kids under 16. Early results are in. NPR's Rhitu Chatterjee takes a look.",
+       "zh": "澳大利亚正在评估其针对16岁以下儿童实施了一年的社交媒体禁令的效果。初步结果已经出来。NPR的Rhitu Chatterjee对此进行了关注。"
+      },
+      {
+       "en": "RHITU CHATTERJEE, BYLINE: Before Australia's social media ban took effect, nearly half of the country's kids aged 10 to 15 had accounts on social media platforms. The new report released by Australia's eSafety Commissioner captures the ban's impact six months later.",
+       "zh": "RHITU CHATTERJEE，署名：在澳大利亚的社交媒体禁令生效之前，几乎一半年龄在10到15岁的孩子在社交媒体平台上有账户。澳大利亚电子安全专员发布的新报告记录了禁令实施六个月后的影响。"
+      },
+      {
+       "en": "CHATTERJEE: Hancock is helping the Australian government evaluate the ban's impact.",
+       "zh": "CHATTERJEE：汉考克正在帮助澳大利亚政府评估禁令的影响。"
+      },
+      {
+       "en": "HANCOCK: It's a decline. But it's not like all kids between 10 and 15 are now no longer able to get on social media - far from it.",
+       "zh": "HANCOCK: 这是一个下降。但并不是说所有10到15岁的孩子现在都无法使用社交媒体——完全不是这样。"
+      },
+      {
+       "en": "CHATTERJEE: And that's concerning, says psychologist Mitch Prinstein at the University of North Carolina, Chapel Hill. He's also advising the Australian government.",
+       "zh": "CHATTERJEE：北卡罗来纳大学教堂山分校的心理学家米奇·普林斯坦表示，这令人担忧。他也在为澳大利亚政府提供建议。"
+      },
+      {
+       "en": "MITCH PRINSTEIN: Seems like a lot of kids are - either have never been asked to verify their age, have never been prompted to get off.",
+       "zh": "米奇·普林斯坦：看起来很多孩子——要么从未被要求验证他们的年龄，要么从未被提示退出。"
+      },
+      {
+       "en": "CHATTERJEE: Or, he says, kids have been able to find easy workarounds. Prinstein says a more effective tool to make social media safer would be to make the platforms' design less addictive.",
+       "zh": "CHATTERJEE：或者，他说，孩子们已经能够找到简单的规避方法。Prinstein 说，使社交媒体更安全的更有效工具是让平台的设计不那么具有成瘾性。"
+      },
+      {
+       "en": "PRINSTEIN: That would mean taking away the likes, the notifications, especially at night - taking away the AI-driven content that brings kids to things that might be dangerous they never asked for, helping them to stay off during the evening so that way they can get their sleep.",
+       "zh": "普林斯坦：那意味着要取消点赞、通知，尤其是在晚上——取消那些由人工智能驱动、引导孩子接触他们从未要求过的、可能有危险的内容，帮助他们在晚上保持离线，这样他们就能获得睡眠。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "social",
+       "pos": "adj.",
+       "zh": "社会的；社交的",
+       "ex": "Australia banned social media for all kids under age 16 a year ago.",
+       "forms": []
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "Australia banned social media for all kids under age 16 a year ago.",
+       "forms": []
+      },
+      {
+       "w": "data",
+       "pos": "n.",
+       "zh": "数据",
+       "ex": "Data released from the government shows moderate impact.",
+       "forms": []
+      },
+      {
+       "w": "impact",
+       "pos": "n.",
+       "zh": "影响；冲击",
+       "ex": "Data released from the government shows moderate impact.",
+       "forms": []
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "Early results are in.",
+       "forms": [
+        "results"
+       ]
+      },
+      {
+       "w": "effect",
+       "pos": "n.",
+       "zh": "影响；效果",
+       "ex": "RHITU CHATTERJEE, BYLINE: Before Australia's social media ban took effect, nearly half of the country's kids aged 10 to 15 had accounts on social media platforms.",
+       "forms": []
+      },
+      {
+       "w": "platform",
+       "pos": "n.",
+       "zh": "平台",
+       "ex": "RHITU CHATTERJEE, BYLINE: Before Australia's social media ban took effect, nearly half of the country's kids aged 10 to 15 had accounts on social media platforms.",
+       "forms": [
+        "platforms"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "The new report released by Australia's eSafety Commissioner captures the ban's impact six months later.",
+       "forms": []
+      },
+      {
+       "w": "decline",
+       "pos": "n.",
+       "zh": "下降；衰退",
+       "ex": "HANCOCK: It's a decline.",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "CHATTERJEE: And that's concerning, says psychologist Mitch Prinstein at the University of North Carolina, Chapel Hill.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "social",
+      "media",
+      "data",
+      "impact",
+      "result"
+     ],
+     "keyVocab": [
+      "social",
+      "media",
+      "data",
+      "impact",
+      "result",
+      "effect",
+      "platform",
+      "report"
+     ]
+    },
+    {
+     "id": "2026-12-12-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Oil slicks in the Strait of Hormuz are harming the environment",
+     "dek": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
+     "byline": "Aya Batrawy",
+     "dateLabel": "2026-12-12",
+     "words": 409,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "zh": "随着战争和油轮袭击将重要水域变成环境灾难，霍尔木兹海峡超过600个油污威胁海洋生物。"
+      },
+      {
+       "en": "Iran's Revolutionary Guard Corps has been attacking oil tankers at a record pace. The IRGC says it's hitting several tankers a day. That's despite U.S. military efforts to guide ships through the Strait of Hormuz. NPR's Aya Batrawy saw oil washing ashore in the nearby United Arab Emirates.",
+       "zh": "伊朗革命卫队一直以创纪录的速度袭击油轮。伊朗革命卫队表示，它每天攻击几艘油轮。尽管美国军方努力指导船只通过霍尔木兹海峡，袭击仍在发生。NPR的Aya Batrawy在邻近的阿拉伯联合酋长国看到油漂到海岸上。"
+      },
+      {
+       "en": "AYA BATRAWY, BYLINE: It's a bright and sunny day here in Khor Fakkan in the United Arab Emirates. And this beach is open, there's families here, the water is clear. But there are several stretches of the beach in the United Arab Emirates that are now closed because of oil spills because Iran continues to attack oil tankers trying to go in or out of the Strait of Hormuz.",
+       "zh": "阿亚·巴特拉维，署名：在阿拉伯联合酋长国的霍尔法坎，今天阳光明媚。这片海滩对公众开放，这里有家庭，水很清澈。但阿联酋有几段海滩由于石油泄漏而关闭，因为伊朗继续袭击试图进出霍尔木兹海峡的油轮。"
+      },
+      {
+       "en": "BATRAWY: The U.N. has tracked around 150 attacks on ships since the start of the war. Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles. Inesaf Benzaki is a campaigner with Greenpeace Middle East and North Africa.",
+       "zh": "巴特拉维：联合国自战争开始以来已经追踪到大约150起针对船只的攻击。绿色和平组织表示，其卫星监测已经在波斯湾水域发现了600多处可能的油污，这些都是由这些攻击和战争造成的，总面积约为8,000平方英里。伊内萨夫·本扎基是绿色和平中东和北非的活动人员。"
+      },
+      {
+       "en": "INESAF BENZAKI: It is really the repeated aspect of it in such a small area that compounds the scale of the damage. And yes, of course long-term monitoring, environmental monitoring is essential. But we can gauge that recovery will need a lot of time.",
+       "zh": "INESAF BENZAKI：就是在这么小的区域内反复发生，使得损害的规模加剧。是的，当然，长期监测、环境监测是必不可少的。但我们可以判断，恢复将需要很长时间。"
+      },
+      {
+       "en": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on. One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude. That oil washed up on the UAE's shores a couple weeks later. The entire coast of the emirate of Umm Al Quwain has been closed to the public ever since. The sand has dark brown hues, and the smell of oil permeates the air.",
+       "zh": "BATRAWY：她说，这些反复发生的石油泄漏造成的损害不仅破坏了海洋生物和红树林等敏感生态系统，还影响了海湾所依赖的食物链和饮用水供应。伊朗在10月2日的一次攻击击中了一艘运输200万桶原油的船只。几周后，这些石油冲上了阿联酋的海岸。从那以后，整个乌姆盖万酋长国的海岸都对公众关闭。沙子呈深棕色，空气中弥漫着石油的气味。"
+      },
+      {
+       "en": "I can see a clean-up crew. I can see men in, you know, these hazard outfits cleaning up the coast. There's some kind of generator running and a hose to sort of suck, I guess, the oil, the petrol out of the water.",
+       "zh": "我能看到一支清理队。我能看到一些穿着防护服的男人在清理海岸。有某种发电机在运行，还有一根软管，用来吸出水里的石油，汽油之类的东西。我猜是这样。"
+      },
+      {
+       "en": "To draw attention to the environmental costs of the war, British endurance swimmer Lewis Pugh swam in the Strait of Hormuz this month. Pugh describes the experience for The Associated Press.",
+       "zh": "为了引起人们对战争环境代价的关注，英国耐力泳者刘易斯·普夫本月在霍尔木兹海峡游泳。普夫向美联社描述了这一经历。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "forms": []
+      },
+      {
+       "w": "vital",
+       "pos": "adj.",
+       "zh": "至关重要的",
+       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "forms": []
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
+       "forms": [
+        "waters"
+       ]
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "military efforts to guide ships through the Strait of Hormuz.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "And this beach is open, there's families here, the water is clear.",
+       "forms": [
+        "families"
+       ]
+      },
+      {
+       "w": "satellite",
+       "pos": "n.",
+       "zh": "卫星",
+       "ex": "Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles.",
+       "forms": []
+      },
+      {
+       "w": "essential",
+       "pos": "adj.",
+       "zh": "必不可少的",
+       "ex": "And yes, of course long-term monitoring, environmental monitoring is essential.",
+       "forms": []
+      },
+      {
+       "w": "recovery",
+       "pos": "n.",
+       "zh": "复苏；恢复",
+       "ex": "But we can gauge that recovery will need a lot of time.",
+       "forms": []
+      },
+      {
+       "w": "ecosystem",
+       "pos": "n.",
+       "zh": "生态系统",
+       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
+       "forms": [
+        "ecosystems"
+       ]
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
+       "forms": []
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
+       "forms": [
+        "supplies"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "oil",
+      "vital",
+      "water",
+      "military",
+      "family"
+     ],
+     "keyVocab": [
+      "oil",
+      "vital",
+      "water",
+      "military",
+      "family",
+      "satellite",
+      "essential",
+      "recovery"
+     ]
+    },
+    {
+     "id": "2026-12-12-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Chef José Andrés talks about the chaos of working dinner service early in his career",
+     "dek": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6069864/chef-jose-andres-talks-about-the-chaos-of-working-dinner-service-early-in-his-career",
+     "byline": "Rachel Martin",
+     "dateLabel": "2026-12-12",
+     "words": 282,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
+       "zh": "何塞·安德烈斯以喂养人们为职业，无论是在他的米其林星级餐厅还是通过他的援助组织世界中央厨房。"
+      },
+      {
+       "en": "Each week, a guest draws a card from NPR's Wild Card deck and answers a big question about their life. José Andrés has made a career of feeding people, whether at his Michelin-starred restaurants or with his aid organization World Central Kitchen. He joined Wild Card host Rachel Martin onstage at the Atlas Performing Arts Center in Washington, D.C., where he talked about the chaos of working dinner service early in his career.",
+       "zh": "每周，一位嘉宾都会从NPR的“万能牌”牌组中抽一张牌，并回答一个关于他们生活的大问题。何塞·安德烈斯无论是在米其林星级餐厅还是通过他的援助组织“世界中央厨房”，都致力于为人们提供食物。他与《万能牌》主持人蕾切尔·马丁在华盛顿特区阿特拉斯表演艺术中心的舞台上同台亮相，谈到了他职业生涯早期在晚餐服务中经历的混乱。"
+      },
+      {
+       "en": "RACHEL MARTIN, BYLINE: When have you been in over your head?",
+       "zh": "瑞秋·马丁，署名：你什么时候感到力不从心？"
+      },
+      {
+       "en": "JOSÉ ANDRÉS: Oh, my God, so many. So all of you love to come at the restaurants at the same hour.",
+       "zh": "何塞·安德烈斯：哦，天哪，太多人了。你们所有人都喜欢在同一时间来餐厅。"
+      },
+      {
+       "en": "ANDRÉS: Because all of you are VIP - 7:30, Friday and you are six. And you're showing up, and then, even if the chef spent all his life making and writing the perfect menu, all of you people have an idea of what the dish should be like.",
+       "zh": "安德烈斯：因为你们都是贵宾——星期五早上七点半，你们有六个人。你们出现了，即使厨师花了他一生的时间制作并写下完美的菜单，你们每个人对菜肴应该是什么样子都有自己的想法。"
+      },
+      {
+       "en": "ANDRÉS: I don't want butter. I don't want garlic. I don't want the steak rare. I want it well done. Garlic shrimp without shrimp or garlic. Then everything comes in the kitchen. Order after order, pa, pa, pa. Those tickets keep popping up, pa, pa, pa. Ticket, ticket, ticket. No more space. Where to put the tickets? And every ticket has something else that somebody wants to change. Why? Because they can.",
+       "zh": "安德烈斯：我不要黄油。我不要大蒜。我不想要少熟的牛排。我想要全熟的。大蒜虾，没有虾也没有大蒜。然后所有东西都进厨房。一个接一个的订单，啪啪啪啪。那些票一直冒出来，啪啪啪啪。票，票，票。没有更多空间了。票放哪儿？而且每张票上都有别人想要改的东西。为什么？因为他们可以。"
+      },
+      {
+       "en": "ANDRÉS: And all of a sudden, the computer crashes. Why? Because they do crash. When? - 7:30 p.m. on a Friday night.",
+       "zh": "安德烈斯：突然间，电脑崩溃了。为什么？因为它们确实会崩溃。什么时候？——星期五晚上七点半。"
+      },
+      {
+       "en": "MARTIN: I feel like this question was triggering in some way.",
+       "zh": "马丁：我觉得这个问题在某种程度上触发了我的情绪。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "career",
+       "pos": "n.",
+       "zh": "职业；生涯",
+       "ex": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
+       "forms": []
+      },
+      {
+       "w": "service",
+       "pos": "n.",
+       "zh": "服务",
+       "ex": "He joined Wild Card host Rachel Martin onstage at the Atlas Performing Arts Center in Washington, D.C., where he talked about the chaos of working dinner service early in his career.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "And every ticket has something else that somebody wants to change.",
+       "forms": []
+      },
+      {
+       "w": "crash",
+       "pos": "n.",
+       "zh": "崩盘；暴跌",
+       "ex": "ANDRÉS: And all of a sudden, the computer crashes.",
+       "forms": [
+        "crashes"
+       ]
+      },
+      {
+       "w": "trigger",
+       "pos": "v.",
+       "zh": "引发；触发",
+       "ex": "MARTIN: I feel like this question was triggering in some way.",
+       "forms": [
+        "triggering"
+       ]
+      }
+     ],
+     "homeWords": [
+      "career",
+      "service",
+      "change",
+      "crash",
+      "trigger"
+     ],
+     "keyVocab": [
+      "career",
+      "service",
+      "change",
+      "crash",
+      "trigger"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "articles": [
@@ -4722,742 +5447,6 @@
       "national",
       "forest",
       "film"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "articles": [
-    {
-     "id": "2026-12-05-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-     "dek": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-05",
-     "words": 244,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-       "zh": "哈瓦那——周五，两架小型飞机在哈瓦那投下传单，要求享有包括自由选举和言论自由在内的权利，此举被古巴总统米格尔·迪亚斯-卡内尔谴责为反政府挑衅。"
-      },
-      {
-       "en": "It wasn't immediately clear who organized the operation. Witnesses said they saw two planes flying over the Cuban capital, as people and security officials began to gather near the island's Capitol. AP journalists saw at least one of the planes.",
-       "zh": "尚不清楚是谁组织了这次行动。目击者说，他们看到两架飞机飞越古巴首都，当地民众和安全官员开始在岛上的国会大厦附近聚集。美联社记者至少看到了其中一架飞机。"
-      },
-      {
-       "en": "\"Oh my god!\" an unidentified woman exclaimed as hundreds of flyers fell from the sky, with one man wondering aloud if they included dangerous chemicals.",
-       "zh": "“天啊！”一名身份不明的女子惊叫道，随着数百张传单从天而降，一名男子大声猜测它们是否含有危险化学物质。"
-      },
-      {
-       "en": "Witnesses said they saw a peace symbol on one of the planes, and that police snatched flyers from their hands. The planes also dropped small packages, although it wasn't immediately clear what was in them. Some people seized the packages and ran.",
-       "zh": "目击者说他们看到一架飞机上有和平符号，并且警方从他们手中抢走了传单。飞机还投下了小包裹，尽管目前尚不清楚里面有什么。一些人抓住这些包裹然后跑开了。"
-      },
-      {
-       "en": "When asked what she made of the flyers, 49-year-old Havana resident Kenia Domínguez shrugged. \"Anything can happen here,\" she said.",
-       "zh": "当被问及她对传单有何看法时，49岁的哈瓦那居民肯尼亚·多明格斯耸了耸肩。“这里什么都可能发生，”她说。"
-      },
-      {
-       "en": "Díaz-Canel called the incident \"a clear counterrevolutionary provocation\" and said it was \"part of an escalating campaign of aggression against Cuba that compromises our security and territorial integrity.\"",
-       "zh": "迪亚斯-卡内尔将这一事件称为“明显的反革命挑衅”，并表示这是“针对古巴的一场升级的侵略活动的一部分，危及我们的安全和领土完整。”"
-      },
-      {
-       "en": "The leaflets fell as the president and other top government officials participated in a pilgrimage in the southeastern city of Santiago to honor former revolutionary leader Fidel Castro.",
-       "zh": "当总统和其他政府高级官员在东南部城市圣地亚哥参加朝圣活动以纪念前革命领导人菲德尔·卡斯特罗时，传单落下了。"
-      },
-      {
-       "en": "Cuba's Interior Ministry wrote on X that Díaz-Canel has called for the strengthening of a defense zone, \"ensuring it possesses the autonomy and capacity to act in exceptional situations.\"",
-       "zh": "古巴内政部在X上写道，迪亚斯-卡内尔呼吁加强防御区，“确保其在特殊情况下具备自主权和行动能力。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "demand",
-       "pos": "n.",
-       "zh": "需求",
-       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-       "forms": [
-        "demanding"
-       ]
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-       "forms": [
-        "elections"
-       ]
-      },
-      {
-       "w": "speech",
-       "pos": "n.",
-       "zh": "演讲；言论",
-       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "HAVANA — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "Witnesses said they saw two planes flying over the Cuban capital, as people and security officials began to gather near the island's Capitol.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "journalist",
-       "pos": "n.",
-       "zh": "记者；新闻工作者",
-       "ex": "AP journalists saw at least one of the planes.",
-       "forms": [
-        "journalists"
-       ]
-      },
-      {
-       "w": "police",
-       "pos": "n.",
-       "zh": "警察",
-       "ex": "Witnesses said they saw a peace symbol on one of the planes, and that police snatched flyers from their hands.",
-       "forms": []
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "When asked what she made of the flyers, 49-year-old Havana resident Kenia Domínguez shrugged.",
-       "forms": []
-      },
-      {
-       "w": "campaign",
-       "pos": "n.",
-       "zh": "竞选；运动",
-       "ex": "Díaz-Canel called the incident \"a clear counterrevolutionary provocation\" and said it was \"part of an escalating campaign of aggression against Cuba that compromises our security and territorial integrity.\" The leaflets fell as the president and other top government officials participated in a pilgrimage in the southeastern city of Santiago to honor former revolutionary leader Fidel Castro.",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "Díaz-Canel called the incident \"a clear counterrevolutionary provocation\" and said it was \"part of an escalating campaign of aggression against Cuba that compromises our security and territorial integrity.\" The leaflets fell as the president and other top government officials participated in a pilgrimage in the southeastern city of Santiago to honor former revolutionary leader Fidel Castro.",
-       "forms": []
-      },
-      {
-       "w": "strengthen",
-       "pos": "v.",
-       "zh": "加强",
-       "ex": "Cuba's Interior Ministry wrote on X that Díaz-Canel has called for the strengthening of a defense zone, \"ensuring it possesses the autonomy and capacity to act in exceptional situations.\"",
-       "forms": [
-        "strengthening"
-       ]
-      }
-     ],
-     "homeWords": [
-      "demand",
-      "election",
-      "speech",
-      "president",
-      "official"
-     ],
-     "keyVocab": [
-      "demand",
-      "election",
-      "speech",
-      "president",
-      "official",
-      "journalist",
-      "police",
-      "resident"
-     ]
-    },
-    {
-     "id": "2026-12-05-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "How confidence hurts you (in sports betting)",
-     "dek": "Welp, AI is helping set the law for a town of ~20,000 in Georgia. An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-     "byline": "Cooper Katz McKim",
-     "dateLabel": "2026-12-05",
-     "words": 326,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Welp, AI is helping set the law for a town of ~20,000 in Georgia. An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
-       "zh": "嗯，人工智能正在帮助制定佐治亚州一个约有2万人小镇的法律。一位名叫Steven Hsieh的创业记者向当地政府提交了超过150份公共记录请求，要求提供他们聊天机器人的对话记录。"
-      },
-      {
-       "en": "Kingsland, Georgia's city manager Lee Spell handed over an export of his ChatGPT history covering three years of labor. He used the chatbot to help draft ordinances around data centers, tiny homes, and the city's actual anti-discrimination policy.",
-       "zh": "乔治亚州金斯兰市的城市经理李·斯佩尔交出了他三年来的 ChatGPT 历史记录导出文件。他使用该聊天机器人协助起草有关数据中心、小型住宅以及该市实际反歧视政策的条例。"
-      },
-      {
-       "en": "Planet Money co-host Jeff Guo posted in Slack: \"Genius public records request idea. Leading to a very unusual profile.\"",
-       "zh": "《Planet Money》联合主持人Jeff Guo在Slack上发布：\"天才的公共记录请求主意。导致了一个非常不寻常的档案。\""
-      },
-      {
-       "en": "- How Canada and the U.S. could reach trade nirvana in a day",
-       "zh": "- 加拿大和美国如何在一天内实现贸易极乐"
-      },
-      {
-       "en": "Are AI's cryptography advances going to break the internet?: Anthropic announced a (theoretical) breakthrough in attacking cryptography this week. The fear is that AI would become powerful enough to attack encryption protecting data on the internet like your WhatsApp messages or online banking. The security risks to crypto are worrisome enough that bitcoin fell to its lowest point in more than two years yesterday. OpenAI (reportedly) limited research earlier this month that could lead to undermining encryption.",
-       "zh": "人工智能的密码学进展会破坏互联网吗？：Anthropic 本周宣布在攻击密码学方面取得了（理论上的）突破。人们担心人工智能可能变得足够强大，从而攻击保护互联网数据的加密，如你的 WhatsApp 消息或网银。对加密的安全风险令人担忧，以至于比特币昨天跌至两年多来的最低点。据报道，OpenAI 本月早些时候限制了可能导致破坏加密的研究。"
-      },
-      {
-       "en": "Private Equity is pursuing Big Law: Law firms make a whole lot of money. But they're so fragmented! WSJ reportedhow private equity firms plan to lend a helping hand.",
-       "zh": "私募股权正在追逐大律所：律师事务所赚的钱非常多。但它们过于分散！《华尔街日报》报道了私募股权公司计划如何提供帮助。"
-      },
-      {
-       "en": "U.S. poised for historic population decline: Why? It rhymes with immigration crackdown under Trump. Alright, that's just what it is. Read on NPR why the U.S. population is likely to SHRINK this year for the first time ever.",
-       "zh": "美国正面临历史性人口下降：为什么？它与特朗普时期的移民打击押韵。好吧，这就是事实。在NPR上阅读美国人口为何今年可能首次出现下降。"
-      },
-      {
-       "en": "On average, sports bettors assume they're breaking even. They are not. More than a THIRD of people assume they're making money by betting, according to a recent paper. Once again, they are not. What actually happens? On average, participants lose 7.5 cents on the dollar.",
-       "zh": "平均而言，体育博彩者认为他们是在持平。他们并非如此。根据最近的一篇论文，超过三分之一的人认为他们通过投注在赚钱。再次提醒，他们并非如此。实际情况如何？平均而言，参与者每投注一美元会损失7.5美分。"
-      },
-      {
-       "en": "There's a weird thing that happens in sports betting where it feels like a skill. That feeling is (ideally) less present when we pull the lever on a slot machine or buy a lottery ticket.",
-       "zh": "在体育博彩中会发生一种奇怪的现象，让人感觉像是一种技能。在我们拉老虎机的杆子或买彩票时，这种感觉（理想情况下）会减少。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "journalist",
-       "pos": "n.",
-       "zh": "记者；新闻工作者",
-       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
-       "forms": []
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
-       "forms": []
-      },
-      {
-       "w": "chatbot",
-       "pos": "n.",
-       "zh": "聊天机器人",
-       "ex": "An entrepreneurial journalist named Steven Hsieh filed >150 public records requests with local governments for their chatbot transcripts.",
-       "forms": []
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "Kingsland, Georgia's city manager Lee Spell handed over an export of his ChatGPT history covering three years of labor.",
-       "forms": []
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "Kingsland, Georgia's city manager Lee Spell handed over an export of his ChatGPT history covering three years of labor.",
-       "forms": []
-      },
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "He used the chatbot to help draft ordinances around data centers, tiny homes, and the city's actual anti-discrimination policy.",
-       "forms": []
-      },
-      {
-       "w": "policy",
-       "pos": "n.",
-       "zh": "政策；方针",
-       "ex": "He used the chatbot to help draft ordinances around data centers, tiny homes, and the city's actual anti-discrimination policy.",
-       "forms": []
-      },
-      {
-       "w": "internet",
-       "pos": "n.",
-       "zh": "互联网",
-       "ex": "could reach trade nirvana in a day Are AI's cryptography advances going to break the internet?: Anthropic announced a (theoretical) breakthrough in attacking cryptography this week.",
-       "forms": []
-      },
-      {
-       "w": "announce",
-       "pos": "v.",
-       "zh": "宣布；公布",
-       "ex": "could reach trade nirvana in a day Are AI's cryptography advances going to break the internet?: Anthropic announced a (theoretical) breakthrough in attacking cryptography this week.",
-       "forms": [
-        "announced"
-       ]
-      },
-      {
-       "w": "encryption",
-       "pos": "n.",
-       "zh": "加密",
-       "ex": "The fear is that AI would become powerful enough to attack encryption protecting data on the internet like your WhatsApp messages or online banking.",
-       "forms": []
-      },
-      {
-       "w": "online",
-       "pos": "adj.",
-       "zh": "在线的",
-       "ex": "The fear is that AI would become powerful enough to attack encryption protecting data on the internet like your WhatsApp messages or online banking.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "journalist",
-      "public",
-      "local",
-      "chatbot",
-      "export"
-     ],
-     "keyVocab": [
-      "journalist",
-      "public",
-      "local",
-      "chatbot",
-      "export",
-      "history",
-      "data",
-      "policy"
-     ]
-    },
-    {
-     "id": "2026-12-05-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-     "dek": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-     "byline": "John Ruwitch",
-     "dateLabel": "2026-12-05",
-     "words": 368,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on December 1.",
-       "zh": "众议院外交事务委员会和众议院中国共产党特别委员会已经公布了陷入困境的英伟达首席执行官黄仁勋于12月1日在他们面前作证的记录。"
-      },
-      {
-       "en": "The original hearing was held behind closed doors and lasted nearly 12 hours, but much of the information was shared with the press later that evening by House members who attended the hearing — and similar information was later drawn out in a blistering livestreamed hearing on Dec. 3 before the Senate Banking Committee.",
-       "zh": "最初的听证会是在闭门状态下举行的，持续了将近12个小时，但听证会当晚出席的众议院议员向媒体分享了大量信息——类似的信息后来也在12月3日参议院银行委员会举行的一场激烈的直播听证会上被披露出来。"
-      },
-      {
-       "en": "As a result, much of the transcript recaps information that is by now familiar to followers of the Jensen Huang saga.",
-       "zh": "因此，大部分文字记录都回顾了对现在已经熟悉于黄仁勋传奇的追随者而言的信息。"
-      },
-      {
-       "en": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project. Rep. Gregory Meeks of New York, the top Democrat on the House Foreign Affairs Committee, needled Huang on the administration's decision a month later to allow Nvidia to sell its H200 chips to China. Huang said the two things were unrelated.",
-       "zh": "在会上，众议院议员就黄与特朗普政府的密切关系向他施压，包括英伟达为资助特朗普总统白宫舞厅项目捐赠的2500万美元。众议院外交事务委员会的首席民主党人、纽约州众议员格雷戈里·米克斯就政府一个月后允许英伟达向中国出售H200芯片的决定对黄进行了挑衅。黄表示，这两件事没有关联。"
-      },
-      {
-       "en": "The committee also asked Huang how often he communicated with the president and Commerce Secretary Howard Lutnick. Huang stated that he routinely deleted his messages, but when asked if he deleted his messages with the president, Huang said he couldn't recall.",
-       "zh": "委员会还问黄先生他多久与总统及商务部长霍华德·卢特尼克沟通一次。黄先生表示他通常会删除自己的信息，但在被问及是否删除与总统的消息时，黄先生表示他记不清了。"
-      },
-      {
-       "en": "Huang was asked if he had talked to President Trump between the time he was asked to appear before the committee and the day he did, and he said yes. But he added that the two did not discuss the fact that he was going to testify.",
-       "zh": "有人问黄在被要求出庭作证和实际出庭之间是否与特朗普总统进行了交谈，他说是。不过他补充说，两人并未讨论他将要作证的事实。"
-      },
-      {
-       "en": "The House committee members also pressed Huang on his relationship with former Megaspeed executive Alice Huang, whom U.S. officials say had contact with Chinese intelligence. Megaspeed is under investigation for smuggling chips to China but has denied any wrongdoing.",
-       "zh": "众议院委员会成员还就黄与前美速高管黄爱丽丝的关系向黄施压，美国官员称黄爱丽丝曾与中国情报机构有接触。美速公司因向中国走私芯片而受到调查，但否认有任何不当行为。"
-      },
-      {
-       "en": "Jensen Huang testified that they had both a business and an intimate relationship, and that he met with her a handful of times for sex. \"I'm not proud to say it. I regret it,\" he said. He said he never felt their relationship could be a national security risk. \"It never crossed my mind that she was a Chinese intelligence agent or asset or spy,\" he said.",
-       "zh": "黄仁勋作证说，他们既有商业关系，也有亲密关系，他与她见面过几次发生性关系。“我不为此感到自豪。我很后悔，”他说。他表示，他从未觉得他们的关系可能构成国家安全风险。“我从没想过她是中国情报人员、资产或间谍，”他说。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "foreign",
-       "pos": "adj.",
-       "zh": "外国的",
-       "ex": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on December 1.",
-       "forms": []
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "The House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party have released the transcript of embattled Nvidia CEO Jensen Huang's testimony before them on December 1.",
-       "forms": []
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "3 before the Senate Banking Committee.",
-       "forms": []
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "As a result, much of the transcript recaps information that is by now familiar to followers of the Jensen Huang saga.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
-       "forms": []
-      },
-      {
-       "w": "fund",
-       "pos": "n.",
-       "zh": "基金；资金",
-       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "In it, House representatives press Huang on his close relationship with the Trump administration, including Nvidia's $25 million donation to fund President Trump's White House ballroom project.",
-       "forms": []
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "Gregory Meeks of New York, the top Democrat on the House Foreign Affairs Committee, needled Huang on the administration's decision a month later to allow Nvidia to sell its H200 chips to China.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "discuss",
-       "pos": "v.",
-       "zh": "讨论",
-       "ex": "But he added that the two did not discuss the fact that he was going to testify.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "officials say had contact with Chinese intelligence.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "officials say had contact with Chinese intelligence.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "foreign",
-      "party",
-      "senate",
-      "result",
-      "administration"
-     ],
-     "keyVocab": [
-      "foreign",
-      "party",
-      "senate",
-      "result",
-      "administration",
-      "million",
-      "fund",
-      "president"
-     ]
-    },
-    {
-     "id": "2026-12-05-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "A new law promises speedy construction — but will it harm endangered species?",
-     "dek": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
-     "byline": "Sacha Pfeiffer",
-     "dateLabel": "2026-12-05",
-     "words": 383,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "zh": "我们与一位环境律师核实，新的《两党美国可负担性与就业法案》将对濒危物种产生什么影响。"
-      },
-      {
-       "en": "Cut all the red tape, build more and build faster - that's the goal of the recently passed Bipartisan American Affordability and Jobs Act, known as BAAJA. It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "zh": "削减所有繁文缛节，多建并更快地建——这就是最近通过的两党美国可负担性与就业法案（Bipartisan American Affordability and Jobs Act，简称BAAJA）的目标。它旨在拆除建造各种基础设施和能源项目的障碍。"
-      },
-      {
-       "en": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction. That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
-       "zh": "但是为了简化新建工程的许可审批，该法案正在削减环境保护措施，例如《濒危物种法》，这是保护濒临灭绝的鱼类、野生动物和植物最重要的法律之一。该法案于1973年由理查德·尼克松总统签署成为法律，而今天，共和党人通常认为它是一种负担。"
-      },
-      {
-       "en": "How would the Endangered Species Act be affected by this permit reform bill? We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line. Professor Sivas, thanks for making time for us.",
-       "zh": "濒危物种法将如何受到这项许可改革法案的影响？我们将把这个问题交给斯坦福大学环境法教授黛博拉·西瓦斯，她现在在线。西瓦斯教授，感谢您抽出时间接受我们的采访。"
-      },
-      {
-       "en": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act. But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
-       "zh": "PFEIFFER：我假设作为一名环境法律专家，您通常支持《濒危物种法》。但您能向我们解释一下，它是如何因所施加的繁文缛节而被认为有些麻烦的吗？"
-      },
-      {
-       "en": "SIVAS: So the first thing to say is the statute only applies to a species that gets listed as endangered or threatened, so that's the first threshold. And if you're a species on that list and there's a project that's being proposed - a federal project, could be a state project - the first thing that you need to do as a developer is figure out, do you have endangered species on your property that could be affected by that project?",
-       "zh": "SIVAS：首先要说的是，该法规只适用于被列为濒危或受威胁的物种，所以这是第一个门槛。如果你的物种在这个名单上，并且有一个项目正在提出——可以是联邦项目，也可以是州项目——作为开发者，你首先需要做的就是弄清楚，你的物业上是否有可能受到该项目影响的濒危物种？"
-      },
-      {
-       "en": "And if the answer to that is yes, then you have to go to a federal agency - generally, the U.S. Fish and Wildlife Service - to get consultation with that agency to determine whether your project is going to have adverse impacts on the species. And I think that's where it gets its reputation as slowing things down.",
-       "zh": "如果答案是肯定的，那么你就必须去联邦机构——通常是美国鱼类和野生动物管理局——与该机构进行磋商，以确定你的项目是否会对该物种产生不利影响。我认为这就是它被认为会拖慢进程的原因。"
-      },
-      {
-       "en": "PFEIFFER: Well, we've all heard the uncharitable view - some little salamander ends up throwing off or slowing down a big project. But what is your view of the good that it does despite that slowing down?",
-       "zh": "PFEIFFER：嗯，我们都听过那种不太友善的看法——某个小小的蝾螈最终拖延或减缓了一个大项目。但你如何看待它即便减缓进度仍带来的好处呢？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "impact",
-       "pos": "n.",
-       "zh": "影响；冲击",
-       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "forms": [
-        "impacts"
-       ]
-      },
-      {
-       "w": "species",
-       "pos": "n.",
-       "zh": "物种",
-       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "wildlife",
-       "pos": "n.",
-       "zh": "野生动物",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": [
-        "plants"
-       ]
-      },
-      {
-       "w": "extinction",
-       "pos": "n.",
-       "zh": "灭绝",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
-       "forms": []
-      },
-      {
-       "w": "reform",
-       "pos": "n.",
-       "zh": "改革",
-       "ex": "How would the Endangered Species Act be affected by this permit reform bill?",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act.",
-       "forms": []
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "impact",
-      "species",
-      "infrastructure",
-      "energy",
-      "wildlife"
-     ],
-     "keyVocab": [
-      "impact",
-      "species",
-      "infrastructure",
-      "energy",
-      "wildlife",
-      "plant",
-      "extinction",
-      "president"
-     ]
-    },
-    {
-     "id": "2026-12-05-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Hanukkah Lights 2026",
-     "dek": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community. This year, we invite some new friends into the…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/05/g-s1-157533/hanukkah-lights-2026",
-     "byline": "Murray Horwitz",
-     "dateLabel": "2026-12-05",
-     "words": 264,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community. This year, we invite some new friends into the mix, Susan's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny — plus one of Susan's favorite stories from the archives.",
-       "zh": "自1990年以来，穆雷·霍威茨和已故的苏珊·斯坦伯格一直通过关于家庭、信仰、友谊和社区的故事来庆祝光明节。今年，我们邀请了一些新朋友加入，包括苏珊的儿子、作家兼演员乔什·斯坦伯格，以及NPR教育记者埃丽莎·纳德沃尔尼——还有苏珊最喜欢的档案故事之一。"
-      },
-      {
-       "en": "One Hanukkah night, a lonely boy goes out searching for his parents who he suspects have been taken by the devil.",
-       "zh": "一个光棍节的夜晚，一个孤独的男孩出去寻找他怀疑被魔鬼带走的父母。"
-      },
-      {
-       "en": "A poor couple's life gets turned upside down as they come into a large amount of fortune after receiving a little Hanukkah lamp as a gift.",
-       "zh": "一对贫穷的夫妇的生活发生了翻天覆地的变化，因为他们在收到一盏小小的光明节灯作为礼物后，意外获得了一大笔财产。"
-      },
-      {
-       "en": "Based on a true story, we follow Rachel, who wants to honor her late mother by making latkes for the holiday, only to find the grocery store nearly out of potatoes—except for one misshapen potato that turns out to be just what she needs.",
-       "zh": "根据真实故事改编，我们跟随瑞秋的脚步，她想通过在节日期间制作土豆煎饼来纪念已故的母亲，结果却发现杂货店的土豆几乎卖完——除了一个形状奇怪的土豆，而这正好是她所需要的。"
-      },
-      {
-       "en": "A young boy with a passion for antiques moves to Iowa, and his grandmother comes to visit. They go antique shopping, and stumble across a Nazi flag.",
-       "zh": "一个热爱古董的小男孩搬到了爱荷华州，他的祖母来访。他们去逛古董店，偶然发现了一面纳粹旗。"
-      },
-      {
-       "en": "Old Reb Berish tells the story of a sick man named Falik and his three orphaned children, who sold everything and kept only an antique Hanukkah lamp, and were visited by a mysterious squire. After admiring the lamp and promising to buy it, he played dreidel with the children and lost all his gold. He then vanished without a trace in the snow and Falik woke up healed.",
-       "zh": "老拉比贝里什讲述了一个名叫法利克的病人和他三个孤儿孩子的故事，他们卖掉了一切，只保留了一盏古董哈努卡灯，随后一位神秘的侍从来访。在欣赏这盏灯并承诺购买后，他与孩子们玩陀螺，输了所有的金币。然后他在雪中消失得无影无踪，而法利克醒来时已经痊愈。"
-      },
-      {
-       "en": "Written in a traditional Jewish folk tale style, \"The Blue Wool Coat,\" reminds us that being selfless is the best way to show love.",
-       "zh": "以传统犹太民间故事风格写成的《蓝色羊毛外套》提醒我们，无私是表达爱意的最佳方式。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community.",
-       "forms": []
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "Since 1990, Murray Horwitz and the late Susan Stamberg have been celebrating Hanukkah with stories about family, faith, friendship and community.",
-       "forms": []
-      },
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "This year, we invite some new friends into the mix, Susan's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny — plus one of Susan's favorite stories from the archives.",
-       "forms": []
-      },
-      {
-       "w": "education",
-       "pos": "n.",
-       "zh": "教育",
-       "ex": "This year, we invite some new friends into the mix, Susan's son, writer and actor Josh Stamberg, and NPR education correspondent Elissa Nadworny — plus one of Susan's favorite stories from the archives.",
-       "forms": []
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "A young boy with a passion for antiques moves to Iowa, and his grandmother comes to visit.",
-       "forms": []
-      },
-      {
-       "w": "vanish",
-       "pos": "v.",
-       "zh": "消失",
-       "ex": "He then vanished without a trace in the snow and Falik woke up healed.",
-       "forms": [
-        "vanished"
-       ]
-      }
-     ],
-     "homeWords": [
-      "family",
-      "community",
-      "actor",
-      "education",
-      "young"
-     ],
-     "keyVocab": [
-      "family",
-      "community",
-      "actor",
-      "education",
-      "young",
-      "vanish"
      ]
     }
    ]
