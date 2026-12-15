@@ -1,6 +1,771 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-14T14:44:04.500319+00:00",
+ "updated": "2026-12-15T19:44:20.347508+00:00",
  "days": [
+  {
+   "date": "2026-12-16",
+   "articles": [
+    {
+     "id": "2026-12-16-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+     "dek": "In late 2003, American special forces captured Iraqi dictator Saddam Hussein in an underground \"spider hole\" outside the city of Tikrit. Saddam would eventually be put on trial by the Iraqi…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+     "byline": "Dave Davies",
+     "dateLabel": "2026-12-16",
+     "words": 392,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "In late 2003, American special forces captured Iraqi dictator Saddam Hussein in an underground \"spider hole\" outside the city of Tikrit. Saddam would eventually be put on trial by the Iraqi interim government, but first, the U.S. government wanted to interrogate him. That duty fell to FBI agent George Piro.",
+       "zh": "2003年末，美国特种部队在提克里特市郊的一个地下“蜘蛛洞”中抓获了伊拉克独裁者萨达姆·侯赛因。萨达姆最终将由伊拉克临时政府审判，但首先，美国政府希望审问他。这项任务落到了FBI探员乔治·皮罗的身上。"
+      },
+      {
+       "en": "Piro says when Saddam was ruling Iraq, he saw himself as \"the next great leader of the cradle of civilization,\" alongside historical figures like Babylonian kings Hammurabi or Nebuchadnezzar. But when they met, Saddam was confined to a nine-foot-by-nine-foot cell.",
+       "zh": "皮罗说，当萨达姆统治伊拉克时，他认为自己是“文明摇篮的下一个伟大领导者”，与巴比伦国王汉谟拉比或尼布甲尼撒等历史人物并列。但当他们见面时，萨达姆被关在一个九英尺乘九英尺的牢房里。"
+      },
+      {
+       "en": "Piro established rapport with his subject almost by chance; within days of arriving in Iraq, Piro happened to be at the facility where Saddam was being held when the call came through that Saddam was ill.",
+       "zh": "皮罗几乎是偶然地与他的对象建立了融洽关系；抵达伊拉克的几天内，皮罗碰巧在萨达姆被关押的设施，当时接到萨达姆生病的消息。"
+      },
+      {
+       "en": "\"They had a doctor that was prepared to examine Saddam, but they didn't have anyone with the clearance to translate for the doctor,\" Piro says. \"And literally, the colonel looked at me and said, ... 'Here you go. This is your problem now.'\"",
+       "zh": "皮罗说：“他们有一位准备检查萨达姆的医生，但他们没有任何拥有翻译许可的人为医生翻译。真的，那位上校看着我说，……‘给你吧。这现在是你的问题了。’"
+      },
+      {
+       "en": "Standing beside Saddam during his doctor's appointment opened the door to further conversation: \"A good interrogator projects two key traits, and those are empathy and competence,\" Piro says. \"While I was having that conversation with him, I was projecting empathy, true concern for his health and well-being. At the same time, I was projecting very strong competence in my role as the head of the operation.\"",
+       "zh": "在萨达姆就医的过程中站在他身边为进一步交流打开了大门：皮罗说：“一个优秀的审问者需要具备两个关键特质，那就是同理心和能力。” “当我与他交谈时，我传递了同理心，对他的健康和福祉表示真正的关心。同时，我也在我的职责中——作为行动负责人——展现出非常强的能力。”"
+      },
+      {
+       "en": "Piro began meeting with Saddam every morning with the doctor — then he would stay behind to talk. Eventually the two were spending five to seven hours together. Over the course of six months, Saddam came to feel so close to Piro that he wept at their last meeting.",
+       "zh": "皮罗开始每日上午与医生一起会见萨达姆——然后他会留下来谈话。最终，两人每天共度五到七个小时。在六个月的时间里，萨达姆与皮罗的关系变得如此亲近，以至于在他们的最后一次会面时他流下了眼泪。"
+      },
+      {
+       "en": "After the interrogation was complete, Piro returned to the United States, where he helped build the criminal case against Saddam: \"If anybody knew the horrific things that he did, it was absolutely me, because I had built the 637-page prosecutive report,\" he says. Saddam was executed by hanging on Dec. 30, 2006.",
+       "zh": "审讯结束后，皮罗返回美国，在那里他帮助建立针对萨达姆的刑事案件：“如果有人知道他所做的可怕事情，那一定是我，因为我曾编写了那份637页的起诉报告，”他说。萨达姆于2006年12月30日被绞刑处死。"
+      },
+      {
+       "en": "In his new book The Interrogation of Saddam Hussein: My Six Months Inside the Mind of a Tyrant, Piro paints an intimate portrait of a ruthless dictator who, he says, American policymakers misjudged. With a more nuanced understanding, Piro suggests the U.S. could have avoided mistakes that led to years of war and cost countless lives.",
+       "zh": "在他的新书《萨达姆·侯赛因的审讯：我在独裁者心灵中的六个月》中，皮罗描绘了一位冷酷独裁者的亲密画像，他表示，美国政策制定者误判了这位独裁者。皮罗认为，如果有更细致入微的理解，美国本可以避免导致多年战争并造成无数生命损失的错误。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "trial",
+       "pos": "n.",
+       "zh": "审判；试验",
+       "ex": "Saddam would eventually be put on trial by the Iraqi interim government, but first, the U.S.",
+       "forms": []
+      },
+      {
+       "w": "ruling",
+       "pos": "n.",
+       "zh": "裁决；裁定",
+       "ex": "Piro says when Saddam was ruling Iraq, he saw himself as \"the next great leader of the cradle of civilization,\" alongside historical figures like Babylonian kings Hammurabi or Nebuchadnezzar.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "Piro says when Saddam was ruling Iraq, he saw himself as \"the next great leader of the cradle of civilization,\" alongside historical figures like Babylonian kings Hammurabi or Nebuchadnezzar.",
+       "forms": []
+      },
+      {
+       "w": "doctor",
+       "pos": "n.",
+       "zh": "医生",
+       "ex": "\"They had a doctor that was prepared to examine Saddam, but they didn't have anyone with the clearance to translate for the doctor,\" Piro says.",
+       "forms": []
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "This is your problem now.'\" Standing beside Saddam during his doctor's appointment opened the door to further conversation: \"A good interrogator projects two key traits, and those are empathy and competence,\" Piro says.",
+       "forms": []
+      },
+      {
+       "w": "health",
+       "pos": "n.",
+       "zh": "健康；卫生",
+       "ex": "\"While I was having that conversation with him, I was projecting empathy, true concern for his health and well-being.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "After the interrogation was complete, Piro returned to the United States, where he helped build the criminal case against Saddam: \"If anybody knew the horrific things that he did, it was absolutely me, because I had built the 637-page prosecutive report,\" he says.",
+       "forms": []
+      },
+      {
+       "w": "suggest",
+       "pos": "v.",
+       "zh": "表明；建议",
+       "ex": "With a more nuanced understanding, Piro suggests the U.S.",
+       "forms": [
+        "suggests"
+       ]
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "could have avoided mistakes that led to years of war and cost countless lives.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "trial",
+      "ruling",
+      "leader",
+      "doctor",
+      "problem"
+     ],
+     "keyVocab": [
+      "trial",
+      "ruling",
+      "leader",
+      "doctor",
+      "problem",
+      "health",
+      "report",
+      "suggest"
+     ]
+    },
+    {
+     "id": "2026-12-16-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "How a company with ties to Donald Trump Jr received millions in federal money",
+     "dek": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
+     "byline": "Vincent Acovino",
+     "dateLabel": "2026-12-16",
+     "words": 444,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+       "zh": "Vulcan Elements——一家稀土磁铁初创公司——最近从联邦政府获得了3500万美元，这一举动因其与唐纳德·特朗普 Jr. 的金融关联而引起了审查。"
+      },
+      {
+       "en": "A rare earth magnet startup called Vulcan Elements recently received $35 million from the federal government, and that move has gotten some extra attention because Donald Trump Jr. has financial ties to it. This is not the first time the Trump administration has directed federal money to companies linked to the president's family. ProPublica reporter Robert Faturechi has been reporting on many of those deals and joins us now to tell us more. Thanks for coming on to explain this.",
+       "zh": "一家名为Vulcan Elements的稀土磁铁初创公司最近从联邦政府获得了3500万美元的资金，这一举动引起了额外关注，因为唐纳德·特朗普小儿子与该公司有财务关系。这并不是特朗普政府第一次将联邦资金拨向与总统家族有关的公司。ProPublica记者罗伯特·法图雷奇一直在报道许多此类交易，他现在加入我们，向我们讲解更多情况。感谢你来为我们解释这一点。"
+      },
+      {
+       "en": "DETROW: So let's start with this particular deal. Let's start with Vulcan. Tell us what this company does and how Donald Trump Jr. is tied to it.",
+       "zh": "DETROW：那么让我们从这个具体交易开始。让我们从Vulcan公司开始。告诉我们这家公司是做什么的，以及唐纳德·特朗普 Jr. 与它有什么关联。"
+      },
+      {
+       "en": "FATURECHI: It's a rare earth magnet startup, and Donald Trump Jr.'s venture firm invested in it last year. It received a massive $620 million loan from the Pentagon. And what we learned through our reporting is that for that Pentagon loan, a top aid to the president actually intervened to initiate that loan.",
+       "zh": "FATURECHI：这是一家稀土磁铁初创公司，唐纳德·特朗普 Jr. 的风险投资公司去年对其进行了投资。它从五角大楼获得了一笔高达 6.2 亿美元的大额贷款。通过我们的报道了解到，为了获得这笔五角大楼贷款，总统的一位高级助手实际上介入并促成了这笔贷款。"
+      },
+      {
+       "en": "DETROW: Vulcan had won some smaller federal contracts before, when President Biden was in office. So walk us through why you thought this latest payment was worth reporting on and learning more about.",
+       "zh": "DETROW：在拜登总统任期内，Vulcan 曾赢得过一些较小的联邦合同。那么请你向我们说明，为什么你认为这笔最新的付款值得报道并进一步了解。"
+      },
+      {
+       "en": "FATURECHI: Yeah. You're right. It's not a company that has no experience with the federal government, but what we're talking about during the Biden era is on a vastly smaller scale. With the Pentagon loan, $620 million, that's one of the largest loans the Pentagon has ever made. And then with this Commerce deal, they were supposed to get 50 million. And the way these deals work with Commerce is you are supposed to meet certain milestones. For the first milestone, the company failed to meet the requirements and, nonetheless, it got a waiver, and it got the full payout. And an official who was involved in the deal, who spoke to us, said that they had never seen anything like that before, that this was one of a kind.",
+       "zh": "FATURECHI：是的，你说得对。这家公司并非没有与联邦政府打交道的经验，但我们在讨论拜登时期的情况时，规模要小得多。五角大楼贷款6.2亿美元，这是五角大楼有史以来发放的最大贷款之一。然后在商务部的这笔交易中，他们本应获得5000万美元。而这些与商务部的交易运作方式是，你必须达到某些里程碑。对于第一个里程碑，这家公司未能满足要求，但尽管如此，它还是获得了豁免，并得到了全额支付。一位参与此交易的官员在接受我们采访时表示，他们从未见过类似的情况，这完全是独一无二的。"
+      },
+      {
+       "en": "DETROW: Can you take a step back and just explain what the agreement is? Is Vulcan providing materials to the federal government? What is the actual agreement for?",
+       "zh": "DETROW：你能退一步来解释一下这个协议是什么吗？Vulcan是在向联邦政府提供材料吗？这个协议的实际内容是什么？"
+      },
+      {
+       "en": "FATURECHI: Rare earth minerals, critical minerals are crucial to the American military and to all sorts of consumer products, as well. But we rely on China, largely, to get these materials. So there was sort of a bipartisan realization that the U.S. needs to ensure that it has a supply chain that does not rely on China to get these materials.",
+       "zh": "FATURECHI：稀土矿物和关键矿物对美国军方以及各种消费产品都至关重要。但我们在很大程度上依赖中国来获取这些材料。因此，出现了一种跨党派的共识，即美国需要确保拥有一个不依赖中国来获取这些材料的供应链。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+       "forms": []
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+       "forms": []
+      },
+      {
+       "w": "financial",
+       "pos": "adj.",
+       "zh": "金融的；财务的",
+       "ex": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+       "forms": []
+      },
+      {
+       "w": "startup",
+       "pos": "n.",
+       "zh": "初创公司",
+       "ex": "A rare earth magnet startup called Vulcan Elements recently received $35 million from the federal government, and that move has gotten some extra attention because Donald Trump Jr.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "This is not the first time the Trump administration has directed federal money to companies linked to the president's family.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "This is not the first time the Trump administration has directed federal money to companies linked to the president's family.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "ProPublica reporter Robert Faturechi has been reporting on many of those deals and joins us now to tell us more.",
+       "forms": [
+        "reporting"
+       ]
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "Thanks for coming on to explain this.",
+       "forms": []
+      },
+      {
+       "w": "venture",
+       "pos": "n.",
+       "zh": "风险投资；冒险",
+       "ex": "FATURECHI: It's a rare earth magnet startup, and Donald Trump Jr.'s venture firm invested in it last year.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "This is not the first time the Trump administration has directed federal money to companies linked to the president's family.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "And an official who was involved in the deal, who spoke to us, said that they had never seen anything like that before, that this was one of a kind.",
+       "forms": []
+      },
+      {
+       "w": "critical",
+       "pos": "adj.",
+       "zh": "关键的；批评的",
+       "ex": "FATURECHI: Rare earth minerals, critical minerals are crucial to the American military and to all sorts of consumer products, as well.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "million",
+      "federal",
+      "financial",
+      "startup",
+      "administration"
+     ],
+     "keyVocab": [
+      "million",
+      "federal",
+      "financial",
+      "startup",
+      "administration",
+      "family",
+      "report",
+      "explain"
+     ]
+    },
+    {
+     "id": "2026-12-16-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+     "dek": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+     "byline": "Liza Lin",
+     "dateLabel": "2026-12-16",
+     "words": 344,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "zh": "随着华盛顿今年加大对先进英伟达人工智能芯片流动的审查，硅谷服务器制造商超级微电脑大幅增加了游说支出，聘请了首都一些最有影响力的公司来就包括出口管制在内的政策进行游说。"
+      },
+      {
+       "en": "The San Jose, Calif.-based server maker, some of whose former executives were indicted last week for conspiring to smuggle servers equipped with banned Nvidia chips to China, spent about $1.9 million lobbying in the first nine months of 2026, up from about $10,000 it spent all of last year, according to lobbying disclosures NPR reviewed.",
+       "zh": "根据 NPR 审阅的游说披露，总部位于加利福尼亚州圣何塞的服务器制造商，其一些前高管上周因密谋将配备禁用 Nvidia 芯片的服务器走私到中国而被起诉，在2026年前九个月的游说支出约为190万美元，而去年全年仅支出约1万美元。"
+      },
+      {
+       "en": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
+       "zh": "其第一季度披露显示，公司对出口管制、人工智能和 AI 服务器问题感兴趣，并且游说工作主要集中在国会。"
+      },
+      {
+       "en": "Around half of its spending, or $820,000 was spent hiring some of Washington's most influential players, Ballard Partners and Invariant LLC, for advocacy Ballard described as relating to \"AI data center infrastructure policy and export control regulations affecting advanced computing hardware,\" according to the filings.",
+       "zh": "其支出中约有一半，即82万美元，用于雇佣华盛顿一些最具影响力的参与者——Ballard Partners和Invariant LLC——进行倡导。据备案文件，Ballard描述这些倡导与“人工智能数据中心基础设施政策以及影响先进计算硬件的出口管制法规”相关。"
+      },
+      {
+       "en": "It is unclear from the filings, however, whether the company's lobbying activities also concerned the investigations into alleged illegal smuggling of Nvidia-powered servers to China. Super Micro said in a statement to NPR that the company recognized its responsibility to safeguard U.S. technology, intellectual property and innovation to ensure America maintains its competitive edge in AI.",
+       "zh": "然而，从提交的文件中尚不清楚，该公司的游说活动是否也涉及对涉嫌将搭载英伟达芯片的服务器非法走私到中国的调查。Super Micro在向NPR发表的一份声明中表示，公司认识到自己有责任保护美国的技术、知识产权和创新，以确保美国在人工智能领域保持竞争优势。"
+      },
+      {
+       "en": "The company's dramatic hike in lobbying in the first three quarters of the year — a 190-fold increase from the whole of last year — comes as lawmakers intensified scrutiny over its handling of AI servers containing advanced chips made by Nvidia, its longtime business partner.",
+       "zh": "该公司在今年前三个季度大幅增加游说活动——较去年全年增长了190倍——正值立法者加大对其处理包含长期业务合作伙伴英伟达制造的先进芯片的人工智能服务器的审查之际。"
+      },
+      {
+       "en": "In an expanded indictment unsealed last Tuesday, the Department of Justice (DOJ) charged Chinese businessman Shuwei Shao alongside previously indicted former Super Micro board member Yih-Shyan Liaw and former Taiwan office general manager Ruei-Tsang Chang with conspiring to smuggle servers containing Nvidia's top-end chips into China.",
+       "zh": "在上周二公布的一份扩展起诉书中，司法部（DOJ）指控中国商人邵书伟与此前被起诉的前Super Micro董事会成员廖一贤以及前台湾办事处总经理张瑞藏，共同密谋将含有英伟达顶级芯片的服务器走私到中国。"
+      },
+      {
+       "en": "Liaw, a U.S. citizen, has pleaded not guilty and is awaiting trial. Chang and Shao are not in U.S. custody and remain fugitives, according to the DOJ.",
+       "zh": "根据美国司法部，作为美国公民的Liaw已认罪不成立，并正在等待审判。Chang和Shao不在美国拘留中，仍然是逃犯。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "server",
+       "pos": "n.",
+       "zh": "服务器",
+       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "forms": [
+        "servers"
+       ]
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "forms": [
+        "increased"
+       ]
+      },
+      {
+       "w": "lobby",
+       "pos": "v.",
+       "zh": "游说",
+       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "forms": [
+        "lobbying"
+       ]
+      },
+      {
+       "w": "advocate",
+       "pos": "v.",
+       "zh": "倡导；拥护",
+       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "forms": []
+      },
+      {
+       "w": "policy",
+       "pos": "n.",
+       "zh": "政策；方针",
+       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "forms": [
+        "policies"
+       ]
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "The San Jose, Calif.-based server maker, some of whose former executives were indicted last week for conspiring to smuggle servers equipped with banned Nvidia chips to China, spent about $1.9 million lobbying in the first nine months of 2026, up from about $10,000 it spent all of last year, according to lobbying disclosures NPR reviewed.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
+       "forms": [
+        "issues"
+       ]
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
+       "forms": []
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "chip",
+      "server",
+      "increase",
+      "lobby",
+      "advocate"
+     ],
+     "keyVocab": [
+      "chip",
+      "server",
+      "increase",
+      "lobby",
+      "advocate",
+      "policy",
+      "export",
+      "million"
+     ]
+    },
+    {
+     "id": "2026-12-16-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "dek": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+     "byline": "Júlia Dias Carneiro",
+     "dateLabel": "2026-12-16",
+     "words": 302,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
+       "zh": "里约热内卢——巴西最有影响力的土著领袖拉奥尼·梅图克奇雷酋长去世，享年约94岁。"
+      },
+      {
+       "en": "For decades, Raoni fought to protect his people — the Kayapó, or Mẽbêngôkre. He fought to protect the Amazon rainforest and Indigenous rights, too. Over the years, he became one of the world's best-known environmental advocates.",
+       "zh": "几十年来，Raoni一直在为保护他的人民——Kayapó人，或称Mẽbêngôkre人——而奋斗。他也为保护亚马逊雨林和原住民权利而奋斗。多年来，他成为了世界上最知名的环境保护倡导者之一。"
+      },
+      {
+       "en": "His distinctive appearance — marked by the traditional wooden botoque lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.",
+       "zh": "他独特的外貌——以传统的木制唇盘和黄色羽毛头饰为标志——使他成为土著抵抗和雨林保护的即刻可识别的象征。"
+      },
+      {
+       "en": "Raoni was born in a Kayapó village in Brazil's Mato Grosso state, in the Xingu River basin, in the 1930s; the exact year remains uncertain. His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region. The brothers had been tasked with mapping parts of central Brazil that were still largely uncharted, and their expedition brought them into contact with Indigenous nations living along the river.",
+       "zh": "Raoni 出生在巴西马托格罗索州的一个 Kayapó 村庄，位于辛古河流域，大约在 1930 年代；确切的年份仍不确定。他与非土著人的首次接触大约是在二十年后，当时由传奇的维拉斯-博阿斯兄弟领导的探险队抵达了辛古地区。兄弟二人被指派绘制巴西中部仍大部分未被绘制的地区，他们的探险使他们与居住在河流沿岸的土著民族建立了联系。"
+      },
+      {
+       "en": "It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.",
+       "zh": "就在那时，他学会了葡萄牙语，与巴西领导人建立了关系，并开始了将定义他遗产的终身事业。"
+      },
+      {
+       "en": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land. \"Our ancestors got here first. You came later, and took all our riches,\" he said.",
+       "zh": "2021年，在成为国际自然保护联盟荣誉会员后，拉奥尼谈到了土著人民与土地的历史联系。他说：“我们的祖先先来到这里。你们后来才来，并夺走了我们所有的财富。”"
+      },
+      {
+       "en": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\"",
+       "zh": "他还警告说森林砍伐的后果，他说：“你们破坏森林，这对我们土著人是不利的。”"
+      },
+      {
+       "en": "Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha. The English-language version, narrated by actor Marlon Brando, was nominated for an Oscar and introduced global audiences to the Kayapó people and their struggle to defend their ancestral territory against land grabs, poaching and illegal logging.",
+       "zh": "拉奥尼第一次获得国际声誉是在1978年的纪录片《拉奥尼》中，该片由让-皮埃尔·迪蒂勒和路易斯·卡洛斯·萨尔丹哈导演。英语版本由演员马龙·白兰度旁白，曾获得奥斯卡提名，并向全球观众介绍了卡亚波人及其为保护祖传土地免受土地掠夺、盗猎和非法伐木而进行的斗争。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
+       "forms": [
+        "leaders"
+       ]
+      },
+      {
+       "w": "estimate",
+       "pos": "n.",
+       "zh": "估计；估算",
+       "ex": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
+       "forms": [
+        "estimated"
+       ]
+      },
+      {
+       "w": "advocate",
+       "pos": "v.",
+       "zh": "倡导；拥护",
+       "ex": "Over the years, he became one of the world's best-known environmental advocates.",
+       "forms": [
+        "advocates"
+       ]
+      },
+      {
+       "w": "conservation",
+       "pos": "n.",
+       "zh": "保护；保育",
+       "ex": "His distinctive appearance — marked by the traditional wooden botoque lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.",
+       "forms": []
+      },
+      {
+       "w": "region",
+       "pos": "n.",
+       "zh": "地区；区域",
+       "ex": "His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region.",
+       "forms": []
+      },
+      {
+       "w": "campaign",
+       "pos": "n.",
+       "zh": "竞选；运动",
+       "ex": "It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.",
+       "forms": []
+      },
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
+       "forms": []
+      },
+      {
+       "w": "union",
+       "pos": "n.",
+       "zh": "工会；联盟",
+       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
+       "forms": []
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
+       "forms": []
+      },
+      {
+       "w": "warn",
+       "pos": "v.",
+       "zh": "警告",
+       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
+       "forms": [
+        "warned"
+       ]
+      },
+      {
+       "w": "forest",
+       "pos": "n.",
+       "zh": "森林",
+       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
+       "forms": []
+      },
+      {
+       "w": "documentary",
+       "pos": "n.",
+       "zh": "纪录片",
+       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "leader",
+      "estimate",
+      "advocate",
+      "conservation",
+      "region"
+     ],
+     "keyVocab": [
+      "leader",
+      "estimate",
+      "advocate",
+      "conservation",
+      "region",
+      "campaign",
+      "international",
+      "union"
+     ]
+    },
+    {
+     "id": "2026-12-16-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+     "dek": "(RNS) — Like many congregations, The Fort Bend Church in Sugar Land, Texas, celebrates the Christmas season with a children's choir telling the story of the birth of Jesus — with songs about…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+     "byline": "Bob Smietana",
+     "dateLabel": "2026-12-16",
+     "words": 252,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "(RNS) — Like many congregations, The Fort Bend Church in Sugar Land, Texas, celebrates the Christmas season with a children's choir telling the story of the birth of Jesus — with songs about angels, shepherds and a baby born in a manger.",
+       "zh": "(RNS) —— 像许多教会一样，位于德克萨斯州糖城的福特本德教会通过儿童合唱团讲述耶稣诞生的故事来庆祝圣诞节——合唱歌曲内容包括天使、牧羊人以及在马槽里出生的婴儿。"
+      },
+      {
+       "en": "The church's service on Sunday also included a seldom-told part of the Christmas story, in comments by Texas Senator-elect James Talarico.",
+       "zh": "教堂在星期日的礼拜中还包括了圣诞故事中很少被讲述的部分，由德克萨斯当选参议员詹姆斯·塔拉里科在评论中提到。"
+      },
+      {
+       "en": "\"The Christmas story doesn't start out as a happy story,\" Talarico told worshippers at The Fort Bend Church, according to a video of Sunday's service. \"Baby Jesus was hunted by King Herod.\"",
+       "zh": "塔拉里科在据周日礼拜视频显示的福特本德教会向敬拜者表示：“圣诞故事一开始并不是一个快乐的故事，婴儿耶稣被希律王追捕。”"
+      },
+      {
+       "en": "Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "zh": "塔拉里科指的是《新约·马太福音》中的一段经文，该经文讲述了希律王的镇压行动，他将基督婴孩视为威胁，命令他的士兵杀害幼男孩以消除竞争对手。"
+      },
+      {
+       "en": "In response, an angel told Joseph and Mary to take the baby and run for their lives, all the way to Egypt, according to the biblical text.",
+       "zh": "根据圣经的记载，天使告诉约瑟和马利亚带着婴儿逃命，一直跑到埃及去。"
+      },
+      {
+       "en": "\"Mary and Joseph were refugees,\" Talarico told worshippers, echoing a perspective that popes and mainline Protestant pastors have held for years. \"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work.\"",
+       "zh": "塔拉里科告诉信徒们：“玛丽和约瑟是难民，”这一观点多年来一直为教皇和主流新教牧师所持。“如果圣家今天来到美国，约瑟在上班的路上就会被移民和海关执法局抓走。”"
+      },
+      {
+       "en": "\"Comparing the Holy Family to criminal illegal aliens is certainly a choice,\" said a post on X from ICE on Sunday, referencing Talarico's comment.",
+       "zh": "“将圣家族与犯罪非法移民相比，当然是一种选择，”ICE周日在X上的一条帖子中提到，引用了塔拉里科的评论。"
+      },
+      {
+       "en": "According to the United Nations refugee agency, a refugee is someone \"forced to flee his or her country because of persecution, war or violence.\"",
+       "zh": "根据联合国难民署的定义，难民是指“因迫害、战争或暴力被迫逃离自己国家的人。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "(RNS) — Like many congregations, The Fort Bend Church in Sugar Land, Texas, celebrates the Christmas season with a children's choir telling the story of the birth of Jesus — with songs about angels, shepherds and a baby born in a manger.",
+       "forms": []
+      },
+      {
+       "w": "service",
+       "pos": "n.",
+       "zh": "服务",
+       "ex": "The church's service on Sunday also included a seldom-told part of the Christmas story, in comments by Texas Senator-elect James Talarico.",
+       "forms": []
+      },
+      {
+       "w": "comment",
+       "pos": "n.",
+       "zh": "评论；意见",
+       "ex": "The church's service on Sunday also included a seldom-told part of the Christmas story, in comments by Texas Senator-elect James Talarico.",
+       "forms": [
+        "comments"
+       ]
+      },
+      {
+       "w": "child",
+       "pos": "n.",
+       "zh": "儿童；孩子",
+       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "forms": []
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "forms": []
+      },
+      {
+       "w": "troops",
+       "pos": "n.",
+       "zh": "部队；军队",
+       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "forms": []
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "forms": []
+      },
+      {
+       "w": "rival",
+       "pos": "v.",
+       "zh": "与……竞争；媲美",
+       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "forms": []
+      },
+      {
+       "w": "refugee",
+       "pos": "n.",
+       "zh": "难民",
+       "ex": "\"Mary and Joseph were refugees,\" Talarico told worshippers, echoing a perspective that popes and mainline Protestant pastors have held for years.",
+       "forms": [
+        "refugees"
+       ]
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work.\" \"Comparing the Holy Family to criminal illegal aliens is certainly a choice,\" said a post on X from ICE on Sunday, referencing Talarico's comment.",
+       "forms": []
+      },
+      {
+       "w": "agency",
+       "pos": "n.",
+       "zh": "机构；代理",
+       "ex": "According to the United Nations refugee agency, a refugee is someone \"forced to flee his or her country because of persecution, war or violence.\"",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "land",
+      "service",
+      "comment",
+      "child",
+      "threat"
+     ],
+     "keyVocab": [
+      "land",
+      "service",
+      "comment",
+      "child",
+      "threat",
+      "troops",
+      "young",
+      "rival"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "articles": [
@@ -4621,819 +5386,6 @@ window.__MERIDIAN_DATA__ = {
       "tradition",
       "opportunity",
       "audience"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "articles": [
-    {
-     "id": "2026-12-08-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-     "dek": "Opponents of Germany's far-right AfD mobilize to stand up to new government",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-     "byline": "Esme Nicholson",
-     "dateLabel": "2026-12-08",
-     "words": 292,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Opponents of Germany's far-right AfD mobilize to stand up to new government",
-       "zh": "德国极右翼另类选择党(AfD)的反对者动员起来反对新政府"
-      },
-      {
-       "en": "HALLE, Germany — On a medieval market square in the small city of Halle, a crowd is gathering. The throng has three things in common. They are all local business owners, they are all immigrants — some first-generation, others second or third — and they have all shut up shop for the day.",
-       "zh": "德国哈雷——在哈雷这座小城市的一个中世纪市场广场上，人群正在聚集。这个人群有三点共同之处。他们都是当地商户，他们都是移民——有些是第一代，有些是第二代或第三代——而且他们今天都关门歇业了。"
-      },
-      {
-       "en": "They are here to show how reliant the eastern state of Saxony-Anhalt is on immigrant workers to offset its aging population. But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
-       "zh": "他们来到这里是为了展示东部的萨克森-安哈尔特州在多大程度上依赖移民工人来抵消其老龄化人口。但在今年秋天早些时候的州选举中，极右翼的德国选择党（AfD）以承诺大规模驱逐的竞选活动赢得了压倒性胜利。"
-      },
-      {
-       "en": "As Ulrich Siegmund, the party's leader in Saxony-Anhalt, hopes to become Germany's first AfD state premier this week, those who didn't vote for the AfD are mobilizing.",
-       "zh": "随着萨克森-安哈尔特州党的领导人乌尔里希·西格蒙德希望本周成为德国首位民盟州长，那些没有投票给民盟的人正在动员起来。"
-      },
-      {
-       "en": "Among them is 42-year-old Wassem al-Eed. He came straight to the market square instead of opening his business, a vocational training center for adults. He fled Syria 11 years ago — at a time when Germans applauded refugees as they arrived. Under former Chancellor Angela Merkel, Germany welcomed more than a million asylum seekers, many from Syria. Another million Ukrainian refugees have come to Germany since the start of Russia's full-scale invasion in 2022.",
-       "zh": "其中有42岁的瓦塞姆·艾德。他没有去开他为成年人开设的职业培训中心，而是直接来到市场广场。他在11年前逃离叙利亚——那时德国人欢迎难民到来并为他们鼓掌。在前总理安格拉·默克尔任内，德国接纳了超过一百万寻求庇护者，其中许多人来自叙利亚。自2022年俄罗斯全面入侵以来，又有一百万乌克兰难民来到德国。"
-      },
-      {
-       "en": "Eed is now a German citizen. He says everyday racism is now much more brazen than when he arrived and describes how his nine-year-old daughter keeps getting told by other kids at school that \"all Arabs have to go home now.\"",
-       "zh": "伊德现在是德国公民。他说，如今日常的种族主义比他刚到时更加肆无忌惮，并描述了他九岁的女儿如何不断被学校里的其他孩子告诉“所有阿拉伯人现在都必须回家了”。"
-      },
-      {
-       "en": "Eed adds that he's alarmed by Siegmund's recent remarks on how the AfD plans to fulfill its central election pledge.",
-       "zh": "Eed补充说，他对Siegmund最近关于AfD计划如何履行其核心选举承诺的言论感到震惊。"
-      },
-      {
-       "en": "Siegmund suggested to reporters that the weapons industry would be among the \"necessary tools for future 'remigration' efforts and large-scale deportations.\"",
-       "zh": "Siegmund向记者暗示，武器工业将成为未来“重新移民”努力和大规模驱逐行动的“必要工具”之一。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "Opponents of Germany's far-right AfD mobilize to stand up to new government HALLE, Germany — On a medieval market square in the small city of Halle, a crowd is gathering.",
-       "forms": []
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "They are all local business owners, they are all immigrants — some first-generation, others second or third — and they have all shut up shop for the day.",
-       "forms": []
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "They are here to show how reliant the eastern state of Saxony-Anhalt is on immigrant workers to offset its aging population.",
-       "forms": [
-        "workers"
-       ]
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
-       "forms": [
-        "elections"
-       ]
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
-       "forms": []
-      },
-      {
-       "w": "campaign",
-       "pos": "n.",
-       "zh": "竞选；运动",
-       "ex": "But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "As Ulrich Siegmund, the party's leader in Saxony-Anhalt, hopes to become Germany's first AfD state premier this week, those who didn't vote for the AfD are mobilizing.",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "As Ulrich Siegmund, the party's leader in Saxony-Anhalt, hopes to become Germany's first AfD state premier this week, those who didn't vote for the AfD are mobilizing.",
-       "forms": []
-      },
-      {
-       "w": "refugee",
-       "pos": "n.",
-       "zh": "难民",
-       "ex": "He fled Syria 11 years ago — at a time when Germans applauded refugees as they arrived.",
-       "forms": [
-        "refugees"
-       ]
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "Under former Chancellor Angela Merkel, Germany welcomed more than a million asylum seekers, many from Syria.",
-       "forms": []
-      },
-      {
-       "w": "asylum",
-       "pos": "n.",
-       "zh": "庇护；避难",
-       "ex": "Under former Chancellor Angela Merkel, Germany welcomed more than a million asylum seekers, many from Syria.",
-       "forms": []
-      },
-      {
-       "w": "invasion",
-       "pos": "n.",
-       "zh": "入侵；侵略",
-       "ex": "Another million Ukrainian refugees have come to Germany since the start of Russia's full-scale invasion in 2022.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "market",
-      "local",
-      "worker",
-      "election",
-      "fall"
-     ],
-     "keyVocab": [
-      "market",
-      "local",
-      "worker",
-      "election",
-      "fall",
-      "campaign",
-      "leader",
-      "vote"
-     ]
-    },
-    {
-     "id": "2026-12-08-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Inside one company's plans to mass-produce nuclear power",
-     "dek": "On the outskirts of Austin, Texas, on a road next to the highway, sits a large, beige building. From the outside, it looks like it could be just another local business — perhaps an HVAC company or…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-     "byline": "Geoff Brumfiel",
-     "dateLabel": "2026-12-08",
-     "words": 387,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "On the outskirts of Austin, Texas, on a road next to the highway, sits a large, beige building. From the outside, it looks like it could be just another local business — perhaps an HVAC company or electrical supplier.",
-       "zh": "在德克萨斯州奥斯汀的郊区，一条靠近高速公路的道路旁，坐落着一栋大型米色建筑。从外观上看，它看起来可能只是另一家本地企业——也许是一家暖通空调公司或电气供应商。"
-      },
-      {
-       "en": "But the front office hints at something else. Bench-like desks are crammed with rows of computers. Engineers are sitting elbow-to-elbow, and on one wall is a poster of a nuclear reactor.",
-       "zh": "但前台暗示着别的东西。长凳式的办公桌上挤满了成排的电脑。工程师们肩并肩地坐着，墙上挂着一张核反应堆的海报。"
-      },
-      {
-       "en": "This is Aalo Atomics, one of more than a dozen nuclear startup companies around the country. In the early morning hours of July 4, at a separate facility in Idaho, its first test reactor switched on (or \"reached criticality\" in nuclear-speak) — meeting a Trump administration goal of doing so by the nation's 250th birthday.",
-       "zh": "这是 Aalo Atomics，全国十几家核能初创公司之一。在7月4日清晨，在爱达荷州的另一个设施中，其第一个试验反应堆启动（或者用核工业的说法“达到临界”）——实现了特朗普政府在国家250周年生日之前达成这一目标。"
-      },
-      {
-       "en": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
-       "zh": "像Aalo这样的公司建设反应堆的速度已经让一些安全倡导者感到担忧，部分原因是特朗普政府削减了能源部的监管，以确保该项目能够成功。"
-      },
-      {
-       "en": "But in the coming years, Aalo hopes to move even faster. The company's ambition is to soon begin mass-production of nuclear reactors and deploy them around the country. The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
-       "zh": "但在未来几年，Aalo希望加快步伐。公司雄心勃勃，计划很快开始核反应堆的大规模生产，并在全国范围内部署。Aalo的创始人认为，这一策略可能会大幅降低核电成本，为包括数据中心在内的其他行业提供廉价电力。"
-      },
-      {
-       "en": "\"By 2030, we want to get to a point where we can make 100 reactors a year,\" Yasir Arafat, Aalo's cofounder and president, told NPR during a visit this fall.",
-       "zh": "阿洛的联合创始人兼总裁亚西尔·阿拉法特在今年秋天访问期间告诉NPR：“到2030年，我们希望达到每年生产100个反应堆的水平。”"
-      },
-      {
-       "en": "America is seeing a surge of interest in nuclear power. The Trump administration is pushing hard for more, and the tech industry wants it for data centers. A recent government study projects that data center energy consumption will more than triple in coming years, gobbling up roughly 12% of America's electricity by 2030. Tech firms want electricity that doesn't contribute to global warming — and that, in turn, has sparked renewed investment in nuclear energy.",
-       "zh": "美国正在经历对核能兴趣的激增。特朗普政府正在大力推动核能的发展，科技行业也希望用于数据中心。最近一项政府研究预测，未来几年数据中心的能源消耗将增加三倍多，到2030年将消耗美国约12%的电力。科技公司希望获得不导致全球变暖的电力——而这反过来又引发了对核能的新一轮投资。"
-      },
-      {
-       "en": "Test reactors are popping up in Idaho, Wyoming and Utah, each with a promise of supplying cheap, limitless energy to data centers and other industries.",
-       "zh": "试验反应堆正在爱达荷州、怀俄明州和犹他州涌现，每一个都承诺为数据中心和其他行业提供廉价、无限的能源。"
-      },
-      {
-       "en": "Arafat, a trim nuclear engineer in a grey double-breasted blazer, is the face of this nuclear revival. Raised in Bangladesh, he became interested in nuclear power when he came to the U.S. for college. Then shortly before graduating in 2011 came the nuclear disaster in Fukushima, Japan.",
-       "zh": "阿拉法特，一位身材匀称、穿着灰色双排扣西装的核工程师，是这场核能复兴的代表人物。他在孟加拉国长大，来到美国上大学时开始对核能产生兴趣。然后在2011年即将毕业之前，日本福岛发生了核灾难。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "From the outside, it looks like it could be just another local business — perhaps an HVAC company or electrical supplier.",
-       "forms": []
-      },
-      {
-       "w": "nuclear",
-       "pos": "adj.",
-       "zh": "核的；核能的",
-       "ex": "Engineers are sitting elbow-to-elbow, and on one wall is a poster of a nuclear reactor.",
-       "forms": []
-      },
-      {
-       "w": "reactor",
-       "pos": "n.",
-       "zh": "反应堆",
-       "ex": "Engineers are sitting elbow-to-elbow, and on one wall is a poster of a nuclear reactor.",
-       "forms": [
-        "reactors"
-       ]
-      },
-      {
-       "w": "startup",
-       "pos": "n.",
-       "zh": "初创公司",
-       "ex": "This is Aalo Atomics, one of more than a dozen nuclear startup companies around the country.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "In the early morning hours of July 4, at a separate facility in Idaho, its first test reactor switched on (or \"reached criticality\" in nuclear-speak) — meeting a Trump administration goal of doing so by the nation's 250th birthday.",
-       "forms": []
-      },
-      {
-       "w": "advocate",
-       "pos": "v.",
-       "zh": "倡导；拥护",
-       "ex": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
-       "forms": [
-        "advocates"
-       ]
-      },
-      {
-       "w": "regulation",
-       "pos": "n.",
-       "zh": "监管；法规",
-       "ex": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
-       "forms": [
-        "regulations"
-       ]
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "The speed with which companies like Aalo built their reactors have alarmed some safety advocates, in part because the Trump administration slashed regulations at the Department of Energy to ensure the program could succeed.",
-       "forms": []
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
-       "forms": []
-      },
-      {
-       "w": "electricity",
-       "pos": "n.",
-       "zh": "电力",
-       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "The strategy, Aalo's founders believe, could radically lower the cost of nuclear power and provide cheap electricity to other industries, including data centers.",
-       "forms": [
-        "industries"
-       ]
-      }
-     ],
-     "homeWords": [
-      "local",
-      "nuclear",
-      "reactor",
-      "startup",
-      "administration"
-     ],
-     "keyVocab": [
-      "local",
-      "nuclear",
-      "reactor",
-      "startup",
-      "administration",
-      "advocate",
-      "regulation",
-      "energy"
-     ]
-    },
-    {
-     "id": "2026-12-08-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Tesla and SpaceX call off a merger — at least for now",
-     "dek": "A deal between the two companies would have consolidated Elon Musk's power — he is CEO of both companies. And it would have made one business out of making a wide variety of technologies including…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-     "byline": "Willa Rubin",
-     "dateLabel": "2026-12-08",
-     "words": 327,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "A deal between the two companies would have consolidated Elon Musk's power — he is CEO of both companies. And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
-       "zh": "两家公司之间的交易本可以巩固埃隆·马斯克的权力——他是两家公司的首席执行官。而且这将使在包括人工智能、电动汽车、火箭和卫星在内的各种技术领域的业务合并为一家企业。"
-      },
-      {
-       "en": "In October, in back-to-back earnings calls for Tesla and SpaceX, Musk said that the companies had formed special committees to discuss the idea. (He was not included on them, to avoid a conflict of interest.)",
-       "zh": "十月，在特斯拉和SpaceX连续进行的财报电话会议上，马斯克表示公司已成立特别委员会来讨论这个想法。（他没有被包括在内，以避免利益冲突。）"
-      },
-      {
-       "en": "But he expressed his support on SpaceX's earnings call, saying: \"Do I think it would be a good idea? Yes. But at the end of the day, the shareholders have to be supportive of this.\"",
-       "zh": "但他在SpaceX的盈利电话会议上表达了支持，他说：“你问我是否认为这是个好主意？是的。但归根结底，股东必须对此表示支持。”"
-      },
-      {
-       "en": "Shareholders from both companies would have had to vote in favor of a merger. That was expected to be especially challenging for Tesla shareholders. A majority of them would have had to approve, and taking a stake in a company with very different lines of business — including the X social media platform and the Grok chatbot — could have been an unappealing offer for investors who bought into a company that once focused only on electric vehicles.",
-       "zh": "两家公司的股东都必须投票赞成合并。这对特斯拉股东尤其具有挑战性。大多数股东必须同意，而投资于一个业务线截然不同的公司——包括 X 社交媒体平台和 Grok 聊天机器人——可能对那些曾经只关注电动车的公司的投资者来说是一个不具吸引力的提议。"
-      },
-      {
-       "en": "Tesla also has bigger revenues than SpaceX — but those would be diluted in a combined company.",
-       "zh": "特斯拉的收入也比SpaceX高——但在合并公司中这些收入将会被稀释。"
-      },
-      {
-       "en": "And a deal could have faced regulatory hurdles: SpaceX works with the Pentagon, and Tesla manufactures cars in China. Analysts have said the U.S. government might not like the idea of working with a contractor that has operations in China.",
-       "zh": "而一笔交易可能会面临监管障碍：SpaceX 与五角大楼合作，特斯拉在中国生产汽车。分析人士表示，美国政府可能不喜欢与在中国有业务的承包商合作的想法。"
-      },
-      {
-       "en": "Now, in filings to the U.S. Securities and Exchange Commission, both companies said they've ended their discussions and dissolved the special committees looking into the merger. SpaceX's filing cited their inability to reach agreement on pricing and other terms — Tesla's specifically noted an inability to agree on valuation.",
-       "zh": "现在，在提交给美国证券交易委员会的文件中，两家公司都表示他们已结束讨论并解散了负责审查合并的特别委员会。SpaceX 的文件提到他们无法就定价和其他条款达成一致——特斯拉的文件特别指出无法就估值达成一致。"
-      },
-      {
-       "en": "Tesla's share price slumped on the news, dropping some 11% on Monday in early trading.",
-       "zh": "特斯拉的股价在这一消息传出后下跌，周一早盘交易中下跌约11%."
-      },
-      {
-       "en": "For what it's worth, Monday's decision doesn't rule out the possibility of merging in the future.",
-       "zh": "无论价值几何，星期一的决定并不排除将来合并的可能性。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "A deal between the two companies would have consolidated Elon Musk's power — he is CEO of both companies.",
-       "forms": []
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
-       "forms": [
-        "technologies"
-       ]
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
-       "forms": []
-      },
-      {
-       "w": "satellite",
-       "pos": "n.",
-       "zh": "卫星",
-       "ex": "And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites.",
-       "forms": [
-        "satellites"
-       ]
-      },
-      {
-       "w": "discuss",
-       "pos": "v.",
-       "zh": "讨论",
-       "ex": "In October, in back-to-back earnings calls for Tesla and SpaceX, Musk said that the companies had formed special committees to discuss the idea.",
-       "forms": []
-      },
-      {
-       "w": "conflict",
-       "pos": "n.",
-       "zh": "冲突",
-       "ex": "(He was not included on them, to avoid a conflict of interest.) But he expressed his support on SpaceX's earnings call, saying: \"Do I think it would be a good idea?",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "(He was not included on them, to avoid a conflict of interest.) But he expressed his support on SpaceX's earnings call, saying: \"Do I think it would be a good idea?",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "But at the end of the day, the shareholders have to be supportive of this.\" Shareholders from both companies would have had to vote in favor of a merger.",
-       "forms": []
-      },
-      {
-       "w": "merger",
-       "pos": "n.",
-       "zh": "合并；并购",
-       "ex": "But at the end of the day, the shareholders have to be supportive of this.\" Shareholders from both companies would have had to vote in favor of a merger.",
-       "forms": []
-      },
-      {
-       "w": "expect",
-       "pos": "v.",
-       "zh": "预期；期待",
-       "ex": "That was expected to be especially challenging for Tesla shareholders.",
-       "forms": [
-        "expected"
-       ]
-      },
-      {
-       "w": "challenge",
-       "pos": "n.",
-       "zh": "挑战",
-       "ex": "That was expected to be especially challenging for Tesla shareholders.",
-       "forms": [
-        "challenging"
-       ]
-      }
-     ],
-     "homeWords": [
-      "power",
-      "technology",
-      "artificial",
-      "intelligence",
-      "satellite"
-     ],
-     "keyVocab": [
-      "power",
-      "technology",
-      "artificial",
-      "intelligence",
-      "satellite",
-      "discuss",
-      "conflict",
-      "support"
-     ]
-    },
-    {
-     "id": "2026-12-08-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "These deer walk 300 miles a year. The race is on to save their migration",
-     "dek": "On a spring morning, a mule deer and her fawn follow a well-worn trail through the Wyoming sagebrush. They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6022517/wildlife-migration-wyoming-deer-yellowstone",
-     "byline": "Lauren Sommer",
-     "dateLabel": "2026-12-08",
-     "words": 366,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "On a spring morning, a mule deer and her fawn follow a well-worn trail through the Wyoming sagebrush. They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
-       "zh": "在一个春天的早晨，一只骡鹿和它的小鹿沿着怀俄明州鼠尾草丛中的一条常走小径前行。它们正在进行一段150英里的旅程，这是美利坚合众国本土48州中最长的陆地迁徙之一。"
-      },
-      {
-       "en": "Like many other migrations in the U.S., the mule deer's epic journey is hidden in plain sight. Mule deer move in small groups instead of large herds, following pathways likely used for millennia. They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
-       "zh": "像美国的许多其他迁徙一样，骡鹿的史诗般旅程也隐藏在显眼之处。骡鹿以小群体而非大群体活动，沿着可能使用了几千年的路径迁徙。它们是怀俄明州西部大黄石生态系统的一部分，在那里，麋鹿、鹿和叉角羚仍然有空间在广阔的土地上活动。"
-      },
-      {
-       "en": "They migrate with careful seasonal choreography, timed to reach the best feeding grounds in summer and avoid the harshest winter weather. Still, as the climate gets hotter, that timing is being tested.",
-       "zh": "它们以谨慎的季节性节奏迁徙，时间安排在夏季到达最佳觅食地，并避开最恶劣的冬季天气。然而，随着气候变得更热，这种时机正在受到考验。"
-      },
-      {
-       "en": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer. Their migrations are also being constricted by development, forcing them to navigate a complex maze of fences, roads and subdivisions. Research shows mule deer may be able to adapt to increasingly unpredictable seasons, but development is limiting that ability.",
-       "zh": "干旱在美国西部越来越严重，限制了鹿的食物供应。它们的迁徙也受到开发的限制，被迫在复杂的围栏、道路和住宅区迷宫中穿行。研究表明，骡鹿可能能够适应日益不可预测的季节变化，但开发正在限制这种能力。"
-      },
-      {
-       "en": "Wyoming is working to keep migration routes from being severed. It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths. Landowners and conservation groups are also permanently preserving open lands and working ranches.",
-       "zh": "怀俄明州正在努力防止迁徙路线被切断。它是少数几个为野生动物保护迁徙走廊的州之一，在最关键的路径上限制开发。土地所有者和保护团体也在永久性地保护开放土地和运作中的牧场。"
-      },
-      {
-       "en": "The question is whether that work can keep pace with growth. Wyoming's migratory wildlife are on the decline. The state's mule deer population was more than 500,000 in 1990. It's now half of that number.",
-       "zh": "问题在于这些工作是否能够跟上增长的步伐。怀俄明州的迁徙野生动物正在减少。该州的骡鹿数量在1990年超过50万。现在只有一半。"
-      },
-      {
-       "en": "\"The history of wildlife migration is one of loss – we've lost migrations around the world,\" says Matt Kauffman, wildlife biologist with the U.S. Geological Survey and the University of Wyoming. \"We are in this little race to map the migrations and figure out what tools we need to keep those landscapes open, as the American West continues to change.\"",
-       "zh": "“野生动物迁徙的历史是一个失落的历史——我们在世界各地失去了迁徙，”美国地质调查局和怀俄明大学的野生动物生物学家马特·考夫曼说。“在美国西部不断变化的过程中，我们正进行一场小竞赛，以绘制迁徙路线，并找出保持这些景观开放所需的工具。”"
-      },
-      {
-       "en": "In the foothills outside Pinedale, Wyoming, Kauffman and research associate Ashley Townsend make their way through the sagebrush, scanning for a radio signal. They pick one up – a beep, beep, beep – from a mule deer with a tracking collar, which the team put on months earlier.",
-       "zh": "在怀俄明州派恩戴尔郊外的山麓，考夫曼和研究助理阿什利·汤森穿过鼠尾草，扫描无线电信号。他们接收到一个信号——滴答、滴答、滴答——来自一只戴追踪项圈的骡鹿，这是团队几个月前给它戴上的。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "They're on a 150-mile journey, one of the longest land migrations in the lower 48 states.",
-       "forms": [
-        "lands"
-       ]
-      },
-      {
-       "w": "ecosystem",
-       "pos": "n.",
-       "zh": "生态系统",
-       "ex": "They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
-       "forms": []
-      },
-      {
-       "w": "vast",
-       "pos": "adj.",
-       "zh": "巨大的；广阔的",
-       "ex": "They're part of the Greater Yellowstone Ecosystem in western Wyoming, a place where elk, deer and pronghorn antelope still have the space to move across vast landscapes.",
-       "forms": []
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Still, as the climate gets hotter, that timing is being tested.",
-       "forms": []
-      },
-      {
-       "w": "drought",
-       "pos": "n.",
-       "zh": "干旱",
-       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
-       "forms": [
-        "droughts"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "Droughts are getting more intense in the Western U.S., limiting the food supplies for deer.",
-       "forms": [
-        "supplies"
-       ]
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "Research shows mule deer may be able to adapt to increasingly unpredictable seasons, but development is limiting that ability.",
-       "forms": []
-      },
-      {
-       "w": "severe",
-       "pos": "adj.",
-       "zh": "严重的；严峻的",
-       "ex": "Wyoming is working to keep migration routes from being severed.",
-       "forms": [
-        "severed"
-       ]
-      },
-      {
-       "w": "wildlife",
-       "pos": "n.",
-       "zh": "野生动物",
-       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
-       "forms": []
-      },
-      {
-       "w": "restrict",
-       "pos": "v.",
-       "zh": "限制",
-       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
-       "forms": [
-        "restricting"
-       ]
-      },
-      {
-       "w": "crucial",
-       "pos": "adj.",
-       "zh": "至关重要的",
-       "ex": "It's one of the few states that has protected migratory corridors for wildlife, restricting development in the most crucial paths.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "land",
-      "ecosystem",
-      "vast",
-      "climate",
-      "drought"
-     ],
-     "keyVocab": [
-      "land",
-      "ecosystem",
-      "vast",
-      "climate",
-      "drought",
-      "food",
-      "supply",
-      "research"
-     ]
-    },
-    {
-     "id": "2026-12-08-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Trump celebrates Kennedy Center Honors that was moved across town",
-     "dek": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-08",
-     "words": 360,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "zh": "华盛顿——美国总统唐纳德·特朗普周一出席观众席，帮助庆祝五位肯尼迪艺术中心荣誉奖得主，他们在电影、电视、戏剧和音乐领域的职业生涯获得认可。这几天，他刚在一场关于该场馆未来的法律斗争中获胜，一位联邦法官裁定该中心可以关闭进行翻新。"
-      },
-      {
-       "en": "The John F. Kennedy Center for the Performing Arts is surrounded by fencing and closed, and Trump says the planned work could begin soon. That forced the 49th annual Kennedy Center Honors — recognizing Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell — to be moved to Capital One Arena, about 2 miles (3 kilometers) away, where Washington's professional basketball and hockey teams play.",
-       "zh": "约翰·F·肯尼迪表演艺术中心被围栏包围并关闭，特朗普表示计划中的工作可能很快开始。这迫使第 49 届肯尼迪中心荣誉奖——表彰保罗·安卡、大卫·福斯特、安迪·加西亚、大卫·马梅特和芭芭拉·曼德里尔——被移至距离约 2 英里（3 公里）的凯普特尔一号竞技场举行，这是华盛顿职业篮球和冰球队的比赛场地。"
-      },
-      {
-       "en": "It's the first time that the Kennedy Center Honors have been held off-site, but won't be the last. A judge ruled Friday that the iconic building along the Potomac River can be closed for two years for renovations that the Republican president has said are necessary.",
-       "zh": "这是肯尼迪艺术中心荣誉首次在外地举行，但不会是最后一次。一名法官周五裁定，这座位于波托马克河沿岸的标志性建筑可以关闭两年进行翻修，共和党总统表示这些翻修是必要的。"
-      },
-      {
-       "en": "The program will be broadcast by CBS on Dec. 27. Capital One Arena was transformed with a stage and a glitzy backdrop that said \"The Kennedy Center Honors.\" Guests sat at round tables draped in white tablecloths, while others sat in the stands.",
-       "zh": "该节目将于12月27日由CBS播出。首都一号竞技场被改造成一个舞台，背景华丽，上面写着“肯尼迪中心荣誉”。宾客们坐在铺着白色桌布的圆桌旁，而其他人则坐在看台上。"
-      },
-      {
-       "en": "The ceremony used to be largely apolitical, with presidents of both major political parties traditionally attending — even when they disagreed politically with a given recipient.",
-       "zh": "这一仪式过去大多是非政治性的，两大主要政党的总统传统上都会出席——即使他们在政治上与某位获奖者意见不合。"
-      },
-      {
-       "en": "But that has changed under Trump and his campaign to overhaul the storied performing arts venue, one of many projects meant to leave his mark on the nation's capital.",
-       "zh": "但在特朗普及其改造这座著名表演艺术场所的运动下，这一切已经发生了变化，这是他众多旨在在国家首都留下印记的项目之一。"
-      },
-      {
-       "en": "Trump hosted last year's ceremony. As he walked the red carpet before Monday's ceremony, the president said he didn't host this time because, \"Frankly, it was not until we won the case that I felt like hosting,\" referencing Friday's ruling.",
-       "zh": "特朗普主持了去年的仪式。在周一的仪式前走红地毯时，总统表示这次没有主持，因为“坦白说，直到我们赢得案件，我才觉得自己应该主持”，指的是周五的裁决。"
-      },
-      {
-       "en": "In his second term, Trump ousted the center's leadership and stacked the board of trustees with supporters, who then elected him chair. The board voted to add his name to the white Carrara marble building along the Potomac, but that was ultimately blocked by a federal judge and has been tied up in legal battles for months.",
-       "zh": "在他的第二任期内，特朗普罢免了该中心的领导层，并在董事会中安插了支持者，这些支持者随后选他为主席。董事会投票决定将他的名字刻在波托马克河沿岸的白色卡拉拉大理石建筑上，但最终被一名联邦法官阻止，并且已经在法律争斗中缠绕了数月。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": [
-        "presidents"
-       ]
-      },
-      {
-       "w": "audience",
-       "pos": "n.",
-       "zh": "观众；受众",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": []
-      },
-      {
-       "w": "career",
-       "pos": "n.",
-       "zh": "职业；生涯",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": [
-        "careers"
-       ]
-      },
-      {
-       "w": "film",
-       "pos": "n.",
-       "zh": "电影；影片",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": []
-      },
-      {
-       "w": "theater",
-       "pos": "n.",
-       "zh": "剧院；戏剧",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": []
-      },
-      {
-       "w": "future",
-       "pos": "n.",
-       "zh": "未来",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": []
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": []
-      },
-      {
-       "w": "judge",
-       "pos": "n.",
-       "zh": "法官",
-       "ex": "WASHINGTON — President Donald Trump was in the audience Monday to help celebrate five recipients of Kennedy Center Honors for careers spanning film, television, theater and music just days after he prevailed in a legal fight over the venue's future when a federal judge ruled that it can stay closed for renovations.",
-       "forms": []
-      },
-      {
-       "w": "broadcast",
-       "pos": "n.",
-       "zh": "广播；播出",
-       "ex": "The program will be broadcast by CBS on Dec.",
-       "forms": []
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "The ceremony used to be largely apolitical, with presidents of both major political parties traditionally attending — even when they disagreed politically with a given recipient.",
-       "forms": [
-        "parties"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "But that has changed under Trump and his campaign to overhaul the storied performing arts venue, one of many projects meant to leave his mark on the nation's capital.",
-       "forms": [
-        "changed"
-       ]
-      },
-      {
-       "w": "campaign",
-       "pos": "n.",
-       "zh": "竞选；运动",
-       "ex": "But that has changed under Trump and his campaign to overhaul the storied performing arts venue, one of many projects meant to leave his mark on the nation's capital.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "audience",
-      "career",
-      "film",
-      "theater"
-     ],
-     "keyVocab": [
-      "president",
-      "audience",
-      "career",
-      "film",
-      "theater",
-      "future",
-      "federal",
-      "judge"
      ]
     }
    ]
