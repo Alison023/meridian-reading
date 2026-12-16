@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:44:20.347508+00:00",
+ "updated": "2026-12-16T11:55:28.809596+00:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -8,287 +8,326 @@
      "id": "2026-12-16-world",
      "section": "World",
      "sectionZh": "国际",
-     "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-     "dek": "In late 2003, American special forces captured Iraqi dictator Saddam Hussein in an underground \"spider hole\" outside the city of Tikrit. Saddam would eventually be put on trial by the Iraqi…",
+     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+     "dek": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such…",
      "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-     "byline": "Dave Davies",
+     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "byline": "The Associated Press",
      "dateLabel": "2026-12-16",
-     "words": 392,
+     "words": 291,
      "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
+     "level": "C2",
+     "levelEn": "Proficient",
      "paragraphs": [
       {
-       "en": "In late 2003, American special forces captured Iraqi dictator Saddam Hussein in an underground \"spider hole\" outside the city of Tikrit. Saddam would eventually be put on trial by the Iraqi interim government, but first, the U.S. government wanted to interrogate him. That duty fell to FBI agent George Piro.",
-       "zh": "2003年末，美国特种部队在提克里特市郊的一个地下“蜘蛛洞”中抓获了伊拉克独裁者萨达姆·侯赛因。萨达姆最终将由伊拉克临时政府审判，但首先，美国政府希望审问他。这项任务落到了FBI探员乔治·皮罗的身上。"
+       "en": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+       "zh": "乌克兰-白俄罗斯边境——莫斯科和基辅周二表示，乌克兰和俄罗斯双方各交换了500名战俘，这是预计将成为这场近5年战争中最大规模战俘交换行动的第一阶段。"
       },
       {
-       "en": "Piro says when Saddam was ruling Iraq, he saw himself as \"the next great leader of the cradle of civilization,\" alongside historical figures like Babylonian kings Hammurabi or Nebuchadnezzar. But when they met, Saddam was confined to a nine-foot-by-nine-foot cell.",
-       "zh": "皮罗说，当萨达姆统治伊拉克时，他认为自己是“文明摇篮的下一个伟大领导者”，与巴比伦国王汉谟拉比或尼布甲尼撒等历史人物并列。但当他们见面时，萨达姆被关在一个九英尺乘九英尺的牢房里。"
+       "en": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
+       "zh": "尽管结束冲突的努力陷入停滞——俄罗斯和乌克兰在接受和平解决方案的要求上仍存在很大分歧——但自2022年2月俄罗斯全面入侵以来，双方已进行了数次囚犯交换。"
       },
       {
-       "en": "Piro established rapport with his subject almost by chance; within days of arriving in Iraq, Piro happened to be at the facility where Saddam was being held when the call came through that Saddam was ill.",
-       "zh": "皮罗几乎是偶然地与他的对象建立了融洽关系；抵达伊拉克的几天内，皮罗碰巧在萨达姆被关押的设施，当时接到萨达姆生病的消息。"
+       "en": "A few hours after the exchange, a Russian strike on the Ukrainian capital killed five people and damaged a business center and some vehicles, authorities in Kyiv said.",
+       "zh": "基辅当局表示，在双方交换意见的几小时后，俄罗斯对乌克兰首都发动的一次袭击造成五人死亡，并损毁了一座商务中心和多辆汽车。"
       },
       {
-       "en": "\"They had a doctor that was prepared to examine Saddam, but they didn't have anyone with the clearance to translate for the doctor,\" Piro says. \"And literally, the colonel looked at me and said, ... 'Here you go. This is your problem now.'\"",
-       "zh": "皮罗说：“他们有一位准备检查萨达姆的医生，但他们没有任何拥有翻译许可的人为医生翻译。真的，那位上校看着我说，……‘给你吧。这现在是你的问题了。’"
+       "en": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday.",
+       "zh": "据白俄罗斯官方国家通讯社Belta报道，最近一次囚犯交换发生在白俄罗斯的戈梅利州，该州与俄罗斯和乌克兰接壤。此次交换预计将于周三完成。"
       },
       {
-       "en": "Standing beside Saddam during his doctor's appointment opened the door to further conversation: \"A good interrogator projects two key traits, and those are empathy and competence,\" Piro says. \"While I was having that conversation with him, I was projecting empathy, true concern for his health and well-being. At the same time, I was projecting very strong competence in my role as the head of the operation.\"",
-       "zh": "在萨达姆就医的过程中站在他身边为进一步交流打开了大门：皮罗说：“一个优秀的审问者需要具备两个关键特质，那就是同理心和能力。” “当我与他交谈时，我传递了同理心，对他的健康和福祉表示真正的关心。同时，我也在我的职责中——作为行动负责人——展现出非常强的能力。”"
+       "en": "A U.S. official said U.S. President Donald Trump's special envoy Steve Witkoff and son-in-law Jared Kushner will travel to Belarus to be there for the exchange Wednesday. John Coale, the U.S. special envoy for Belarus, will also be present, according to the official, who spoke on condition of anonymity because they were not authorized to speak publicly.",
+       "zh": "一位美国官员表示，美国总统唐纳德·特朗普的特使史蒂夫·维特科夫和女婿贾里德·库什纳将前往白俄罗斯，出席周三的交换活动。该官员表示，美国白俄罗斯事务特使约翰·科尔也将出席。该官员因未获授权公开表态而要求匿名。"
       },
       {
-       "en": "Piro began meeting with Saddam every morning with the doctor — then he would stay behind to talk. Eventually the two were spending five to seven hours together. Over the course of six months, Saddam came to feel so close to Piro that he wept at their last meeting.",
-       "zh": "皮罗开始每日上午与医生一起会见萨达姆——然后他会留下来谈话。最终，两人每天共度五到七个小时。在六个月的时间里，萨达姆与皮罗的关系变得如此亲近，以至于在他们的最后一次会面时他流下了眼泪。"
+       "en": "Ukrainian President Volodymyr Zelenskyy posted photos on X of newly released POWs on a packed bus, some raising clenched fists, others making V for victory signs.",
+       "zh": "乌克兰总统弗拉基米尔·泽连斯基在X上发布了新获释战俘的照片，他们挤在一辆巴士上，有些人高举握紧的拳头，另一些人则比出胜利手势。"
       },
       {
-       "en": "After the interrogation was complete, Piro returned to the United States, where he helped build the criminal case against Saddam: \"If anybody knew the horrific things that he did, it was absolutely me, because I had built the 637-page prosecutive report,\" he says. Saddam was executed by hanging on Dec. 30, 2006.",
-       "zh": "审讯结束后，皮罗返回美国，在那里他帮助建立针对萨达姆的刑事案件：“如果有人知道他所做的可怕事情，那一定是我，因为我曾编写了那份637页的起诉报告，”他说。萨达姆于2006年12月30日被绞刑处死。"
+       "en": "Many of the freed prisoners were given Ukrainian flags to wrap around their shoulders. A priest sprinkled holy water on some of them, and they shouted, \"Glory to Ukraine!\"",
+       "zh": "许多获释的囚犯被发了乌克兰国旗，披在肩上。一位神父向其中一些人洒圣水，他们高呼：“乌克兰万岁！”"
       },
       {
-       "en": "In his new book The Interrogation of Saddam Hussein: My Six Months Inside the Mind of a Tyrant, Piro paints an intimate portrait of a ruthless dictator who, he says, American policymakers misjudged. With a more nuanced understanding, Piro suggests the U.S. could have avoided mistakes that led to years of war and cost countless lives.",
-       "zh": "在他的新书《萨达姆·侯赛因的审讯：我在独裁者心灵中的六个月》中，皮罗描绘了一位冷酷独裁者的亲密画像，他表示，美国政策制定者误判了这位独裁者。皮罗认为，如果有更细致入微的理解，美国本可以避免导致多年战争并造成无数生命损失的错误。"
+       "en": "\"Among those released are people who are seriously ill or severely wounded. Some have been held in Russian captivity since 2022,\" Zelenskyy said in his message that thanked the United States for its mediation.",
+       "zh": "“获释人员中包括重病或重伤者。有些人自2022年以来就被俄罗斯关押。”泽连斯基在致辞中感谢美国从中斡旋。"
       }
      ],
      "vocab": [
       {
-       "w": "trial",
+       "w": "border",
        "pos": "n.",
-       "zh": "审判；试验",
-       "ex": "Saddam would eventually be put on trial by the Iraqi interim government, but first, the U.S.",
-       "forms": []
-      },
-      {
-       "w": "ruling",
-       "pos": "n.",
-       "zh": "裁决；裁定",
-       "ex": "Piro says when Saddam was ruling Iraq, he saw himself as \"the next great leader of the cradle of civilization,\" alongside historical figures like Babylonian kings Hammurabi or Nebuchadnezzar.",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "Piro says when Saddam was ruling Iraq, he saw himself as \"the next great leader of the cradle of civilization,\" alongside historical figures like Babylonian kings Hammurabi or Nebuchadnezzar.",
-       "forms": []
-      },
-      {
-       "w": "doctor",
-       "pos": "n.",
-       "zh": "医生",
-       "ex": "\"They had a doctor that was prepared to examine Saddam, but they didn't have anyone with the clearance to translate for the doctor,\" Piro says.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "This is your problem now.'\" Standing beside Saddam during his doctor's appointment opened the door to further conversation: \"A good interrogator projects two key traits, and those are empathy and competence,\" Piro says.",
-       "forms": []
-      },
-      {
-       "w": "health",
-       "pos": "n.",
-       "zh": "健康；卫生",
-       "ex": "\"While I was having that conversation with him, I was projecting empathy, true concern for his health and well-being.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "After the interrogation was complete, Piro returned to the United States, where he helped build the criminal case against Saddam: \"If anybody knew the horrific things that he did, it was absolutely me, because I had built the 637-page prosecutive report,\" he says.",
-       "forms": []
-      },
-      {
-       "w": "suggest",
-       "pos": "v.",
-       "zh": "表明；建议",
-       "ex": "With a more nuanced understanding, Piro suggests the U.S.",
+       "zh": "边境；边界",
+       "ex": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
        "forms": [
-        "suggests"
+        "borders"
        ]
       },
       {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "could have avoided mistakes that led to years of war and cost countless lives.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "trial",
-      "ruling",
-      "leader",
-      "doctor",
-      "problem"
-     ],
-     "keyVocab": [
-      "trial",
-      "ruling",
-      "leader",
-      "doctor",
-      "problem",
-      "health",
-      "report",
-      "suggest"
-     ]
-    },
-    {
-     "id": "2026-12-16-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "How a company with ties to Donald Trump Jr received millions in federal money",
-     "dek": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
-     "byline": "Vincent Acovino",
-     "dateLabel": "2026-12-16",
-     "words": 444,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-       "zh": "Vulcan Elements——一家稀土磁铁初创公司——最近从联邦政府获得了3500万美元，这一举动因其与唐纳德·特朗普 Jr. 的金融关联而引起了审查。"
-      },
-      {
-       "en": "A rare earth magnet startup called Vulcan Elements recently received $35 million from the federal government, and that move has gotten some extra attention because Donald Trump Jr. has financial ties to it. This is not the first time the Trump administration has directed federal money to companies linked to the president's family. ProPublica reporter Robert Faturechi has been reporting on many of those deals and joins us now to tell us more. Thanks for coming on to explain this.",
-       "zh": "一家名为Vulcan Elements的稀土磁铁初创公司最近从联邦政府获得了3500万美元的资金，这一举动引起了额外关注，因为唐纳德·特朗普小儿子与该公司有财务关系。这并不是特朗普政府第一次将联邦资金拨向与总统家族有关的公司。ProPublica记者罗伯特·法图雷奇一直在报道许多此类交易，他现在加入我们，向我们讲解更多情况。感谢你来为我们解释这一点。"
-      },
-      {
-       "en": "DETROW: So let's start with this particular deal. Let's start with Vulcan. Tell us what this company does and how Donald Trump Jr. is tied to it.",
-       "zh": "DETROW：那么让我们从这个具体交易开始。让我们从Vulcan公司开始。告诉我们这家公司是做什么的，以及唐纳德·特朗普 Jr. 与它有什么关联。"
-      },
-      {
-       "en": "FATURECHI: It's a rare earth magnet startup, and Donald Trump Jr.'s venture firm invested in it last year. It received a massive $620 million loan from the Pentagon. And what we learned through our reporting is that for that Pentagon loan, a top aid to the president actually intervened to initiate that loan.",
-       "zh": "FATURECHI：这是一家稀土磁铁初创公司，唐纳德·特朗普 Jr. 的风险投资公司去年对其进行了投资。它从五角大楼获得了一笔高达 6.2 亿美元的大额贷款。通过我们的报道了解到，为了获得这笔五角大楼贷款，总统的一位高级助手实际上介入并促成了这笔贷款。"
-      },
-      {
-       "en": "DETROW: Vulcan had won some smaller federal contracts before, when President Biden was in office. So walk us through why you thought this latest payment was worth reporting on and learning more about.",
-       "zh": "DETROW：在拜登总统任期内，Vulcan 曾赢得过一些较小的联邦合同。那么请你向我们说明，为什么你认为这笔最新的付款值得报道并进一步了解。"
-      },
-      {
-       "en": "FATURECHI: Yeah. You're right. It's not a company that has no experience with the federal government, but what we're talking about during the Biden era is on a vastly smaller scale. With the Pentagon loan, $620 million, that's one of the largest loans the Pentagon has ever made. And then with this Commerce deal, they were supposed to get 50 million. And the way these deals work with Commerce is you are supposed to meet certain milestones. For the first milestone, the company failed to meet the requirements and, nonetheless, it got a waiver, and it got the full payout. And an official who was involved in the deal, who spoke to us, said that they had never seen anything like that before, that this was one of a kind.",
-       "zh": "FATURECHI：是的，你说得对。这家公司并非没有与联邦政府打交道的经验，但我们在讨论拜登时期的情况时，规模要小得多。五角大楼贷款6.2亿美元，这是五角大楼有史以来发放的最大贷款之一。然后在商务部的这笔交易中，他们本应获得5000万美元。而这些与商务部的交易运作方式是，你必须达到某些里程碑。对于第一个里程碑，这家公司未能满足要求，但尽管如此，它还是获得了豁免，并得到了全额支付。一位参与此交易的官员在接受我们采访时表示，他们从未见过类似的情况，这完全是独一无二的。"
-      },
-      {
-       "en": "DETROW: Can you take a step back and just explain what the agreement is? Is Vulcan providing materials to the federal government? What is the actual agreement for?",
-       "zh": "DETROW：你能退一步来解释一下这个协议是什么吗？Vulcan是在向联邦政府提供材料吗？这个协议的实际内容是什么？"
-      },
-      {
-       "en": "FATURECHI: Rare earth minerals, critical minerals are crucial to the American military and to all sorts of consumer products, as well. But we rely on China, largely, to get these materials. So there was sort of a bipartisan realization that the U.S. needs to ensure that it has a supply chain that does not rely on China to get these materials.",
-       "zh": "FATURECHI：稀土矿物和关键矿物对美国军方以及各种消费产品都至关重要。但我们在很大程度上依赖中国来获取这些材料。因此，出现了一种跨党派的共识，即美国需要确保拥有一个不依赖中国来获取这些材料的供应链。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-       "forms": []
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-       "forms": []
-      },
-      {
-       "w": "financial",
-       "pos": "adj.",
-       "zh": "金融的；财务的",
-       "ex": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
-       "forms": []
-      },
-      {
-       "w": "startup",
-       "pos": "n.",
-       "zh": "初创公司",
-       "ex": "A rare earth magnet startup called Vulcan Elements recently received $35 million from the federal government, and that move has gotten some extra attention because Donald Trump Jr.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "This is not the first time the Trump administration has directed federal money to companies linked to the president's family.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "This is not the first time the Trump administration has directed federal money to companies linked to the president's family.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "ProPublica reporter Robert Faturechi has been reporting on many of those deals and joins us now to tell us more.",
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
        "forms": [
-        "reporting"
+        "expected"
        ]
       },
       {
-       "w": "explain",
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
+       "forms": []
+      },
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
+       "forms": [
+        "demands"
+       ]
+      },
+      {
+       "w": "accept",
        "pos": "v.",
-       "zh": "解释",
-       "ex": "Thanks for coming on to explain this.",
+       "zh": "接受",
+       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
+       "forms": [
+        "accepting"
+       ]
+      },
+      {
+       "w": "invasion",
+       "pos": "n.",
+       "zh": "入侵；侵略",
+       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
        "forms": []
       },
       {
-       "w": "venture",
+       "w": "strike",
        "pos": "n.",
-       "zh": "风险投资；冒险",
-       "ex": "FATURECHI: It's a rare earth magnet startup, and Donald Trump Jr.'s venture firm invested in it last year.",
+       "zh": "罢工；打击",
+       "ex": "A few hours after the exchange, a Russian strike on the Ukrainian capital killed five people and damaged a business center and some vehicles, authorities in Kyiv said.",
        "forms": []
       },
       {
-       "w": "president",
+       "w": "authority",
        "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "This is not the first time the Trump administration has directed federal money to companies linked to the president's family.",
+       "zh": "当局；权威机构",
+       "ex": "A few hours after the exchange, a Russian strike on the Ukrainian capital killed five people and damaged a business center and some vehicles, authorities in Kyiv said.",
+       "forms": [
+        "authorities"
+       ]
+      },
+      {
+       "w": "region",
+       "pos": "n.",
+       "zh": "地区；区域",
+       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
        "forms": []
       },
       {
        "w": "official",
        "pos": "n.",
        "zh": "官员；adj. 官方的",
-       "ex": "And an official who was involved in the deal, who spoke to us, said that they had never seen anything like that before, that this was one of a kind.",
+       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
        "forms": []
       },
       {
-       "w": "critical",
-       "pos": "adj.",
-       "zh": "关键的；批评的",
-       "ex": "FATURECHI: Rare earth minerals, critical minerals are crucial to the American military and to all sorts of consumer products, as well.",
+       "w": "news",
+       "pos": "n.",
+       "zh": "新闻",
+       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
+       "forms": []
+      },
+      {
+       "w": "agency",
+       "pos": "n.",
+       "zh": "机构；代理",
+       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
        "forms": []
       }
      ],
      "homeWords": [
-      "million",
-      "federal",
-      "financial",
-      "startup",
-      "administration"
+      "border",
+      "expect",
+      "conflict",
+      "demand",
+      "accept"
      ],
      "keyVocab": [
-      "million",
-      "federal",
-      "financial",
-      "startup",
-      "administration",
-      "family",
-      "report",
-      "explain"
+      "border",
+      "expect",
+      "conflict",
+      "demand",
+      "accept",
+      "invasion",
+      "strike",
+      "authority"
+     ]
+    },
+    {
+     "id": "2026-12-16-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "BBC lawyers to question Trump under oath next month in defamation case",
+     "dek": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+     "byline": "David Folkenflik",
+     "dateLabel": "2026-12-16",
+     "words": 537,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan. 6 siege of the U.S Capitol.",
+       "zh": "作为针对英国广播公司（BBC）的一部关于1月6日美国国会大厦被围攻的纪录片的100亿美元诽谤诉讼的一部分，特朗普总统将于1月19日和20日两天在宣誓后回答问题，总时长为7个小时。"
+      },
+      {
+       "en": "While he has testified in lawsuits numerous times, it would be the first time Trump has been deposed for any litigation while serving in office.",
+       "zh": "虽然他曾多次在诉讼中作证，但这将是特朗普在任职期间首次因任何诉讼而被取证。"
+      },
+      {
+       "en": "Trump backed out of a deposition in the case scheduled for October. His legal team argued the burdens of his job and security needs required the court to allow him great latitude in scheduling it. As the BBC's counsel, Charles Tobin, noted in court, Trump spent that day campaigning for Republican candidates in Georgia.",
+       "zh": "特朗普退出了原定于10月进行的该案证词作证。他的法律团队辩称，他的工作负担和安保需求要求法院在安排作证时间方面给予他很大的灵活性。正如BBC的律师查尔斯·托宾在法庭上指出的那样，特朗普当天在佐治亚州为共和党候选人竞选造势。"
+      },
+      {
+       "en": "The two sides only reached an agreement on the date after the presiding judge in the case, U.S. District Judge Jeffrey T. Kuntz, warned the president's attorneys that he could face legal sanctions, even the potential dismissal of his lawsuit, should he not agree to a date. Judge Kuntz had set January 22 as the deadline for Trump to give evidence. He included the dates of the deposition in an order filed Tuesday after a brief court hearing on the logistics.",
+       "zh": "直到该案的主审法官、美国地方法官杰弗里·T·昆茨警告总统的律师，如果他不就日期达成一致，就可能面临法律制裁，甚至可能导致其诉讼被驳回，双方才就日期达成了一致。昆茨法官将1月22日定为特朗普提供证据的截止日期。在周二举行的简短庭审结束后，他在提交的一份命令中列出了作证的日期。"
+      },
+      {
+       "en": "Trump has sued news outlets repeatedly over the years. Since launching his second bid for the presidency, he has filed suit against ABC, CBS, the New York Times, the Wall Street Journal, the Des Moines Register and the BBC. (ABC and CBS, whose corporate parents would have significant business matters before federal regulators, settled their lawsuits; the suits against the Journal and the Des Moines Register have been dismissed. The case against the New York Times, like that against the BBC, is ongoing.)",
+       "zh": "多年来，特朗普曾多次起诉新闻媒体。自第二次竞选总统以来，他已对ABC、CBS、《纽约时报》、《华尔街日报》、《得梅因纪事报》和BBC提起诉讼。（ABC和CBS的母公司在联邦监管机构有重大业务事项，它们已和解了相关诉讼；针对《华尔街日报》和《得梅因纪事报》的诉讼已被驳回。）针对《纽约时报》的诉讼，与针对英国广播公司的诉讼一样，仍在进行中。）"
+      },
+      {
+       "en": "In his lawsuit against the BBC, the president took issue with the British public broadcaster's Panorama program. It aired a documentary that compressed two sequences 54 minutes apart in the Jan. 6, 2021 speech he gave on the Capitol lawn shortly before some of his supporters laid siege to the U.S. Congress. Trump's lawyers said the compression of separate remarks in which he told a rally, \"we're going to walk down to the Capitol\" and urged them to \"fight like hell\" unfairly left the impression he was inciting violence.",
+       "zh": "在对英国广播公司（BBC）提起的诉讼中，这位总统对这家英国公共广播机构的《全景》（Panorama）节目提出异议。该节目播出了一部纪录片，将他在2021年1月6日于国会大厦草坪上发表的演讲中相隔54分钟的两段内容剪辑在一起。当时，他的部分支持者即将包围美国国会。特朗普的律师表示，将他在集会上所说的“我们将步行前往国会大厦”和敦促支持者“拼命战斗”的言论分开压缩，不公平地给人留下他煽动暴力的印象。"
+      },
+      {
+       "en": "The stakes are high for both sides. Trump has withdrawn his initial claims in the lawsuit that his business interests were harmed. Yet given his allegation of reputational harm, BBC lawyers will be able to ask about how membership levels and rates at Trump's private Mar-a-Lago club in Florida have been affected by the documentary. And they will be able to ask him — under oath — about his actions and intentions on Jan. 6. Assuming the deposition takes place, it will be his first time answering questions about the events of that day under oath.",
+       "zh": "双方都面临着巨大的风险。特朗普已撤回他在诉讼中最初提出的关于其商业利益受到损害的主张。然而，鉴于他声称声誉受到损害，BBC的律师将能够询问这部纪录片对特朗普位于佛罗里达州的私人海湖庄园俱乐部的会员人数和会费有何影响。他们还将能够要求他在宣誓后就其1月6日的行为和意图作答。假设作证确实进行，这将是他第一次在宣誓后回答有关当天事件的问题。"
+      },
+      {
+       "en": "The BBC defamed Trump by \"intentionally, maliciously, and deceptively doctoring his speech in a brazen attempt to interfere in the 2024 Presidential Election,\" the president's legal team said in a written statement shared with NPR on Tuesday. \"President Trump's powerhouse lawsuit is holding the BBC accountable for its defamation and reckless election interference just as he has held other fake news mainstream media responsible for their wrongdoing.\"",
+       "zh": "总统的法律团队周二在与NPR分享的一份书面声明中表示，BBC通过“蓄意、恶意和欺骗性地篡改特朗普的讲话，公然企图干涉2024年总统选举”，从而诽谤了特朗普。“特朗普总统提起的强有力的诉讼要求BBC对其诽谤和鲁莽的选举干预行为负责，正如他要求其他假新闻主流媒体对其不当行为负责一样。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
+       "forms": []
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
+       "forms": []
+      },
+      {
+       "w": "lawsuit",
+       "pos": "n.",
+       "zh": "诉讼",
+       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
+       "forms": [
+        "lawsuits"
+       ]
+      },
+      {
+       "w": "documentary",
+       "pos": "n.",
+       "zh": "纪录片",
+       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
+       "forms": []
+      },
+      {
+       "w": "argue",
+       "pos": "v.",
+       "zh": "主张；争论",
+       "ex": "His legal team argued the burdens of his job and security needs required the court to allow him great latitude in scheduling it.",
+       "forms": [
+        "argued"
+       ]
+      },
+      {
+       "w": "court",
+       "pos": "n.",
+       "zh": "法院；法庭",
+       "ex": "His legal team argued the burdens of his job and security needs required the court to allow him great latitude in scheduling it.",
+       "forms": []
+      },
+      {
+       "w": "campaign",
+       "pos": "n.",
+       "zh": "竞选；运动",
+       "ex": "As the BBC's counsel, Charles Tobin, noted in court, Trump spent that day campaigning for Republican candidates in Georgia.",
+       "forms": [
+        "campaigning"
+       ]
+      },
+      {
+       "w": "candidate",
+       "pos": "n.",
+       "zh": "候选人",
+       "ex": "As the BBC's counsel, Charles Tobin, noted in court, Trump spent that day campaigning for Republican candidates in Georgia.",
+       "forms": [
+        "candidates"
+       ]
+      },
+      {
+       "w": "judge",
+       "pos": "n.",
+       "zh": "法官",
+       "ex": "The two sides only reached an agreement on the date after the presiding judge in the case, U.S.",
+       "forms": []
+      },
+      {
+       "w": "warn",
+       "pos": "v.",
+       "zh": "警告",
+       "ex": "Kuntz, warned the president's attorneys that he could face legal sanctions, even the potential dismissal of his lawsuit, should he not agree to a date.",
+       "forms": [
+        "warned"
+       ]
+      },
+      {
+       "w": "sanction",
+       "pos": "n.",
+       "zh": "制裁",
+       "ex": "Kuntz, warned the president's attorneys that he could face legal sanctions, even the potential dismissal of his lawsuit, should he not agree to a date.",
+       "forms": [
+        "sanctions"
+       ]
+      },
+      {
+       "w": "evidence",
+       "pos": "n.",
+       "zh": "证据",
+       "ex": "Judge Kuntz had set January 22 as the deadline for Trump to give evidence.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "president",
+      "billion",
+      "lawsuit",
+      "documentary",
+      "argue"
+     ],
+     "keyVocab": [
+      "president",
+      "billion",
+      "lawsuit",
+      "documentary",
+      "argue",
+      "court",
+      "campaign",
+      "candidate"
      ]
     },
     {
@@ -308,35 +347,35 @@
      "paragraphs": [
       {
        "en": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "zh": "随着华盛顿今年加大对先进英伟达人工智能芯片流动的审查，硅谷服务器制造商超级微电脑大幅增加了游说支出，聘请了首都一些最有影响力的公司来就包括出口管制在内的政策进行游说。"
+       "zh": "随着华盛顿今年加大了对先进Nvidia人工智能芯片流动的审查力度，硅谷服务器制造商Super Micro Computer大幅增加了游说支出，聘请了首都一些最有影响力的公司来游说包括出口管制在内的政策。"
       },
       {
        "en": "The San Jose, Calif.-based server maker, some of whose former executives were indicted last week for conspiring to smuggle servers equipped with banned Nvidia chips to China, spent about $1.9 million lobbying in the first nine months of 2026, up from about $10,000 it spent all of last year, according to lobbying disclosures NPR reviewed.",
-       "zh": "根据 NPR 审阅的游说披露，总部位于加利福尼亚州圣何塞的服务器制造商，其一些前高管上周因密谋将配备禁用 Nvidia 芯片的服务器走私到中国而被起诉，在2026年前九个月的游说支出约为190万美元，而去年全年仅支出约1万美元。"
+       "zh": "根据NPR查阅的游说披露信息，这家总部位于加州圣何塞的服务器制造商在2024年前九个月的游说支出约为190万美元，而去年全年的支出约为1万美元。该公司的一些前高管上周因涉嫌合谋向中国走私配备被禁英伟达芯片的服务器而被起诉。"
       },
       {
        "en": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
-       "zh": "其第一季度披露显示，公司对出口管制、人工智能和 AI 服务器问题感兴趣，并且游说工作主要集中在国会。"
+       "zh": "其第一季度披露的信息显示，该公司对出口管制、人工智能和人工智能服务器等问题很感兴趣，游说工作主要针对国会。"
       },
       {
        "en": "Around half of its spending, or $820,000 was spent hiring some of Washington's most influential players, Ballard Partners and Invariant LLC, for advocacy Ballard described as relating to \"AI data center infrastructure policy and export control regulations affecting advanced computing hardware,\" according to the filings.",
-       "zh": "其支出中约有一半，即82万美元，用于雇佣华盛顿一些最具影响力的参与者——Ballard Partners和Invariant LLC——进行倡导。据备案文件，Ballard描述这些倡导与“人工智能数据中心基础设施政策以及影响先进计算硬件的出口管制法规”相关。"
+       "zh": "根据备案文件，该公司约一半的支出，即82万美元，用于聘请华盛顿一些最有影响力的游说公司，即Ballard Partners和Invariant LLC，进行游说。Ballard将游说内容描述为“与人工智能数据中心基础设施政策和影响先进计算硬件的出口管制条例有关”。"
       },
       {
        "en": "It is unclear from the filings, however, whether the company's lobbying activities also concerned the investigations into alleged illegal smuggling of Nvidia-powered servers to China. Super Micro said in a statement to NPR that the company recognized its responsibility to safeguard U.S. technology, intellectual property and innovation to ensure America maintains its competitive edge in AI.",
-       "zh": "然而，从提交的文件中尚不清楚，该公司的游说活动是否也涉及对涉嫌将搭载英伟达芯片的服务器非法走私到中国的调查。Super Micro在向NPR发表的一份声明中表示，公司认识到自己有责任保护美国的技术、知识产权和创新，以确保美国在人工智能领域保持竞争优势。"
+       "zh": "然而，从备案文件中尚不清楚该公司的游说活动是否也涉及对涉嫌非法向中国走私英伟达驱动服务器的调查。超微在给NPR的一份声明中表示，公司认识到自己有责任保护美国的技术、知识产权和创新，以确保美国在人工智能领域保持竞争优势。"
       },
       {
        "en": "The company's dramatic hike in lobbying in the first three quarters of the year — a 190-fold increase from the whole of last year — comes as lawmakers intensified scrutiny over its handling of AI servers containing advanced chips made by Nvidia, its longtime business partner.",
-       "zh": "该公司在今年前三个季度大幅增加游说活动——较去年全年增长了190倍——正值立法者加大对其处理包含长期业务合作伙伴英伟达制造的先进芯片的人工智能服务器的审查之际。"
+       "zh": "该公司在前三季度游说活动大幅增加——比去年全年的游说活动增加了190倍——正值立法者加强对其处理含有长期业务合作伙伴英伟达制造的先进芯片的AI服务器的审查之际。"
       },
       {
        "en": "In an expanded indictment unsealed last Tuesday, the Department of Justice (DOJ) charged Chinese businessman Shuwei Shao alongside previously indicted former Super Micro board member Yih-Shyan Liaw and former Taiwan office general manager Ruei-Tsang Chang with conspiring to smuggle servers containing Nvidia's top-end chips into China.",
-       "zh": "在上周二公布的一份扩展起诉书中，司法部（DOJ）指控中国商人邵书伟与此前被起诉的前Super Micro董事会成员廖一贤以及前台湾办事处总经理张瑞藏，共同密谋将含有英伟达顶级芯片的服务器走私到中国。"
+       "zh": "在美国司法部（DOJ）上周二公布的一份扩大起诉书中，中国商人邵书伟与此前已被起诉的前Super Micro董事会成员廖宜贤和前台湾办事处总经理张瑞昌一同被指控合谋将含有Nvidia高端芯片的服务器走私到中国。"
       },
       {
        "en": "Liaw, a U.S. citizen, has pleaded not guilty and is awaiting trial. Chang and Shao are not in U.S. custody and remain fugitives, according to the DOJ.",
-       "zh": "根据美国司法部，作为美国公民的Liaw已认罪不成立，并正在等待审判。Chang和Shao不在美国拘留中，仍然是逃犯。"
+       "zh": "美国公民廖健能已不认罪，目前正在等待审判。据美国司法部称，张和邵未被美国羁押，仍属在逃人员。"
       }
      ],
      "vocab": [
@@ -472,35 +511,35 @@
      "paragraphs": [
       {
        "en": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-       "zh": "里约热内卢——巴西最有影响力的土著领袖拉奥尼·梅图克奇雷酋长去世，享年约94岁。"
+       "zh": "里约热内卢——巴西最具影响力的原住民领袖拉奥尼·梅图克蒂雷酋长去世，享年约94岁。"
       },
       {
        "en": "For decades, Raoni fought to protect his people — the Kayapó, or Mẽbêngôkre. He fought to protect the Amazon rainforest and Indigenous rights, too. Over the years, he became one of the world's best-known environmental advocates.",
-       "zh": "几十年来，Raoni一直在为保护他的人民——Kayapó人，或称Mẽbêngôkre人——而奋斗。他也为保护亚马逊雨林和原住民权利而奋斗。多年来，他成为了世界上最知名的环境保护倡导者之一。"
+       "zh": "几十年来，拉奥尼一直在为保护他的族人——卡亚波人（又称Mẽbêngôkre人）而奋斗。他还为保护亚马逊雨林和原住民权利而奋斗。多年来，他成为了世界上最知名的环保人士之一。"
       },
       {
        "en": "His distinctive appearance — marked by the traditional wooden botoque lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.",
-       "zh": "他独特的外貌——以传统的木制唇盘和黄色羽毛头饰为标志——使他成为土著抵抗和雨林保护的即刻可识别的象征。"
+       "zh": "他独特的形象——以传统的木制唇盘（botoque）和黄色羽毛头饰为标志——使他成为土著抵抗和雨林保护的即时辨识性象征。"
       },
       {
        "en": "Raoni was born in a Kayapó village in Brazil's Mato Grosso state, in the Xingu River basin, in the 1930s; the exact year remains uncertain. His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region. The brothers had been tasked with mapping parts of central Brazil that were still largely uncharted, and their expedition brought them into contact with Indigenous nations living along the river.",
-       "zh": "Raoni 出生在巴西马托格罗索州的一个 Kayapó 村庄，位于辛古河流域，大约在 1930 年代；确切的年份仍不确定。他与非土著人的首次接触大约是在二十年后，当时由传奇的维拉斯-博阿斯兄弟领导的探险队抵达了辛古地区。兄弟二人被指派绘制巴西中部仍大部分未被绘制的地区，他们的探险使他们与居住在河流沿岸的土著民族建立了联系。"
+       "zh": "劳尼于20世纪30年代出生在巴西马托格罗索州辛古河流域的一个卡亚波村庄，具体年份尚不确定。大约二十年后，他第一次与非原住民接触，当时由传奇的维拉斯-博阿斯兄弟（Villas-Bôas brothers）率领的探险队抵达了辛古地区。这两兄弟的任务是绘制巴西中部部分地区的地图，这些地区仍有很大一部分未被勘探，他们的探险使他们与居住在河畔的土著民族有了接触。"
       },
       {
        "en": "It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.",
-       "zh": "就在那时，他学会了葡萄牙语，与巴西领导人建立了关系，并开始了将定义他遗产的终身事业。"
+       "zh": "正是在那时，他学会了葡萄牙语，与巴西领导人建立了关系，并开启了他毕生致力于的运动，而这项运动将成为他留下的宝贵遗产。"
       },
       {
        "en": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land. \"Our ancestors got here first. You came later, and took all our riches,\" he said.",
-       "zh": "2021年，在成为国际自然保护联盟荣誉会员后，拉奥尼谈到了土著人民与土地的历史联系。他说：“我们的祖先先来到这里。你们后来才来，并夺走了我们所有的财富。”"
+       "zh": "2021年，在成为国际自然保护联盟名誉成员后，拉奥尼谈到了原住民与这片土地的历史渊源。“我们的祖先先来到这里。你们后来才来，却夺走了我们所有的财富。”他说。"
       },
       {
        "en": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\"",
-       "zh": "他还警告说森林砍伐的后果，他说：“你们破坏森林，这对我们土著人是不利的。”"
+       "zh": "他还警告人们森林砍伐的后果，他说：“你们破坏森林，这对我们土著人来说很糟糕。”"
       },
       {
        "en": "Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha. The English-language version, narrated by actor Marlon Brando, was nominated for an Oscar and introduced global audiences to the Kayapó people and their struggle to defend their ancestral territory against land grabs, poaching and illegal logging.",
-       "zh": "拉奥尼第一次获得国际声誉是在1978年的纪录片《拉奥尼》中，该片由让-皮埃尔·迪蒂勒和路易斯·卡洛斯·萨尔丹哈导演。英语版本由演员马龙·白兰度旁白，曾获得奥斯卡提名，并向全球观众介绍了卡亚波人及其为保护祖传土地免受土地掠夺、盗猎和非法伐木而进行的斗争。"
+       "zh": "1978年，由让-皮埃尔·杜蒂约（Jean-Pierre Dutilleux）和路易斯·卡洛斯·萨尔达尼亚（Luiz Carlos Saldanha）执导的纪录片《拉奥尼》（Raoni）上映，拉奥尼由此首次在国际上崭露头角。这部纪录片的英文版由演员马龙·白兰度（Marlon Brando）担任旁白，曾获得奥斯卡提名，向全球观众介绍了卡亚波人及其为捍卫祖先领土、抵制土地掠夺、偷猎和非法采伐而进行的斗争。"
       }
      ],
      "vocab": [
@@ -619,149 +658,91 @@
      "id": "2026-12-16-culture",
      "section": "Culture",
      "sectionZh": "文化",
-     "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
-     "dek": "(RNS) — Like many congregations, The Fort Bend Church in Sugar Land, Texas, celebrates the Christmas season with a children's choir telling the story of the birth of Jesus — with songs about…",
+     "title": "In 'Rabbit Rabbit,' what if a woman is her own happily ever after?",
+     "dek": "Jennifer E. Smith's new novel Rabbit Rabbit is a heartfelt story about a woman who's reached her late 30s and is deciding what comes next.",
      "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
-     "byline": "Bob Smietana",
+     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6019645/rabbit-rabbit-will-she-be-her-own-happily-ever-after",
+     "byline": "Ailsa Chang",
      "dateLabel": "2026-12-16",
-     "words": 252,
+     "words": 475,
      "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
+     "level": "C1",
+     "levelEn": "Advanced",
      "paragraphs": [
       {
-       "en": "(RNS) — Like many congregations, The Fort Bend Church in Sugar Land, Texas, celebrates the Christmas season with a children's choir telling the story of the birth of Jesus — with songs about angels, shepherds and a baby born in a manger.",
-       "zh": "(RNS) —— 像许多教会一样，位于德克萨斯州糖城的福特本德教会通过儿童合唱团讲述耶稣诞生的故事来庆祝圣诞节——合唱歌曲内容包括天使、牧羊人以及在马槽里出生的婴儿。"
+       "en": "Jennifer E. Smith's new novel Rabbit Rabbit is a heartfelt story about a woman who's reached her late 30s and is deciding what comes next.",
+       "zh": "詹妮弗·E·史密斯的新小说《Rabbit Rabbit》讲述了一位即将步入40岁的女性思考接下来的人生该如何度过的心路历程。"
       },
       {
-       "en": "The church's service on Sunday also included a seldom-told part of the Christmas story, in comments by Texas Senator-elect James Talarico.",
-       "zh": "教堂在星期日的礼拜中还包括了圣诞故事中很少被讲述的部分，由德克萨斯当选参议员詹姆斯·塔拉里科在评论中提到。"
+       "en": "When you feel that your life is full and is in balance, it might feel destabilizing if new joy enters it, right? Which is where the main character in the new novel \"Rabbit Rabbit\" finds herself. Billie has the love of best friends, the love of her grandmother who raised her, the love in her work as a film editor. And in this rich, full life, she decides that she is ready to have a child on her own. But hold up. This is a romance novel. So enter the tall, dashing Scotsman named Arthur, who threatens to upend this plan, this whole homeostasis because he is so kind, so smart, so emotionally available, so seemingly perfect, except for the fact that Arthur does not want kids. And so Billie has a choice to make, which sets up the tension in this love story written by Jennifer E. Smith, who joins us now. Welcome.",
+       "zh": "当你觉得自己的生活充实而平衡时，如果新的喜悦闯入其中，可能会让人感到不安，对吧？这就是新小说《Rabbit Rabbit》中主人公所处的情境。比莉有挚友的爱，有抚养她的祖母的爱，还有她作为电影剪辑师的工作所带来的爱。在这丰富而充实的生活中，她决定自己已经准备好独自生一个孩子。不过等等，这是一部爱情小说。这时，一个名叫Arthur的高大英俊的苏格兰人出现了，他有可能会颠覆这个计划，打破整个平衡，因为他非常善良、非常聪明、非常善于表达情感，看起来非常完美，唯一的问题是Arthur不想有孩子。因此，Billie必须做出选择，这也为Jennifer E. Smith撰写的这个爱情故事埋下了伏笔。Jennifer E. Smith现在将加入我们的节目。欢迎。"
       },
       {
-       "en": "\"The Christmas story doesn't start out as a happy story,\" Talarico told worshippers at The Fort Bend Church, according to a video of Sunday's service. \"Baby Jesus was hunted by King Herod.\"",
-       "zh": "塔拉里科在据周日礼拜视频显示的福特本德教会向敬拜者表示：“圣诞故事一开始并不是一个快乐的故事，婴儿耶稣被希律王追捕。”"
+       "en": "CHANG: Well, thank you for being here at NPR West, Jennifer. So by the time Billie and Arthur meet, let me just ask you, they've had a lot of practice - right? - being on their own, living these full, independent, busy lives. And so meeting each other kind of throws each of them off balance. Can you talk about why?",
+       "zh": "CHANG：Jennifer，感谢您来到NPR West。我想问你，到比利和亚瑟相遇时，他们已经有很多经验了，对吧？他们一直独自生活，过着充实、独立、忙碌的生活。因此，彼此的相遇在某种程度上使他们失去了平衡。你能谈谈为什么吗？"
       },
       {
-       "en": "Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
-       "zh": "塔拉里科指的是《新约·马太福音》中的一段经文，该经文讲述了希律王的镇压行动，他将基督婴孩视为威胁，命令他的士兵杀害幼男孩以消除竞争对手。"
+       "en": "SMITH: Yes, I think you nailed it, which is that Billie has this really happy, full life filled with friends and travel and a job she loves and adventure. And Arthur, too, has his passions and his family and his, you know, own concerns. And they both are not necessarily looking for somebody. And I think, as you said, that can throw anybody off balance.",
+       "zh": "史密斯：是的，我想你答对了，那就是比莉过着非常幸福、充实的生活，身边有朋友，可以到处旅行，有一份她热爱的工作，还有各种冒险。亚瑟也有自己的爱好、家人和，你知道的，自己的烦心事。他们俩都不一定在寻找伴侣。正如你所说，我认为这会让任何人失去平衡。"
       },
       {
-       "en": "In response, an angel told Joseph and Mary to take the baby and run for their lives, all the way to Egypt, according to the biblical text.",
-       "zh": "根据圣经的记载，天使告诉约瑟和马利亚带着婴儿逃命，一直跑到埃及去。"
+       "en": "SMITH: It's sort of like a life being like, wait, not so fast. You thought you were OK, and you thought you were doing well, and here's this curveball.",
+       "zh": "SMITH：这有点像人生在说，等等，别这么快。你以为自己没事，你以为自己做得很好，结果却来了这么一个意外。"
       },
       {
-       "en": "\"Mary and Joseph were refugees,\" Talarico told worshippers, echoing a perspective that popes and mainline Protestant pastors have held for years. \"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work.\"",
-       "zh": "塔拉里科告诉信徒们：“玛丽和约瑟是难民，”这一观点多年来一直为教皇和主流新教牧师所持。“如果圣家今天来到美国，约瑟在上班的路上就会被移民和海关执法局抓走。”"
+       "en": "CHANG: And it's here I'm going to confess, Jennifer, I struggled with the premise, as a woman who has chosen not to have kids, who's looking for a partner that might fit that life, because you lay out this choice in this plot. It's the perfect guy versus the life that Billie wants for herself. But I feel like someone can't be the perfect guy if he's not aligned with the things that are most important to that person, right?",
+       "zh": "CHANG：Jennifer，我得坦白，我对于这个前提感到困惑。作为一个选择不生育的女性，我正在寻找一个可能适合这种生活的伴侣，因为你在这个情节中设定了这样的选择。这是完美男人与Billie为自己想要的生活之间的冲突。但我感觉，如果一个男人与一个女人最重要的东西不一致，那他就不能成为完美的男人，对吧？"
       },
       {
-       "en": "\"Comparing the Holy Family to criminal illegal aliens is certainly a choice,\" said a post on X from ICE on Sunday, referencing Talarico's comment.",
-       "zh": "“将圣家族与犯罪非法移民相比，当然是一种选择，”ICE周日在X上的一条帖子中提到，引用了塔拉里科的评论。"
+       "en": "SMITH: I actually agree with that, and I think that there's this trope of right person wrong time. And I think it's an interesting question. Can somebody actually be the right person if they have this kind of big difference of opinion between them?",
+       "zh": "SMITH：我其实同意这一点，而且我认为存在“对的人，错的时间”这种说法。我认为这是一个很有意思的问题。如果两个人之间存在这种巨大的意见分歧，他们真的能成为彼此的“对的人”吗？"
       },
       {
-       "en": "According to the United Nations refugee agency, a refugee is someone \"forced to flee his or her country because of persecution, war or violence.\"",
-       "zh": "根据联合国难民署的定义，难民是指“因迫害、战争或暴力被迫逃离自己国家的人。”"
+       "en": "SMITH: I mean, not to mention that Billie and Arthur live really far away from each other.",
+       "zh": "史密斯：我的意思是，更不用说比莉和亚瑟住得离对方很远。"
       }
      ],
      "vocab": [
       {
-       "w": "land",
+       "w": "film",
        "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "(RNS) — Like many congregations, The Fort Bend Church in Sugar Land, Texas, celebrates the Christmas season with a children's choir telling the story of the birth of Jesus — with songs about angels, shepherds and a baby born in a manger.",
+       "zh": "电影；影片",
+       "ex": "Billie has the love of best friends, the love of her grandmother who raised her, the love in her work as a film editor.",
        "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "The church's service on Sunday also included a seldom-told part of the Christmas story, in comments by Texas Senator-elect James Talarico.",
-       "forms": []
-      },
-      {
-       "w": "comment",
-       "pos": "n.",
-       "zh": "评论；意见",
-       "ex": "The church's service on Sunday also included a seldom-told part of the Christmas story, in comments by Texas Senator-elect James Talarico.",
-       "forms": [
-        "comments"
-       ]
       },
       {
        "w": "child",
        "pos": "n.",
        "zh": "儿童；孩子",
-       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "ex": "And in this rich, full life, she decides that she is ready to have a child on her own.",
        "forms": []
       },
       {
-       "w": "threat",
+       "w": "tension",
        "pos": "n.",
-       "zh": "威胁",
-       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
+       "zh": "紧张局势；张力",
+       "ex": "And so Billie has a choice to make, which sets up the tension in this love story written by Jennifer E.",
        "forms": []
-      },
-      {
-       "w": "troops",
-       "pos": "n.",
-       "zh": "部队；军队",
-       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
-       "forms": []
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
-       "forms": []
-      },
-      {
-       "w": "rival",
-       "pos": "v.",
-       "zh": "与……竞争；媲美",
-       "ex": "\"Baby Jesus was hunted by King Herod.\" Talarico was referring to a passage in the New Testament book of Matthew, which tells of a crackdown by King Herod, who saw the Christ child as a threat and ordered his troops to kill young boys to eliminate his rival.",
-       "forms": []
-      },
-      {
-       "w": "refugee",
-       "pos": "n.",
-       "zh": "难民",
-       "ex": "\"Mary and Joseph were refugees,\" Talarico told worshippers, echoing a perspective that popes and mainline Protestant pastors have held for years.",
-       "forms": [
-        "refugees"
-       ]
       },
       {
        "w": "family",
        "pos": "n.",
        "zh": "家庭",
-       "ex": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work.\" \"Comparing the Holy Family to criminal illegal aliens is certainly a choice,\" said a post on X from ICE on Sunday, referencing Talarico's comment.",
-       "forms": []
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "According to the United Nations refugee agency, a refugee is someone \"forced to flee his or her country because of persecution, war or violence.\"",
+       "ex": "And Arthur, too, has his passions and his family and his, you know, own concerns.",
        "forms": []
       }
      ],
      "homeWords": [
-      "land",
-      "service",
-      "comment",
+      "film",
       "child",
-      "threat"
+      "tension",
+      "family"
      ],
      "keyVocab": [
-      "land",
-      "service",
-      "comment",
+      "film",
       "child",
-      "threat",
-      "troops",
-      "young",
-      "rival"
+      "tension",
+      "family"
      ]
     }
    ]
