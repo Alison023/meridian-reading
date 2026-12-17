@@ -1,6 +1,827 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-16T11:55:28.809596+00:00",
+ "updated": "2026-12-17T06:17:45.290927+00:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "articles": [
+    {
+     "id": "2026-12-17-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+     "dek": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+     "byline": "Eyder Peralta",
+     "dateLabel": "2026-12-17",
+     "words": 491,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+       "zh": "古巴在美方政治压力和军事威胁日益增加的情况下，进行了一项重大的政府特赦行动，赦免了包括政治拘留者在内的700多名囚犯"
+      },
+      {
+       "en": "Now to news out of Cuba, which has agreed to free more than 700 prisoners. The Cuban government says it's an overture to the Vatican, which had advocated for the freeing of political prisoners. But it is also being widely interpreted as an overture to Washington, which has been ratcheting up its measures and rhetoric against Havana. NPR's Eyder Peralta was just in Cuba and joins us now from his base in Mexico City. Hey, Eyder.",
+       "zh": "现在来看来自古巴的新闻，古巴已同意释放700多名囚犯。古巴政府称这是对梵蒂冈的一种示好，梵蒂冈曾倡导释放政治犯。但这一举措也被广泛解读为对华盛顿的示好，后者一直在加强对哈瓦那的措施和言辞。NPR的艾德·佩拉尔塔刚刚在古巴，他现在从墨西哥城的基地与我们连线。嗨，艾德。"
+      },
+      {
+       "en": "DETROW: So over the past week, the Trump administration had faced increasing questions about whether they are planning a military intervention in Cuba, right? Our own Tom Bowman is now reporting that the U.S. will send a couple of hundred troops to the U.S. base in Guantanamo. What should we make of all of this?",
+       "zh": "DETROW：所以在过去的一周里，特朗普政府面临越来越多关于他们是否计划对古巴进行军事干预的问题，对吧？我们自己的汤姆·鲍曼现在报道称，美国将派遣几百名士兵前往关塔那摩的美军基地。我们应该如何看待这一切呢？"
+      },
+      {
+       "en": "PERALTA: So the troops are there for training. But this is clearly an escalation. I mean, remember, when the year started, U.S. put up a de facto oil blockade on Cuba. And then, every few weeks or so, the U.S. has been announcing new economic sanctions against the leadership in Cuba. And the effects of that have been devastating. They've starved the government of money, so it can no longer provide the social services that it once did. And people in Cuba are literally living in darkness because the government doesn't have the oil it needs to run its power plants. People are scrounging for food and medicine.",
+       "zh": "佩拉尔塔：所以这些部队在那里是为了训练。但这显然是一种升级。我的意思是，记得今年年初，美国对古巴实施了事实上是石油封锁。然后，每隔几周，美国就宣布对古巴领导层施加新的经济制裁。这些制裁的影响是毁灭性的。它们让政府缺乏资金，因此无法再提供曾经提供的社会服务。古巴人民实际上生活在黑暗中，因为政府没有运行发电厂所需的石油。人们正在到处寻找食物和药品。"
+      },
+      {
+       "en": "DETROW: And fair to say, this time last year, we were hearing similar things about Venezuela. We know what happened there. You're hearing those same echoes, right?",
+       "zh": "DETROW：可以公平地说，去年这个时候，我们也听到过关于委内瑞拉的类似情况。我们知道那里的情况如何。你现在听到的那些回声，是吧？"
+      },
+      {
+       "en": "PERALTA: Oh, yeah. I mean, and that's exactly what the Trump administration wants us to hear. CIA Director John Ratcliffe recently said publicly that the same people who worked on the ouster of President Nicolas Maduro were, quote, \"very much focused on the Cuba problem.\" And we're seeing the same sort of escalatory language coming from President Trump. But right before the Venezuela operation took place, we saw a huge buildup of military hardware in the Caribbean. And Trump issued direct warnings to Maduro. And that's not quite what we're hearing with Cuba.",
+       "zh": "佩拉尔塔：哦，是的。我的意思是，这正是特朗普政府希望我们听到的。中央情报局局长约翰·拉特克里夫最近公开表示，那些参与推翻尼古拉斯·马杜罗总统的人，引用来说，‘非常关注古巴问题。’我们也看到特朗普总统使用了同样类型的升级语言。但就在委内瑞拉行动发生之前，我们看到加勒比地区的军事装备大量集结。特朗普还向马杜罗发出了直接警告。这与我们目前听到的关于古巴的情况不太一样。"
+      },
+      {
+       "en": "Yesterday, Trump was asked about it. He threw the question to Secretary of State Marco Rubio, who said, look, Cuba is going to be a process, not a, quote, \"singular event.\" And he said there needed to be economic reform. And he left open the door to talking with the Cuban government.",
+       "zh": "昨天，特朗普被问到这件事。他把问题推给国务卿马尔科·鲁比奥，鲁比奥说，看，古巴将是一个过程，而不是一个“单一事件”。他说需要进行经济改革。他也为与古巴政府对话留出了可能性。"
+      },
+      {
+       "en": "DETROW: And, Eyder, luckily for us, you were just in Cuba doing a lot of reporting. You spoke to Cuban officials. What did they tell you?",
+       "zh": "DETROW：而且，艾德，幸运的是，你刚好在古巴做了很多报道。你还与古巴官员进行了交谈。他们告诉了你什么？"
+      },
+      {
+       "en": "PERALTA: I sat down with Josefina Vidal, who is Cuba's deputy foreign minister. And I started by asking about these high-level talks that we know have been going on. Let's listen.",
+       "zh": "佩拉尔塔：我与古巴副外长约瑟芬娜·维达尔坐下来谈过。我首先问的是我们知道一直在进行的这些高层会谈。我们来听听。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats Now to news out of Cuba, which has agreed to free more than 700 prisoners.",
+       "forms": [
+        "increasing"
+       ]
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats Now to news out of Cuba, which has agreed to free more than 700 prisoners.",
+       "forms": []
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats Now to news out of Cuba, which has agreed to free more than 700 prisoners.",
+       "forms": [
+        "threats"
+       ]
+      },
+      {
+       "w": "news",
+       "pos": "n.",
+       "zh": "新闻",
+       "ex": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats Now to news out of Cuba, which has agreed to free more than 700 prisoners.",
+       "forms": []
+      },
+      {
+       "w": "advocate",
+       "pos": "v.",
+       "zh": "倡导；拥护",
+       "ex": "The Cuban government says it's an overture to the Vatican, which had advocated for the freeing of political prisoners.",
+       "forms": [
+        "advocated"
+       ]
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "DETROW: So over the past week, the Trump administration had faced increasing questions about whether they are planning a military intervention in Cuba, right?",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Our own Tom Bowman is now reporting that the U.S.",
+       "forms": [
+        "reporting"
+       ]
+      },
+      {
+       "w": "troops",
+       "pos": "n.",
+       "zh": "部队；军队",
+       "ex": "will send a couple of hundred troops to the U.S.",
+       "forms": []
+      },
+      {
+       "w": "escalation",
+       "pos": "n.",
+       "zh": "升级；加剧",
+       "ex": "But this is clearly an escalation.",
+       "forms": []
+      },
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "put up a de facto oil blockade on Cuba.",
+       "forms": []
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "has been announcing new economic sanctions against the leadership in Cuba.",
+       "forms": [
+        "announcing"
+       ]
+      },
+      {
+       "w": "economic",
+       "pos": "adj.",
+       "zh": "经济的",
+       "ex": "has been announcing new economic sanctions against the leadership in Cuba.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "increase",
+      "military",
+      "threat",
+      "news",
+      "advocate"
+     ],
+     "keyVocab": [
+      "increase",
+      "military",
+      "threat",
+      "news",
+      "advocate",
+      "administration",
+      "report",
+      "troops"
+     ]
+    },
+    {
+     "id": "2026-12-17-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
+     "dek": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+     "byline": "Michael Copley",
+     "dateLabel": "2026-12-17",
+     "words": 366,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
+       "zh": "商务部长霍华德·卢特尼克因其在一项秘密的数十亿美元稀土矿开采交易中的角色而受到审查。"
+      },
+      {
+       "en": "The Trump administration has been announcing big investments in critical minerals to try to challenge China's dominance of the industry. Some of those investments have raised concerns about potential conflicts of interest, including for Commerce Secretary Howard Lutnick. He's scheduled to testify in Congress tomorrow on a separate matter - lawmakers' investigation of Nvidia. Michael Copley of NPR's investigations team has been examining Lutnick's role in one of these critical minerals deals and joins us now. Hey, Michael.",
+       "zh": "特朗普政府一直在宣布对关键矿产的大规模投资，以试图挑战中国在该行业的主导地位。其中一些投资引发了对潜在利益冲突的担忧，包括商务部长霍华德·卢特尼克在内。他计划明天就另一件事——国会对英伟达的调查作证。NPR调查团队的迈克尔·科普利一直在研究卢特尼克在这些关键矿产交易中的角色，现在加入我们。嗨，迈克尔。"
+      },
+      {
+       "en": "DETROW: So you focused on a company called USA Rare Earth. Who are they?",
+       "zh": "DETROW：所以你专注于一家公司，叫做美国稀土。他们是谁？"
+      },
+      {
+       "en": "COPLEY: Yeah. So this is an Oklahoma company that was awarded up to $1.6 billion earlier this year from Lutnick's Commerce Department. And that money is supposed to help the company develop rare earth supply chain. So from mining to making these high-performance magnets that go into smartphones and electric vehicles, as well as sonar systems and fighter jets. But two big issues jump out right away.",
+       "zh": "科普利：是的。这是一家俄克拉荷马州的公司，今年早些时候从卢特尼克的商务部获得了最多16亿美元的资助。这笔钱本应帮助公司开发稀土供应链，从采矿到制造这些用于智能手机和电动汽车的高性能磁铁，以及声纳系统和战斗机的磁铁。但有两个大问题立即显现出来。"
+      },
+      {
+       "en": "So, first, the company doesn't have much of a track record. It didn't have any revenues when it went public last year. Second, USA Rare Earth has a business relationship with Lutnick's old Wall Street firm, Cantor Fitzgerald, which is now run by two of Lutnick's sons. And that connection caught the attention of Democratic lawmakers.",
+       "zh": "所以，首先，这家公司几乎没有业绩记录。去年上市时，公司没有任何收入。其次，USA Rare Earth 与卢特尼克以前的华尔街公司 Cantor Fitzgerald 有业务关系，而 Cantor Fitzgerald 现在由卢特尼克的两个儿子管理。这种关系引起了民主党议员的关注。"
+      },
+      {
+       "en": "DETROW: That's interesting. Tell me more about that and the potential problem here.",
+       "zh": "DETROW：那很有趣。跟我说说更多关于那件事以及这里可能出现的问题。"
+      },
+      {
+       "en": "COPLEY: Yeah, so here's what happened. Earlier this year, the Commerce Department told USA Rare Earth if it wanted funding from the agency, it needed to raise at least $500 million in private capital. To raise that money, USA Rare Earth hired Cantor Fitzgerald. It's a firm it had worked with before.",
+       "zh": "科普利：是的，所以事情是这样的。今年早些时候，商务部告诉美国稀土公司，如果它想获得该机构的资助，就需要筹集至少5亿美元的私人资本。为了筹集这笔资金，美国稀土公司聘请了坎特费兹杰拉德公司。这是一个它以前合作过的公司。"
+      },
+      {
+       "en": "So lawmakers are investigating whether those overlapping relationships created a conflict of interest for Lutnick. The Commerce Department didn't respond to our request for comment. Lutnick has denied any conflict of interest. Cantor Fitzgerald says it never talked to anyone at the Commerce Department about USA Rare Earth. And USA Rare Earth says it's committed to working with both parties to build a rare earth supply chain.",
+       "zh": "因此，立法者正在调查这些重叠关系是否为卢特尼克创造了利益冲突。商务部没有回应我们的置评请求。卢特尼克否认有任何利益冲突。Cantor Fitzgerald 表示，它从未与商务部的任何人谈论过美国稀土公司。美国稀土公司表示，它致力于与双方合作，建立稀土供应链。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "The Trump administration has been announcing big investments in critical minerals to try to challenge China's dominance of the industry.",
+       "forms": []
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "The Trump administration has been announcing big investments in critical minerals to try to challenge China's dominance of the industry.",
+       "forms": [
+        "announcing"
+       ]
+      },
+      {
+       "w": "investment",
+       "pos": "n.",
+       "zh": "投资",
+       "ex": "The Trump administration has been announcing big investments in critical minerals to try to challenge China's dominance of the industry.",
+       "forms": [
+        "investments"
+       ]
+      },
+      {
+       "w": "critical",
+       "pos": "adj.",
+       "zh": "关键的；批评的",
+       "ex": "The Trump administration has been announcing big investments in critical minerals to try to challenge China's dominance of the industry.",
+       "forms": []
+      },
+      {
+       "w": "challenge",
+       "pos": "n.",
+       "zh": "挑战",
+       "ex": "The Trump administration has been announcing big investments in critical minerals to try to challenge China's dominance of the industry.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "The Trump administration has been announcing big investments in critical minerals to try to challenge China's dominance of the industry.",
+       "forms": []
+      },
+      {
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "Some of those investments have raised concerns about potential conflicts of interest, including for Commerce Secretary Howard Lutnick.",
+       "forms": [
+        "conflicts"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "He's scheduled to testify in Congress tomorrow on a separate matter - lawmakers' investigation of Nvidia.",
+       "forms": []
+      },
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "He's scheduled to testify in Congress tomorrow on a separate matter - lawmakers' investigation of Nvidia.",
+       "forms": [
+        "investigations"
+       ]
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
+       "forms": []
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "And that money is supposed to help the company develop rare earth supply chain.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "But two big issues jump out right away.",
+       "forms": [
+        "issues"
+       ]
+      }
+     ],
+     "homeWords": [
+      "administration",
+      "announce",
+      "investment",
+      "critical",
+      "challenge"
+     ],
+     "keyVocab": [
+      "administration",
+      "announce",
+      "investment",
+      "critical",
+      "challenge",
+      "industry",
+      "conflict",
+      "congress"
+     ]
+    },
+    {
+     "id": "2026-12-17-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+     "dek": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+     "byline": "Sequoia Carrillo",
+     "dateLabel": "2026-12-17",
+     "words": 422,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+       "zh": "谷歌与美国联邦贸易委员会达成了一项创纪录的10亿美元协议，以解决违反儿童隐私法的指控。"
+      },
+      {
+       "en": "Earlier today, Google reached a record-breaking deal relating to online safety for kids. The company will pay a $1 billion fine to the federal government and allow more control over AI on its search engine. This comes as educators and parents have been raising alarms over AI features in the Google products that schools rely on. NPR education reporter Sequoia Carrillo has been covering the story and joins us now. Hi, Sequoia.",
+       "zh": "今天早些时候，谷歌达成了一项创纪录的与儿童在线安全相关的协议。该公司将向联邦政府支付10亿美元罚款，并允许对其搜索引擎上的人工智能进行更多控制。这正值教育工作者和家长对学校依赖的谷歌产品中的人工智能功能提出警告之时。美国国家公共电台教育记者塞科伊亚·卡里洛一直在报道这一事件，现在加入我们。你好，塞科伊亚。"
+      },
+      {
+       "en": "CHANG: OK. So this settlement - it seems like a really big one. What is Google accused of doing here exactly?",
+       "zh": "CHANG: 好的。所以这次和解——看起来真的很大。谷歌在这里究竟被指控做了什么？"
+      },
+      {
+       "en": "CARRILLO: So it is a big one. According to the Federal Trade Commission, this is the largest fine ever collected under the Children's Online Privacy Protection Act. That's a law meant to protect children under 13 online. It requires that companies get parental consent before collecting or using a child's personal information. And the FTC says Google did not do that when it integrated an AI chatbot into Google search. We're talking about, among other things, those AI overviews that pop up when you Google something.",
+       "zh": "卡里略：所以这是一个很大的罚款。根据联邦贸易委员会的数据，这是根据《儿童在线隐私保护法》收取的最大罚款。这是一项旨在保护13岁以下儿童在线隐私的法律。它要求公司在收集或使用儿童的个人信息之前获得父母的同意。联邦贸易委员会表示，谷歌在将人工智能聊天机器人整合到谷歌搜索中时没有这样做。我们所说的，包括你在谷歌搜索时会弹出的那些人工智能概览。"
+      },
+      {
+       "en": "The FTC called the rollout deceptive and unfair because it wasn't obvious, especially to kids, that when they went to use Google search, they often ended up talking with the company's chatbot, Gemini. So baking AI into search and not telling parents about it was one big part of it. The other was that Google didn't give families any way to turn it off.",
+       "zh": "FTC称这次推出具有欺骗性和不公平，因为并不明显，尤其是对孩子来说，当他们使用谷歌搜索时，他们经常最终与公司的聊天机器人Gemini交流。因此，将人工智能嵌入搜索而不告知家长是其中一个主要问题。另一个问题是谷歌没有为家庭提供任何关闭它的方法。"
+      },
+      {
+       "en": "CHANG: And wait, does this decision give parents a way to do that?",
+       "zh": "CHANG：等等，这个决定是否给父母提供了一种方法来做到这一点？"
+      },
+      {
+       "en": "CARRILLO: Yes. And this is a big point of contention right now. So schools across the country are wrestling with what to do with AI.",
+       "zh": "卡里略：是的。这现在是一个很大的争议点。所以全国各地的学校都在努力应对该如何处理人工智能。"
+      },
+      {
+       "en": "CARRILLO: The two biggest school districts just decided this year to limit or ban AI for its students. And schools have been asking for more control over AI and Google products. And then, in November, Google responded. They said schools can turn it off but if they did, then they would lose access to Google's search. The company argued it could not separate AI from their search engine. A lot of people saw that as Google trying to dictate district policy and to throw their weight around. We saw protests in six cities. Hundreds of Google's own employees came out against the move, and lawmakers in the House and Senate wrote letters. So today's decision is a huge reversal for Google.",
+       "zh": "卡里略：今年，两大最大学区刚刚决定限制或禁止学生使用人工智能。学校一直在要求对人工智能和谷歌产品有更多的控制权。然后，在十一月，谷歌作出了回应。他们表示学校可以关闭这些功能，但如果关闭，就会失去谷歌搜索的访问权限。该公司辩称无法将人工智能与其搜索引擎分开。许多人认为这是谷歌试图左右学区政策并显示其影响力。我们在六个城市看到了抗议活动，数百名谷歌员工公开反对这一举措，众议院和参议院的议员也写了信。因此，今天的决定对谷歌来说是一次重大逆转。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+       "forms": []
+      },
+      {
+       "w": "charge",
+       "pos": "v.",
+       "zh": "指控；收费",
+       "ex": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+       "forms": [
+        "charges"
+       ]
+      },
+      {
+       "w": "violate",
+       "pos": "v.",
+       "zh": "违反；侵犯",
+       "ex": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+       "forms": [
+        "violating"
+       ]
+      },
+      {
+       "w": "privacy",
+       "pos": "n.",
+       "zh": "隐私",
+       "ex": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+       "forms": []
+      },
+      {
+       "w": "online",
+       "pos": "adj.",
+       "zh": "在线的",
+       "ex": "Earlier today, Google reached a record-breaking deal relating to online safety for kids.",
+       "forms": []
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "The company will pay a $1 billion fine to the federal government and allow more control over AI on its search engine.",
+       "forms": []
+      },
+      {
+       "w": "product",
+       "pos": "n.",
+       "zh": "产品",
+       "ex": "This comes as educators and parents have been raising alarms over AI features in the Google products that schools rely on.",
+       "forms": [
+        "products"
+       ]
+      },
+      {
+       "w": "school",
+       "pos": "n.",
+       "zh": "学校",
+       "ex": "This comes as educators and parents have been raising alarms over AI features in the Google products that schools rely on.",
+       "forms": [
+        "schools"
+       ]
+      },
+      {
+       "w": "education",
+       "pos": "n.",
+       "zh": "教育",
+       "ex": "NPR education reporter Sequoia Carrillo has been covering the story and joins us now.",
+       "forms": []
+      },
+      {
+       "w": "chatbot",
+       "pos": "n.",
+       "zh": "聊天机器人",
+       "ex": "And the FTC says Google did not do that when it integrated an AI chatbot into Google search.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "The other was that Google didn't give families any way to turn it off.",
+       "forms": [
+        "families"
+       ]
+      },
+      {
+       "w": "student",
+       "pos": "n.",
+       "zh": "学生",
+       "ex": "CARRILLO: The two biggest school districts just decided this year to limit or ban AI for its students.",
+       "forms": [
+        "students"
+       ]
+      }
+     ],
+     "homeWords": [
+      "billion",
+      "charge",
+      "violate",
+      "privacy",
+      "online"
+     ],
+     "keyVocab": [
+      "billion",
+      "charge",
+      "violate",
+      "privacy",
+      "online",
+      "federal",
+      "product",
+      "school"
+     ]
+    },
+    {
+     "id": "2026-12-17-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "A fight over drinking water boils up in Massachusetts",
+     "dek": "A fight is brewing over a large reservoir in rural Massachusetts that provides drinking water for Boston. As water needs grow, people who live near the reservoir want more power and compensation.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
+     "byline": "Karen Brown",
+     "dateLabel": "2026-12-17",
+     "words": 308,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "A fight is brewing over a large reservoir in rural Massachusetts that provides drinking water for Boston. As water needs grow, people who live near the reservoir want more power and compensation.",
+       "zh": "马萨诸塞州乡村的一个大型水库正在引发争斗，该水库为波士顿提供饮用水。随着用水需求的增长，住在水库附近的人们希望获得更多的权力和补偿。"
+      },
+      {
+       "en": "Although the East Coast gets a lot more rain than most parts of the West, people there are still fighting over water. In Massachusetts, a large reservoir in a rural part of the state provides drinking water for Boston, around 100 miles away. And as water needs increase, the people who live near the reservoir are demanding more power and compensation. From New England Public Media, Karen Brown reports.",
+       "zh": "虽然东海岸的降雨量比西部大多数地区多得多，但那里的居民仍在为水资源争斗。在马萨诸塞州，该州一个偏远地区的大型水库为波士顿提供饮用水，距离约100英里。随着用水需求的增加，居住在水库附近的人们正在要求更多的权力和补偿。新英格兰公共媒体的凯伦·布朗报道。"
+      },
+      {
+       "en": "KAREN BROWN, BYLINE: Jane Peirce looks out over the Quabbin Reservoir from a dam at its southern tip, and she's in awe.",
+       "zh": "凯伦·布朗，署名：简·皮尔斯从水库南端的大坝上眺望夸宾水库，她感到敬畏。"
+      },
+      {
+       "en": "JANE PEIRCE: First of all, it's a magnificent engineering accomplishment.",
+       "zh": "简·皮尔斯：首先，这是一个宏伟的工程成就。"
+      },
+      {
+       "en": "BROWN: By damming up the Swift River almost 90 years ago, engineers created a basin able to hold about 400 billion gallons of water. They also flooded four western Massachusetts towns to make the reservoir, displacing thousands of people. Among them, Peirce's father.",
+       "zh": "布朗：大约90年前，通过在斯威夫特河筑坝，工程师们建造了一个能够容纳约4000亿加仑水的水库。他们还淹没了马萨诸塞州西部的四个城镇来建造这个水库，迫使数千人搬迁。其中就包括皮尔斯的父亲。"
+      },
+      {
+       "en": "PEIRCE: If 2,500 people had to move out with everything they owned, then we need to honor that and keep it unpopulated and undisturbed.",
+       "zh": "皮尔斯：如果有2,500人必须带着他们拥有的一切搬走，那么我们需要尊重这一点，并保持该地无人居住且不受干扰。"
+      },
+      {
+       "en": "BROWN: Peirce is part of a coalition called the Quabbin Watershed Stewards. They support the rules that keep the reservoir clean, which include protecting the land around it from development. That's because the surrounding forest filters the water. But it also means the towns lose out on much needed revenue.",
+       "zh": "布朗：皮尔斯是一个名为夸宾水道管理员联盟的联盟的一部分。他们支持保持水库清洁的规则，这些规则包括保护周围的土地不被开发。这是因为周围的森林可以过滤水质。但这也意味着城镇失去了急需的收入。"
+      },
+      {
+       "en": "PEIRCE: We are providing a very high-quality resource. And are we really being compensated for what it costs us to make that available for you?",
+       "zh": "皮尔斯：我们正在提供一个非常高质量的资源。我们真的有因为让你们使用它而付出的成本而得到补偿吗？"
+      },
+      {
+       "en": "BROWN: The communities around the reservoir don't even get to drink the water. They don't have the infrastructure to pipe it in. So they rely on wells, many that are old and crumbling.",
+       "zh": "BROWN：水库周围的社区甚至连水都喝不上。他们没有基础设施把水输送进去。所以他们依赖井水，其中许多井已经年久失修、摇摇欲坠。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "A fight is brewing over a large reservoir in rural Massachusetts that provides drinking water for Boston.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "As water needs grow, people who live near the reservoir want more power and compensation.",
+       "forms": []
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "And as water needs increase, the people who live near the reservoir are demanding more power and compensation.",
+       "forms": []
+      },
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "And as water needs increase, the people who live near the reservoir are demanding more power and compensation.",
+       "forms": [
+        "demanding"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "From New England Public Media, Karen Brown reports.",
+       "forms": []
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "From New England Public Media, Karen Brown reports.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "From New England Public Media, Karen Brown reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "BROWN: By damming up the Swift River almost 90 years ago, engineers created a basin able to hold about 400 billion gallons of water.",
+       "forms": []
+      },
+      {
+       "w": "flood",
+       "pos": "n.",
+       "zh": "洪水",
+       "ex": "They also flooded four western Massachusetts towns to make the reservoir, displacing thousands of people.",
+       "forms": [
+        "flooded"
+       ]
+      },
+      {
+       "w": "coalition",
+       "pos": "n.",
+       "zh": "联合政府；联盟",
+       "ex": "BROWN: Peirce is part of a coalition called the Quabbin Watershed Stewards.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "They support the rules that keep the reservoir clean, which include protecting the land around it from development.",
+       "forms": []
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "They support the rules that keep the reservoir clean, which include protecting the land around it from development.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "water",
+      "power",
+      "increase",
+      "demand",
+      "public"
+     ],
+     "keyVocab": [
+      "water",
+      "power",
+      "increase",
+      "demand",
+      "public",
+      "media",
+      "report",
+      "billion"
+     ]
+    },
+    {
+     "id": "2026-12-17-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+     "dek": "The Supreme Court on Wednesday revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+     "byline": "Nina Totenberg",
+     "dateLabel": "2026-12-17",
+     "words": 350,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "The Supreme Court on Wednesday revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
+       "zh": "周三，最高法院恢复了特朗普总统对作家E. Jean Carroll赢得的数百万美元陪审团裁决的挑战。"
+      },
+      {
+       "en": "Carroll has successfully sued the president twice in lower courts. Her first claim was for defamation. It occurred after Carroll published an excerpt of her book in 2019, detailing how Trump sexually assaulted her inside a New York City department store in 1996. Trump, who was still in his first presidential term, responded by posting on Truth Social that Carroll was a con artist who was just trying to \"promote a really crummy book.\" A jury determined Trump's 2019 remarks to be defamatory, and awarded Carroll $83.3 million.",
+       "zh": "卡罗尔在下级法院成功起诉总统两次。她的第一次诉讼是针对诽谤的。这起诉讼发生在卡罗尔于2019年出版她的书的一段摘录之后，书中详细描述了特朗普在1996年如何在纽约市一家百货公司对她进行性侵。特朗普当时仍在他的第一任总统任期内，他在 Truth Social 上回应称卡罗尔是个骗子，只是想“推广一本非常糟糕的书”。陪审团认定特朗普2019年的言论具有诽谤性，并裁定给予卡罗尔8330万美元的赔偿。"
+      },
+      {
+       "en": "Carroll also brought another claim against Trump for sexual assault, after a New York law was passed in 2022 that extended the statute of limitations. In that case, a jury found Trump liable of sexual abuse and awarded Carroll $5 million dollars.",
+       "zh": "卡罗尔还对特朗普提起了另一项性侵指控，此前纽约在2022年通过了一项法律，延长了诉讼时效。在那起案件中，陪审团认定特朗普有性侵行为，并判给卡罗尔500万美元。"
+      },
+      {
+       "en": "Now before the Supreme Court is Carroll's first claim, regarding Trump's 2019 defamation.",
+       "zh": "现在提交到最高法院的是卡罗尔的第一个诉讼请求，关于特朗普2019年的诽谤案。"
+      },
+      {
+       "en": "The lower court, in upholding the jury's $83.3 million dollar award for Carroll, emphasized how Trump's \"repeated statements\" in 2019 \"castigat[ed] Ms. Carroll as a politically and financially motivated liar, insinuating that she was too unattractive for him to have sexually assaulted, and threatening that she would 'pay dearly' for speaking out.\"",
+       "zh": "下级法院在维持陪审团对卡罗尔判出的8330万美元赔偿时，强调特朗普在2019年“反复发表的言论”将卡罗尔女士斥为政治和经济动机的骗子，暗示她太不吸引人，不该被性侵，并威胁说她会为她发声'付出惨重代价'。”"
+      },
+      {
+       "en": "Trump claims that he made the 2019 remarks while acting in his official capacity as president. Therefore, Trump says that the United States may replace him as the lawsuit's defendant. This claim rests on the Westfall Act, a federal law that protects government employees from individual liability if their wrongful conduct was a part of their normal job duties.",
+       "zh": "特朗普声称，他在2019年发表这些言论时是以总统的官方身份行事的。因此，特朗普表示美国可能会取代他成为诉讼的被告。这一主张依赖于《韦斯特福尔法案》，这是一部联邦法律，如果政府雇员的错误行为是其正常工作职责的一部分，该法律可以保护他们免于个人责任。"
+      },
+      {
+       "en": "If Trump's theory is correct, he would no longer be liable to pay the multi-million dollar verdict against him.",
+       "zh": "如果特朗普的理论是正确的，他将不再需要支付对他作出的数百万美元判决。"
+      },
+      {
+       "en": "The high court's decision to hear the case marks the latest test of presidential power since the court's 2024 decision declaring that Trump and other presidents have broad immunity from prosecution for any official actions while in office. And it may be an indication that the court's conservatives are preparing to grant him even greater power.",
+       "zh": "最高法院决定审理此案标志着自法院在2024年裁定特朗普及其他总统在任内对于任何官方行为享有广泛豁免权以来，对总统权力的最新考验。这也可能表明，法院的保守派正准备授予他更大的权力。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "court",
+       "pos": "n.",
+       "zh": "法院；法庭",
+       "ex": "The Supreme Court on Wednesday revived President Trump's challenge to a multi-million dollar jury award won by writer E.",
+       "forms": [
+        "courts"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "The Supreme Court on Wednesday revived President Trump's challenge to a multi-million dollar jury award won by writer E.",
+       "forms": [
+        "presidents"
+       ]
+      },
+      {
+       "w": "challenge",
+       "pos": "n.",
+       "zh": "挑战",
+       "ex": "The Supreme Court on Wednesday revived President Trump's challenge to a multi-million dollar jury award won by writer E.",
+       "forms": []
+      },
+      {
+       "w": "claim",
+       "pos": "v.",
+       "zh": "声称；主张",
+       "ex": "Her first claim was for defamation.",
+       "forms": [
+        "claims"
+       ]
+      },
+      {
+       "w": "social",
+       "pos": "adj.",
+       "zh": "社会的；社交的",
+       "ex": "Trump, who was still in his first presidential term, responded by posting on Truth Social that Carroll was a con artist who was just trying to \"promote a really crummy book.\" A jury determined Trump's 2019 remarks to be defamatory, and awarded Carroll $83.3 million.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "The Supreme Court on Wednesday revived President Trump's challenge to a multi-million dollar jury award won by writer E.",
+       "forms": []
+      },
+      {
+       "w": "statement",
+       "pos": "n.",
+       "zh": "声明；陈述",
+       "ex": "The lower court, in upholding the jury's $83.3 million dollar award for Carroll, emphasized how Trump's \"repeated statements\" in 2019 \"castigat[ed] Ms.",
+       "forms": [
+        "statements"
+       ]
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Carroll as a politically and financially motivated liar, insinuating that she was too unattractive for him to have sexually assaulted, and threatening that she would 'pay dearly' for speaking out.\" Trump claims that he made the 2019 remarks while acting in his official capacity as president.",
+       "forms": []
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "This claim rests on the Westfall Act, a federal law that protects government employees from individual liability if their wrongful conduct was a part of their normal job duties.",
+       "forms": []
+      },
+      {
+       "w": "employee",
+       "pos": "n.",
+       "zh": "雇员",
+       "ex": "This claim rests on the Westfall Act, a federal law that protects government employees from individual liability if their wrongful conduct was a part of their normal job duties.",
+       "forms": [
+        "employees"
+       ]
+      },
+      {
+       "w": "liability",
+       "pos": "n.",
+       "zh": "负债；债务",
+       "ex": "This claim rests on the Westfall Act, a federal law that protects government employees from individual liability if their wrongful conduct was a part of their normal job duties.",
+       "forms": []
+      },
+      {
+       "w": "theory",
+       "pos": "n.",
+       "zh": "理论",
+       "ex": "If Trump's theory is correct, he would no longer be liable to pay the multi-million dollar verdict against him.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "court",
+      "president",
+      "challenge",
+      "claim",
+      "social"
+     ],
+     "keyVocab": [
+      "court",
+      "president",
+      "challenge",
+      "claim",
+      "social",
+      "million",
+      "statement",
+      "official"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "articles": [
@@ -4573,800 +5394,6 @@ window.__MERIDIAN_DATA__ = {
       "inflation",
       "expand",
       "strike"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "articles": [
-    {
-     "id": "2026-12-09-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Syrians celebrate the anniversary of the fall of a dictator",
-     "dek": "HOMS, Syria – Syrians celebrated Tuesday the anniversary of the fall of dictator Bashar al-Assad with parades, fireworks and flag-waving but with many struggling financially and worried over…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-     "byline": "Jane Arraf",
-     "dateLabel": "2026-12-09",
-     "words": 329,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "HOMS, Syria – Syrians celebrated Tuesday the anniversary of the fall of dictator Bashar al-Assad with parades, fireworks and flag-waving but with many struggling financially and worried over sectarian divisions in a country traumatized by 14 years of killing and repression.",
-       "zh": "叙利亚霍姆斯——叙利亚人周二庆祝独裁者巴沙尔·阿萨德倒台周年纪念，进行了游行、烟花表演和挥舞旗帜，但许多人在经济上陷入困境，并对经历了14年杀戮和压迫创伤的国家中的宗派分裂感到担忧。"
-      },
-      {
-       "en": "Human rights groups say Assad's regime killed at least 300,000 Syrians over the civil war sparked by a brutal crackdown on anti-government protests in 2011.",
-       "zh": "人权组织表示，阿萨德政权在2011年对反政府抗议活动进行残酷镇压后引发的内战中，至少杀害了30万叙利亚人。"
-      },
-      {
-       "en": "Despite backing by Russia and Iran, Assad's iron grip on his own security forces proved an illusion when opposition fighters swept through the country two years ago, taking control of city after city until they reached Damascus 11 days later. Demoralized and mistreated soldiers largely retreated.",
-       "zh": "尽管得到了俄罗斯和伊朗的支持，阿萨德对自己安全部队的铁腕控制 proved 是一种幻觉，当两年前反对派战士横扫全国时，他们接连控制了一个又一个城市，直到 11 天后到达大马士革。士气低落且受到虐待的士兵大多撤退了。"
-      },
-      {
-       "en": "In the city of Homs on Tuesday, President Ahmed al-Sharaa arrived from Damascus for dawn prayers – praising the role of the city in the Syrian revolution.",
-       "zh": "周二，在霍姆斯市，总统艾哈迈德·阿尔-沙拉从大马士革抵达参加黎明祈祷——称赞该市在叙利亚革命中的作用。"
-      },
-      {
-       "en": "Security forces led by a color guard of red-uniformed men on horseback paraded past the clock tower, a Homs landmark where government forces opened fire on anti-government protestors 15 years ago – one of the sparks of the 2011 uprising.",
-       "zh": "由一队身着红色制服、骑在马上的仪仗队带领的安全部队在钟楼前游行，钟楼是霍姆斯的一个地标，15年前政府军在这里向反政府抗议者开火——这是2011年起义的导火索之一。"
-      },
-      {
-       "en": "Despite the cold, thousands of Syrians turned out to watch the parade – cheering for civil defense workers and other security forces.",
-       "zh": "尽管天气很冷，成千上万的叙利亚人仍然出来观看游行——为民防人员和其他安全部队欢呼。"
-      },
-      {
-       "en": "For many, it was a bittersweet experience – the joy over the liberation of Syria equaled by grief over those killed under the authoritarian regime.",
-       "zh": "对许多人来说，这是一次苦乐参半的经历——对叙利亚获得解放的喜悦与对在专制政权下丧生者的悲痛同样强烈。"
-      },
-      {
-       "en": "One woman, Um Samih, said she had come because her son, a member of the security forces, was in the parade. Her other son, Samih was tortured to death in Assad's infamous Sadnaya prison. She asked that NPR use only the nickname she is known by to her family because her relatives in this socially conservative society would not approve of her talking to the media.",
-       "zh": "一名女性，乌姆·萨米赫，说她来是因为她的儿子，一名安全部队成员，参加了阅兵。她的另一个儿子萨米赫在阿萨德臭名昭著的萨德纳亚监狱里被折磨致死。她请求NPR只使用她家人称呼她的昵称，因为她在这个社会保守的社会中的亲属不会同意她接受媒体采访。"
-      },
-      {
-       "en": "\"The first time I went to visit him at Sadnaya his teeth were knocked out,\" she says of her son, whom she described as 'a young man like a flower.' \"The second time his hands were broken.\"",
-       "zh": "“我第一次去萨德纳亚看他时，他的牙齿被打掉了，”她谈到她的儿子时说，她形容他是‘像花一样的年轻人’。 “第二次，他的手被打断了。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "HOMS, Syria – Syrians celebrated Tuesday the anniversary of the fall of dictator Bashar al-Assad with parades, fireworks and flag-waving but with many struggling financially and worried over sectarian divisions in a country traumatized by 14 years of killing and repression.",
-       "forms": []
-      },
-      {
-       "w": "regime",
-       "pos": "n.",
-       "zh": "政权；体制",
-       "ex": "Human rights groups say Assad's regime killed at least 300,000 Syrians over the civil war sparked by a brutal crackdown on anti-government protests in 2011.",
-       "forms": []
-      },
-      {
-       "w": "spark",
-       "pos": "v.",
-       "zh": "引发；点燃",
-       "ex": "Human rights groups say Assad's regime killed at least 300,000 Syrians over the civil war sparked by a brutal crackdown on anti-government protests in 2011.",
-       "forms": [
-        "sparked",
-        "sparks"
-       ]
-      },
-      {
-       "w": "protest",
-       "pos": "n.",
-       "zh": "抗议",
-       "ex": "Human rights groups say Assad's regime killed at least 300,000 Syrians over the civil war sparked by a brutal crackdown on anti-government protests in 2011.",
-       "forms": [
-        "protests"
-       ]
-      },
-      {
-       "w": "opposition",
-       "pos": "n.",
-       "zh": "反对派；反对",
-       "ex": "Despite backing by Russia and Iran, Assad's iron grip on his own security forces proved an illusion when opposition fighters swept through the country two years ago, taking control of city after city until they reached Damascus 11 days later.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "In the city of Homs on Tuesday, President Ahmed al-Sharaa arrived from Damascus for dawn prayers – praising the role of the city in the Syrian revolution.",
-       "forms": []
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "Despite the cold, thousands of Syrians turned out to watch the parade – cheering for civil defense workers and other security forces.",
-       "forms": [
-        "workers"
-       ]
-      },
-      {
-       "w": "authoritarian",
-       "pos": "adj.",
-       "zh": "威权的；专制的",
-       "ex": "For many, it was a bittersweet experience – the joy over the liberation of Syria equaled by grief over those killed under the authoritarian regime.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "She asked that NPR use only the nickname she is known by to her family because her relatives in this socially conservative society would not approve of her talking to the media.",
-       "forms": []
-      },
-      {
-       "w": "approve",
-       "pos": "v.",
-       "zh": "批准；赞成",
-       "ex": "She asked that NPR use only the nickname she is known by to her family because her relatives in this socially conservative society would not approve of her talking to the media.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "She asked that NPR use only the nickname she is known by to her family because her relatives in this socially conservative society would not approve of her talking to the media.",
-       "forms": []
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "\"The first time I went to visit him at Sadnaya his teeth were knocked out,\" she says of her son, whom she described as 'a young man like a flower.' \"The second time his hands were broken.\"",
-       "forms": [
-        "described"
-       ]
-      }
-     ],
-     "homeWords": [
-      "fall",
-      "regime",
-      "spark",
-      "protest",
-      "opposition"
-     ],
-     "keyVocab": [
-      "fall",
-      "regime",
-      "spark",
-      "protest",
-      "opposition",
-      "president",
-      "worker",
-      "authoritarian"
-     ]
-    },
-    {
-     "id": "2026-12-09-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Thousands 'sleep out' in solidarity with homeless this year",
-     "dek": "Connecticut resident Jessica Dimmock experienced homelessness twice in her life, once as a teenager and then again as an adult with her young daughter.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
-     "byline": "Abigail Brone",
-     "dateLabel": "2026-12-09",
-     "words": 388,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Connecticut resident Jessica Dimmock experienced homelessness twice in her life, once as a teenager and then again as an adult with her young daughter.",
-       "zh": "康涅狄格州居民杰西卡·迪莫克一生中曾两次经历无家可归，一次是在她青少年时期，另一次是在她与年幼的女儿一起成年后。"
-      },
-      {
-       "en": "\"In the winter time, I'd basically find an apartment complex that had a boiler room with a door open. I'd sleep inside the boiler room,\" Dimmock said. \"East Hartford had a lot of apartment complexes, and I'd sit inside the elevator and put it on emergency stops so I could get a safe night of sleep when it was really cold.\"",
-       "zh": "迪莫克说：“在冬天，我基本上会找一个有锅炉房且门开着的公寓楼。我会睡在锅炉房里。东哈特福德有很多公寓楼，我会坐在电梯里，把电梯停在紧急停止上，这样在非常冷的时候我就能安全地睡一晚。”"
-      },
-      {
-       "en": "Dimmock had not spent a night outside in more than five years, until last month, when she joined roughly a dozen advocates in a park in South Windsor, Connecticut. The group spent the night outside in an effort to raise awareness about the experience of being homeless. Some slept in tents while others lay in sleeping bags on top of pieces of cardboard.",
-       "zh": "迪莫克已经有超过五年没有在外面过夜了，直到上个月，她在康涅狄格州南温莎的一座公园加入了大约十几名倡导者。这个小组在户外过夜，旨在提高人们对无家可归经历的关注。有些人睡在帐篷里，而其他人则躺在睡袋里，下面铺着纸板。"
-      },
-      {
-       "en": "Between October and the end of December, an estimated 3,000 people will participate in similar \"Sleep Out\" events nationwide, according to Colleen Veldt, vice president of peer-to-peer fundraising for Covenant House International, a nonprofit that advocates on behalf of people experiencing homelessness.",
-       "zh": "根据Covenant House International的同伴筹款副总裁Colleen Veldt的说法，在10月到12月底期间，预计全国将有大约3,000人参与类似的“露睡”活动。Covenant House International是一家为无家可归者发声的非营利组织。"
-      },
-      {
-       "en": "Covenant House created the model for the event 15 years ago, when just under 50 executives slept in a parking lot outside the Lincoln Tunnel in New York City. This year, Covenant House's Sleep Out event included about 10 times that many participants, who spent a night the week before Thanksgiving at Citi Field, where the Mets play. It's one of the largest and longest-running events of its kind, according to Veldt.",
-       "zh": "15年前，Covenant House 创建了这一活动的模式，当时不到50名高管在纽约市林肯隧道外的一个停车场过夜。今年，Covenant House 的 Sleep Out 活动参与者约为当年的 10 倍，他们在感恩节前一周在大都会球场过夜，该球场是纽约大都会队的主场。根据 Veldt 的说法，这是同类活动中最大、持续时间最长的活动之一。"
-      },
-      {
-       "en": "\"Covenant House is working to end youth homelessness, and we certainly haven't reached that goal yet,\" Veldt said. \"But the goal of Sleep Out is to raise awareness about the issue, and I think we have accomplished that goal.\"",
-       "zh": "维尔特说：“契约之家正在努力结束青少年无家可归的问题，而我们显然还没有达到那个目标。但Sleep Out的目标是提高人们对这一问题的关注，我认为我们已经实现了这个目标。”"
-      },
-      {
-       "en": "But this year's events come at a time when rhetoric from political leaders and policy have become less friendly to the homeless.",
-       "zh": "但今年的事件发生在政治领导人的言论和政策对无家可归者变得不那么友好的时期。"
-      },
-      {
-       "en": "Two years ago, a U.S. Supreme Court decision allowed municipalities to effectively criminalize homelessness, by making it illegal to sleep outside. Since then, more than 350 cities and about a dozen states have enacted laws criminalizing homelessness, according to Jesse Rabinowitz, a spokesperson for the National Homelessness Law Center.",
-       "zh": "两年前，美国最高法院的一项裁决允许市政府有效地将无家可归定为犯罪，通过禁止在户外睡觉。自那时以来，据全国无家可归法律中心发言人杰西·拉比诺维茨称，已有超过350个城市和大约十几个州颁布了将无家可归定为犯罪的法律。"
-      },
-      {
-       "en": "These laws carry penalties ranging from fines to mandated community service or even years-long prison sentences.",
-       "zh": "这些法律的处罚范围从罚款到强制性社区服务，甚至包括长达数年的监禁。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "Connecticut resident Jessica Dimmock experienced homelessness twice in her life, once as a teenager and then again as an adult with her young daughter.",
-       "forms": []
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "Connecticut resident Jessica Dimmock experienced homelessness twice in her life, once as a teenager and then again as an adult with her young daughter.",
-       "forms": []
-      },
-      {
-       "w": "advocate",
-       "pos": "v.",
-       "zh": "倡导；拥护",
-       "ex": "\"East Hartford had a lot of apartment complexes, and I'd sit inside the elevator and put it on emergency stops so I could get a safe night of sleep when it was really cold.\" Dimmock had not spent a night outside in more than five years, until last month, when she joined roughly a dozen advocates in a park in South Windsor, Connecticut.",
-       "forms": [
-        "advocates"
-       ]
-      },
-      {
-       "w": "park",
-       "pos": "n.",
-       "zh": "公园；园区",
-       "ex": "\"East Hartford had a lot of apartment complexes, and I'd sit inside the elevator and put it on emergency stops so I could get a safe night of sleep when it was really cold.\" Dimmock had not spent a night outside in more than five years, until last month, when she joined roughly a dozen advocates in a park in South Windsor, Connecticut.",
-       "forms": [
-        "parking"
-       ]
-      },
-      {
-       "w": "estimate",
-       "pos": "n.",
-       "zh": "估计；估算",
-       "ex": "Between October and the end of December, an estimated 3,000 people will participate in similar \"Sleep Out\" events nationwide, according to Colleen Veldt, vice president of peer-to-peer fundraising for Covenant House International, a nonprofit that advocates on behalf of people experiencing homelessness.",
-       "forms": [
-        "estimated"
-       ]
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Between October and the end of December, an estimated 3,000 people will participate in similar \"Sleep Out\" events nationwide, according to Colleen Veldt, vice president of peer-to-peer fundraising for Covenant House International, a nonprofit that advocates on behalf of people experiencing homelessness.",
-       "forms": []
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "Between October and the end of December, an estimated 3,000 people will participate in similar \"Sleep Out\" events nationwide, according to Colleen Veldt, vice president of peer-to-peer fundraising for Covenant House International, a nonprofit that advocates on behalf of people experiencing homelessness.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "\"But the goal of Sleep Out is to raise awareness about the issue, and I think we have accomplished that goal.\" But this year's events come at a time when rhetoric from political leaders and policy have become less friendly to the homeless.",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "\"But the goal of Sleep Out is to raise awareness about the issue, and I think we have accomplished that goal.\" But this year's events come at a time when rhetoric from political leaders and policy have become less friendly to the homeless.",
-       "forms": [
-        "leaders"
-       ]
-      },
-      {
-       "w": "policy",
-       "pos": "n.",
-       "zh": "政策；方针",
-       "ex": "\"But the goal of Sleep Out is to raise awareness about the issue, and I think we have accomplished that goal.\" But this year's events come at a time when rhetoric from political leaders and policy have become less friendly to the homeless.",
-       "forms": []
-      },
-      {
-       "w": "court",
-       "pos": "n.",
-       "zh": "法院；法庭",
-       "ex": "Supreme Court decision allowed municipalities to effectively criminalize homelessness, by making it illegal to sleep outside.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "Since then, more than 350 cities and about a dozen states have enacted laws criminalizing homelessness, according to Jesse Rabinowitz, a spokesperson for the National Homelessness Law Center.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "resident",
-      "young",
-      "advocate",
-      "park",
-      "estimate"
-     ],
-     "keyVocab": [
-      "resident",
-      "young",
-      "advocate",
-      "park",
-      "estimate",
-      "president",
-      "international",
-      "issue"
-     ]
-    },
-    {
-     "id": "2026-12-09-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
-     "dek": "Maggy Krell was growing uneasy that legislators in her home state of California could be using artificial intelligence to draft legislation. She worried lawmakers could become increasingly reliant…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-     "byline": "Katie McQue",
-     "dateLabel": "2026-12-09",
-     "words": 329,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Maggy Krell was growing uneasy that legislators in her home state of California could be using artificial intelligence to draft legislation. She worried lawmakers could become increasingly reliant on the technology to craft new laws.",
-       "zh": "马吉·克雷尔越来越不安，她担心自己家乡加利福尼亚州的立法者可能会使用人工智能起草立法。她担心立法者可能会越来越依赖这项技术来制定新法律。"
-      },
-      {
-       "en": "A member of the California Assembly, Krell plans to introduce a constitutional amendment on Dec. 7 to prohibit artificial intelligence from replacing human decision-making in the process of making laws. If approved, the measure would establish a constitutional limit on AI's role in California's legislative process.",
-       "zh": "加利福尼亚州议会的一名成员克雷尔计划在12月7日提出一项宪法修正案，禁止人工智能在立法过程中替代人类的决策。如果获得批准，该措施将为人工智能在加利福尼亚州立法过程中的作用设立宪法限制。"
-      },
-      {
-       "en": "\"The idea is to preserve the primacy of human decision making at a time when AI is kind of taking over in so many different industries. We also need to be clear about what we will not cede to a machine,\" Krell, a Democrat who represents parts of Sacramento, told NPR. \"AI is not the 4th branch of government.\"",
-       "zh": "克雷尔（Krell），一位代表萨克拉门托部分地区的民主党人，在接受NPR采访时表示：“这个想法是，在人工智能在许多不同的行业接管的时候，保持人类决策的优先地位。我们还需要明确哪些东西是不会让给机器的。人工智能不是政府的第四个分支。”"
-      },
-      {
-       "en": "Krell's proposal comes as government agencies and lawmakers are incorporating AI into developing laws and regulations.",
-       "zh": "随着政府机构和立法者将人工智能纳入法律和法规的制定，克雷尔的提议应运而生。"
-      },
-      {
-       "en": "Some lawmakers have disclosed using AI to help them write legislation in recent years. Alexander Kolodin, a Republican Arizona state representative, used OpenAI's chatbot ChatGPT to help draft part of a bill regulating political deepfakes in 2024. In 2023, New York Assemblymember Clyde Vanel, a Democrat, disclosed he used an AI model to research and draft a proposed law addressing tenants' access to rental agreements. The same year, California Democratic U.S. Rep. Ro Khanna said he used ChatGPT to draft portions of federal legislation.",
-       "zh": "近年来，一些立法者透露使用人工智能帮助他们起草立法。亚利桑那州共和党州众议员亚历山大·科洛丁在2024年使用OpenAI的聊天机器人ChatGPT帮助起草一部分关于政治深伪的法案。2023年，纽约州议会民主党议员克莱德·瓦内尔透露，他使用人工智能模型研究并起草了一项关于租户获取租赁协议的拟议法律。同年，加利福尼亚州民主党联邦众议员罗·卡纳表示，他使用ChatGPT起草了联邦立法的部分内容。"
-      },
-      {
-       "en": "Some tech companies have begun marketing specialized tools — in addition to popular chatbots — specifically designed to assist with writing legislation and other legislative work.",
-       "zh": "一些科技公司已经开始推出专门的工具——除了流行的聊天机器人之外——这些工具专门用于协助起草法律和其他立法工作。"
-      },
-      {
-       "en": "One such company, FiscalNote, markets PolicyNote, an AI-powered platform that tracks legislation, assists with bill drafting and offers predictive forecasts about the likelihood of bills passing. The company says its clients include federal, state and local government agencies.",
-       "zh": "其中一家公司，FiscalNote，销售 PolicyNote，这是一个由人工智能驱动的平台，可以跟踪立法，协助起草法案并提供关于法案通过可能性的预测。该公司表示，其客户包括联邦、州和地方政府机构。"
-      },
-      {
-       "en": "Under Krell's proposal, the amendment would become part of Article IV of the California Constitution, which addresses the legislative branch's powers and responsibilities, she said.",
-       "zh": "她说，根据克雷尔的提议，该修正案将成为加利福尼亚宪法第四条的一部分，第四条涉及立法部门的权力和职责。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "Maggy Krell was growing uneasy that legislators in her home state of California could be using artificial intelligence to draft legislation.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Maggy Krell was growing uneasy that legislators in her home state of California could be using artificial intelligence to draft legislation.",
-       "forms": []
-      },
-      {
-       "w": "legislation",
-       "pos": "n.",
-       "zh": "立法；法规",
-       "ex": "Maggy Krell was growing uneasy that legislators in her home state of California could be using artificial intelligence to draft legislation.",
-       "forms": []
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "She worried lawmakers could become increasingly reliant on the technology to craft new laws.",
-       "forms": []
-      },
-      {
-       "w": "amendment",
-       "pos": "n.",
-       "zh": "修正案",
-       "ex": "A member of the California Assembly, Krell plans to introduce a constitutional amendment on Dec.",
-       "forms": []
-      },
-      {
-       "w": "prohibit",
-       "pos": "v.",
-       "zh": "禁止",
-       "ex": "7 to prohibit artificial intelligence from replacing human decision-making in the process of making laws.",
-       "forms": []
-      },
-      {
-       "w": "approve",
-       "pos": "v.",
-       "zh": "批准；赞成",
-       "ex": "If approved, the measure would establish a constitutional limit on AI's role in California's legislative process.",
-       "forms": [
-        "approved"
-       ]
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "\"The idea is to preserve the primacy of human decision making at a time when AI is kind of taking over in so many different industries.",
-       "forms": [
-        "industries"
-       ]
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "\"AI is not the 4th branch of government.\" Krell's proposal comes as government agencies and lawmakers are incorporating AI into developing laws and regulations.",
-       "forms": [
-        "agencies"
-       ]
-      },
-      {
-       "w": "regulation",
-       "pos": "n.",
-       "zh": "监管；法规",
-       "ex": "\"AI is not the 4th branch of government.\" Krell's proposal comes as government agencies and lawmakers are incorporating AI into developing laws and regulations.",
-       "forms": [
-        "regulations"
-       ]
-      },
-      {
-       "w": "chatbot",
-       "pos": "n.",
-       "zh": "聊天机器人",
-       "ex": "Alexander Kolodin, a Republican Arizona state representative, used OpenAI's chatbot ChatGPT to help draft part of a bill regulating political deepfakes in 2024.",
-       "forms": [
-        "chatbots"
-       ]
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "In 2023, New York Assemblymember Clyde Vanel, a Democrat, disclosed he used an AI model to research and draft a proposed law addressing tenants' access to rental agreements.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "artificial",
-      "intelligence",
-      "legislation",
-      "technology",
-      "amendment"
-     ],
-     "keyVocab": [
-      "artificial",
-      "intelligence",
-      "legislation",
-      "technology",
-      "amendment",
-      "prohibit",
-      "approve",
-      "industry"
-     ]
-    },
-    {
-     "id": "2026-12-09-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-     "dek": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday. It's an annual report that measures the health of the…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-     "byline": "Barbara Moran",
-     "dateLabel": "2026-12-09",
-     "words": 252,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday. It's an annual report that measures the health of the world's northernmost region.",
-       "zh": "Thoman 是阿拉斯加费尔班克斯大学的气候科学家，也是本年度《北极报告卡》的首席编辑，该报告于星期二发布。这是一份年度报告，用于衡量世界最北部地区的健康状况。"
-      },
-      {
-       "en": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report. Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support. The breakup was effective immediately.",
-       "zh": "二十年来，国家海洋和大气管理局一直资助该报告。然后，在八月一次与编辑的定期检查电话中，这家联邦机构突然中止了支持。这次分手立即生效。"
-      },
-      {
-       "en": "\"So, that was a short call,\" said Thoman. \"There wasn't really much discussion.\"",
-       "zh": "“所以，那次通话很短，”托曼说。“实际上没有多大讨论。”"
-      },
-      {
-       "en": "NOAA didn't give a reason for terminating the 20-year partnership, Thoman said. The federal agency didn't respond to NPR's request for a rationale, either.",
-       "zh": "托曼说， NOAA 并没有给出终止这项为期 20 年的合作关系的原因。该联邦机构也没有回应 NPR 的理由请求。"
-      },
-      {
-       "en": "But President Trump has made it clear that climate science is not a priority in his administration. He has slashed funding for climate science and stopped work on the National Climate Assessment.",
-       "zh": "但特朗普总统已经明确表示，气候科学在他的政府中并不是优先事项。他削减了气候科学的资金，并停止了国家气候评估的工作。"
-      },
-      {
-       "en": "In this case, the American Geophysical Union, the world's largest professional society for Earth and space scientists, offered to help get this year's report across the finish line. About 100 scientists around the world contribute to the report.",
-       "zh": "在这种情况下，世界上最大的地球和空间科学专业学会——美国地球物理学会，提议帮助完成今年的报告。全球大约有100位科学家为该报告做出贡献。"
-      },
-      {
-       "en": "\"With the federal government leaving a vacuum like that, we knew we had to step in,\" said AGU President Brandon Jones.",
-       "zh": "“由于联邦政府留下了这样的空白，我们知道我们必须介入，”AGU主席布兰登·琼斯说。"
-      },
-      {
-       "en": "This year's report finds the region continues to warm faster than anywhere else on the planet. That has implications for the rest of the world — the Arctic climate affects sea level rise, where commercially valuable fish can thrive, air pollution, and can add heat-trapping emissions to the atmosphere through melting permafrost and wildfires.",
-       "zh": "今年的报告发现，该地区的变暖速度继续超过地球上其他任何地方。这对世界其他地区有影响——北极气候影响海平面上升、有价值的商业鱼类的生存环境、空气污染，并且通过融化的永久冻土和野火向大气中释放温室气体。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "scientist",
-       "pos": "n.",
-       "zh": "科学家",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": [
-        "scientists"
-       ]
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "arctic",
-       "pos": "n.",
-       "zh": "北极（地区）",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "health",
-       "pos": "n.",
-       "zh": "健康；卫生",
-       "ex": "It's an annual report that measures the health of the world's northernmost region.",
-       "forms": []
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "It's an annual report that measures the health of the world's northernmost region.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report.",
-       "forms": []
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
-       "forms": []
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "climate",
-      "scientist",
-      "university",
-      "arctic",
-      "report"
-     ],
-     "keyVocab": [
-      "climate",
-      "scientist",
-      "university",
-      "arctic",
-      "report",
-      "health",
-      "region",
-      "national"
-     ]
-    },
-    {
-     "id": "2026-12-09-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "The subtle message in Pope Leo's Nativity scene",
-     "dek": "VATICAN CITY (RNS) — This year's Nativity scene in St. Peter's Square highlights a central message of Pope Leo XIV's pontificate this year: the reintegration and support of inmates.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6069916/the-subtle-message-in-pope-leos-nativity-scene",
-     "byline": "Claire Giangrave",
-     "dateLabel": "2026-12-09",
-     "words": 341,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "VATICAN CITY (RNS) — This year's Nativity scene in St. Peter's Square highlights a central message of Pope Leo XIV's pontificate this year: the reintegration and support of inmates.",
-       "zh": "梵蒂冈城（RNS）——今年圣彼得广场的耶稣诞生场景突出了教皇利奥十四世本年度教宗任期的核心信息：囚犯的重新融入和支持。"
-      },
-      {
-       "en": "The Christmas tree, decorated by children battling cancer, also holds a personal connection for Leo, following the pope's lung cancer diagnosis in October.",
-       "zh": "这棵由与癌症作斗争的儿童装饰的圣诞树，对利奥来说也有个人联系，因为教皇在十月被诊断出患有肺癌。"
-      },
-      {
-       "en": "The large Nativity, titled \"The Great Mystery\" and unveiled on Monday evening, is over 75 feet wide and 36 feet high, spanning roughly 3,218 square feet. It was created by the Archdiocese of Chieti-Vasto, in the Abruzzo region of Italy, with the help of local parishes and associations and with the participation of inmates of the Saints Peter and Paul Prison Education Centre in Vasto.",
-       "zh": "这个大型耶稣诞生场景，题为《伟大的奥秘》，于周一晚上揭幕，宽度超过75英尺，高度36英尺，总面积约为3,218平方英尺。它由意大利阿布鲁佐大区的凯蒂-瓦斯托教区总教区创造，得到了当地教区和协会的帮助，并有瓦斯托圣彼得和保罗监狱教育中心的囚犯参与。"
-      },
-      {
-       "en": "A black sheep, representing those who are disgraced or cast aside, takes center stage in the Nativity scene as a symbol that everyone deserves a second chance, according to its creators.",
-       "zh": "一只黑羊，代表被羞辱或被抛弃的人，根据其创作者的说法，在耶诞场景中成为焦点，象征每个人都值得第二次机会。"
-      },
-      {
-       "en": "\"Those who are discarded are the protagonists,\" said Angelo Molfetta, the architect of the Nativity scene.",
-       "zh": "“被遗弃的人才是主角，”圣诞场景的设计师安杰洛·莫尔菲塔说。"
-      },
-      {
-       "en": "The Nativity scene is modeled after the typical straw-covered houses of the Italian Abruzzo region, called Pagliarelli, which are reminiscent of the humble stable were Jesus was born, according to Catholic tradition. A large angel towers over the crèche, which is populated by life-size characters and emanates a pulsating light.",
-       "zh": "耶稣诞生场景是以意大利阿布鲁佐地区典型的稻草覆盖房屋为模型，这些房屋被称为Pagliarelli，根据天主教传统，这让人联想到耶稣出生的简陋马槽。一位巨大的天使耸立在马槽上方，里面有真人大小的人物，并散发出跳动的光芒。"
-      },
-      {
-       "en": "\"It is a gospel-inspired symbol that reminds us that the dignity of every person can flourish again when offered trust and the opportunity for repentance and reintegration into society,\" Pope Leo told a delegation of people who donated the tree and crèche, including inmates, during an audience at the Paul VI Hall at the Vatican on December 7.",
-       "zh": "教皇利奥在12月7日于梵蒂冈保禄六世大厅接见一群捐赠了圣诞树和耶稣诞生场景的人士时，包括犯人在内，他告诉代表团：“这是一个受福音启发的象征，它提醒我们，当给予信任以及悔改和重新融入社会的机会时，每个人的尊严都可以重新焕发。”"
-      },
-      {
-       "en": "The pope said that in a world characterized by speed and efficiency, the crèche calls people to \"pause in contemplation\" and \"to recognize the face of Jesus in the little ones, the defenseless and those on the margins of society.\"",
-       "zh": "教皇表示，在一个以速度和效率为特征的世界中，耶稣诞生场景呼吁人们“停下来沉思”，并“在小孩子、无助者以及社会边缘的人身上认出耶稣的面容。”"
-      },
-      {
-       "en": "Leo visited inmates during visits to Equatorial Guinea, Spain and Argentina, and, in November, he created a new prison ministry network to help local churches aid and support inmates.",
-       "zh": "利奥在访问赤道几内亚、西班牙和阿根廷期间探访了囚犯，并且在十一月，他创建了一个新的监狱事工网络，以帮助当地教会援助和支持囚犯。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "Peter's Square highlights a central message of Pope Leo XIV's pontificate this year: the reintegration and support of inmates.",
-       "forms": []
-      },
-      {
-       "w": "diagnosis",
-       "pos": "n.",
-       "zh": "诊断",
-       "ex": "The Christmas tree, decorated by children battling cancer, also holds a personal connection for Leo, following the pope's lung cancer diagnosis in October.",
-       "forms": []
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "It was created by the Archdiocese of Chieti-Vasto, in the Abruzzo region of Italy, with the help of local parishes and associations and with the participation of inmates of the Saints Peter and Paul Prison Education Centre in Vasto.",
-       "forms": []
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "It was created by the Archdiocese of Chieti-Vasto, in the Abruzzo region of Italy, with the help of local parishes and associations and with the participation of inmates of the Saints Peter and Paul Prison Education Centre in Vasto.",
-       "forms": []
-      },
-      {
-       "w": "education",
-       "pos": "n.",
-       "zh": "教育",
-       "ex": "It was created by the Archdiocese of Chieti-Vasto, in the Abruzzo region of Italy, with the help of local parishes and associations and with the participation of inmates of the Saints Peter and Paul Prison Education Centre in Vasto.",
-       "forms": []
-      },
-      {
-       "w": "tradition",
-       "pos": "n.",
-       "zh": "传统",
-       "ex": "The Nativity scene is modeled after the typical straw-covered houses of the Italian Abruzzo region, called Pagliarelli, which are reminiscent of the humble stable were Jesus was born, according to Catholic tradition.",
-       "forms": []
-      },
-      {
-       "w": "opportunity",
-       "pos": "n.",
-       "zh": "机会",
-       "ex": "\"It is a gospel-inspired symbol that reminds us that the dignity of every person can flourish again when offered trust and the opportunity for repentance and reintegration into society,\" Pope Leo told a delegation of people who donated the tree and crèche, including inmates, during an audience at the Paul VI Hall at the Vatican on December 7.",
-       "forms": []
-      },
-      {
-       "w": "audience",
-       "pos": "n.",
-       "zh": "观众；受众",
-       "ex": "\"It is a gospel-inspired symbol that reminds us that the dignity of every person can flourish again when offered trust and the opportunity for repentance and reintegration into society,\" Pope Leo told a delegation of people who donated the tree and crèche, including inmates, during an audience at the Paul VI Hall at the Vatican on December 7.",
-       "forms": []
-      },
-      {
-       "w": "margin",
-       "pos": "n.",
-       "zh": "利润率；边缘",
-       "ex": "The pope said that in a world characterized by speed and efficiency, the crèche calls people to \"pause in contemplation\" and \"to recognize the face of Jesus in the little ones, the defenseless and those on the margins of society.\" Leo visited inmates during visits to Equatorial Guinea, Spain and Argentina, and, in November, he created a new prison ministry network to help local churches aid and support inmates.",
-       "forms": [
-        "margins"
-       ]
-      },
-      {
-       "w": "network",
-       "pos": "n.",
-       "zh": "网络",
-       "ex": "The pope said that in a world characterized by speed and efficiency, the crèche calls people to \"pause in contemplation\" and \"to recognize the face of Jesus in the little ones, the defenseless and those on the margins of society.\" Leo visited inmates during visits to Equatorial Guinea, Spain and Argentina, and, in November, he created a new prison ministry network to help local churches aid and support inmates.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "support",
-      "diagnosis",
-      "region",
-      "local",
-      "education"
-     ],
-     "keyVocab": [
-      "support",
-      "diagnosis",
-      "region",
-      "local",
-      "education",
-      "tradition",
-      "opportunity",
-      "audience"
      ]
     }
    ]
