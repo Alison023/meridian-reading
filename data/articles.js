@@ -1,6 +1,801 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-17T06:17:45.290927+00:00",
+ "updated": "2026-12-18T05:46:20.233075+00:00",
  "days": [
+  {
+   "date": "2026-12-18",
+   "articles": [
+    {
+     "id": "2026-12-18-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "dek": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-18",
+     "words": 337,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "zh": "布鲁塞尔——周四，欧盟数字监管机构对TikTok处以创纪录的19亿欧元（20亿美元）罚款，原因是该平台的上瘾性设计，并要求其做出改变，例如取消无限滚动和自动播放功能，以避免年轻用户熬夜。"
+      },
+      {
+       "en": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+       "zh": "欧盟的行政机构表示，其调查发现，TikTok忽视了评估该视频分享平台的设计对其在27个成员国中的1.89亿用户（尤其是青少年和弱势成年人）所构成的“严重风险”。"
+      },
+      {
+       "en": "The European Commission, which is the top enforcer of a sweeping bloc-wide digital rulebook, said the company must now make changes to mitigate those risks, including disabling key addictive features, adding effective screen time breaks and preventing minors from using the app at night.",
+       "zh": "欧盟委员会是欧盟范围内一项全面数字法规的最高执行机构，该委员会表示，该公司现在必须做出改变以降低这些风险，包括禁用关键的成瘾性功能、增加有效的屏幕时间休息以及防止未成年人在夜间使用该应用程序。"
+      },
+      {
+       "en": "It's the latest escalation in the worldwide movement to crack down on social media platforms over concerns about the well-being of users, including children.",
+       "zh": "这是全球范围内针对社交媒体平台采取严厉措施的最新升级，原因是人们对包括儿童在内的用户福祉感到担忧。"
+      },
+      {
+       "en": "TikTok said it \"strongly\" disagreed with the decision and will file an appeal with the EU courts.",
+       "zh": "TikTok 表示“强烈”反对该决定，并将向欧盟法院提起上诉。"
+      },
+      {
+       "en": "\"We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,\" the company said in a statement.",
+       "zh": "该公司在一份声明中表示：“我们本着诚意参与，并提出了有意义的建议来解决他们的关切，但他们选择无视这些建议，并基于政治原因而非客观证据做出决定。”"
+      },
+      {
+       "en": "The fine issued Thursday is more than twice the combined total of all previous penalties issued by Brussels since the bloc's wide-ranging Digital Services Act first took effect in 2023. Under the rulebook, known as the DSA, social media and other online platforms are required to do more to protect users from harmful content and dodgy products or face hefty financial penalties.",
+       "zh": "周四开出的罚款额是欧盟自2023年《数字服务法案》（DSA）首次生效以来所开出所有罚款总额的两倍多。根据被称为《数字服务法案》（DSA）的法规，社交媒体和其他在线平台必须采取更多措施，保护用户免受有害内容和欺诈性产品的侵害，否则将面临巨额罚款。"
+      },
+      {
+       "en": "\"We cannot accept that social media platforms put profits over well-being, and today's decision proves it,\" the European Commission's executive vice president for tech sovereignty, security and democracy, Henna Virkkunen, said in a statement.",
+       "zh": "欧盟委员会负责技术主权、安全与民主的执行副主席亨娜·维尔库宁（Henna Virkkunen）在一份声明中表示：“我们不能接受社交媒体平台将利润置于福祉之上，今天的决定证明了这一点。”"
+      },
+      {
+       "en": "\"TikTok's addictive design poses serious well-being risks to all users. The app functions like a slot machine that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.\"",
+       "zh": "“TikTok的成瘾性设计对所有用户都构成了严重的福祉风险。该应用程序就像一台老虎机，即使是未成年人也能全天候使用。为了保护欧盟用户的福祉，TikTok现在必须调整其设计，并设定有效的使用边界和保障措施。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "union",
+       "pos": "n.",
+       "zh": "工会；联盟",
+       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "forms": []
+      },
+      {
+       "w": "digital",
+       "pos": "adj.",
+       "zh": "数字的",
+       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "forms": []
+      },
+      {
+       "w": "regulator",
+       "pos": "n.",
+       "zh": "监管机构",
+       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "forms": [
+        "regulators"
+       ]
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "forms": []
+      },
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "forms": [
+        "demanded"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "forms": [
+        "changes"
+       ]
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
+       "forms": []
+      },
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+       "forms": []
+      },
+      {
+       "w": "risk",
+       "pos": "n.",
+       "zh": "风险",
+       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+       "forms": [
+        "risks"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+       "forms": []
+      },
+      {
+       "w": "vulnerable",
+       "pos": "adj.",
+       "zh": "脆弱的；易受伤害的",
+       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+       "forms": []
+      },
+      {
+       "w": "escalation",
+       "pos": "n.",
+       "zh": "升级；加剧",
+       "ex": "It's the latest escalation in the worldwide movement to crack down on social media platforms over concerns about the well-being of users, including children.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "union",
+      "digital",
+      "regulator",
+      "billion",
+      "demand"
+     ],
+     "keyVocab": [
+      "union",
+      "digital",
+      "regulator",
+      "billion",
+      "demand",
+      "change",
+      "young",
+      "investigation"
+     ]
+    },
+    {
+     "id": "2026-12-18-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+     "dek": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+     "byline": "Shannon Bond",
+     "dateLabel": "2026-12-18",
+     "words": 367,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China.",
+       "zh": "周四，商务部长霍华德·卢特尼克（Howard Lutnick）在回应两党议员对其所在机构未能更快采取行动阻止先进人工智能芯片进入中国一事时，态度强硬且咄咄逼人。"
+      },
+      {
+       "en": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia. In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
+       "zh": "在涉及半导体巨头英伟达的、不断扩大的国家安全丑闻中，卢特尼克是第一位在宣誓后接受质询的特朗普政府官员。除了芯片走私问题外，这一事件还凸显了英伟达首席执行官黄仁勋与包括卢特尼克在内的特朗普政府高官之间的密切关系，以及特朗普核心圈人士在人工智能行业的经济利益。"
+      },
+      {
+       "en": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month. (Megaspeed has denied wrongdoing.)",
+       "zh": "在周四持续了三个多小时的公开听证会上，参议院银行委员会向卢特尼克施压，询问商务部对芯片出口的监管情况，以及为什么直到上个月，他的机构才将总部位于新加坡的数据中心公司Megaspeed列入政府黑名单。该公司因涉嫌将英伟达芯片转运至中国而正接受调查。（Megaspeed否认有不当行为。）"
+      },
+      {
+       "en": "\"Republicans and Democrats on this committee are trying to get to the bottom of a massive national security scandal, and it is a massive scandal because under your watch, China's military got its hands on billions of dollars worth of advanced chips, and that puts our security at risk,\" Massachusetts Sen. Elizabeth Warren, the committee's top Democrat, told Lutnick.",
+       "zh": "委员会的首席民主党议员、马萨诸塞州参议员伊丽莎白·沃伦（Elizabeth Warren）对卢特尼克说：“本委员会的共和党人和民主党人正试图彻查一起重大的国家安全丑闻。这是一起重大丑闻，因为在中国军方在您的任期内获得了价值数十亿美元的先进芯片，这使我们的安全面临风险。”"
+      },
+      {
+       "en": "Lutnick was in turns aggressive and aggrieved, blaming other U.S. officials for the delay and arguing that the government didn't need to blacklist Megaspeed because Nvidia had already added it to an internal sales block list in June 2025.",
+       "zh": "卢特尼克时而咄咄逼人，时而愤愤不平，他指责其他美国官员造成了延误，并辩称政府没有必要将Megaspeed列入黑名单，因为英伟达早在2025年6月就已经将其列入了内部销售禁售名单。"
+      },
+      {
+       "en": "\"I will not sit quietly while I am called soft on national security,\" he said in his opening remarks. At multiple points, Lutnick, a former Wall Street CEO, called the senators' questions \"unfair.\"",
+       "zh": "他在开场发言中表示：“当有人说我在国家安全问题上态度软弱时，我不会坐视不理。” 这位前华尔街首席执行官卢特尼克在多个场合将参议员的提问称为“不公平”。"
+      },
+      {
+       "en": "He was met with pushback from both sides of the aisle, reflecting how concerns about self-dealing and accountability for tech titans are reverberating across American politics.",
+       "zh": "他遭到了两党的抵制，这反映出对科技巨头自营交易和问责制的担忧正在美国政界产生共鸣。"
+      },
+      {
+       "en": "\"Why are ordinary, everyday Americans being told they must make sacrifices for us to win the race for AI while there are legitimate concerns and questions about whether some of the wealthiest individuals and corporations in the world are not making the same sacrifices?\" the committee's Republican chairman, Sen. Tim Scott of South Carolina, asked in his opening statement.",
+       "zh": "“为什么普通美国人每天都被告知他们必须做出牺牲，以便我们赢得人工智能的竞争，而与此同时，人们却对世界上一些最富有的个人和公司是否没有做出同样的牺牲存在合理的关切和疑问？”该委员会的共和党主席、南卡罗来纳州参议员蒂姆·斯科特（Tim Scott）在开场白中问道。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
+       "forms": []
+      },
+      {
+       "w": "scandal",
+       "pos": "n.",
+       "zh": "丑闻",
+       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
+       "forms": []
+      },
+      {
+       "w": "semiconductor",
+       "pos": "n.",
+       "zh": "半导体",
+       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
+       "forms": []
+      },
+      {
+       "w": "financial",
+       "pos": "adj.",
+       "zh": "金融的；财务的",
+       "ex": "In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month.",
+       "forms": []
+      },
+      {
+       "w": "senate",
+       "pos": "n.",
+       "zh": "参议院",
+       "ex": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month.",
+       "forms": []
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month.",
+       "forms": [
+        "exports"
+       ]
+      },
+      {
+       "w": "agency",
+       "pos": "n.",
+       "zh": "机构；代理",
+       "ex": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "chip",
+      "official",
+      "national",
+      "scandal",
+      "semiconductor"
+     ],
+     "keyVocab": [
+      "chip",
+      "official",
+      "national",
+      "scandal",
+      "semiconductor",
+      "administration",
+      "financial",
+      "industry"
+     ]
+    },
+    {
+     "id": "2026-12-18-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "EU fines TikTok $2 billion for 'addictive' design",
+     "dek": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
+     "byline": "Teri Schultz",
+     "dateLabel": "2026-12-18",
+     "words": 481,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+       "zh": "欧盟根据其数字服务法对TikTok处以有史以来最高的罚款。"
+      },
+      {
+       "en": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation. EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion. From Brussels, Teri Schultz explains.",
+       "zh": "欧盟根据其数字服务立法对TikTok处以有史以来最高的罚款。欧盟监管机构已勒令这家总部位于中国的社交媒体平台支付超过20亿美元的罚款。Teri Schultz在布鲁塞尔为您解读。"
+      },
+      {
+       "en": "TERI SCHULTZ, BYLINE: Addictive like a slot machine and available to minors 24/7 - that's how one of the European Union's top officials describes TikTok's purposeful design and why the bloc has slapped such a massive fine on the platform.",
+       "zh": "TERI SCHULTZ，署名：像老虎机一样令人上瘾，且未成年人可以全天候使用——这就是欧盟一位高官对TikTok有目的性的设计的描述，也是该联盟对该平台处以如此巨额罚款的原因。"
+      },
+      {
+       "en": "SCHULTZ: That's Thomas Regnier, a spokesperson for the EU Commission.",
+       "zh": "SCHULTZ：他是欧盟委员会的发言人托马斯·雷尼耶。"
+      },
+      {
+       "en": "REGNIER: Stop to the infinite scroll and endless autoplay. Stop to the constant push notifications and highly personalized feeds. Simply stop to the harms you do to our citizens, especially children.",
+       "zh": "REGNIER：停止无限滚动和无休止的自动播放。停止不断推送通知和高度个性化的信息流。请停止你们对我们公民，特别是对儿童造成的伤害。"
+      },
+      {
+       "en": "SCHULTZ: The investigation has been underway almost three years. TikTok was warned in February that it needed to change the features that keep people glued to their screens by, for example, disabling continuous scrolling and preventing youth from logging in at night. TikTok says in a statement it did offer meaningful proposals to address regulators' concerns but that the EU chose to disregard them. Well, TikTok immediately said it would appeal. In the meantime, it has until the end of May to present an action plan to comply or risk new fines of up to 5% of its average daily turnover worldwide for each day of delay. Brussels-based tech consultant Tyson Barker says the size of the fine may not be much of a concern for wealthy internet giants, but how the courts view regulation of addictive design will be significant for both sides. Barker says he believes the European Commission has chosen its first target carefully, given high trans-Atlantic tensions.",
+       "zh": "SCHULTZ：调查已经进行了将近三年。今年2月，TikTok曾被警告称，需要更改那些让人们沉迷于屏幕的功能，例如禁用连续滚动和禁止青少年在夜间登录。TikTok在一份声明中表示，该公司确实提出了有意义的建议来解决监管机构的关切，但欧盟选择不予理会。TikTok随即表示将提起上诉。与此同时，该公司必须在5月底之前提交合规行动计划，否则将面临新的罚款，罚款金额最高可达其全球日均营业额的5%，且每延迟一天罚款金额都将增加。总部位于布鲁塞尔的科技顾问Tyson Barker表示，对于富有的互联网巨头来说，罚款的数额可能并不值得过多担忧，但法院如何看待对成瘾性设计的监管，对于双方来说都将具有重要意义。巴克表示，鉴于当前跨大西洋关系高度紧张，他认为欧盟委员会在选择第一个目标时非常谨慎。"
+      },
+      {
+       "en": "TYSON BARKER: Because it goes after TikTok, a Chinese-owned app, before going after a major U.S. Big Tech app or platform. And that will obviously be a source of cover for the commission because Washington is not going to defend a Chinese-owned app in this case, but we'll have to watch as the second decision comes down associated with Meta.",
+       "zh": "TYSON BARKER：因为在针对美国大型科技公司的应用程序或平台之前，它先针对的是中国旗下的应用程序TikTok。这显然将成为委员会的掩护，因为华盛顿在这种情况下不会为一款中国控股的应用程序辩护，但我们必须关注与Meta相关的第二项裁决的下达。"
+      },
+      {
+       "en": "SCHULTZ: That's right. Meta was told in July that it's not doing enough to mitigate the addictive design of Instagram and Facebook. EU regulators are determining whether the U.S. tech giant will be the next to pay for its popularity. For NPR News, I'm Teri Schultz in Brussels.",
+       "zh": "SCHULTZ：没错。Meta在7月份被告知，该公司在遏制Instagram和Facebook的成瘾性设计方面做得不够。欧盟监管机构正在确定这家美国科技巨头是否将成为下一个因其受欢迎程度而付出代价的公司。以上是NPR新闻的报道，我是布鲁塞尔的Teri Schultz。"
+      },
+      {
+       "en": "Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record. Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
+       "zh": "NPR节目的文字记录的准确性和可用性可能有所不同。文字稿文本也可能经过修订，以纠正错误或与音频更新保持一致。音频在最初的广播或发布后可能会被编辑。NPR节目的权威记录是音频记录。请注意，NPR平台和产品也包含一些由第三方制作的节目；NPR无法保证此类内容的文字记录，且部分文字记录可能使用自动化或其他工具生成。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "union",
+       "pos": "n.",
+       "zh": "工会；联盟",
+       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+       "forms": []
+      },
+      {
+       "w": "digital",
+       "pos": "adj.",
+       "zh": "数字的",
+       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+       "forms": []
+      },
+      {
+       "w": "service",
+       "pos": "n.",
+       "zh": "服务",
+       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+       "forms": [
+        "services"
+       ]
+      },
+      {
+       "w": "legislation",
+       "pos": "n.",
+       "zh": "立法；法规",
+       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+       "forms": []
+      },
+      {
+       "w": "regulator",
+       "pos": "n.",
+       "zh": "监管机构",
+       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
+       "forms": [
+        "regulators"
+       ]
+      },
+      {
+       "w": "social",
+       "pos": "adj.",
+       "zh": "社会的；社交的",
+       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
+       "forms": []
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
+       "forms": []
+      },
+      {
+       "w": "platform",
+       "pos": "n.",
+       "zh": "平台",
+       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
+       "forms": [
+        "platforms"
+       ]
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
+       "forms": []
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "From Brussels, Teri Schultz explains.",
+       "forms": [
+        "explains"
+       ]
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "TERI SCHULTZ, BYLINE: Addictive like a slot machine and available to minors 24/7 - that's how one of the European Union's top officials describes TikTok's purposeful design and why the bloc has slapped such a massive fine on the platform.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "TERI SCHULTZ, BYLINE: Addictive like a slot machine and available to minors 24/7 - that's how one of the European Union's top officials describes TikTok's purposeful design and why the bloc has slapped such a massive fine on the platform.",
+       "forms": [
+        "describes"
+       ]
+      }
+     ],
+     "homeWords": [
+      "union",
+      "digital",
+      "service",
+      "legislation",
+      "regulator"
+     ],
+     "keyVocab": [
+      "union",
+      "digital",
+      "service",
+      "legislation",
+      "regulator",
+      "social",
+      "media",
+      "platform"
+     ]
+    },
+    {
+     "id": "2026-12-18-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+     "dek": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday. It's an annual report that measures the health of the…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+     "byline": "Barbara Moran",
+     "dateLabel": "2026-12-18",
+     "words": 252,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday. It's an annual report that measures the health of the world's northernmost region.",
+       "zh": "Thoman是阿拉斯加费尔班克斯大学的气候科学家，也是周二发布的今年《北极成绩单》的首席编辑。这是一份年度报告，旨在评估世界上最北端地区的健康状况。"
+      },
+      {
+       "en": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report. Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support. The breakup was effective immediately.",
+       "zh": "二十年来，美国国家海洋和大气管理局一直赞助该报告。后来，在8月份与编辑们进行例行沟通电话时，该联邦机构突然停止了资助。终止赞助即刻生效。"
+      },
+      {
+       "en": "\"So, that was a short call,\" said Thoman. \"There wasn't really much discussion.\"",
+       "zh": "“所以，那次通话很短。”托曼说。“其实没有太多讨论。”"
+      },
+      {
+       "en": "NOAA didn't give a reason for terminating the 20-year partnership, Thoman said. The federal agency didn't respond to NPR's request for a rationale, either.",
+       "zh": "托曼表示，NOAA没有说明终止这段长达20年的合作关系的理由。该联邦机构也没有回应NPR要求其说明理由的请求。"
+      },
+      {
+       "en": "But President Trump has made it clear that climate science is not a priority in his administration. He has slashed funding for climate science and stopped work on the National Climate Assessment.",
+       "zh": "但特朗普总统已明确表示，气候科学并不是其政府的优先事项。他削减了气候科学的经费，并停止了《国家气候评估》的工作。"
+      },
+      {
+       "en": "In this case, the American Geophysical Union, the world's largest professional society for Earth and space scientists, offered to help get this year's report across the finish line. About 100 scientists around the world contribute to the report.",
+       "zh": "在这种情况下，世界上最大的地球和空间科学家专业协会——美国地球物理联盟主动提出帮助完成今年的报告。来自世界各地的约100名科学家为该报告撰稿。"
+      },
+      {
+       "en": "\"With the federal government leaving a vacuum like that, we knew we had to step in,\" said AGU President Brandon Jones.",
+       "zh": "“由于联邦政府留下了这样的真空地带，我们知道我们必须介入。”AGU主席布兰登·琼斯（Brandon Jones）表示。"
+      },
+      {
+       "en": "This year's report finds the region continues to warm faster than anywhere else on the planet. That has implications for the rest of the world — the Arctic climate affects sea level rise, where commercially valuable fish can thrive, air pollution, and can add heat-trapping emissions to the atmosphere through melting permafrost and wildfires.",
+       "zh": "今年的报告发现，该地区的变暖速度仍快于地球上任何其他地方。这对世界其他地区具有影响——北极气候会影响海平面上升、具有商业价值的鱼类繁衍生息的区域、空气污染，还会通过永久冻土融化和野火向大气中增加吸热排放物。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
+       "forms": []
+      },
+      {
+       "w": "scientist",
+       "pos": "n.",
+       "zh": "科学家",
+       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
+       "forms": [
+        "scientists"
+       ]
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
+       "forms": []
+      },
+      {
+       "w": "arctic",
+       "pos": "n.",
+       "zh": "北极（地区）",
+       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
+       "forms": []
+      },
+      {
+       "w": "health",
+       "pos": "n.",
+       "zh": "健康；卫生",
+       "ex": "It's an annual report that measures the health of the world's northernmost region.",
+       "forms": []
+      },
+      {
+       "w": "region",
+       "pos": "n.",
+       "zh": "地区；区域",
+       "ex": "It's an annual report that measures the health of the world's northernmost region.",
+       "forms": []
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report.",
+       "forms": []
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
+       "forms": []
+      },
+      {
+       "w": "agency",
+       "pos": "n.",
+       "zh": "机构；代理",
+       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "climate",
+      "scientist",
+      "university",
+      "arctic",
+      "report"
+     ],
+     "keyVocab": [
+      "climate",
+      "scientist",
+      "university",
+      "arctic",
+      "report",
+      "health",
+      "region",
+      "national"
+     ]
+    },
+    {
+     "id": "2026-12-18-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Welcome to 'Dunesday.' May the best blockbuster win",
+     "dek": "Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called \"Dunesday.\"",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6066488/welcome-to-dunesday-avengers-doomsday-dune-part-three",
+     "byline": "Bob Mondello",
+     "dateLabel": "2026-12-18",
+     "words": 251,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called \"Dunesday.\"",
+       "zh": "丹尼斯·维伦纽夫的《沙丘：第三部》将与漫威的《复仇者联盟：末日》同日上映，影迷们将这场大片混战戏称为“沙丘末日”。"
+      },
+      {
+       "en": "MATT DAMON: (As Leslie Groves) This is the most important thing to ever happened in the history of the world.",
+       "zh": "马特·达蒙：（饰演莱斯利·格罗夫斯）这是世界历史上发生的最重要的事情。"
+      },
+      {
+       "en": "DETROW: Tomorrow, it's Dunesday, when \"Dune: Part Three\" opens in every IMAX theater and \"Avengers: Doomsday\" opens in what Marvel is calling Infinity Vision. Critic Bob Mondello has been to infinity and beyond. He is here to tell us about both films.",
+       "zh": "DETROW：明天是《沙丘日》，《沙丘：第三部》将在所有IMAX影院上映，《复仇者联盟：末日》将在漫威称为“无限视野”的影院上映。影评人鲍勃·蒙德洛（Bob Mondello）已经体验过无限和超越无限。他来这里是想向我们介绍这两部电影。"
+      },
+      {
+       "en": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think. And filmmaker Denis Villeneuve makes their astonishment vivid, even as they're massacred in an interstellar ambush. They're under orders from Timothée Chalamet's brutal Muad'Dib, who was an idealist in \"Dunes\" One and Two, but...",
+       "zh": "BOB MONDELLO，署名：在《沙丘3》的开篇，来自沙漠星球厄拉科斯的战士降落在一个海洋世界，那里有水从天而降，他们认为这是一个奇迹。即使他们在星际伏击中遭到屠杀，电影制作人丹尼斯·维伦纽瓦（Denis Villeneuve）也生动地展现了他们的惊愕之情。他们听命于蒂莫西·柴勒梅德饰演的残暴的穆阿迪卜，后者在《沙丘》第一部和第二部中是一位理想主义者，但是……"
+      },
+      {
+       "en": "UNIDENTIFIED ACTOR: (As character) Over the past 19 years, Muad'Dib has conquered 1,000 worlds.",
+       "zh": "身份不明的演员：（扮演角色）在过去的19年里，穆阿迪布征服了1000个世界。"
+      },
+      {
+       "en": "MONDELLO: ...Slaughtered more than 60 billion inhabitants of those worlds and lost credibility, even on Arrakis.",
+       "zh": "蒙德洛：……屠杀了那些星球上600多亿居民，甚至在厄拉科斯也失去了信誉。"
+      },
+      {
+       "en": "TIMOTHÉE CHALAMET: (As Muad'Dib) I'd become the oppressor Chani had sworn to fight.",
+       "zh": "蒂莫西·查拉梅：（饰演穆阿迪卜）我变成了查尼发誓要与之抗争的压迫者。"
+      },
+      {
+       "en": "ZENDAYA: (As Chani) You promised me that you would never take power in your name. You convinced me that this was your home, that I was your home.",
+       "zh": "赞达亚：（饰演查尼）你曾向我保证，你永远不会以自己的名义掌权。你让我相信这里是你的家，我就是你的家。"
+      },
+      {
+       "en": "MONDELLO: Now Chani, played by Zendaya, is defending home in an insurrection that's been co-opted by a shape shifter for off-world interests played by Robert Pattinson, capitalism writ large...",
+       "zh": "MONDELLO：现在，由赞达亚饰演的查尼正在一场叛乱中保卫家园，这场叛乱被一个由罗伯特·帕丁森饰演的变形人所利用，他代表着外星球的利益，也就是资本主义的化身……"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "history",
+       "pos": "n.",
+       "zh": "历史",
+       "ex": "Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called \"Dunesday.\" MATT DAMON: (As Leslie Groves) This is the most important thing to ever happened in the history of the world.",
+       "forms": []
+      },
+      {
+       "w": "theater",
+       "pos": "n.",
+       "zh": "剧院；戏剧",
+       "ex": "DETROW: Tomorrow, it's Dunesday, when \"Dune: Part Three\" opens in every IMAX theater and \"Avengers: Doomsday\" opens in what Marvel is calling Infinity Vision.",
+       "forms": []
+      },
+      {
+       "w": "critic",
+       "pos": "n.",
+       "zh": "评论家；批评家",
+       "ex": "Critic Bob Mondello has been to infinity and beyond.",
+       "forms": []
+      },
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "He is here to tell us about both films.",
+       "forms": [
+        "films"
+       ]
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think.",
+       "forms": []
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think.",
+       "forms": []
+      },
+      {
+       "w": "fall",
+       "pos": "n.",
+       "zh": "下降；下跌",
+       "ex": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think.",
+       "forms": [
+        "falling"
+       ]
+      },
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "UNIDENTIFIED ACTOR: (As character) Over the past 19 years, Muad'Dib has conquered 1,000 worlds.",
+       "forms": []
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "MONDELLO: ...Slaughtered more than 60 billion inhabitants of those worlds and lost credibility, even on Arrakis.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "ZENDAYA: (As Chani) You promised me that you would never take power in your name.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "history",
+      "theater",
+      "critic",
+      "film",
+      "land"
+     ],
+     "keyVocab": [
+      "history",
+      "theater",
+      "critic",
+      "film",
+      "land",
+      "water",
+      "fall",
+      "actor"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "articles": [
@@ -4630,770 +5425,6 @@ window.__MERIDIAN_DATA__ = {
       "film",
       "party",
       "number"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "articles": [
-    {
-     "id": "2026-12-10-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-     "dek": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-10",
-     "words": 330,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "zh": "莫斯科——总统弗拉基米尔·普京在周四全国电视新闻发布会上吹嘘说，俄罗斯拥有的战场核武器远多于北约，并声称他的部队在乌克兰取得了进展，即使这场近五年的冲突对俄罗斯经济造成了越来越大的影响。"
-      },
-      {
-       "en": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
-       "zh": "现年74岁的普京领导该国已超过四分之一世纪，他利用每年的年终活动来展示实力，并表达他对国内和全球事务的看法，既尖锐批评西方，又承诺增加社会福利支付。"
-      },
-      {
-       "en": "In addition to featuring questions from journalists, the highly orchestrated program also offers ordinary Russians across the country the opportunity to ask him questions by phone, video or email about their everyday concerns or problems.",
-       "zh": "除了包括记者的问题之外，这个高度策划的节目还为全国各地的普通俄罗斯人提供了通过电话、视频或电子邮件向他询问关于日常关心或问题的机会。"
-      },
-      {
-       "en": "Unlike previous broadcasts, when he started the event by highlighting Russia's economic performance, Putin began Thursday by speaking about the fighting in Ukraine, declaring that Moscow's forces have the \"strategic initiative\" on the battlefield even though the tempo of Russian advances has been slow and the situation along the 1,200-kilometer (about 750-mile) front line has been widely described in the West as a virtual stalemate.",
-       "zh": "与以往的演讲不同，他在以往的演讲中通常是先强调俄罗斯的经济表现，而普京周四则从乌克兰的战斗开始讲话，宣称尽管俄罗斯的推进速度缓慢，而且西方普遍将这条1200公里（约750英里）前线的局势描述为实际上僵局，莫斯科的部队在战场上仍然掌握“战略主动权”。"
-      },
-      {
-       "en": "Putin demands stronger denial over a purported call between French and British leaders",
-       "zh": "普京要求对法国和英国领导人之间所谓的通话作出更强烈的否认"
-      },
-      {
-       "en": "Putin also referred to what Moscow claimed was a transcript of a conversation between the leaders of France and Britain about prolonging the fighting.",
-       "zh": "普京还提到了莫斯科声称的一份法国和英国领导人关于延长战斗的对话记录。"
-      },
-      {
-       "en": "French President Emmanuel Macron and U.K. Prime Minister Andy Burnham have issued a joint statement, saying they \"vehemently deny the existence of this call and all the accusations relating to this crude attempt at disinformation.\" Burnham also denounced the transcript as \"entirely fake\" in the House of Commons.",
-       "zh": "法国总统埃马纽埃尔·马克龙和英国首相安迪·伯纳姆发表联合声明，称他们“强烈否认此通话的存在，以及与这一粗俗的虚假信息尝试相关的所有指控。”伯纳姆还在下议院谴责该通话记录是“完全假的”。"
-      },
-      {
-       "en": "But the Russian leader shrugged off the denials as \"sluggish\" and pushed for more — an apparent attempt to keep the issue alive. Some Western analysts see this as a Russian attempt to further its own aims, saying Moscow doesn't want European countries involved in negotiations on Ukraine because they are financing and supplying Kyiv's military effort.",
-       "zh": "但是俄罗斯领导人对这些否认置之不理，称其为“迟缓”，并推动更多——显然是试图保持这一问题的热度。一些西方分析人士认为，这是俄罗斯试图推进自身目标的举动，他们表示，莫斯科不希望欧洲国家参与乌克兰的谈判，因为这些国家正在资助和供应基辅的军事行动。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "forms": []
-      },
-      {
-       "w": "news",
-       "pos": "n.",
-       "zh": "新闻",
-       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "forms": []
-      },
-      {
-       "w": "nuclear",
-       "pos": "adj.",
-       "zh": "核的；核能的",
-       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "forms": []
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "forms": [
-        "claimed"
-       ]
-      },
-      {
-       "w": "conflict",
-       "pos": "n.",
-       "zh": "冲突",
-       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "forms": []
-      },
-      {
-       "w": "increase",
-       "pos": "v.",
-       "zh": "增加",
-       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "forms": [
-        "increasing"
-       ]
-      },
-      {
-       "w": "economy",
-       "pos": "n.",
-       "zh": "经济",
-       "ex": "MOSCOW — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-       "forms": []
-      },
-      {
-       "w": "domestic",
-       "pos": "adj.",
-       "zh": "国内的；家庭的",
-       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
-       "forms": []
-      },
-      {
-       "w": "global",
-       "pos": "adj.",
-       "zh": "全球的",
-       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
-       "forms": []
-      },
-      {
-       "w": "sharp",
-       "pos": "adj.",
-       "zh": "急剧的；锋利的",
-       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
-       "forms": []
-      },
-      {
-       "w": "social",
-       "pos": "adj.",
-       "zh": "社会的；社交的",
-       "ex": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual year-end event to project strength and air his views on domestic and global affairs, mixing sharp criticism of the West with promises of more social payments.",
-       "forms": []
-      },
-      {
-       "w": "journalist",
-       "pos": "n.",
-       "zh": "记者；新闻工作者",
-       "ex": "In addition to featuring questions from journalists, the highly orchestrated program also offers ordinary Russians across the country the opportunity to ask him questions by phone, video or email about their everyday concerns or problems.",
-       "forms": [
-        "journalists"
-       ]
-      }
-     ],
-     "homeWords": [
-      "president",
-      "news",
-      "nuclear",
-      "claim",
-      "conflict"
-     ],
-     "keyVocab": [
-      "president",
-      "news",
-      "nuclear",
-      "claim",
-      "conflict",
-      "increase",
-      "economy",
-      "domestic"
-     ]
-    },
-    {
-     "id": "2026-12-10-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-     "dek": "Americans have enjoyed some savings at the gas pump in recent weeks. But the overall cost of living is still up sharply from a year ago.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-     "byline": "Scott Horsley",
-     "dateLabel": "2026-12-10",
-     "words": 298,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Americans have enjoyed some savings at the gas pump in recent weeks. But the overall cost of living is still up sharply from a year ago.",
-       "zh": "近年来，汽油价格有所下降，美国人享受了一些油价节省。但与去年相比，整体生活成本仍然大幅上升。"
-      },
-      {
-       "en": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago. Prices have been climbing faster than the Federal Reserve would like, and the central bank tried to tap the brakes this week by raising interest rates by a quarter percentage point.",
-       "zh": "劳工部周四表示，11月份的消费者价格比一年前上涨了3.7%。价格上涨速度比联邦储备委员会希望的要快，本周央行试图通过将利率提高四分之一个百分点来踩刹车。"
-      },
-      {
-       "en": "Annual inflation in November was little changed from September. The government was unable to calculate the annual inflation rate in October because last year's government shutdown prevented workers from conducting their usual price checks that month.",
-       "zh": "十一月的年度通胀率与九月相比几乎没有变化。由于去年的政府停摆阻止了工作人员在那个月进行通常的价格检查，政府无法计算十月的年度通胀率。"
-      },
-      {
-       "en": "The cost of living fell slightly between October and November of this year, led by a sharp drop in gasoline prices. AAA says the average price of gasoline has fallen more than 50 cents a gallon in the last month, but remains 48 cents higher than it was before the U.S. launched its war with Iran.",
-       "zh": "今年十月到十一月之间，生活成本略有下降，主要原因是汽油价格大幅下跌。AAA表示，过去一个月汽油平均价格下降了超过每加仑50美分，但仍比美国对伊朗发动战争前高出48美分。"
-      },
-      {
-       "en": "Prices for groceries, rent and auto insurance rose last month while the price of used cars fell.",
-       "zh": "上个月，杂货、房租和汽车保险的价格上涨，而二手车的价格下降。"
-      },
-      {
-       "en": "Diesel fuel prices have also fallen in recent weeks but remain elevated compared to their prewar level. The cost of diesel fuel can affect the price of other goods that have to be transported by truck or train.",
-       "zh": "柴油燃料价格在最近几周也有所下降，但与战争前的水平相比仍然偏高。柴油燃料的成本可能会影响必须通过卡车或火车运输的其他商品的价格。"
-      },
-      {
-       "en": "\"Mother Nature is doing a lot of heavy lifting when it comes to diesel,\" says petroleum analyst Patrick De Haan from GasBuddy. \"It's been a fairly warm start to the winter, and that's helping very much on the heating oil and diesel aspect of things.\"",
-       "zh": "石油分析师Patrick De Haan（来自GasBuddy）表示：“在柴油方面，大自然母亲正在承担大量工作。这个冬天的开端相当温暖，这在取暖油和柴油方面起到了很大帮助。”"
-      },
-      {
-       "en": "Diesel fuel and home heating oil are closely related, and their prices tend to move in tandem. Above-average temperatures in the Northeast have limited demand for heating oil so far this season.",
-       "zh": "柴油和家庭供暖油密切相关，它们的价格往往同步变动。今年季节以来，东北地区的气温高于平均水平，限制了对供暖油的需求。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "Americans have enjoyed some savings at the gas pump in recent weeks.",
-       "forms": []
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "But the overall cost of living is still up sharply from a year ago.",
-       "forms": []
-      },
-      {
-       "w": "consumer",
-       "pos": "n.",
-       "zh": "消费者",
-       "ex": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago.",
-       "forms": []
-      },
-      {
-       "w": "price",
-       "pos": "n.",
-       "zh": "价格",
-       "ex": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago.",
-       "forms": [
-        "prices"
-       ]
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Prices have been climbing faster than the Federal Reserve would like, and the central bank tried to tap the brakes this week by raising interest rates by a quarter percentage point.",
-       "forms": []
-      },
-      {
-       "w": "rate",
-       "pos": "n.",
-       "zh": "比率；速度",
-       "ex": "Prices have been climbing faster than the Federal Reserve would like, and the central bank tried to tap the brakes this week by raising interest rates by a quarter percentage point.",
-       "forms": [
-        "rates"
-       ]
-      },
-      {
-       "w": "inflation",
-       "pos": "n.",
-       "zh": "通货膨胀",
-       "ex": "Annual inflation in November was little changed from September.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "Annual inflation in November was little changed from September.",
-       "forms": [
-        "changed"
-       ]
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "The government was unable to calculate the annual inflation rate in October because last year's government shutdown prevented workers from conducting their usual price checks that month.",
-       "forms": [
-        "workers"
-       ]
-      },
-      {
-       "w": "sharp",
-       "pos": "adj.",
-       "zh": "急剧的；锋利的",
-       "ex": "The cost of living fell slightly between October and November of this year, led by a sharp drop in gasoline prices.",
-       "forms": []
-      },
-      {
-       "w": "average",
-       "pos": "n.",
-       "zh": "平均值",
-       "ex": "AAA says the average price of gasoline has fallen more than 50 cents a gallon in the last month, but remains 48 cents higher than it was before the U.S.",
-       "forms": []
-      },
-      {
-       "w": "level",
-       "pos": "n.",
-       "zh": "水平；层级",
-       "ex": "Diesel fuel prices have also fallen in recent weeks but remain elevated compared to their prewar level.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "gas",
-      "cost",
-      "consumer",
-      "price",
-      "federal"
-     ],
-     "keyVocab": [
-      "gas",
-      "cost",
-      "consumer",
-      "price",
-      "federal",
-      "rate",
-      "inflation",
-      "change"
-     ]
-    },
-    {
-     "id": "2026-12-10-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-     "dek": "The embattled chipmaker Nvidia slashed CEO Jensen Huang's base salary to $1 when the board reinstated him last month, according to new securities filings.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-     "byline": "John Ruwitch",
-     "dateLabel": "2026-12-10",
-     "words": 420,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "The embattled chipmaker Nvidia slashed CEO Jensen Huang's base salary to $1 when the board reinstated him last month, according to new securities filings.",
-       "zh": "根据新的证券备案资料，这家陷入困境的芯片制造商英伟达在董事会上个月恢复任命首席执行官黄仁勋时，将他的基本工资削减至1美元。"
-      },
-      {
-       "en": "Jensen Huang briefly resigned last month over an affair with former Megaspeed executive Alice Huang, who is suspected of being linked to Chinese intelligence, and a second extramarital relationship with an Nvidia executive who reported to him. But the company's board reinstated him after lobbying from the White House. Megaspeed is suspected of facilitating access to Nvidia's most advanced AI chips to China despite U.S. export control rules. Megaspeed has denied any wrongdoing.",
-       "zh": "黄仁勋上个月因与前Megaspeed高管黄爱丽的恋情而短暂辞职，黄爱丽被怀疑与中国情报机构有关，此外他还与一名向他汇报的Nvidia高管有第二段婚外情。但公司董事会在白宫游说后恢复了他的职务。尽管美国有出口管制规定，Megaspeed被怀疑协助向中国提供Nvidia最先进的人工智能芯片。Megaspeed否认有任何不当行为。"
-      },
-      {
-       "en": "Nvidia, one of the world's most valuable companies, made the disclosure in financial filings with the Securities and Exchange Commission on Wednesday afternoon. It said Huang forfeited $189 million in share awards when he stepped down. Nvidia offered multimillion-dollar retention bonuses to other executives at the time, including chief financial officer Colette Kress, who stepped in as interim CEO.",
-       "zh": "Nvidia，作为世界上最有价值的公司之一，于周三下午在向美国证券交易委员会提交的财务文件中披露了这一消息。文件显示，黄在辞职时放弃了1.89亿美元的股票奖励。Nvidia 当时向其他高管提供了数百万美元的留任奖金，包括首席财务官科莱特·克雷斯，她接任了临时首席执行官一职。"
-      },
-      {
-       "en": "Earlier filings show that Huang's base salary was $1.5 million in 2026, with a total pay package of more than $35 million, including stock and bonuses. Nvidia said he wouldn't receive any cash incentives or new equity awards through the beginning of 2028. As a founder of the company, Huang also holds a substantial stake in Nvidia that is worth more than $100 billion, according to the Bloomberg Billionaires Index.",
-       "zh": "早期的备案显示，黄在2026年的基本工资为150万美元，总薪酬超过3500万美元，包括股票和奖金。英伟达表示，他在2028年初之前不会获得任何现金激励或新股权奖励。作为公司的创始人，黄还持有英伟达的大量股份，根据彭博亿万富翁指数，这些股份价值超过1000亿美元。"
-      },
-      {
-       "en": "In one of the regulatory filings, Nvidia said agencies including the Securities and Exchange Commission, the Justice and Commerce Departments and multiple state authorities \"are investigating matters related to Megaspeed, or other former or current Nvidia customers, export control compliance, Mr. Huang's relationships, decisions, and actions, our internal controls, our Board of Directors' decisions with regard to Mr. Huang and its oversight of Nvidia and/or our public disclosures.\"",
-       "zh": "在一份监管文件中，英伟达表示，包括证券交易委员会、司法部和商务部以及多个州当局在内的机构“正在调查与Megaspeed或其他前任或现任英伟达客户、出口管制合规、黄先生的关系、决策和行为、我们的内部控制、董事会就黄先生的决策及其对英伟达的监督和/或我们的公开披露相关的事项。”"
-      },
-      {
-       "en": "The company disclosed that it also faces a number of shareholder lawsuits related to Huang's affairs, the board's decision to reinstate him and its actions with Megaspeed.",
-       "zh": "公司披露，它还面临多起与黄先生事务、董事会决定恢复其职务以及与Megaspeed相关的行动有关的股东诉讼。"
-      },
-      {
-       "en": "Nvidia's share price has fallen by more than 40% since the beginning of October. The turmoil at the top led the company to delay its required quarterly filing with the SEC and to declare that certain prior financial reports may not be relied upon.",
-       "zh": "自十月初以来，英伟达的股价已下跌超过40%。高层的动荡导致公司推迟提交必需的季度文件给美国证券交易委员会，并宣布某些以前的财务报告可能不可靠。"
-      },
-      {
-       "en": "Huang is set to make a third appearance this month on Capitol Hill on Thursday in a closed-door, classified hearing before the House Intelligence Committee as the national security scandal expands. The company said the turmoil could affect employee retention and that the lack of a succession plan for Huang could hurt it going forward.",
-       "zh": "随着国家安全丑闻的扩大，黄计划本月第三次出现在国会山，周四将在众议院情报委员会进行一次闭门、机密听证会。公司表示，这场动荡可能影响员工留任，并且缺乏对黄的接班人计划可能会对公司未来造成伤害。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Jensen Huang briefly resigned last month over an affair with former Megaspeed executive Alice Huang, who is suspected of being linked to Chinese intelligence, and a second extramarital relationship with an Nvidia executive who reported to him.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Jensen Huang briefly resigned last month over an affair with former Megaspeed executive Alice Huang, who is suspected of being linked to Chinese intelligence, and a second extramarital relationship with an Nvidia executive who reported to him.",
-       "forms": [
-        "reported",
-        "reports"
-       ]
-      },
-      {
-       "w": "lobby",
-       "pos": "v.",
-       "zh": "游说",
-       "ex": "But the company's board reinstated him after lobbying from the White House.",
-       "forms": [
-        "lobbying"
-       ]
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "Megaspeed is suspected of facilitating access to Nvidia's most advanced AI chips to China despite U.S.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "export control rules.",
-       "forms": []
-      },
-      {
-       "w": "deny",
-       "pos": "v.",
-       "zh": "否认",
-       "ex": "Megaspeed has denied any wrongdoing.",
-       "forms": [
-        "denied"
-       ]
-      },
-      {
-       "w": "financial",
-       "pos": "adj.",
-       "zh": "金融的；财务的",
-       "ex": "Nvidia, one of the world's most valuable companies, made the disclosure in financial filings with the Securities and Exchange Commission on Wednesday afternoon.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "It said Huang forfeited $189 million in share awards when he stepped down.",
-       "forms": []
-      },
-      {
-       "w": "total",
-       "pos": "n.",
-       "zh": "总数",
-       "ex": "Earlier filings show that Huang's base salary was $1.5 million in 2026, with a total pay package of more than $35 million, including stock and bonuses.",
-       "forms": []
-      },
-      {
-       "w": "equity",
-       "pos": "n.",
-       "zh": "股权；股票",
-       "ex": "Nvidia said he wouldn't receive any cash incentives or new equity awards through the beginning of 2028.",
-       "forms": []
-      },
-      {
-       "w": "substantial",
-       "pos": "adj.",
-       "zh": "大量的；可观的",
-       "ex": "As a founder of the company, Huang also holds a substantial stake in Nvidia that is worth more than $100 billion, according to the Bloomberg Billionaires Index.",
-       "forms": []
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "As a founder of the company, Huang also holds a substantial stake in Nvidia that is worth more than $100 billion, according to the Bloomberg Billionaires Index.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "intelligence",
-      "report",
-      "lobby",
-      "chip",
-      "export"
-     ],
-     "keyVocab": [
-      "intelligence",
-      "report",
-      "lobby",
-      "chip",
-      "export",
-      "deny",
-      "financial",
-      "million"
-     ]
-    },
-    {
-     "id": "2026-12-10-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
-     "dek": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
-     "byline": "Julie Grant",
-     "dateLabel": "2026-12-10",
-     "words": 426,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
-       "zh": "宾夕法尼亚州大约有 27,000 口废弃的石油和天然气井，这些井可能会污染空气和水。每个月都有更多的井被废弃，其速度超过各州封堵它们的速度。"
-      },
-      {
-       "en": "When companies stop using oil and gas wells, they are supposed to plug them. But plugging can cost tens of thousands of dollars per well. So sometimes companies just walk away. Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane. As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
-       "zh": "当公司停止使用石油和天然气井时，他们应该把井封闭。但封闭每口井可能花费数万美元。因此，有时公司干脆离开。这些未封闭的油井会泄漏有害化学物质到空气和水中，以及像甲烷这样的导致地球变暖的温室气体。正如阿勒格尼前线的朱莉·格兰特报道的那样，每个月都有更多的油井被遗弃。"
-      },
-      {
-       "en": "JULIE GRANT, BYLINE: At a summer camp in western Pennsylvania, operations manager Jeff Hand walks past the cabins to where, until recently, there was an old, unplugged oil well.",
-       "zh": "朱莉·格兰特，署名：在宾夕法尼亚州西部的一个夏令营，运营经理杰夫·汉德走过小屋，走向直到最近还有一口旧的、未接通电源的油井的地方。"
-      },
-      {
-       "en": "GRANT: Hand didn't even know it was there, hidden in the woods for decades, until the Well Done Foundation, a nonprofit that plugs abandoned oil and gas wells nationwide, told them about it. The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
-       "zh": "格兰特：汉德甚至不知道它的存在，它在树林中隐藏了几十年，直到全国性封堵废弃油气井的非营利组织——Well Done Foundation告诉他们这件事。该基金会的柯蒂斯·沙克表示，宾夕法尼亚州的监管机构之所以发现这个油井，是因为它在湿地的高质量溪流附近泄漏天然气和井水。"
-      },
-      {
-       "en": "CURTIS SHUCK: It was an open well bore, so there was no well control at the top. And so it was just a hot mess.",
-       "zh": "柯蒂斯·沙克：那是一个开放式井眼，所以井口没有井控。结果就是一团乱麻。"
-      },
-      {
-       "en": "GRANT: To plug the well, Shuck's team cleared the woods and cleaned out the well bore - that's the hole where the oil is extracted from deep underground - and filled it with cement. With 27,000 documented abandoned wells, Pennsylvania has more than most states. Shuck says the number of abandoned wells nationwide is daunting. By some counts, there are millions of them. They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change. Shuck, who used to work in the oil and gas industry, started the Well Done Foundation in 2019 after seeing oil field trash on farms in northern Montana. He could smell gas from old wells and saw rods, tubing and pump jacks littering the ground.",
-       "zh": "授予：为了封井，Shuck的团队清理了树林并清理了井眼——那是从地下深处抽取石油的洞——并填充了水泥。宾夕法尼亚州有2.7万个有记录的废弃油井，比大多数州都多。Shuck说，全国废弃油井的数量令人望而生畏。据一些统计，它们有数百万之多。它们可能向地下水和空气泄漏有毒化学物质，包括甲烷，这是一种强效的温室气体，会促使气候变化。Shuck曾在石油和天然气行业工作，他在2019年看到蒙大拿州北部农场上的油田垃圾后，创立了Well Done基金会。他能闻到旧油井的天然气味，还看到杆子、管道和抽油机散落在地面上。"
-      },
-      {
-       "en": "SHUCK: It was really like, this is an embarrassment for the industry. And I'm really surprised that nobody had, like, really taken these guys to task over it because it was such a wreck.",
-       "zh": "SHUCK：这真的就像，这是对整个行业的耻辱。我真的很惊讶居然没有人真的去追究这些家伙的责任，因为这实在是一团糟。"
-      },
-      {
-       "en": "GRANT: The federal government estimates that of the millions of abandoned oil and gas wells, there are as many as 800,000 with no known owner. Typically, those are called orphan wells. Taxpayers are on the hook for cleaning those up. During the Biden administration, Congress approved $4.7 billion to plug orphan wells through the bipartisan infrastructure law.",
-       "zh": "授予：联邦政府估计，在数百万废弃的油气井中，多达80万口没有已知的所有者。通常，这些被称为孤井。清理这些井的费用由纳税人承担。在拜登政府期间，国会通过两党支持的基础设施法批准了47亿美元用于封闭孤井。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
-       "forms": []
-      },
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
-       "forms": [
-        "gases"
-       ]
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
-       "forms": []
-      },
-      {
-       "w": "rate",
-       "pos": "n.",
-       "zh": "比率；速度",
-       "ex": "More are abandoned every month, at a rate faster than states can plug them.",
-       "forms": []
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "But plugging can cost tens of thousands of dollars per well.",
-       "forms": []
-      },
-      {
-       "w": "methane",
-       "pos": "n.",
-       "zh": "甲烷",
-       "ex": "Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "regulator",
-       "pos": "n.",
-       "zh": "监管机构",
-       "ex": "The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
-       "forms": [
-        "regulators"
-       ]
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "Shuck says the number of abandoned wells nationwide is daunting.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "By some counts, there are millions of them.",
-       "forms": [
-        "millions"
-       ]
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "oil",
-      "gas",
-      "water",
-      "rate",
-      "cost"
-     ],
-     "keyVocab": [
-      "oil",
-      "gas",
-      "water",
-      "rate",
-      "cost",
-      "methane",
-      "report",
-      "regulator"
-     ]
-    },
-    {
-     "id": "2026-12-10-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "10 creative cookbooks of 2026 — and a book of cocktails, too",
-     "dek": "Guess who never got the memo about the death of print media? The cookbook industry! It continues to release titles with almost comic speed and profusion. 2026's legion offerings are exuberant,…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/10/nx-s1-6044788/best-cookbooks-2026",
-     "byline": "T. Susan Chang",
-     "dateLabel": "2026-12-10",
-     "words": 451,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Guess who never got the memo about the death of print media? The cookbook industry! It continues to release titles with almost comic speed and profusion. 2026's legion offerings are exuberant, colorful — and sometimes barely tested.",
-       "zh": "猜猜谁从未收到关于印刷媒体消亡的通知？烹饪书行业！它继续以几乎喜剧般的速度和大量出版新书。2026年的大量新作充满活力、色彩丰富——有时甚至几乎没有经过测试。"
-      },
-      {
-       "en": "The most reliable of the lot come from veteran food writers, working chefs, established food periodicals and yes — a couple faces familiar from TV kitchens. Beyond recipes that work, the year's best cookbooks display astonishing culinary creativity; they're border-crossing, genre-smashing, ingenious with technique. It's a great time to be a home cook (one job AI still can't do!), and an even better time to have a good appetite.",
-       "zh": "最可靠的信息来自经验丰富的美食作家、在职厨师、知名美食期刊，以及——是的——几位来自电视厨房的熟面孔。除了有效的食谱外，今年最优秀的烹饪书展现了令人惊叹的烹饪创意；它们跨越边界、打破类别、在烹饪技巧上独具匠心。对于家庭厨师来说，这是一个绝佳的时期（AI仍然无法胜任的工作！），而拥有良好的食欲则更加美好。"
-      },
-      {
-       "en": "Food writers like Colu Henry make for impressively persuasive cookbook authors – they cook for love, and they know how to hustle. The result? A killer combination of invention and efficiency. You can pull off Roast Chicken with Lemon, Fennel, and Crispy Pecorino Potatoes in a single skillet in under an hour. Or plop generously herbed lamb-feta meatballs over saucy couscous for a dinner that took 40 minutes but tastes like a whole afternoon. Drizzle miso-honey dressing over avocado-pistachio salad to cap it off, and even though you still can't afford to dine out, you'll feel like you're winning inflation.",
-       "zh": "像 Colu Henry 这样的美食作家是非常有说服力的烹饪书作者——他们为爱而做饭，也知道如何努力。结果是什么？一种发明力与效率的完美结合。你可以在不到一小时的时间里，用一口平底锅完成柠檬茴香烤鸡和酥脆佩科里诺土豆。或者，把充分加香料的羊肉-菲达奶酪丸子放在调味库斯库斯上，一顿只花40分钟的晚餐，却尝起来像整个下午的心血。最后在牛油果开心果沙拉上淋上味噌蜂蜜酱，即使你仍然负担不起外出就餐，也会觉得自己在应对通胀方面很成功。"
-      },
-      {
-       "en": "The Big Book of Dinner: Recipes and Rules (and How to Break Them), by Melissa Clark",
-       "zh": "《晚餐大百科：食谱与规矩（以及如何打破它们）》，作者：梅丽莎·克拉克"
-      },
-      {
-       "en": "The New York Times' veteran food columnist Melissa Clark has nothing to prove. Yet here she is again, saving our proverbial bacon at 6 p.m. on a weekday. The thing about these recipes isn't that they're easy and delicious (though they are), but that they're reliably better than they need to be. A caper aioli turns your roasted lemony fish and potatoes into an event. A shrimp-and-chorizo paella doppelgänger develops its signature crust in the oven, all by itself. Plain old roasted eggplant pasta, festooned with lemon-thyme panko, transforms into a sly stunner. You too can solve dinner in style, even on a Tuesday.",
-       "zh": "《纽约时报》的资深美食专栏作家梅丽莎·克拉克无需证明自己。然而，她又来了，在平日的晚上六点，拯救我们的所谓“晚餐困境”。这些食谱的特别之处，不在于它们简单美味（虽然确实如此），而在于它们一如既往地超出预期。一份刺山柑蒜泥蛋黄酱就能让你的烤柠檬鱼和土豆成为一场盛宴。一道虾仁与西班牙辣香肠的“仿巴埃利亚饭”在烤箱中就能自己形成标志性的酥脆表面。普通的烤茄子意面，撒上柠檬百里香面包屑后，就能瞬间变成令人惊艳的佳肴。即使在周二，你也能优雅地解决晚餐问题。"
-      },
-      {
-       "en": "The Milk Street Cookbook: Every Recipe from the TV Show, 2017-2027, by Christopher Kimball",
-       "zh": "《牛奶街烹饪书：电视节目中的每一道菜，2017-2027》，作者：克里斯托弗·金博"
-      },
-      {
-       "en": "Each year, Milk Street compiles all its TV recipes into a single, gradually expanding volume. This year's 10th-anniversary edition, at 750 recipes and as many pages, strikes a judicious compromise between indispensable reference and hazardous doorstop. In it you'll find impossibly Crisp-Skinned Broiled Salmon with Cucumber-Sesame Salad, fall-apart Austrian Beef Stew with Paprika and Caraway, messily addictive Garlic-Lemon Grass Chicken Wings – each presented on a single, concise, colorful, action-packed page. The Milk Street team never saw a technique it couldn't improve, a flavor it couldn't intensify – give them a chance, and they'll optimize your next meal too.",
-       "zh": "每年，Milk Street 都会将其电视节目中的所有食谱汇编成一本不断扩展的合集。今年的十周年纪念版，有 750 道食谱和同样多的页面，在不可或缺的参考书与危险的门挡之间取得了明智的平衡。在书中，你会找到难以置信的酥脆皮烤三文鱼配黄瓜芝麻沙拉、易于分叉的奥地利红椒孜然炖牛肉、令人上瘾的蒜香柠檬草鸡翅——每道菜都呈现在一页简明、色彩丰富、操作性强的页面上。Milk Street 团队从未遇到过无法改进的技巧，也没有增强不了的风味——给他们一个机会，他们也会优化你的下一顿餐点。"
-      },
-      {
-       "en": "My Jamaican Table: Vibrant Recipes from a Sun-Drenched Island, by Andre Fowles",
-       "zh": "《我的牙买加餐桌：阳光岛屿上的多彩食谱》，作者：安德烈·福尔斯"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "Guess who never got the memo about the death of print media?",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "The cookbook industry!",
-       "forms": []
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "The most reliable of the lot come from veteran food writers, working chefs, established food periodicals and yes — a couple faces familiar from TV kitchens.",
-       "forms": []
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "The result?",
-       "forms": []
-      },
-      {
-       "w": "inflation",
-       "pos": "n.",
-       "zh": "通货膨胀",
-       "ex": "Drizzle miso-honey dressing over avocado-pistachio salad to cap it off, and even though you still can't afford to dine out, you'll feel like you're winning inflation.",
-       "forms": []
-      },
-      {
-       "w": "expand",
-       "pos": "v.",
-       "zh": "扩大；扩张",
-       "ex": "The Milk Street Cookbook: Every Recipe from the TV Show, 2017-2027, by Christopher Kimball Each year, Milk Street compiles all its TV recipes into a single, gradually expanding volume.",
-       "forms": [
-        "expanding"
-       ]
-      },
-      {
-       "w": "strike",
-       "pos": "n.",
-       "zh": "罢工；打击",
-       "ex": "This year's 10th-anniversary edition, at 750 recipes and as many pages, strikes a judicious compromise between indispensable reference and hazardous doorstop.",
-       "forms": [
-        "strikes"
-       ]
-      }
-     ],
-     "homeWords": [
-      "media",
-      "industry",
-      "food",
-      "result",
-      "inflation"
-     ],
-     "keyVocab": [
-      "media",
-      "industry",
-      "food",
-      "result",
-      "inflation",
-      "expand",
-      "strike"
      ]
     }
    ]
