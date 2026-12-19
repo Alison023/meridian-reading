@@ -1,6 +1,761 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-18T05:46:20.233075+00:00",
+ "updated": "2026-12-19T05:32:05.043657+00:00",
  "days": [
+  {
+   "date": "2026-12-19",
+   "articles": [
+    {
+     "id": "2026-12-19-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+     "dek": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+     "byline": "Megan Williams",
+     "dateLabel": "2026-12-19",
+     "words": 368,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+       "zh": "随着欧洲为应对俄罗斯在乌克兰的战争而重新武装，一代新的意大利和平活动家正在宣布拒绝参战，敦促年轻人成为良心拒服兵役者。"
+      },
+      {
+       "en": "Russia's war in Ukraine is prompting European countries to rearm at a pace not seen in decades. Some are expanding or reintroducing military service. In Italy, a new generation of peace activists is pushing back, declaring in advance that they will not take up arms. Megan Williams reports from Rome.",
+       "zh": "俄罗斯在乌克兰的战争正在促使欧洲国家以数十年未见的速度重新武装。一些国家正在扩大或重新引入兵役。在意大利，新一代和平活动家正在反击，提前声明他们不会拿起武器。梅根·威廉姆斯从罗马报道。"
+      },
+      {
+       "en": "MEGAN WILLIAMS, BYLINE: On a weekend afternoon in a parish office near Rome's Colosseum, two dozen mostly young people move chairs into a circle and sit down to strategize how to stay out of a war that hasn't even begun.",
+       "zh": "梅根·威廉姆斯，署名：在罗马斗兽场附近的一座教区办公室的一个周末下午，二十多名大多是年轻人将椅子搬成一圈，坐下来策划如何避免卷入一场尚未开始的战争。"
+      },
+      {
+       "en": "WILLIAMS: \"I don't want to do military service. I don't want to go to war,\" says 27-year-old political science student Leonardo Messedaglia. It's a prospect that, until recently, seemed remote to most young Western Europeans. But Russia's invasion of Ukraine, uncertainty over America's long-term commitment to European security and pressure from Washington for Europe to shoulder more of its own defense are reshaping the continent. Early this month, NATO Secretary General Mark Rutte warned that Europe itself is increasingly vulnerable.",
+       "zh": "威廉姆斯：“我不想服兵役。我不想参战，”27岁的政治学学生莱昂纳多·梅萨达利亚说道。这个前景直到最近，对大多数年轻的西欧人来说还显得遥远。但俄罗斯入侵乌克兰、对美国对欧洲长期安全承诺的不确定性以及华盛顿对欧洲承担更多自身防务压力的影响正在重塑整个欧洲。本月初，北约秘书长马克·鲁特警告称，欧洲自身的脆弱性日益增加。"
+      },
+      {
+       "en": "MARK RUTTE: We are strengthening our deterrence and defense posture, enhancing our shared security by increasing defense investments and production.",
+       "zh": "马克·吕特：我们正在强化我们的威慑和防御姿态，通过增加防御投资和生产来增强我们的共同安全。"
+      },
+      {
+       "en": "WILLIAMS: The best way to prevent war, Rutte argues, is to prepare for one. Germany is expanding military recruitment. And here in Italy, Defense Minister Guido Crosetto has proposed a new voluntary military service, though he insisted earlier this month a draft isn't the answer.",
+       "zh": "威廉姆斯：鲁特认为，防止战争的最好方法就是为战争做好准备。德国正在扩大军事招募。而在意大利，国防部长圭多·克罗塞托提出了一项新的志愿兵役计划，尽管他本月早些时候坚称征兵并不是答案。"
+      },
+      {
+       "en": "WILLIAMS: \"War these days requires professionals,\" he says. \"We need people specialized in technology and robotics who carry out war from remote positions.\" Italy suspended compulsory military service in 2005, but never actually abolished it. Every year, town halls still draw lists of male 17-year-olds, potential military recruits. A new national campaign called Sollèvati - Rise Up - is urging Italian men age 17 to 45 to write letters to their mayors declaring themselves conscientious objectors.",
+       "zh": "威廉姆斯：“如今的战争需要专业人士，”他说。“我们需要在技术和机器人方面有专长的人，从远程位置执行战争任务。”意大利在2005年暂停了强制兵役，但实际上从未真正废除它。每年，市政府仍会列出17岁男性的名单，作为潜在的征兵对象。一项名为“Sollèvati——站起来”的新全国性活动正在敦促年龄在17至45岁的意大利男性写信给市长，声明自己是良心拒服兵役者。"
+      },
+      {
+       "en": "WILLIAMS: The idea that preparing for war can prevent one doesn't wash with Andrea Maccari of the Catholic peace movement Pax Christi, a founder of Rise Up.",
+       "zh": "威廉姆斯：为战争做准备可以防止战争的想法，在天主教和平运动Pax Christi的安德里亚·马卡里（Andrea Maccari）看来并不成立，他也是Rise Up的创始人之一。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "generation",
+       "pos": "n.",
+       "zh": "一代人；世代",
+       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+       "forms": []
+      },
+      {
+       "w": "activist",
+       "pos": "n.",
+       "zh": "活动家；积极分子",
+       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+       "forms": [
+        "activists"
+       ]
+      },
+      {
+       "w": "urge",
+       "pos": "v.",
+       "zh": "敦促；力劝",
+       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+       "forms": [
+        "urging"
+       ]
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+       "forms": []
+      },
+      {
+       "w": "expand",
+       "pos": "v.",
+       "zh": "扩大；扩张",
+       "ex": "Some are expanding or reintroducing military service.",
+       "forms": [
+        "expanding"
+       ]
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "Some are expanding or reintroducing military service.",
+       "forms": []
+      },
+      {
+       "w": "service",
+       "pos": "n.",
+       "zh": "服务",
+       "ex": "Some are expanding or reintroducing military service.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Megan Williams reports from Rome.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "student",
+       "pos": "n.",
+       "zh": "学生",
+       "ex": "I don't want to go to war,\" says 27-year-old political science student Leonardo Messedaglia.",
+       "forms": []
+      },
+      {
+       "w": "invasion",
+       "pos": "n.",
+       "zh": "入侵；侵略",
+       "ex": "But Russia's invasion of Ukraine, uncertainty over America's long-term commitment to European security and pressure from Washington for Europe to shoulder more of its own defense are reshaping the continent.",
+       "forms": []
+      },
+      {
+       "w": "warn",
+       "pos": "v.",
+       "zh": "警告",
+       "ex": "Early this month, NATO Secretary General Mark Rutte warned that Europe itself is increasingly vulnerable.",
+       "forms": [
+        "warned"
+       ]
+      },
+      {
+       "w": "vulnerable",
+       "pos": "adj.",
+       "zh": "脆弱的；易受伤害的",
+       "ex": "Early this month, NATO Secretary General Mark Rutte warned that Europe itself is increasingly vulnerable.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "generation",
+      "activist",
+      "urge",
+      "young",
+      "expand"
+     ],
+     "keyVocab": [
+      "generation",
+      "activist",
+      "urge",
+      "young",
+      "expand",
+      "military",
+      "service",
+      "report"
+     ]
+    },
+    {
+     "id": "2026-12-19-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+     "dek": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+     "byline": "Camila Domonoske",
+     "dateLabel": "2026-12-19",
+     "words": 336,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
+       "zh": "2026 年农业法案有一项旨在降低汽油价格的规定：它允许全年销售 E15，这是一种含有更高比例乙醇的汽油混合燃料。"
+      },
+      {
+       "en": "The fuel has generally been barred in the summer months, because it is more likely than traditional blends to create health-damaging smog in warmer weather. However, for the last four years — since the gasoline price spike in 2022 — the summer prohibition on E15 has been repeatedly waived.",
+       "zh": "这种燃料通常在夏季被禁止使用，因为它比传统混合燃料更可能在天气较暖时产生有害健康的烟雾。然而，在过去四年里——自2022年汽油价格飙升以来——对E15的夏季禁令已被多次豁免。"
+      },
+      {
+       "en": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk. Here's what you need to know about the provision that makes the E15 waiver permanent.",
+       "zh": "国会两院都已投票赞成农业法案，该法案现已送交特朗普总统审议。以下是您需要了解的有关使E15豁免永久化的条款内容。"
+      },
+      {
+       "en": "E15 fuel is a blend of gasoline that has up to 15% ethanol, a biofuel typically derived from corn.",
+       "zh": "E15 燃料是一种汽油混合物，含有最多 15% 的乙醇，这是一种通常由玉米提取的生物燃料。"
+      },
+      {
+       "en": "Nearly all gasoline sold in the U.S. contains some ethanol. A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
+       "zh": "几乎所有在美国销售的汽油都含有一定量的乙醇。少量乙醇有助于减少发动机爆震等好处，但乙醇存在于我们的汽油中的主要原因是国会已经强制要求了超过20年；它实际上成为了玉米行业的一项重大补贴。"
+      },
+      {
+       "en": "But at a typical gas station, the fuel you pump contains no more than 10% ethanol. E15 fuel, as the name implies, has more. According to Consumer Reports, most vehicles sold since 2001 can run on E15 fuel, while older vehicles should stick to the typical fuel with 10% ethanol or less.",
+       "zh": "但在典型的加油站，你加的燃料含有的乙醇不超过10%。正如名称所示，E15燃料含量更高。根据《消费者报告》，自2001年以来销售的大多数车辆可以使用E15燃料，而较老的车辆应坚持使用乙醇含量为10%或更低的常规燃料。"
+      },
+      {
+       "en": "E15 has been on the market for years, but the government has not allowed its sale during the warmer summer months. That's because the fuel is more volatile, and on hot days, a more volatile blend of gasoline creates more health-damaging ozone. It's the same reason why gasoline stations in general switch over to a slightly costlier \"summer blend\" of gas in warmer months; it protects human health.",
+       "zh": "E15 多年来一直在市场上销售，但政府不允许在炎热的夏季销售。这是因为这种燃料更容易挥发，而在炎热的日子里，挥发性更高的汽油混合物会产生更多对健康有害的臭氧。这也是为什么汽油站通常在温暖的月份改用稍微昂贵一些的“夏季混合”汽油的原因；它可以保护人体健康。"
+      },
+      {
+       "en": "According to the Renewable Fuels Association (RFA), which advocates for greater use of fuels like ethanol, E15 fuel is, on average, about 10% cheaper than the typical 10% ethanol blend.",
+       "zh": "根据可再生燃料协会（RFA）的说法，该协会提倡更多使用乙醇等燃料，E15 燃料的平均价格比典型的 10% 乙醇混合燃料低约 10% 。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "price",
+       "pos": "n.",
+       "zh": "价格",
+       "ex": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
+       "forms": [
+        "prices"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
+       "forms": []
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
+       "forms": [
+        "voted"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
+       "forms": []
+      },
+      {
+       "w": "reason",
+       "pos": "n.",
+       "zh": "原因；理由",
+       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
+       "forms": []
+      },
+      {
+       "w": "substantial",
+       "pos": "adj.",
+       "zh": "大量的；可观的",
+       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
+       "forms": []
+      },
+      {
+       "w": "subsidy",
+       "pos": "n.",
+       "zh": "补贴；津贴",
+       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
+       "forms": []
+      },
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "But at a typical gas station, the fuel you pump contains no more than 10% ethanol.",
+       "forms": []
+      },
+      {
+       "w": "consumer",
+       "pos": "n.",
+       "zh": "消费者",
+       "ex": "According to Consumer Reports, most vehicles sold since 2001 can run on E15 fuel, while older vehicles should stick to the typical fuel with 10% ethanol or less.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "According to Consumer Reports, most vehicles sold since 2001 can run on E15 fuel, while older vehicles should stick to the typical fuel with 10% ethanol or less.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "E15 has been on the market for years, but the government has not allowed its sale during the warmer summer months.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "price",
+      "congress",
+      "vote",
+      "president",
+      "reason"
+     ],
+     "keyVocab": [
+      "price",
+      "congress",
+      "vote",
+      "president",
+      "reason",
+      "substantial",
+      "subsidy",
+      "industry"
+     ]
+    },
+    {
+     "id": "2026-12-19-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+     "dek": "AI is reshaping our lives at such a dizzying speed that any movie on the subject might already qualify as a period piece. That's true to some extent of Luca Guadagnino's new film, Artificial.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+     "byline": "Justin Chang",
+     "dateLabel": "2026-12-19",
+     "words": 535,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "AI is reshaping our lives at such a dizzying speed that any movie on the subject might already qualify as a period piece. That's true to some extent of Luca Guadagnino's new film, Artificial.",
+       "zh": "人工智能正在以令人眩晕的速度重塑我们的生活，以至于任何关于这个主题的电影可能已经可以算作一部时代作品。卢卡·瓜达尼诺的新片《人工智能》在某种程度上也是如此。"
+      },
+      {
+       "en": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight. And it ends in 2023, which, given the AI-related headlines of the past few weeks alone — from Nvidia becoming embroiled in scandal to Anthropic CEO Dario Amodei being named Time's Person of the Year — might already sound out of date.",
+       "zh": "这部电影始于2003年，那时大多数人还没有担心自动驾驶汽车、深度伪造骗局、致命聊天机器人、流氓网络攻击或整条职业生涯和行业会在一夜之间变得过时。它在2023年结束，鉴于过去几周关于人工智能的头条新闻——从英伟达卷入丑闻到Anthropic的首席执行官达里奥·阿莫代被评为《时代》年度人物——现在看来可能已经显得过时。"
+      },
+      {
+       "en": "But Guadagnino, working from a sharp script by Simon Rich, isn't aiming for up-to-the-minute. If anything, this clear-eyed yet queasily entertaining movie suggests we all might do well to pause and reflect on the past, rather than race heedlessly into the future.",
+       "zh": "但是，瓜达尼诺在西蒙·里奇的尖锐剧本基础上创作，并不是为了追求最新潮。如果说有什么目的的话，这部清醒却又令人不安地娱乐的电影暗示，我们都可能需要停下来反思过去，而不是盲目地冲向未来。"
+      },
+      {
+       "en": "Guadagnino wants to convey a sense of how we got here and where we're headed — nowhere good, it seems. But he also wants us to laugh and shudder at the technological dystopia that awaits us all and the people who made it happen. Artificial could be the funniest horror movie or the scariest comedy of the year.",
+       "zh": "瓜达吉诺想要传达一种我们是如何走到这一步以及我们将走向何方的感觉——似乎不会有好结果。但他也希望我们对等待着我们的技术反乌托邦以及造成这一切的人既发笑又感到胆寒。《人工》可能是今年最搞笑的恐怖电影，也可能是最可怕的喜剧。"
+      },
+      {
+       "en": "At the heart of the story is Ilya Sutskever, a Soviet-born computer scientist, played by Yura Borisov, a recent Oscar nominee for Anora. When we meet Ilya in 2003, he's a student at the University of Toronto. He's extraordinarily gifted and joins the research team of professor Geoffrey Hinton, a future Nobel laureate who will come to be known as \"the godfather of AI.\"",
+       "zh": "故事的核心人物是伊利亚·苏茨凯弗，一位出生于苏联的计算机科学家，由尤拉·鲍里索夫饰演，他因《阿诺拉》获得过奥斯卡提名。当我们在2003年见到伊利亚时，他是多伦多大学的一名学生。他天赋异禀，并加入了杰弗里·欣顿教授的研究团队，后者将成为未来的诺贝尔奖得主，被誉为“人工智能教父”."
+      },
+      {
+       "en": "As played by Mark Rylance with his usual twinkle of wisdom and mischief, Hinton is a pretty benevolent godfather. A decade later, when he and Ilya are running an AI startup at Google, Hinton urges caution with such an untested and potentially dangerous technology. But Ilya is genuinely excited by the possibilities of AI, which he believes could change the world for the better. \"Soon AI will learn to understand us as no person has before. ... It will start to give us what we want unprompted, heal wounds we didn't know existed,\" he says. \"All suffering will cease. All pain, all loneliness. We will be free.\"",
+       "zh": "马克·里朗斯以他常有的智慧与顽皮神情饰演的欣顿，是一个相当仁慈的教父。十年后，当他和伊利亚正在谷歌经营一家人工智能初创公司时，欣顿对这种未经测试且潜在危险的技术表示谨慎。但伊利亚对人工智能的可能性充满真正的兴奋，他相信人工智能可以让世界变得更好。“很快，人工智能将学会理解我们，就像没有人类曾经做到的那样……它将开始主动满足我们的需求，治愈我们未曾察觉的创伤，”他说。“所有的痛苦都将消失。所有的疼痛，所有的孤独。我们将获得自由。”"
+      },
+      {
+       "en": "Ilya's idealism makes him an easy mark for the tech entrepreneur Sam Altman, who pries him away from Google and installs him as a co-founder and, eventually, chief scientist of their new venture, OpenAI. As played by Andrew Garfield in a wickedly funny but increasingly unnerving performance, Sam is a soulless manipulator — the green-juice-sipping public face of a technology that he has no interest in reining in.",
+       "zh": "伊利亚的理想主义使他成为科技企业家山姆·奥特曼的易受利用的对象，奥特曼将他从谷歌挖走，并任命他为新创公司 OpenAI 的联合创始人，最终成为首席科学家。在安德鲁·加菲尔德的精彩演绎中，山姆既滑稽又令人不安，他是一个没有灵魂的操纵者——一个喝着绿色果汁、作为技术的公众面孔的人，而他对限制这项技术根本毫无兴趣。"
+      },
+      {
+       "en": "Artificial is basically an origin story for the popular OpenAI platform ChatGPT, and it shrewdly packages that story as a tech-bro frat-house comedy — an unholy mix of coding and gaming, trash talk and testosterone. The supporting performances have a touch of Saturday Night Live sketchiness, in a good way. Merciless drive-by satire, Guadagnino implies, is the best way to treat someone like Elon Musk. He's played, hilariously, by Ike Barinholtz as a guy who talks about envisioning the future one minute and struggles to open a mini-jar of ketchup the next.",
+       "zh": "《Artificial》基本上是流行的 OpenAI 平台 ChatGPT 的起源故事，它巧妙地将这个故事包装成一部科技宅兄弟风格的搞笑片——编码与游戏、胡扯与睾酮的不圣洁混合。配角的表演带有一点《周六夜现场》小品的风格，而且是那种好的感觉。瓜达尼诺暗示，无情的顺手讽刺，是对待像埃隆·马斯克这样的人最好的方式。伊克·巴林霍尔茨滑稽地扮演他，角色一会儿谈论着设想未来，一会儿又挣扎着打不开一小瓶番茄酱罐子。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "That's true to some extent of Luca Guadagnino's new film, Artificial.",
+       "forms": []
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "That's true to some extent of Luca Guadagnino's new film, Artificial.",
+       "forms": []
+      },
+      {
+       "w": "chatbot",
+       "pos": "n.",
+       "zh": "聊天机器人",
+       "ex": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight.",
+       "forms": [
+        "chatbots"
+       ]
+      },
+      {
+       "w": "career",
+       "pos": "n.",
+       "zh": "职业；生涯",
+       "ex": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight.",
+       "forms": [
+        "careers"
+       ]
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight.",
+       "forms": [
+        "industries"
+       ]
+      },
+      {
+       "w": "scandal",
+       "pos": "n.",
+       "zh": "丑闻",
+       "ex": "And it ends in 2023, which, given the AI-related headlines of the past few weeks alone — from Nvidia becoming embroiled in scandal to Anthropic CEO Dario Amodei being named Time's Person of the Year — might already sound out of date.",
+       "forms": []
+      },
+      {
+       "w": "sharp",
+       "pos": "adj.",
+       "zh": "急剧的；锋利的",
+       "ex": "But Guadagnino, working from a sharp script by Simon Rich, isn't aiming for up-to-the-minute.",
+       "forms": []
+      },
+      {
+       "w": "suggest",
+       "pos": "v.",
+       "zh": "表明；建议",
+       "ex": "If anything, this clear-eyed yet queasily entertaining movie suggests we all might do well to pause and reflect on the past, rather than race heedlessly into the future.",
+       "forms": [
+        "suggests"
+       ]
+      },
+      {
+       "w": "future",
+       "pos": "n.",
+       "zh": "未来",
+       "ex": "If anything, this clear-eyed yet queasily entertaining movie suggests we all might do well to pause and reflect on the past, rather than race heedlessly into the future.",
+       "forms": []
+      },
+      {
+       "w": "scientist",
+       "pos": "n.",
+       "zh": "科学家",
+       "ex": "At the heart of the story is Ilya Sutskever, a Soviet-born computer scientist, played by Yura Borisov, a recent Oscar nominee for Anora.",
+       "forms": []
+      },
+      {
+       "w": "student",
+       "pos": "n.",
+       "zh": "学生",
+       "ex": "When we meet Ilya in 2003, he's a student at the University of Toronto.",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "When we meet Ilya in 2003, he's a student at the University of Toronto.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "film",
+      "artificial",
+      "chatbot",
+      "career",
+      "industry"
+     ],
+     "keyVocab": [
+      "film",
+      "artificial",
+      "chatbot",
+      "career",
+      "industry",
+      "scandal",
+      "sharp",
+      "suggest"
+     ]
+    },
+    {
+     "id": "2026-12-19-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
+     "dek": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
+     "byline": "Julie Grant",
+     "dateLabel": "2026-12-19",
+     "words": 426,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
+       "zh": "宾夕法尼亚州大约有 27,000 口废弃的石油和天然气井，这些井可能会污染空气和水。每个月都有更多的井被废弃，其速度超过各州能够封闭它们的速度。"
+      },
+      {
+       "en": "When companies stop using oil and gas wells, they are supposed to plug them. But plugging can cost tens of thousands of dollars per well. So sometimes companies just walk away. Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane. As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
+       "zh": "当公司停止使用石油和天然气井时，他们应该把井封闭。但封闭每口井可能花费数万美元。因此，有时公司干脆离开。这些未封闭的油井会向空气和水中泄漏有害化学物质，以及像甲烷这样的导致地球变暖的温室气体。正如阿勒格尼前线的朱莉·格兰特报道的那样，每个月都有更多的油井被遗弃。"
+      },
+      {
+       "en": "JULIE GRANT, BYLINE: At a summer camp in western Pennsylvania, operations manager Jeff Hand walks past the cabins to where, until recently, there was an old, unplugged oil well.",
+       "zh": "朱莉·格兰特，署名：在宾夕法尼亚州西部的一个夏令营，运营经理杰夫·汉德走过小屋，走向直到最近还有一口旧的、未接通电源的油井的地方。"
+      },
+      {
+       "en": "GRANT: Hand didn't even know it was there, hidden in the woods for decades, until the Well Done Foundation, a nonprofit that plugs abandoned oil and gas wells nationwide, told them about it. The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
+       "zh": "格兰特：汉德甚至不知道它的存在，它在树林中隐藏了几十年，直到全国性封堵废弃油井和天然气井的非营利组织“井然完成基金会”告诉他们。该基金会的柯蒂斯·沙克表示，宾夕法尼亚州的监管机构发现该油井是因为它在湿地的高质量溪流附近泄漏天然气和井水。"
+      },
+      {
+       "en": "CURTIS SHUCK: It was an open well bore, so there was no well control at the top. And so it was just a hot mess.",
+       "zh": "柯蒂斯·沙克：那是一个开放式井眼，所以井口没有井控。结果就是一团乱麻。"
+      },
+      {
+       "en": "GRANT: To plug the well, Shuck's team cleared the woods and cleaned out the well bore - that's the hole where the oil is extracted from deep underground - and filled it with cement. With 27,000 documented abandoned wells, Pennsylvania has more than most states. Shuck says the number of abandoned wells nationwide is daunting. By some counts, there are millions of them. They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change. Shuck, who used to work in the oil and gas industry, started the Well Done Foundation in 2019 after seeing oil field trash on farms in northern Montana. He could smell gas from old wells and saw rods, tubing and pump jacks littering the ground.",
+       "zh": "授予：为了封井，Shuck的团队清理了林地并清理了井眼——也就是深地下提取石油的孔——并用水泥填充了它。宾夕法尼亚州有2.7万个有记录的废弃油井，比大多数州都多。Shuck说，全国废弃油井的数量令人望而生畏。据一些统计，可能有数百万口。它们可能向地下水和空气泄漏有毒化学物质，包括甲烷，这是一种强效的温室气体，会促成气候变化。Shuck曾在石油和天然气行业工作，他在2019年看到蒙大拿州北部农场上的油田垃圾后，创立了Well Done基金会。他能闻到旧油井的天然气味，还看到杆子、管道和抽油机散落在地面上。"
+      },
+      {
+       "en": "SHUCK: It was really like, this is an embarrassment for the industry. And I'm really surprised that nobody had, like, really taken these guys to task over it because it was such a wreck.",
+       "zh": "SHUCK：这真的就像，这是对整个行业的耻辱。我真的很惊讶居然没有人真的去追究这些家伙的责任，因为这实在是一团糟。"
+      },
+      {
+       "en": "GRANT: The federal government estimates that of the millions of abandoned oil and gas wells, there are as many as 800,000 with no known owner. Typically, those are called orphan wells. Taxpayers are on the hook for cleaning those up. During the Biden administration, Congress approved $4.7 billion to plug orphan wells through the bipartisan infrastructure law.",
+       "zh": "授予：联邦政府估计，在数百万废弃的油气井中，多达80万口油气井无人认领。通常，这些被称为孤井。清理这些油气井的费用由纳税人承担。在拜登政府期间，国会通过两党支持的基础设施法案批准了47亿美元用于封闭孤井。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": []
+      },
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": [
+        "gases"
+       ]
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": []
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "More are abandoned every month, at a rate faster than states can plug them.",
+       "forms": []
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "But plugging can cost tens of thousands of dollars per well.",
+       "forms": []
+      },
+      {
+       "w": "methane",
+       "pos": "n.",
+       "zh": "甲烷",
+       "ex": "Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "regulator",
+       "pos": "n.",
+       "zh": "监管机构",
+       "ex": "The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
+       "forms": [
+        "regulators"
+       ]
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "Shuck says the number of abandoned wells nationwide is daunting.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "By some counts, there are millions of them.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "oil",
+      "gas",
+      "water",
+      "rate",
+      "cost"
+     ],
+     "keyVocab": [
+      "oil",
+      "gas",
+      "water",
+      "rate",
+      "cost",
+      "methane",
+      "report",
+      "regulator"
+     ]
+    },
+    {
+     "id": "2026-12-19-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "'The Intangibles': A memoir that captures the magic of beer league hockey",
+     "dek": "NPR's Scott Detrow talks with New Yorker writer Nick Paumgarten about his new memoir about hockey, The Intangibles.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6045872/the-intangibles-a-memoir-that-captures-the-magic-of-beer-league-hockey",
+     "byline": "Scott Detrow",
+     "dateLabel": "2026-12-19",
+     "words": 514,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "NPR's Scott Detrow talks with New Yorker writer Nick Paumgarten about his new memoir about hockey, The Intangibles.",
+       "zh": "NPR的Scott Detrow与《纽约客》作家Nick Paumgarten谈论他关于冰球的新回忆录《无形的东西》。"
+      },
+      {
+       "en": "Growing up, very few things in my life were more important than hockey. I lived on a dead end suburban street, the perfect place to set up a net, put on roller blades and spend hours playing street hockey. I played on the ice, too, through high school, and as an adult, I spent a couple glorious seasons playing beer league. It is called beer league because, well, you almost always spend an hour or so after the late night game standing around the parking lot, drinking beer. So I felt like I had met a kindred spirit when I picked up New Yorker writer Nick Paumgarten's new memoir about hockey, \"The Intangibles.\" Welcome to ALL THINGS CONSIDERED.",
+       "zh": "在成长过程中，我生活中很少有事情比冰球更重要。我住在一个死胡同的郊区街道上，那是搭建球网、穿上轮滑鞋、花几个小时打街头冰球的完美地方。我在高中期间也在冰面上打球，成年后，我还在啤酒联赛中度过了几个辉煌的赛季。之所以叫啤酒联赛，是因为嘛，晚间比赛结束后，你几乎总是会花一个小时左右站在停车场里喝啤酒。所以当我拿起《纽约客》作家尼克·庞加滕（Nick Paumgarten）关于冰球的新回忆录《无形的因素》时，我觉得自己遇到了志同道合的灵魂。欢迎收听《综合观察》节目。"
+      },
+      {
+       "en": "DETROW: You start playing - like a lot of people who play hockey, you start playing pretty young. Give me the quick overview of when you started playing and just how long you've been continuing to play.",
+       "zh": "DETROW：你开始玩——就像许多打曲棍球的人一样，你很年轻就开始玩。给我一个快速概述，你是什么时候开始玩的，以及你玩了多久。"
+      },
+      {
+       "en": "PAUMGARTEN: So I started playing in the mid-'70s when I was, you know, 6, 7, 8 years old. I lived in New York City. There wasn't a lot of ice. It was hard to come by. So, you know, the ice hockey was scarce. I got to play, but not as much as I wanted to. I also went to hockey camps for - what? - six or seven years in the summertime. But I played a lot of roller hockey, played a lot of street hockey. I played a lot of floor hockey. By the time I got to prep school, I'd sort of aged out of it. I'd quit playing my freshman year. And then I took it back up in college sort of recreationally. And then when I moved back to New York City, really, in my mid-20s, I discovered beer league hockey, and then I became obsessed again and played probably several nights a week for 25 years.",
+       "zh": "保姆加滕：所以我是在70年代中期开始打球的，那时候我大概6、7、8岁。我住在纽约市。那儿冰面不多，很难找到。所以，你知道，冰球比较稀少。我有机会打，但没有我想打的那么多。我还去参加过夏天的冰球训练营——大概六七年吧。但我也打了很多滚轴冰球，街头冰球打得也不少。我还打了很多地面冰球。等我进入预备学校时，我差不多已经过了适合年龄，不再参与了。我大一那年就停止了。然后我在大学时又以休闲的方式重新开始打冰球。等我二十多岁回到纽约市时，我才真正发现了啤酒联赛冰球，然后又重新迷上了，可能每周打几晚，持续了25年。"
+      },
+      {
+       "en": "DETROW: I do want to get you to describe one specific moment in the book. It's the first scene of the book. It's late at night. No one is in the stands. Your teenage son is on the bench playing on your beer league team, and you are so revved up by the competition that you find yourself in the middle of a brawl. Tell us about it.",
+       "zh": "DETROW：我确实想让你描述书中的一个特定时刻。那是书的第一幕。深夜，看台上一个人都没有。你的青少年儿子坐在板凳上，在你的啤酒联盟球队中比赛，而你被比赛激起了如此大的热情，以至于你发现自己卷入了一场争斗中。告诉我们那是怎么回事。"
+      },
+      {
+       "en": "PAUMGARTEN: Well, it was the end of the game. We were way behind. It was basically over. I came out of the penalty box to find a guy who had been menacing me all game on a breakaway. And I made the split-second decision to check him, a blind side hit, and it was a nonchecking league, mind you, so this was beyond the pale. And he got up and basically beat the crap out of me. And I was not prepared for that. I'm a lover, not a fighter. And that set off sort of a cycle of concussions that ultimately put an end to my career, my so-called career.",
+       "zh": "保姆加滕：好吧，那是比赛的最后阶段。我们远远落后，基本上已经结束了。我刚从罚球区出来，就遇到了一个一直在威胁我的家伙，他在快攻中带球。我做出了瞬间的决定去撞他，发起了一个盲侧冲撞，而请注意，这是一个不允许身体检查的联赛，所以这已经超出了底线。他站起来之后基本上把我打得一塌糊涂。而我对此完全没有准备。我是个爱好和平的人，不是好斗的人。这引发了一系列脑震荡，最终结束了我的职业生涯，我所谓的职业生涯。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "memoir",
+       "pos": "n.",
+       "zh": "回忆录",
+       "ex": "NPR's Scott Detrow talks with New Yorker writer Nick Paumgarten about his new memoir about hockey, The Intangibles.",
+       "forms": []
+      },
+      {
+       "w": "school",
+       "pos": "n.",
+       "zh": "学校",
+       "ex": "I played on the ice, too, through high school, and as an adult, I spent a couple glorious seasons playing beer league.",
+       "forms": []
+      },
+      {
+       "w": "park",
+       "pos": "n.",
+       "zh": "公园；园区",
+       "ex": "It is called beer league because, well, you almost always spend an hour or so after the late night game standing around the parking lot, drinking beer.",
+       "forms": [
+        "parking"
+       ]
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "DETROW: You start playing - like a lot of people who play hockey, you start playing pretty young.",
+       "forms": []
+      },
+      {
+       "w": "scarce",
+       "pos": "adj.",
+       "zh": "稀缺的",
+       "ex": "So, you know, the ice hockey was scarce.",
+       "forms": []
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "DETROW: I do want to get you to describe one specific moment in the book.",
+       "forms": []
+      },
+      {
+       "w": "career",
+       "pos": "n.",
+       "zh": "职业；生涯",
+       "ex": "And that set off sort of a cycle of concussions that ultimately put an end to my career, my so-called career.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "memoir",
+      "school",
+      "park",
+      "young",
+      "scarce"
+     ],
+     "keyVocab": [
+      "memoir",
+      "school",
+      "park",
+      "young",
+      "scarce",
+      "describe",
+      "career"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "articles": [
@@ -4620,811 +5375,6 @@ window.__MERIDIAN_DATA__ = {
       "change",
       "crash",
       "trigger"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "articles": [
-    {
-     "id": "2026-12-11-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Indonesia elects new vice president as authorities probe alleged plot",
-     "dek": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-11",
-     "words": 324,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "zh": "印度尼西亚雅加达——印度尼西亚议会周五选举农业部长为普拉博沃·苏比安托总统的副总统，这是普拉博沃在当局调查破坏其政府阴谋指控之际，寻求巩固权力的更广泛政治重组的一部分。"
-      },
-      {
-       "en": "Andi Amran Sulaiman, 58, was chosen by 715 out of 727 members of the People's Consultative Assembly. He succeeded Gibran Rakabuming Raka, the son of former President Joko Widodo. Several senior Widodo allies are being investigated over allegations they spied on Prabowo's telephone calls, which the president has said was part of a plot to bring down his government.",
-       "zh": "安迪·阿姆兰·苏莱曼（Andi Amran Sulaiman），58岁，被人民协商会议727名成员中的715人选中。他接替了前总统佐科·维多多之子吉布兰·拉卡布明·拉卡（Gibran Rakabuming Raka）的职位。维多多的几位高级盟友因涉嫌监听普拉博沃的电话而接受调查，总统表示这是颠覆他政府阴谋的一部分。"
-      },
-      {
-       "en": "Sulaiman, a wealthy entrepreneur who also served as agriculture minister under Widodo, was one of two candidates handpicked by Prabowo. Sulaiman is considered closer to Prabowo than to Widodo, but is seen more as a technocrat than a political operator. His election further strengthens Prabowo's position as he reshapes the government and security establishment, moving allies into key positions.",
-       "zh": "Sulaiman 是一位富有的企业家，也曾在佐科·维多多（Widodo）任内担任农业部长，他是普拉博沃（Prabowo）亲自挑选的两位候选人之一。Sulaiman 被认为与普拉博沃的关系比与维多多更紧密，但更多被视为技术官僚而非政治操盘手。他的当选进一步巩固了普拉博沃的地位，因为普拉博沃正在重塑政府和安全机构，将盟友安排到关键职位。"
-      },
-      {
-       "en": "Widodo has not been implicated in the investigation. His son resigned Nov. 12 over unrelated questions about his eligibility for office following court rulings disputing his educational credentials.",
-       "zh": "维多多没有被牵涉到调查中。他的儿子在11月12日因为与他的任职资格无关的问题而辞职，此前法院对他的学历资历提出异议并作出裁决。"
-      },
-      {
-       "en": "Addressing lawmakers, Sulaiman called for greater food and energy self-sufficiency, stronger law enforcement and faster development of industries that process Indonesia's raw materials. He highlighted the government's agricultural reforms as central to strengthening national food security.",
-       "zh": "Sulaiman在向立法者发表讲话时呼吁提高食品和能源的自给自足能力，加强执法，并加快印尼原材料加工产业的发展。他强调政府的农业改革是增强国家粮食安全的核心。"
-      },
-      {
-       "en": "\"A great nation must be able to safeguard its own sovereignty,\" Sulaiman said, warning that geopolitical tensions, extreme weather and disruptions to global supply chains had made food and energy security increasingly critical.",
-       "zh": "苏莱曼说：“一个伟大的国家必须能够维护自身的主权，”他警告称，地缘政治紧张局势、极端天气和全球供应链的中断已经使粮食和能源安全变得越来越重要。"
-      },
-      {
-       "en": "The session was interrupted by a senator from West Papua, where recent unrest linked to a separatist conflict killed 64 people. Filep Wamafma criticized both candidates for overlooking the humanitarian crisis in Papua.",
-       "zh": "会议被来自西巴布亚的一名参议员打断，西巴布亚最近的动荡与分离主义冲突有关，造成64人死亡。菲列普·瓦马夫马批评两位候选人忽视了巴布亚的人道主义危机。"
-      },
-      {
-       "en": "Wamafma said Papuans cared little who became vice president if their longstanding grievances remained unsolved. He argued that military approaches had failed to bring peace and urged the government to adopt more humane and just policies.",
-       "zh": "Wamafma 说，如果长期以来的 grievances 未得到解决，巴布亚人并不在意谁成为副总统。他认为军事手段未能带来和平，并敦促政府采取更人道和公正的政策。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "parliament",
-       "pos": "n.",
-       "zh": "议会",
-       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "forms": []
-      },
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "forms": []
-      },
-      {
-       "w": "authority",
-       "pos": "n.",
-       "zh": "当局；权威机构",
-       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "forms": [
-        "authorities"
-       ]
-      },
-      {
-       "w": "undermine",
-       "pos": "v.",
-       "zh": "削弱；破坏",
-       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "JAKARTA, Indonesia — Indonesia's parliament on Friday elected the agriculture minister as President Prabowo Subianto 's vice president, part of a broader realignment as Prabowo seeks to consolidate power while authorities investigate allegations of a plot to undermine his administration.",
-       "forms": []
-      },
-      {
-       "w": "entrepreneur",
-       "pos": "n.",
-       "zh": "企业家；创业者",
-       "ex": "Sulaiman, a wealthy entrepreneur who also served as agriculture minister under Widodo, was one of two candidates handpicked by Prabowo.",
-       "forms": []
-      },
-      {
-       "w": "candidate",
-       "pos": "n.",
-       "zh": "候选人",
-       "ex": "Sulaiman, a wealthy entrepreneur who also served as agriculture minister under Widodo, was one of two candidates handpicked by Prabowo.",
-       "forms": [
-        "candidates"
-       ]
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "His election further strengthens Prabowo's position as he reshapes the government and security establishment, moving allies into key positions.",
-       "forms": []
-      },
-      {
-       "w": "strengthen",
-       "pos": "v.",
-       "zh": "加强",
-       "ex": "His election further strengthens Prabowo's position as he reshapes the government and security establishment, moving allies into key positions.",
-       "forms": [
-        "strengthening",
-        "strengthens"
-       ]
-      },
-      {
-       "w": "investigation",
-       "pos": "n.",
-       "zh": "调查",
-       "ex": "Widodo has not been implicated in the investigation.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "parliament",
-      "minister",
-      "president",
-      "power",
-      "authority"
-     ],
-     "keyVocab": [
-      "parliament",
-      "minister",
-      "president",
-      "power",
-      "authority",
-      "undermine",
-      "administration",
-      "entrepreneur"
-     ]
-    },
-    {
-     "id": "2026-12-11-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Will this law lower your electricity bill?",
-     "dek": "In the age of AI, there is still plenty of hand-crafted crime. A family farm in the French Alps woke up to 300 kilograms of missing premium cheese. Thieves broke open the farm's door and took only…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-     "byline": "Cooper Katz McKim",
-     "dateLabel": "2026-12-11",
-     "words": 479,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "In the age of AI, there is still plenty of hand-crafted crime. A family farm in the French Alps woke up to 300 kilograms of missing premium cheese. Thieves broke open the farm's door and took only the ripest, most mature cheese. I don't think of criminals as having a nose for Tomme de Savoie, but to each their own. The Telegraph reported the incident, saying dairy thefts are on the rise across Europe given cheese is relatively high-value and hard to trace. In France, it's the most stolen food product! One trade organization in Italy says cheese thefts have amounted to $3 million in annual losses. If you're buying cheese from markets this holiday season, keep your eye out for weirdly affordable Tomme de Savoie.",
-       "zh": "在人工智能时代，仍然有大量手工犯罪发生。法国阿尔卑斯山的一个家庭农场醒来时发现有300公斤优质奶酪失踪了。小偷撬开了农场的门，只拿走了最熟、最成熟的奶酪。我不认为犯罪分子对萨瓦干酪有特殊嗅觉，但各有所好。《每日电讯报》报道了这一事件，称由于奶酪价值相对较高且难以追踪，欧洲各地的奶酪盗窃案正在增加。在法国，它是被盗的最多的食品！意大利的一个行业组织表示，奶酪盗窃每年的损失额已达到300万美元。如果你在这个假日季节从市场上购买奶酪，注意那些价格异常便宜的萨瓦干酪。"
-      },
-      {
-       "en": "- Why the New England Patriots pay you to park at their stadium",
-       "zh": "- 为什么新英格兰爱国者队会付钱让你在他们的体育场停车"
-      },
-      {
-       "en": "Baseball Lockout Updates (ESPN): The MLB is in a lockout over how much teams can spend after the collective bargaining agreement expired earlier this month. The MLB wants a hard cap and floor on team payrolls as a means to fix competitive balance. See: Dodgers spending $433 million on payroll this year compared to the Marlins at $84.4 million. The players union says the move limits how much stars can make.",
-       "zh": "棒球封锁更新（ESPN）：由于本月初集体谈判协议到期， MLB 正在就球队开支金额进行封锁。 MLB 希望对球队工资设定上限和下限，以此来修复竞争平衡。比如：道奇队今年工资开支为4.33亿美元，而马林鱼队为8440万美元。球员工会表示，这一举动限制了明星球员的收入。"
-      },
-      {
-       "en": "Tesla/Space X Mega Merger (NPR): The merger of two companies owned by Elon Musk is OFF … for now. While it may seem obvious to combo-smash the two companies, it's not that easy. For one, Tesla shareholders aren't thrilled to scoop up a company that also owns X and the Grok chatbot. After all, they bought into EVs!",
-       "zh": "特斯拉/Space X 巨型合并（NPR）：由埃隆·马斯克拥有的两家公司合并暂时中止……目前如此。虽然将两家公司合并看似显而易见，但事情并不那么简单。首先，特斯拉股东对收购一家也拥有 X 和 Grok 聊天机器人的公司并不感到兴奋。毕竟，他们投资的是电动车！"
-      },
-      {
-       "en": "Emissions Transparency (Politico): The standard system for major emitters to report their greenhouse gas emissions could soon end. The EPA submitted a rule to the White House that would stop big emitters from formally counting their emissions. A Biden-era EPA person told Politico the rule would leave the public in complete darkness.",
-       "zh": "排放透明度（Politico）：主要排放者报告温室气体排放的标准系统可能很快就会终止。环保署向白宫提交了一项规则，旨在停止大型排放者正式计算其排放量。一位拜登时期的环保署人士告诉Politico，这条规则将使公众完全处于信息盲区。"
-      },
-      {
-       "en": "As data centers pop up across the country, and demand for electricity skyrockets, the federal government has created a new framework for how projects will get greenlit or… not!",
-       "zh": "随着数据中心在全国各地涌现，以及对电力的需求急剧上升，联邦政府已经制定了一个新的框架，决定项目将如何获得批准或…不批准！"
-      },
-      {
-       "en": "Normally, a high-voltage interstate transmission line takes about a decade to complete. More than two terawatts of power is just waiting to be connected to the grid (some of which is speculative). The Bipartisan American Affordability and Jobs Act (BAAJA) hopes to change that. President Trump signed it into law Dec. 3.",
-       "zh": "通常，高压州际输电线路需要大约十年才能完成。超过两太瓦的电力正等待接入电网（其中一些尚属推测）。《两党美国可负担性与就业法案》(BAAJA) 希望改变这一状况。特朗普总统于12月3日签署了该法案成为法律。"
-      },
-      {
-       "en": "Let's say the new bill DOES allow new transmission and energy projects to come online faster, will any of it matter for your electricity bill?",
-       "zh": "假设新法案确实允许新的输电和能源项目更快上线，这对你的电费账单有影响吗？"
-      },
-      {
-       "en": "Ben King, a director at Rhodium Group, an energy and climate research firm, put together analysis on the bill. He's confident with the answer. \"In all cases, we find that the bill reduces electricity bills… we find somewhere between $50 and about $80 a year in 2040 in reduced electricity bills from BAAJA.\"",
-       "zh": "本·金（Ben King）是罗迪姆集团（Rhodium Group，一家能源与气候研究公司）的董事，他整理了关于该法案的分析。他对结果很有信心。“在所有情况下，我们发现该法案能够降低电费……我们发现到2040年，通过BAAJA，电费可降低约每年50美元到80美元。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "A family farm in the French Alps woke up to 300 kilograms of missing premium cheese.",
-       "forms": []
-      },
-      {
-       "w": "premium",
-       "pos": "n.",
-       "zh": "溢价；保险费",
-       "ex": "A family farm in the French Alps woke up to 300 kilograms of missing premium cheese.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "The Telegraph reported the incident, saying dairy thefts are on the rise across Europe given cheese is relatively high-value and hard to trace.",
-       "forms": [
-        "reported"
-       ]
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "The Telegraph reported the incident, saying dairy thefts are on the rise across Europe given cheese is relatively high-value and hard to trace.",
-       "forms": []
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "In France, it's the most stolen food product!",
-       "forms": []
-      },
-      {
-       "w": "product",
-       "pos": "n.",
-       "zh": "产品",
-       "ex": "In France, it's the most stolen food product!",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "One trade organization in Italy says cheese thefts have amounted to $3 million in annual losses.",
-       "forms": []
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "If you're buying cheese from markets this holiday season, keep your eye out for weirdly affordable Tomme de Savoie.",
-       "forms": [
-        "markets"
-       ]
-      },
-      {
-       "w": "park",
-       "pos": "n.",
-       "zh": "公园；园区",
-       "ex": "- Why the New England Patriots pay you to park at their stadium Baseball Lockout Updates (ESPN): The MLB is in a lockout over how much teams can spend after the collective bargaining agreement expired earlier this month.",
-       "forms": []
-      },
-      {
-       "w": "union",
-       "pos": "n.",
-       "zh": "工会；联盟",
-       "ex": "The players union says the move limits how much stars can make.",
-       "forms": []
-      },
-      {
-       "w": "merger",
-       "pos": "n.",
-       "zh": "合并；并购",
-       "ex": "Tesla/Space X Mega Merger (NPR): The merger of two companies owned by Elon Musk is OFF … for now.",
-       "forms": []
-      },
-      {
-       "w": "chatbot",
-       "pos": "n.",
-       "zh": "聊天机器人",
-       "ex": "For one, Tesla shareholders aren't thrilled to scoop up a company that also owns X and the Grok chatbot.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "family",
-      "premium",
-      "report",
-      "rise",
-      "food"
-     ],
-     "keyVocab": [
-      "family",
-      "premium",
-      "report",
-      "rise",
-      "food",
-      "product",
-      "million",
-      "market"
-     ]
-    },
-    {
-     "id": "2026-12-11-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-     "dek": "Lawmakers said they have more questions than answers about what Nvidia and the U.S. government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-     "byline": "Shannon Bond",
-     "dateLabel": "2026-12-11",
-     "words": 313,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Lawmakers said they have more questions than answers about what Nvidia and the U.S. government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's third appearance before Congress this month.",
-       "zh": "立法者表示，在英伟达首席执行官黄仁勋本月第三次出席国会后，他们对英伟达和美国政府在防止中国获得先进技术方面所做的工作有更多疑问而非答案。"
-      },
-      {
-       "en": "\"From start to finish, this is a counterintelligence catastrophe,\" Rep. Jim Himes of Connecticut, the top Democrat on the House Intelligence Committee, told reporters after a two-and-a-half-hour classified hearing with Huang on Thursday.",
-       "zh": "康涅狄格州众议员、众议院情报委员会的最高民主党成员吉姆·海姆斯在周四与黄进行两个半小时的机密听证会后告诉记者：“从头到尾，这是一场反情报灾难。”"
-      },
-      {
-       "en": "Huang and Nvidia are facing intense scrutiny over the company's security practices and compliance with U.S. export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S. officials say had contact with a Chinese spy agency.",
-       "zh": "黄和英伟达正面临关于公司安全做法和遵守美国对其用于训练和运行尖端人工智能模型的高端芯片出口管制的激烈审查，此前首席执行官承认与前Megaspeed高管Alice Huang有婚外情，美国官员称Alice Huang曾与中国间谍机构接触。"
-      },
-      {
-       "en": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China. Megaspeed has denied wrongdoing.",
-       "zh": "Megaspeed，一家总部位于新加坡的云计算公司，为其在东南亚的数据中心购买了英伟达芯片，涉嫌将芯片非法转移到中国。Megaspeed 已否认有不当行为。"
-      },
-      {
-       "en": "Republican Rep. Pat Fallon of Texas said after Thursday's hearing he was left asking \"whether it was criminal activity or just incredible negligence\" on Huang's part. \"It's just nothing good.\"",
-       "zh": "德克萨斯州共和党众议员帕特·法伦在周四听证会后表示，他不禁要问“黄的行为是犯罪活动还是仅仅是极度疏忽”。“这简直一点好处都没有。”"
-      },
-      {
-       "en": "\"I was hoping to come out of this and be less concerned, and I'm not less concerned,\" said Rep. Dan Crenshaw, R-Texas. \"We have a lot of unanswered questions that I think require just a more in-depth debrief of him and understanding of what that relationship was.\"",
-       "zh": "“我原本希望经历这一切后能少一些担忧，但我并没有少些担忧，”德克萨斯州共和党众议员丹·克伦肖说。 “我们有很多未解的问题，我认为这需要对他进行更深入的汇报，并了解那种关系到底是什么。”"
-      },
-      {
-       "en": "In his opening statement at the closed-door hearing, Huang told lawmakers the affair was \"a serious personal mistake\" that \"also reflected poor judgment about security,\" according to a copy of his prepared remarks shared by Nvidia.",
-       "zh": "根据英伟达分享的一份他准备好的发言稿副本，黄在闭门听证会的开场陈述中告诉立法者，这件事是“一个严重的个人错误”，同时“也反映了对安全判断不佳”。"
-      },
-      {
-       "en": "Huang also apologized for leaving his devices unmonitored with Alice Huang. \"I have seen no evidence that they were compromised, but that is not the standard,\" the CEO said. \"The standard is that it should never have been a question. I should have been more careful.\"",
-       "zh": "黄还为将他的设备无人看管地留给Alice Huang而道歉。首席执行官说：“我没有看到它们被破坏的证据，但那不是标准。标准是这本不该成为问题。我本应该更小心。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's third appearance before Congress this month.",
-       "forms": []
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "government are doing to prevent China from accessing advanced technology, following Nvidia CEO Jensen Huang's third appearance before Congress this month.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Jim Himes of Connecticut, the top Democrat on the House Intelligence Committee, told reporters after a two-and-a-half-hour classified hearing with Huang on Thursday.",
-       "forms": []
-      },
-      {
-       "w": "compliance",
-       "pos": "n.",
-       "zh": "合规；遵从",
-       "ex": "Huang and Nvidia are facing intense scrutiny over the company's security practices and compliance with U.S.",
-       "forms": []
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S.",
-       "forms": []
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "admit",
-       "pos": "v.",
-       "zh": "承认；准许进入",
-       "ex": "export controls on its high-end chips, which are used to train and run cutting-edge AI models, after the CEO admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S.",
-       "forms": [
-        "admitted"
-       ]
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "officials say had contact with a Chinese spy agency.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "officials say had contact with a Chinese spy agency.",
-       "forms": []
-      },
-      {
-       "w": "cloud",
-       "pos": "n.",
-       "zh": "云（计算）；云",
-       "ex": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China.",
-       "forms": []
-      },
-      {
-       "w": "computing",
-       "pos": "n.",
-       "zh": "计算；计算技术",
-       "ex": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China.",
-       "forms": []
-      },
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "Megaspeed, a Singapore-based cloud computing company that bought Nvidia chips for its data centers in Southeast Asia, is suspected of illegally diverting chips to China.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "technology",
-      "congress",
-      "intelligence",
-      "compliance",
-      "export"
-     ],
-     "keyVocab": [
-      "technology",
-      "congress",
-      "intelligence",
-      "compliance",
-      "export",
-      "chip",
-      "admit",
-      "official"
-     ]
-    },
-    {
-     "id": "2026-12-11-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
-     "dek": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
-     "byline": "Jason Fuller",
-     "dateLabel": "2026-12-11",
-     "words": 535,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
-       "zh": "NPR的艾尔莎·张（Ailsa Chang）与雅各布·马戈利斯（Jacob Margolis）讨论他为LAist和ProPublica进行的新调查，关于洛杉矶郊外莫哈维沙漠的非法倾倒行为。"
-      },
-      {
-       "en": "So an illegal trash dump the size of Dodger Stadium is smothering the desert just outside LA. Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air. These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents. But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist. Reporter Jacob Margolis spent two years digging into all of this and joins us now. Hi, Jacob.",
-       "zh": "所以一个非法垃圾场，其规模相当于道奇体育场，正在窒息洛杉矶郊外的沙漠。另一个附近的垃圾场，被昵称为阿多比山，堆高达30英尺。这些非法垃圾场正在破坏莫哈韦沙漠的自然土地，并让当地居民生病。但是，根据ProPublica与LAist合作进行的一项新调查，州和地方当局干预的速度一直很慢。记者雅各布·马戈利斯花了两年时间深入调查这一切，现在加入我们。你好，雅各布。"
-      },
-      {
-       "en": "CHANG: OK. So for people to better picture this in their minds, these dumps, they're, like, way, way out in the desert, right? Like, how did you first find out they were even there?",
-       "zh": "CHANG: 好的。为了让大家更好地在脑海中想象这些地方，这些垃圾场，它们真的在沙漠里，远得要命，对吧？你是怎么第一次发现它们存在的？"
-      },
-      {
-       "en": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here. There are these massive sites popping up. And eventually, we were able to go to the area of the Adobe Mountain site that you mentioned, as well as the Three Sisters site, which is the Dodger Stadium site. And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes. You know, there was a used catheter bag out there.",
-       "zh": "马戈利斯：哦，几年前，有一位社区成员名叫克里斯蒂娜·布朗来找我，她在那一带有房子，然后跟我说，嘿，提醒一下，这里有一个大问题。这些巨大的场地正在涌现。后来，我们终于能够去到你提到的阿多比山（Adobe Mountain）地点，以及三姐妹（Three Sisters）地点，也就是道奇体育场（Dodger Stadium）所在地。通过无人机拍摄的画面，以及我们还获得的调查照片，我们看到的只是堆积如山的木材、水泥、医用废物箱。你知道的，那里甚至还有一个用过的导尿管袋。"
-      },
-      {
-       "en": "MARGOLIS: And, you know, used oil filters, what have you. It looks like there's a potential that there is hazardous waste at some of these sites as well, though that needs to be tested for and has not been. And then you have the sites that are catching on fire. And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
-       "zh": "马戈利斯：你知道的，像用过的机油滤清器之类的东西。看起来在这些地点中也可能存在危险废物，但这需要进行检测，而目前还没有进行。然后还有那些着火的地点。当这些地点着火时，烟雾会升入空气，吹过羚羊谷，人们会吸入这些烟雾，并抱怨恶心、流鼻血、头痛以及各种健康问题。"
-      },
-      {
-       "en": "CHANG: OK. Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
-       "zh": "CHANG: 好的。嗯，根据你的报告，你的调查，谁应该为所有这些非法倾倒负责？"
-      },
-      {
-       "en": "MARGOLIS: We specifically looked at two sites. And one company came up repeatedly as being referenced in investigative notes again and again that we obtained from the county. And that company was called First Stop Recycling. Now, First Stop Recycling, I will say, did not respond to request for comment. They have since shut down. The ownership is in dispute. And no fines or charges have been issued by the county against them. But we do know that multiple truckers told sheriff's deputy that that's where they had come from. And the one trucker had been followed from the facility in LA city to the Adobe Mountain, the 30-foot wall of trash dump site. And, you know, nothing happened there.",
-       "zh": "MARGOLIS：我们特别查看了两个现场。有一家公司的名字在我们从县里获得的调查笔记中一次又一次被提及。那家公司叫 First Stop Recycling。我得说，First Stop Recycling 并没有回应评论请求。它们后来已经关闭。所有权存在争议。县里也没有对他们开出任何罚款或指控。但我们确实知道，多名卡车司机告诉治安官助理，他们就是从那里来的。其中一名卡车司机甚至被跟踪，从洛杉矶市的设施到 Adobe Mountain 那个30英尺高的垃圾倾倒场。而且，你知道，那里什么事都没有发生。"
-      },
-      {
-       "en": "CHANG: Well, yeah. You say in your piece, more broadly, that there have hardly ever been any penalties, fines or citations, imposed on any alleged dumper, even though law enforcement officers know this is happening. They've seen this happen. And there's been almost no enforcement of antidumping laws. Why is that?",
-       "zh": "CHANG：嗯，是的。你在文章里更广泛地提到，几乎从未对任何所谓的倾倒者处以任何处罚、罚款或罚单，尽管执法人员知道这种情况正在发生。他们亲眼见过这种事情。而且几乎没有执行反倾倒法。为什么会这样？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "investigation",
-       "pos": "n.",
-       "zh": "调查",
-       "ex": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
-       "forms": []
-      },
-      {
-       "w": "soar",
-       "pos": "v.",
-       "zh": "飙升；猛涨",
-       "ex": "Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air.",
-       "forms": [
-        "soars"
-       ]
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
-       "forms": [
-        "lands"
-       ]
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
-       "forms": []
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
-       "forms": [
-        "residents"
-       ]
-      },
-      {
-       "w": "authority",
-       "pos": "n.",
-       "zh": "当局；权威机构",
-       "ex": "But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist.",
-       "forms": [
-        "authorities"
-       ]
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
-       "forms": []
-      },
-      {
-       "w": "drone",
-       "pos": "n.",
-       "zh": "无人机",
-       "ex": "And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes.",
-       "forms": []
-      },
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "MARGOLIS: And, you know, used oil filters, what have you.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
-       "forms": [
-        "issued",
-        "issues"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
-       "forms": [
-        "reporting"
-       ]
-      }
-     ],
-     "homeWords": [
-      "investigation",
-      "soar",
-      "land",
-      "local",
-      "resident"
-     ],
-     "keyVocab": [
-      "investigation",
-      "soar",
-      "land",
-      "local",
-      "resident",
-      "authority",
-      "community",
-      "problem"
-     ]
-    },
-    {
-     "id": "2026-12-11-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "In 'The Debut,' middling musical theater proves magical",
-     "dek": "Let's face it, reader: Making fun of theater people — the literally performative emotions, the balloon-like self-regard (read: inflated; easily punctured), the backrubs, oy, the backrubs — is fun.…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6071887/the-debut-review",
-     "byline": "Glen Weldon",
-     "dateLabel": "2026-12-11",
-     "words": 574,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Let's face it, reader: Making fun of theater people — the literally performative emotions, the balloon-like self-regard (read: inflated; easily punctured), the backrubs, oy, the backrubs — is fun. And god knows it's easy, practically a lay-up — they go around heedlessly exposing their bellies, practically inviting the rest of us to get a few cheap shots in.",
-       "zh": "面对现实吧，读者：取笑戏剧界的人——那种字面上表演出来的情绪、像气球般的自我欣赏（换句话说：膨胀的；容易被戳破的）、背部按摩，哎呀，背部按摩——很有趣。老天知道这很容易，几乎是轻而易举——他们到处无忧无虑地露出弱点，几乎是在邀请我们随便出几招小把戏。"
-      },
-      {
-       "en": "But it's a vanishingly small patch of narrative real estate to build a movie on, and one upon which many satirists have already staked a seemingly definitive claim. Christopher Guest planted his flag here with Waiting for Guffman. The \"Co-op\" episode of the mockumentary series Documentary Now! covered this same ground, as did the 2023 film Theater Camp. There was that 2016 SNL sketch, \"Crucible Cast Party,\" in which a massage train figured prominently, because how could it not? Over the years, there've been a surprising number of movies and shows only too happy to vivisect the blithe pretensions of those who trod the boards, from Bullets Over Broadway to The Producers to Hamlet 2.",
-       "zh": "但这是电影叙事领域中极其微小的一块土地，而许多讽刺作家似乎早已在这块土地上打下了标记。克里斯托弗·盖斯特在《等待古夫曼》中就在这里插下了他的旗帜。《假纪录片》系列的“合作社”那一集也涉及了同样的题材，2023年的电影《剧场夏令营》也是如此。还有2016年的《周六夜现场》短剧《炼狱剧团派对》，其中一个按摩列车占据了显著位置，因为它不可能缺席。多年来，有相当多的电影和节目乐于剖析那些踏上舞台者轻率的自命不凡，从《百威广场枪声》到《制作人》再到《哈姆雷特2》都是如此。"
-      },
-      {
-       "en": "So it's only natural to ask yourself, before settling in to watch The Debut, writer/director/lyricist(!) Jesse Eisenberg's lacerating but loving look at community theater, if there's any comedic meat left on this particular bone, which was pretty tiny to begin with. (One of the ear ones, maybe. The anvil, or the stapes? One of those.)",
-       "zh": "所以，在坐下来观看《初登场》之前，你自然而然会问自己，这部由编剧/导演/作词家(!)杰西·艾森伯格呈现的对社区戏剧既尖锐又充满爱的作品，这块本来就非常小的骨头上，是否还有任何喜剧的“肉”。（也许是耳朵上的其中一块。铁砧，还是镫骨？就是其中一块。）"
-      },
-      {
-       "en": "Turns out? When you got Julianne Moore and Paul Giamatti on hand, they can flesh out even the leanest cut. So go ahead and tuck in.",
-       "zh": "结果呢？当你手上有朱莉安·摩尔和保罗·贾玛提时，他们甚至可以充实最精简的剧情。所以尽管享受吧。"
-      },
-      {
-       "en": "Moore is Mona, a timid New Jersey housewife ignored by her friends and family. On a whim, she tries out for a local community theater's production of the hilariously forgettable musical, Nosy Neighbors. It's a tiny part — an apartment building's sassy-broad superintendent — but she gets it, albeit by default.",
-       "zh": "摩尔是莫娜，一个胆小的新泽西州家庭主妇，常被朋友和家人忽视。她一时兴起，参加了当地社区剧院的演出，演出的是一部令人捧腹却易被遗忘的音乐剧《多管闲事的邻居》。这个角色很小——一个公寓大楼的泼辣女管理员——但她得到了这个角色，尽管是通过默认方式获得的。"
-      },
-      {
-       "en": "Suddenly, she enters a world unlike the gray, undifferentiated one's she's known — a world full of colorful, wide-eyed, demonstrative women and men who express sincere curiosity about her, her (still purely notional) talent, and her entire deal. It's intoxicating stuff, and Moore lets us see Mona gulping it down greedily, gratefully, incredulously.",
-       "zh": "突然，她进入了一个与她所熟知的灰色、无差别的世界截然不同的世界——一个充满五彩斑斓、目光炯炯有神、表现力丰富的男女的世界，他们对她、她（仍然完全是假想的）才能以及她的一切都表现出真诚的好奇。这种感觉令人陶醉，而摩尔让我们看到莫娜贪婪、感激、难以置信地吞咽着这种体验。"
-      },
-      {
-       "en": "The director Jerry (Giamatti) is the musical's petty despot. He actually believes in his perfectly mid little show, and lords over it with a mix of charm, smarm and light cruelty. The cruelty, early on, is aimed at poor Mona, who's admittedly pretty lousy. The genius of Eisenberg's script, and Moore's performance, is that Jerry's never anything less than entirely correct in his critiques of Mona. He may not be kind, but he's right; she needs work.",
-       "zh": "导演杰瑞（吉亚马提）是这部音乐剧的小气暴君。他实际上相信自己这部平平无奇的小作品，并以一种魅力、油滑和轻微残酷的混合态度统治着它。早期，这种残酷主要针对可怜的莫娜，她确实很糟糕。艾森伯格剧本的天才之处，以及摩尔的表演之妙，在于杰瑞对莫娜的批评从未有一丝不正确。他可能不善良，但他是对的；她确实需要改进。"
-      },
-      {
-       "en": "Which is exactly what she gets, in a barn-burner of a scene between the two, when Jerry takes Mona aside and demands that she dig deeper into the character. The transformation that follows as Mona finally taps into her character's vast reserves of anger — a change we watch happening in a single take that feels at once messy and precise, organic and calibrated — is Moore at her most astonishing.",
-       "zh": "这正是她得到的，在两人之间一场激烈的戏中，当杰瑞将莫娜拉到一边，要求她更深入地挖掘角色时。随后发生的变化，当莫娜最终触及她角色庞大的愤怒储备——这一转变我们在单个镜头中目睹其发生，既显得凌乱又精准，自然而又精心——就是摩尔最令人惊叹的时刻。"
-      },
-      {
-       "en": "Actually, wait — there's another scene, later, where a by now fully Method Mona shares the stage with two of her fellow performers. They're up there giving adenoidal high school seniors mugging for the audience; she's giving raw, unfiltered, exposed. They're Kiss Me, Kate, she's A Woman Under the Influence. That's Moore digging deep, finding what's funny in Mona's desperate passion, and daring us to laugh at her.",
-       "zh": "实际上，等等——后来还有一个场景，这时完全进入方法派的莫娜与她的两位同台表演者同台。她们在台上为观众做着腺样体式的高中生表演；而她则是原始、未经过滤、暴露无遗的。她们是《吻我，凯特》，她是《影响下的女人》。那是摩尔深入挖掘，发掘莫娜绝望激情中的幽默，并敢于让我们嘲笑她。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "theater",
-       "pos": "n.",
-       "zh": "剧院；戏剧",
-       "ex": "Let's face it, reader: Making fun of theater people — the literally performative emotions, the balloon-like self-regard (read: inflated; easily punctured), the backrubs, oy, the backrubs — is fun.",
-       "forms": []
-      },
-      {
-       "w": "narrative",
-       "pos": "n.",
-       "zh": "叙事；叙述",
-       "ex": "But it's a vanishingly small patch of narrative real estate to build a movie on, and one upon which many satirists have already staked a seemingly definitive claim.",
-       "forms": []
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "But it's a vanishingly small patch of narrative real estate to build a movie on, and one upon which many satirists have already staked a seemingly definitive claim.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "Christopher Guest planted his flag here with Waiting for Guffman.",
-       "forms": [
-        "planted"
-       ]
-      },
-      {
-       "w": "documentary",
-       "pos": "n.",
-       "zh": "纪录片",
-       "ex": "The \"Co-op\" episode of the mockumentary series Documentary Now!",
-       "forms": []
-      },
-      {
-       "w": "film",
-       "pos": "n.",
-       "zh": "电影；影片",
-       "ex": "covered this same ground, as did the 2023 film Theater Camp.",
-       "forms": []
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "There was that 2016 SNL sketch, \"Crucible Cast Party,\" in which a massage train figured prominently, because how could it not?",
-       "forms": []
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "Over the years, there've been a surprising number of movies and shows only too happy to vivisect the blithe pretensions of those who trod the boards, from Bullets Over Broadway to The Producers to Hamlet 2.",
-       "forms": []
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "So it's only natural to ask yourself, before settling in to watch The Debut, writer/director/lyricist(!) Jesse Eisenberg's lacerating but loving look at community theater, if there's any comedic meat left on this particular bone, which was pretty tiny to begin with.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "Moore is Mona, a timid New Jersey housewife ignored by her friends and family.",
-       "forms": []
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "On a whim, she tries out for a local community theater's production of the hilariously forgettable musical, Nosy Neighbors.",
-       "forms": []
-      },
-      {
-       "w": "default",
-       "pos": "n.",
-       "zh": "违约；拖欠",
-       "ex": "It's a tiny part — an apartment building's sassy-broad superintendent — but she gets it, albeit by default.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "theater",
-      "narrative",
-      "claim",
-      "plant",
-      "documentary"
-     ],
-     "keyVocab": [
-      "theater",
-      "narrative",
-      "claim",
-      "plant",
-      "documentary",
-      "film",
-      "party",
-      "number"
      ]
     }
    ]
