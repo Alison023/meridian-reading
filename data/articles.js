@@ -1,6 +1,756 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-19T05:32:05.043657+00:00",
+ "updated": "2026-12-20T05:27:03.665063+00:00",
  "days": [
+  {
+   "date": "2026-12-20",
+   "articles": [
+    {
+     "id": "2026-12-20-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+     "dek": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+     "byline": "Michael Levitt",
+     "dateLabel": "2026-12-20",
+     "words": 440,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+       "zh": "NPR 的 Felix Contreras 与美联社记者 Sam Mednick 谈论她最近在苏丹达尔富尔地区的报道。"
+      },
+      {
+       "en": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported. Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country. The violence has been particularly intense in the western region of Darfur. In the city of El Fasher, the U.N. has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\"",
+       "zh": "在这一年中，冲突和人道主义危机日益增多，苏丹仍然是世界上最严重且经常被低估的国家之一。战争现已进入第四年，苏丹国家军队与准军事快速支援部队（RSF）之间为争夺国家控制权而展开战斗。暴力在西部达尔富尔地区尤为猛烈。在法舍尔市，联合国形容RSF犯下的暴行具有“种族灭绝的特征”。"
+      },
+      {
+       "en": "Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult. Last month, however, Associated Press correspondent Sam Mednick traveled to Darfur, where she secured a rare interview with the commander of the RSF. Welcome.",
+       "zh": "然而，国际记者进入该地区的机会极其有限，这使得来自现场的独立报道异常困难。然而，上个月，美联社记者萨姆·梅德尼克前往达尔富尔，并在那里获得了一次与快速支援部队指挥官的罕见采访。欢迎。"
+      },
+      {
+       "en": "CONTRERAS: You traveled to Darfur last month, where the war has been very brutal. What did you see?",
+       "zh": "CONTRERAS：你上个月去了达尔富尔，那里的战争非常残酷。你看到了什么？"
+      },
+      {
+       "en": "MEDNICK: Yeah, so we managed to get access, and we traveled through a lot of the territory, and you could just tell that there had been a lot of fighting, a lot of devastation. The biggest thing that we took away was speaking to people there who were just absolutely exasperated by the conflict, that they want the war to end, and there's a dire humanitarian situation going on.",
+       "zh": "梅德尼克：是的，所以我们设法获得了进入的机会，我们穿越了很多地区，你可以明显看出曾经有很多战斗，很多破坏。我们最大的感受是和那里的人民交谈时，他们对冲突感到极度疲惫，他们希望战争结束，并且那里的 гуманitarian 情况非常严峻。"
+      },
+      {
+       "en": "People have been displaced. They are going hungry. They're unable to feed their children, and the war is still continuing. While the crux of the fighting has moved from Darfur - it's a lot less than it has been in the last few years since the RSF has consolidated its control when it took El Fasher - there are still drones coming, and they come without warning. And they're hitting, in some cases, civilian areas. And so it is a very dire situation there. It was just very clear that people are just - they really want peace, and they want this to end.",
+       "zh": "人们已经流离失所。他们正在挨饿，无法养活自己的孩子，而战争仍在继续。虽然战斗的核心已经从达尔富尔转移——自从RSF在夺取埃尔法舍后巩固了控制权以来，那里比过去几年少得多——但无人机仍然出现，并且没有任何警告。有时它们甚至袭击平民区。所以那里的情况非常严峻。很明显，人们真的很希望和平，他们希望这一切结束。"
+      },
+      {
+       "en": "CONTRERAS: You reached El Fasher more than a year after the RSF captured it. U.N. investigators are using words like genocide. What did you see?",
+       "zh": "CONTRERAS：你在RSF占领埃尔法舍一年多后才到达那里。联合国调查人员使用了种族灭绝这样的词。你看到了什么？"
+      },
+      {
+       "en": "MEDNICK: When we got to El Fasher when we were with the RSF, they were escorting us pretty much throughout. But we did say that we wanted to go to certain areas where we knew there had been attacks and massacres, you know, documented by the United Nations and rights groups. And it was very clear that almost every building had bullet holes or shell marks in them. There was charred (ph) on the buildings.",
+       "zh": "梅德尼克：当我们和快速支援部队一起到达法舍尔时，他们几乎全程都在护送我们。但我们确实表示我们想去一些我们知道曾发生过袭击和屠杀的地区，你知道，这些都有联合国和人权组织的记录。很明显，几乎每一栋建筑都有弹孔或炮弹痕迹。建筑物上还有烧焦的痕迹。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+       "forms": [
+        "reporting"
+       ]
+      },
+      {
+       "w": "region",
+       "pos": "n.",
+       "zh": "地区；区域",
+       "ex": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+       "forms": []
+      },
+      {
+       "w": "dominate",
+       "pos": "v.",
+       "zh": "主导；支配",
+       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
+       "forms": [
+        "dominated"
+       ]
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
+       "forms": []
+      },
+      {
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
+       "forms": [
+        "conflicts"
+       ]
+      },
+      {
+       "w": "severe",
+       "pos": "adj.",
+       "zh": "严重的；严峻的",
+       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
+       "forms": []
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country.",
+       "forms": []
+      },
+      {
+       "w": "rapid",
+       "pos": "adj.",
+       "zh": "迅速的",
+       "ex": "Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country.",
+       "forms": []
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\" Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult.",
+       "forms": [
+        "described"
+       ]
+      },
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\" Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult.",
+       "forms": []
+      },
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\" Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult.",
+       "forms": [
+        "journalists"
+       ]
+      }
+     ],
+     "homeWords": [
+      "report",
+      "region",
+      "dominate",
+      "number",
+      "conflict"
+     ],
+     "keyVocab": [
+      "report",
+      "region",
+      "dominate",
+      "number",
+      "conflict",
+      "severe",
+      "national",
+      "rapid"
+     ]
+    },
+    {
+     "id": "2026-12-20-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+     "dek": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+     "byline": "Alina Selyukh",
+     "dateLabel": "2026-12-20",
+     "words": 322,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
+       "zh": "耐克曾经飞速发展，但现在已失去立足点。NPR的Alina Selyukh采访了Spurwink River的零售分析师Matt Powell，讨论这家运动鞋公司出了什么问题。"
+      },
+      {
+       "en": "Nike may be the biggest sports brand in the world, but it's been losing its footing for years. This week, the sneaker giant once again reported sales dropping. Its stock market value plummeted this year. Will Nike find its way again? Matt Powell is the founder of Spurwink River, a retail consulting and advisory firm, and he joins us now. Welcome to the program.",
+       "zh": "耐克可能是世界上最大的体育品牌，但多年来一直在失去立足点。本周，这家运动鞋巨头再次报告销售额下滑。今年其股市价值暴跌。耐克会重新找到自己的方向吗？Matt Powell 是 Spurwink River 的创始人，这是一家零售咨询和顾问公司，他现在加入我们节目。欢迎来到节目。"
+      },
+      {
+       "en": "SELYUKH: So big picture, what's gone wrong with Nike? Has it lost its cool?",
+       "zh": "SELYUKH：从整体来看，耐克哪里出了问题？它是不是已经失去酷感了？"
+      },
+      {
+       "en": "POWELL: Well, there were several major strategic errors made in the previous management team. The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
+       "zh": "鲍威尔：嗯，以前的管理团队犯了几个重大战略错误。第一个错误是他们真的相信耐克可以成为一个数字品牌，他们把大部分研发资金——以前用于产品创新的资金——用来让网站更快、更高效。"
+      },
+      {
+       "en": "Two, they really believed that they could shut out certain retailers in their portfolio, and all of that business would flow to nike.com. So they shut down retailers that were essentially the equivalent of about 10% of Nike sales, expecting to capture all of that, and that didn't happen.",
+       "zh": "第二，他们真的相信他们可以排除其组合中的某些零售商，而所有这些业务都会流向nike.com。因此，他们关闭了本质上相当于耐克大约10%销售额的零售商，期望能够获取全部这些销售，但并没有发生。"
+      },
+      {
+       "en": "Consequently, the business started to slow up, and in order to offset that slowing business, they made two more strategic errors. No. 1, they became much more promotional on nike.com. Nike.com previously had primarily been a full-price website, and you were now able to buy a lot of Nike product at deep discount.",
+       "zh": "因此，业务开始放缓，为了抵消这种业务放缓，他们犯了另外两个战略错误。第一，他们在nike.com上变得更加促销。之前，Nike.com主要是一个全价网站，现在你可以以大幅折扣购买大量Nike产品。"
+      },
+      {
+       "en": "And secondly, they took some of their most iconic products, which they had always really carefully controlled the distribution, and ramped up the amount of products they put in the marketplace. And the more products that were out there, the less the customer was interested.",
+       "zh": "其次，他们拿出了一些他们最具标志性的产品，这些产品他们一直非常仔细地控制分销，并且增加了投放市场的产品数量。而产品越多，顾客的兴趣就越低。"
+      },
+      {
+       "en": "SELYUKH: And when you say iconic products, you're talking Air Jordans. What else?",
+       "zh": "SELYUKH：当你说标志性产品时，你指的是 Air Jordans。还有什么？"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "soar",
+       "pos": "v.",
+       "zh": "飙升；猛涨",
+       "ex": "Nike once soared but has now lost its footing.",
+       "forms": [
+        "soared"
+       ]
+      },
+      {
+       "w": "retail",
+       "pos": "n.",
+       "zh": "零售",
+       "ex": "NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "This week, the sneaker giant once again reported sales dropping.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "Its stock market value plummeted this year.",
+       "forms": []
+      },
+      {
+       "w": "plummet",
+       "pos": "v.",
+       "zh": "暴跌；骤降",
+       "ex": "Its stock market value plummeted this year.",
+       "forms": [
+        "plummeted"
+       ]
+      },
+      {
+       "w": "digital",
+       "pos": "adj.",
+       "zh": "数字的",
+       "ex": "The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
+       "forms": []
+      },
+      {
+       "w": "product",
+       "pos": "n.",
+       "zh": "产品",
+       "ex": "The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
+       "forms": [
+        "products"
+       ]
+      },
+      {
+       "w": "innovation",
+       "pos": "n.",
+       "zh": "创新",
+       "ex": "The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
+       "forms": []
+      },
+      {
+       "w": "portfolio",
+       "pos": "n.",
+       "zh": "投资组合",
+       "ex": "Two, they really believed that they could shut out certain retailers in their portfolio, and all of that business would flow to nike.com.",
+       "forms": []
+      },
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "So they shut down retailers that were essentially the equivalent of about 10% of Nike sales, expecting to capture all of that, and that didn't happen.",
+       "forms": [
+        "expecting"
+       ]
+      },
+      {
+       "w": "customer",
+       "pos": "n.",
+       "zh": "顾客；客户",
+       "ex": "And the more products that were out there, the less the customer was interested.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "soar",
+      "retail",
+      "report",
+      "market",
+      "plummet"
+     ],
+     "keyVocab": [
+      "soar",
+      "retail",
+      "report",
+      "market",
+      "plummet",
+      "digital",
+      "product",
+      "innovation"
+     ]
+    },
+    {
+     "id": "2026-12-20-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "dek": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors,…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "byline": "Huo Jingnan",
+     "dateLabel": "2026-12-20",
+     "words": 479,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.",
+       "zh": "根据一名前Anthropic员工的说法，在2026年初新AI模型发布前大约八天，Anthropic放宽了其旨在防止模型被盗用和被不良行为者滥用的至少一个安全标准部分。"
+      },
+      {
+       "en": "Specifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models.",
+       "zh": "具体来说，公司放弃了防范来自“复杂”行为者威胁的承诺，只专注于与其 AI 模型被窃取相关的“基本”内部风险。"
+      },
+      {
+       "en": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\"",
+       "zh": "根据最近提交的法庭文件，Anthropic 首席执行官 Dario Amodei 在一份内部文件中写道，公司“勉强”满足了 Opus 4 发布的安全标准，并且安全“靠着回形针和胶带勉强维持”。他还写道，安全标准的解释是“朝着更容易满足的方向”。"
+      },
+      {
+       "en": "The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year. In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma.",
+       "zh": "降低标准的时间安排以及Amodei的沟通是在机器学习研究员Mrinank Sharma的声明中披露的，他今年早些时候从Anthropic辞职。在四位州检察长于十二月中旬对美国和中国主要AI公司提起的诉讼中，原告包括来自AI领域的十多位从业者和研究人员的宣誓声明，其中就包括Sharma。"
+      },
+      {
+       "en": "In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made. \"If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,\" he said in the statement. Sharma also brought up one instance in which he felt that Anthropic leadership determined that the model had met another part of the security standards based on \"vibes.\"",
+       "zh": "在他的声明中，沙尔马补充说，即使他参加了关于 Opus 4 部署的会议，他也不知道为什么要对安全标准进行更改。“如果一个安全承诺可以在生效前几天被重写，而没有理由和责任追究，那么它就不能作为一个承诺发挥作用，”他在声明中说。沙尔马还提到了一次事件，他觉得 Anthropic 的领导层是基于“直觉”判断模型已经满足了安全标准的另一部分。"
+      },
+      {
+       "en": "In the lawsuit, the state attorneys general accused the AI companies of focusing too much on beating their competition and not taking \"catastrophic risks\" seriously enough. The plaintiffs claim the technologies can drive cyberattacks and the creation of bioweapons. They also say AI agents, which are capable of navigating the internet without human supervision, could spin out of human control.",
+       "zh": "在诉讼中，各州总检察长指责人工智能公司过于专注于击败竞争对手，而没有足够重视“灾难性风险”。原告声称，这些技术可能推动网络攻击和生物武器的制造。他们还表示，能够在无人监督下浏览互联网的人工智能代理可能会脱离人类控制。"
+      },
+      {
+       "en": "The competitive pressure to launch ever more powerful models is often prioritized over safety concerns, according to the former employees. \"In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made,\" wrote Tomek Korbak, a former safety researcher at OpenAI. He said safety researchers were asked to frame evidence of GPT-5.6 Sol's failure to follow human intentions and evidence of GPT-6 Astra being harder for humans to monitor in a more positive light in public-facing reports.",
+       "zh": "根据前员工的说法，为了推出更强大的模型而产生的竞争压力往往被优先于安全问题。“根据我的经验，OpenAI的安全研究人员经常被要求在决策已经做出后，事后为这些发布决策辩护，”前OpenAI安全研究员Tomek Korbak写道。他表示，安全研究人员被要求在面向公众的报告中，以更积极的方式呈现GPT-5.6 Sol未能遵循人类意图的证据，以及GPT-6 Astra更难被人类监控的证据。"
+      },
+      {
+       "en": "The plaintiffs' filings contained statements from former employees who worked at major American AI companies. They addressed topics ranging from the company's culture and practice around risk. Although the statements are public with few redactions, the questions that the state asked the respondents are not public under Kentucky's Consumer Protection Act, said Kentucky Attorney General's office in a statement to NPR.",
+       "zh": "原告的文件包含了曾在美国主要人工智能公司工作的前雇员的陈述。陈述涉及从公司文化到风险管理的各类话题。尽管这些陈述是公开的，几乎没有删节，但肯塔基州向受访者提出的问题并不公开，根据肯塔基州总检察长办公室向NPR发表的一份声明。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.",
+       "forms": [
+        "actors"
+       ]
+      },
+      {
+       "w": "employee",
+       "pos": "n.",
+       "zh": "雇员",
+       "ex": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.",
+       "forms": [
+        "employees"
+       ]
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "Specifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models.",
+       "forms": [
+        "threats"
+       ]
+      },
+      {
+       "w": "risk",
+       "pos": "n.",
+       "zh": "风险",
+       "ex": "Specifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models.",
+       "forms": [
+        "risks"
+       ]
+      },
+      {
+       "w": "court",
+       "pos": "n.",
+       "zh": "法院；法庭",
+       "ex": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\" The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year.",
+       "forms": []
+      },
+      {
+       "w": "reveal",
+       "pos": "v.",
+       "zh": "揭示；透露",
+       "ex": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\" The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year.",
+       "forms": [
+        "revealed"
+       ]
+      },
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\" The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year.",
+       "forms": [
+        "researchers"
+       ]
+      },
+      {
+       "w": "lawsuit",
+       "pos": "n.",
+       "zh": "诉讼",
+       "ex": "In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S.",
+       "forms": []
+      },
+      {
+       "w": "statement",
+       "pos": "n.",
+       "zh": "声明；陈述",
+       "ex": "In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made.",
+       "forms": [
+        "statements"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made.",
+       "forms": [
+        "changes"
+       ]
+      },
+      {
+       "w": "effect",
+       "pos": "n.",
+       "zh": "影响；效果",
+       "ex": "\"If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,\" he said in the statement.",
+       "forms": []
+      },
+      {
+       "w": "reason",
+       "pos": "n.",
+       "zh": "原因；理由",
+       "ex": "\"If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,\" he said in the statement.",
+       "forms": [
+        "reasons"
+       ]
+      }
+     ],
+     "homeWords": [
+      "actor",
+      "employee",
+      "threat",
+      "risk",
+      "court"
+     ],
+     "keyVocab": [
+      "actor",
+      "employee",
+      "threat",
+      "risk",
+      "court",
+      "reveal",
+      "researcher",
+      "lawsuit"
+     ]
+    },
+    {
+     "id": "2026-12-20-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
+     "dek": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
+     "byline": "Jason Fuller",
+     "dateLabel": "2026-12-20",
+     "words": 535,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+       "zh": "NPR的艾尔莎·张（Ailsa Chang）与雅各布·马戈利斯（Jacob Margolis）讨论他为LAist和ProPublica进行的新调查，关于洛杉矶郊外莫哈维沙漠的非法倾倒行为。"
+      },
+      {
+       "en": "So an illegal trash dump the size of Dodger Stadium is smothering the desert just outside LA. Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air. These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents. But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist. Reporter Jacob Margolis spent two years digging into all of this and joins us now. Hi, Jacob.",
+       "zh": "所以一个非法垃圾场，其规模相当于道奇体育场，正在窒息洛杉矶郊外的沙漠。另一个附近的垃圾场，被昵称为阿多比山，堆高达30英尺。这些非法垃圾场正在破坏莫哈韦沙漠的自然土地，并让当地居民生病。但是，根据ProPublica与LAist合作进行的一项新调查，州和地方当局干预的速度一直很慢。记者雅各布·马戈利斯花了两年时间深入调查这一切，现在加入我们。你好，雅各布。"
+      },
+      {
+       "en": "CHANG: OK. So for people to better picture this in their minds, these dumps, they're, like, way, way out in the desert, right? Like, how did you first find out they were even there?",
+       "zh": "CHANG: 好的。为了让大家更好地在脑海中想象这些地方，这些垃圾场，它们真的就在沙漠里，远得很，对吧？你是怎么第一次发现它们存在的？"
+      },
+      {
+       "en": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here. There are these massive sites popping up. And eventually, we were able to go to the area of the Adobe Mountain site that you mentioned, as well as the Three Sisters site, which is the Dodger Stadium site. And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes. You know, there was a used catheter bag out there.",
+       "zh": "马戈利斯：哦，几年前，有一位社区成员名叫克里斯蒂娜·布朗来找我，她在那一带有房子，然后跟我说，嘿，提醒一下，这里有一个大问题。这些巨大的场地正在涌现。最终，我们得以去了你提到的阿多比山场地，以及三姐妹场地，也就是道奇体育场场地。通过无人机拍摄的画面，以及我们获取的调查照片，我们看到的只是成堆的木材、混凝土、医疗废物箱。你知道，那里甚至还有一个用过的导尿管袋。"
+      },
+      {
+       "en": "MARGOLIS: And, you know, used oil filters, what have you. It looks like there's a potential that there is hazardous waste at some of these sites as well, though that needs to be tested for and has not been. And then you have the sites that are catching on fire. And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
+       "zh": "马戈利斯：你知道的，使用过的机油滤清器，诸如此类的东西。看起来这些地点中也可能存在危险废物，但这需要进行检测，而目前还没有进行。然后还有那些着火的地点。当这些地点着火时，烟雾会升入空气，吹过羚羊谷，人们会吸入这些烟雾，并抱怨恶心、流鼻血、头痛以及各种健康问题。"
+      },
+      {
+       "en": "CHANG: OK. Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
+       "zh": "CHANG: 好的。嗯，根据你的报告，你的调查，谁应该为所有这些非法倾倒负责？"
+      },
+      {
+       "en": "MARGOLIS: We specifically looked at two sites. And one company came up repeatedly as being referenced in investigative notes again and again that we obtained from the county. And that company was called First Stop Recycling. Now, First Stop Recycling, I will say, did not respond to request for comment. They have since shut down. The ownership is in dispute. And no fines or charges have been issued by the county against them. But we do know that multiple truckers told sheriff's deputy that that's where they had come from. And the one trucker had been followed from the facility in LA city to the Adobe Mountain, the 30-foot wall of trash dump site. And, you know, nothing happened there.",
+       "zh": "MARGOLIS：我们特别查看了两个现场。其中一家公司在我们从县里获得的调查笔记中一次又一次被提到。那家公司叫 First Stop Recycling。现在，我要说明的是，First Stop Recycling 没有回应置评请求。他们后来已经关闭。所有权存在争议。县里也没有对他们开具任何罚款或指控。但我们确实知道，多名卡车司机告诉治安官助理，他们就是从那里来的。还有一名卡车司机曾被跟踪，从洛杉矶市的设施到了 Adobe Mountain，那座 30 英尺高的垃圾倾倒场。而且，你知道，那里什么事都没发生。"
+      },
+      {
+       "en": "CHANG: Well, yeah. You say in your piece, more broadly, that there have hardly ever been any penalties, fines or citations, imposed on any alleged dumper, even though law enforcement officers know this is happening. They've seen this happen. And there's been almost no enforcement of antidumping laws. Why is that?",
+       "zh": "CHANG：嗯，是的。你在文章里更广泛地提到，几乎从未对任何所谓的倾倒者处以任何处罚、罚款或传票，尽管执法人员知道这种情况正在发生。他们亲眼见过这种事情。而且几乎没有执行反倾倒法。为什么会这样？"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+       "forms": []
+      },
+      {
+       "w": "soar",
+       "pos": "v.",
+       "zh": "飙升；猛涨",
+       "ex": "Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air.",
+       "forms": [
+        "soars"
+       ]
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": [
+        "lands"
+       ]
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": [
+        "residents"
+       ]
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist.",
+       "forms": [
+        "authorities"
+       ]
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
+       "forms": []
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
+       "forms": []
+      },
+      {
+       "w": "drone",
+       "pos": "n.",
+       "zh": "无人机",
+       "ex": "And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes.",
+       "forms": []
+      },
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "MARGOLIS: And, you know, used oil filters, what have you.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
+       "forms": [
+        "issued",
+        "issues"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
+       "forms": [
+        "reporting"
+       ]
+      }
+     ],
+     "homeWords": [
+      "investigation",
+      "soar",
+      "land",
+      "local",
+      "resident"
+     ],
+     "keyVocab": [
+      "investigation",
+      "soar",
+      "land",
+      "local",
+      "resident",
+      "authority",
+      "community",
+      "problem"
+     ]
+    },
+    {
+     "id": "2026-12-20-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
+     "dek": "It's been 50 years since Raffi's first album for children. The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen",
+     "byline": "Samantha Balaban",
+     "dateLabel": "2026-12-20",
+     "words": 402,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "It's been 50 years since Raffi's first album for children. The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
+       "zh": "自从拉菲的第一张儿童专辑以来已经过去50年了。这位标志性的艺人和音乐家在1976年发行了《非常幼小儿童的可唱歌曲》."
+      },
+      {
+       "en": "Now an original song from that album, \"I Wonder If I'm Growing,\" is a new picture book. It's illustrated by lifelong fan and Caldecott Medalist Jon Klassen.",
+       "zh": "现在这张专辑中的一首原创歌曲《我想知道我是否在成长》成为了一本新的图画书。它由终生粉丝、卡尔德科特奖得主乔恩·克拉森插图。"
+      },
+      {
+       "en": "\"There's, you know, some songs you just really love,\" says Klassen, \"and so you think, 'Wouldn't it be nice to make a book out of them?'\" Klassen says he was incredibly nervous when he first reached out with his idea. Luckily, Raffi was on board.",
+       "zh": "“有些歌曲，你知道的，就是你特别喜欢的，”Klassen说，“所以你会想，‘把它们做成一本书不是很好吗？’” Klassen说，当他第一次提出这个想法时，他非常紧张。幸运的是，Raffi支持这个想法。"
+      },
+      {
+       "en": "\"I was tickled pink,\" says Raffi. \"What a great way to celebrate the 50th anniversary of this song.\"",
+       "zh": "拉菲说：“我非常高兴。这是庆祝这首歌50周年的绝佳方式。”"
+      },
+      {
+       "en": "\"There's a line in it that says, 'My mom says eat your sandwich / It will make you grow up tall / But when I eat my sandwich / I'm hardly bigger at all,'\" says Klassen. It's the line that first convinced him this song could be a picture book. \"I thought that was such a funny idea for two pages — a kid sitting in front of a table looking at a sandwich and then his mom is offscreen being like, 'Eat it up, you'll be huge!' And then he eats it and he's like, 'Nothing.' Like, 'I was totally sold a bill of goods here.'\"",
+       "zh": "克拉森说：“里面有一句歌词是，‘我妈妈说吃掉你的三明治 / 它会让你长高 / 但当我吃了三明治 / 我几乎一点也没长大。’” 这句歌词最先让他相信这首歌可以变成一本图画书。“我觉得这是一个非常有趣的两页故事——一个孩子坐在桌子前看着三明治，而他的妈妈在画面外说：‘吃吧，你会变高大！’然后他吃了，结果却发现，‘没什么变化。’就像，‘我完全被骗了。’"
+      },
+      {
+       "en": "The main character in the book is a little boy who Klassen has illustrated in various moments throughout the day: waking up from bed, looking in the mirror in the bathroom, riding in the car and, yes, sitting at the table eating a sandwich.",
+       "zh": "书中的主要人物是一个小男孩，Klassen 在一天中的各种时刻都描绘了他：从床上醒来，在浴室里照镜子，坐车，以及，没错，坐在桌前吃三明治。"
+      },
+      {
+       "en": "\"All of these drawings are set up so that you're only ever seeing from his eyes upwards,\" explains Klassen. The boy spends the whole day looking over the edges of things. \"He's too short for the drawing,\" says Klassen. \"He's too short for the book.\"",
+       "zh": "“所有这些画作的设置都是让你只能从他的眼睛向上看，”克拉森解释道。男孩整天都在俯视东西的边缘。“他太矮，画不起来，”克拉森说。“他太矮，看不进这本书。”"
+      },
+      {
+       "en": "Raffi says the original lyrics came from a childhood memory. \"I remember being 4 and a half years old and wondering, when was I going to get to be 5? I was tired of being 4 and a half. I wanted to be 5 years old and that was the memory that inspired the song.\" It's one of the only songs he recorded using a nylon string guitar, \"which I think gave it a gentle warmth that I love.\" And for the instrumental break in the middle, Raffi used a wooden flute.",
+       "zh": "拉菲说，这首歌的原始歌词来自一个童年记忆。“我记得我四岁半的时候，总在想着，什么时候我才能五岁呢？我已经厌倦了四岁半的自己。我想要成为五岁的小孩，这就是激发这首歌的记忆。” 这是他唯一几首使用尼龙弦吉他录制的歌曲之一，“我觉得它赋予了歌曲一种我喜欢的温暖感。” 至于中间的器乐间奏，拉菲使用了木制长笛。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "album",
+       "pos": "n.",
+       "zh": "专辑；唱片",
+       "ex": "It's been 50 years since Raffi's first album for children.",
+       "forms": []
+      },
+      {
+       "w": "musician",
+       "pos": "n.",
+       "zh": "音乐家",
+       "ex": "The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
+       "forms": []
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
+       "forms": []
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "\"All of these drawings are set up so that you're only ever seeing from his eyes upwards,\" explains Klassen.",
+       "forms": [
+        "explains"
+       ]
+      }
+     ],
+     "homeWords": [
+      "album",
+      "musician",
+      "young",
+      "explain"
+     ],
+     "keyVocab": [
+      "album",
+      "musician",
+      "young",
+      "explain"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "articles": [
@@ -4650,731 +5400,6 @@ window.__MERIDIAN_DATA__ = {
       "describe",
       "rise",
       "generation"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "articles": [
-    {
-     "id": "2026-12-12-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-     "dek": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-12",
-     "words": 257,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest.",
-       "zh": "西班牙巴塞罗那——卡尔莱斯·普伊格德蒙特在近十年前领导加泰罗尼亚谋求脱离西班牙独立的失败行动后逃往比利时，于周六回到家园，此前多年来一直寻求引渡他的法官撤销了对他的逮捕令。"
-      },
-      {
-       "en": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently. He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia's 2017 declaration of independence failed.",
-       "zh": "普伊格德蒙特，这位63岁的前西班牙东北部地区总统，在最近之前一直是西班牙司法的逃犯。他住在比利时滑铁卢，并自称在加泰罗尼亚2017年独立宣言失败后成为政治流亡者。"
-      },
-      {
-       "en": "He arrived at Barcelona's El Prat airport on a flight from Brussels. About 200 supporters traveling with Puigdemont sang the Catalan anthem as the plane landed.",
-       "zh": "他乘坐从布鲁塞尔来的航班抵达巴塞罗那的埃尔普拉特机场。大约200名随普伊格德蒙特旅行的支持者在飞机降落时高唱加泰罗尼亚国歌。"
-      },
-      {
-       "en": "Puigdemont told reporters on the plane that he kept his promise \"to never give up, never surrender, and (continue) fighting despite all difficulties.\"",
-       "zh": "普伊格德蒙特在飞机上告诉记者，他信守了自己的承诺：“永不放弃，永不投降，并且尽管面临各种困难仍继续战斗。”"
-      },
-      {
-       "en": "Reviled by many Spaniards, Puigdemont inspired fierce loyalty among Catalan separatists.",
-       "zh": "普伊格德蒙特被许多西班牙人所痛斥，但在加泰罗尼亚分裂主义者中激发了强烈的忠诚。"
-      },
-      {
-       "en": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
-       "zh": "马克·文图拉，一名62岁的纺织行业工人，是数百名在普伊格德蒙特走进加泰罗尼亚议会时为他欢呼的人之一，他表示，当他看到媒体拍到普伊格德蒙特在飞机上的画面时，他流泪了，并希望他的回归能振兴独立运动。"
-      },
-      {
-       "en": "\"It's an inflection point … where I hope people will be together again, to try again,\" he said in English.",
-       "zh": "“这是一个转折点……我希望人们能够再次聚在一起，再次尝试，”他用英语说。"
-      },
-      {
-       "en": "Puigdemont returned to a country whose political climate has drastically shifted in his absence. Separatist sentiment is on the wane, his party no longer retains its role of kingmaker in the Spanish parliament in Madrid, and it is unrealistic to expect he could lead a fresh push for independence anytime soon.",
-       "zh": "普伊格德蒙特回到了一个在他缺席期间政治气候发生了剧变的国家。分裂主义情绪正在减弱，他的政党在马德里西班牙议会中不再扮演国王制造者的角色，而且指望他很快领导一场新的独立推动是不现实的。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "judge",
-       "pos": "n.",
-       "zh": "法官",
-       "ex": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest.",
-       "forms": []
-      },
-      {
-       "w": "arrest",
-       "pos": "v.",
-       "zh": "逮捕",
-       "ex": "BARCELONA, Spain — Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently.",
-       "forms": []
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently.",
-       "forms": []
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia's 2017 declaration of independence failed.",
-       "forms": [
-        "described"
-       ]
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "About 200 supporters traveling with Puigdemont sang the Catalan anthem as the plane landed.",
-       "forms": [
-        "landed"
-       ]
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
-       "forms": []
-      },
-      {
-       "w": "parliament",
-       "pos": "n.",
-       "zh": "议会",
-       "ex": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "Marc Ventura, a 62-year-old textile sector worker who was among several hundred people who cheered Puigdemont as he walked into the Catalan parliament, said he wept when he saw the media images of Puigdemont on the plane and hoped his return would reinvigorate the independence movement.",
-       "forms": []
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Puigdemont returned to a country whose political climate has drastically shifted in his absence.",
-       "forms": []
-      },
-      {
-       "w": "shift",
-       "pos": "n.",
-       "zh": "转变；转移",
-       "ex": "Puigdemont returned to a country whose political climate has drastically shifted in his absence.",
-       "forms": [
-        "shifted"
-       ]
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "Separatist sentiment is on the wane, his party no longer retains its role of kingmaker in the Spanish parliament in Madrid, and it is unrealistic to expect he could lead a fresh push for independence anytime soon.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "judge",
-      "arrest",
-      "president",
-      "region",
-      "describe"
-     ],
-     "keyVocab": [
-      "judge",
-      "arrest",
-      "president",
-      "region",
-      "describe",
-      "land",
-      "worker",
-      "parliament"
-     ]
-    },
-    {
-     "id": "2026-12-12-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Data centers are eyesores. Better design could help more than just their looks",
-     "dek": "The Washington and Old Dominion Trail in Northern Virginia is a haven for walkers and bikers. The bucolic 45-mile thoroughfare lined with tangled vines, elderberry bushes, maples and oaks is also…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-     "byline": "Chloe Veltman",
-     "dateLabel": "2026-12-12",
-     "words": 439,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "The Washington and Old Dominion Trail in Northern Virginia is a haven for walkers and bikers. The bucolic 45-mile thoroughfare lined with tangled vines, elderberry bushes, maples and oaks is also lined with data centers. Dozens of the hulking structures flank the trail on both sides, only partially masked by the trees.",
-       "zh": "位于北弗吉尼亚的华盛顿和旧道明小径是步行者和骑行者的乐园。这条郁郁葱葱的45英里长小径两旁缠绕着藤蔓、接骨木灌木、槭树和橡树，同时沿线也有数据中心。数十座庞大的建筑物沿小径两侧矗立，仅被树木部分遮盖。"
-      },
-      {
-       "en": "Washington D.C.-based editorial photographer Stephen Voss has made many trips to this trail over the past three years with his camera and drone to take photos of the data centers. The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
-       "zh": "总部位于华盛顿特区的编辑摄影师Stephen Voss在过去三年里多次带着他的相机和无人机前往这条小径，为数据中心拍照。这位《纽约时报杂志》和《时代》杂志的撰稿人正在创作一本关于这些建筑的书，他表示自己被拍摄它们所吸引，是因为它们所代表的意义：这些中心由于近年来人工智能的繁荣，其规模和数量不断增长，“让我们能够拥有如此小巧的手机，因为所有这些都由庞大的物理基础设施支撑。”但是，Voss表示，他希望这些庞大的建筑外观能更具吸引力。"
-      },
-      {
-       "en": "\"They're so boring, right? They're truly building[s] purpose-built for machines,\" said Voss. \"I think if you live in these places, you want to look at buildings that have some thought put into the design, right? \"",
-       "zh": "“他们真无聊，对吧？它们真的是为了机器而建造的建筑，”沃斯说。“我觉得如果你住在这些地方，你会想看一些在设计上有用心的建筑，对吧？”"
-      },
-      {
-       "en": "The fact that the massive, faceless structures are not great to look at might seem to be a lesser concern than the noise they emit, the air pollution they cause, and their heavy energy usage. But architects and other experts say the design of these buildings matters.",
-       "zh": "这些庞大而无面孔的建筑物外观不佳这一事实，似乎比它们产生的噪音、造成的空气污染以及高能耗问题要次要。然而，建筑师和其他专家表示，这些建筑的设计很重要。"
-      },
-      {
-       "en": "\"These are very strange buildings. They are kind of inhuman. The scale is distorted. They emit sound. Things come and go from them in a very impersonal way,\" said Kate Wagner, The Nation magazine's architecture critic.",
-       "zh": "《国家》杂志的建筑评论家凯特·瓦格纳说：“这些建筑非常奇怪。它们有点不近人情。比例扭曲。它们会发出声音。东西以非常冷漠的方式从它们那里来来去去。”"
-      },
-      {
-       "en": "Wagner, who is working on a book about the built environment, said most people don't even think of these structures as being \"architectural.\" \"They're considered infrastructural,\" Wagner said. \"And so they belong to the same category as highways, power plants, what have you.\"",
-       "zh": "瓦格纳正在撰写一本关于建成环境的书，他说大多数人甚至都不会认为这些结构是“建筑”的。“它们被认为是基础设施，”瓦格纳说。“因此，它们属于与高速公路、发电厂等同一类别。”"
-      },
-      {
-       "en": "The critic said history shows that even a most seemingly-insignificant piece of infrastructure is capable of having architectural clout if designed more thoughtfully. \"No one is looking at data centers in the same way that a Le Corbusier would look at a grain silo,\" she said. (The pioneering French-Swiss designer Le Corbusier famously praised silos in his 1923 book Vers une architecture [Toward a New Architecture] as \"the magnificent first-fruits of the new age.\")",
-       "zh": "评论家表示，历史表明，即使是看似微不足道的基础设施，如果设计得更周到，也能够具有建筑影响力。她说：“没有人会像勒·柯布西耶看待谷仓那样看待数据中心。”（这位开创性的法裔瑞士设计师勒·柯布西耶在1923年出版的《走向新建筑》一书中曾著名地赞美谷仓，称其为“新时代的壮丽首果”。）"
-      },
-      {
-       "en": "Wagner said the design of data centers is not a primary concern because of the tech developers' rush to fling the infrastructure up. \"The primary concern is cashing in as quickly as possible, and so that's antithetical to good design thinking,\" she said.",
-       "zh": "瓦格纳表示，由于技术开发者急于快速搭建基础设施，数据中心的设计不是主要关注点。“主要关注点是尽快赚取现金，因此这与良好的设计思维背道而驰，”她说。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "The bucolic 45-mile thoroughfare lined with tangled vines, elderberry bushes, maples and oaks is also lined with data centers.",
-       "forms": []
-      },
-      {
-       "w": "drone",
-       "pos": "n.",
-       "zh": "无人机",
-       "ex": "Washington D.C.-based editorial photographer Stephen Voss has made many trips to this trail over the past three years with his camera and drone to take photos of the data centers.",
-       "forms": []
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
-       "forms": []
-      },
-      {
-       "w": "boom",
-       "pos": "n.",
-       "zh": "繁荣；激增",
-       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
-       "forms": []
-      },
-      {
-       "w": "enormous",
-       "pos": "adj.",
-       "zh": "巨大的；庞大的",
-       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
-       "forms": []
-      },
-      {
-       "w": "curb",
-       "pos": "v.",
-       "zh": "抑制；遏制",
-       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
-       "forms": []
-      },
-      {
-       "w": "appeal",
-       "pos": "n.",
-       "zh": "上诉；呼吁",
-       "ex": "The New York Times Magazine and Time contributor is working on a book about these buildings, and said he is drawn to photographing them because of what they represent: the centers, which have grown in scale and number in recent years thanks to the AI boom, \"allow us to have phones that are so small, because there's this enormous physical infrastructure that backs it all up.\" But, Voss said, he wishes the enormous buildings had more curb appeal.",
-       "forms": []
-      },
-      {
-       "w": "pollution",
-       "pos": "n.",
-       "zh": "污染",
-       "ex": "\" The fact that the massive, faceless structures are not great to look at might seem to be a lesser concern than the noise they emit, the air pollution they cause, and their heavy energy usage.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "\" The fact that the massive, faceless structures are not great to look at might seem to be a lesser concern than the noise they emit, the air pollution they cause, and their heavy energy usage.",
-       "forms": []
-      },
-      {
-       "w": "critic",
-       "pos": "n.",
-       "zh": "评论家；批评家",
-       "ex": "Things come and go from them in a very impersonal way,\" said Kate Wagner, The Nation magazine's architecture critic.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "\"And so they belong to the same category as highways, power plants, what have you.\" The critic said history shows that even a most seemingly-insignificant piece of infrastructure is capable of having architectural clout if designed more thoughtfully.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "data",
-      "drone",
-      "number",
-      "boom",
-      "enormous"
-     ],
-     "keyVocab": [
-      "data",
-      "drone",
-      "number",
-      "boom",
-      "enormous",
-      "infrastructure",
-      "curb",
-      "appeal"
-     ]
-    },
-    {
-     "id": "2026-12-12-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Australia's social media ban shows modest effects",
-     "dek": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
-     "byline": "Rhitu Chatterjee",
-     "dateLabel": "2026-12-12",
-     "words": 256,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
-       "zh": "澳大利亚在一年前禁止所有16岁以下的儿童使用社交媒体。政府发布的数据显示影响适中。"
-      },
-      {
-       "en": "Australia is measuring how effective its year-old ban on social media has been for kids under 16. Early results are in. NPR's Rhitu Chatterjee takes a look.",
-       "zh": "澳大利亚正在评估其针对16岁以下儿童实施了一年的社交媒体禁令的效果。初步结果已经出来。NPR的Rhitu Chatterjee对此进行了关注。"
-      },
-      {
-       "en": "RHITU CHATTERJEE, BYLINE: Before Australia's social media ban took effect, nearly half of the country's kids aged 10 to 15 had accounts on social media platforms. The new report released by Australia's eSafety Commissioner captures the ban's impact six months later.",
-       "zh": "RHITU CHATTERJEE，署名：在澳大利亚的社交媒体禁令生效之前，几乎一半年龄在10到15岁的孩子在社交媒体平台上有账户。澳大利亚电子安全专员发布的新报告记录了禁令实施六个月后的影响。"
-      },
-      {
-       "en": "CHATTERJEE: Hancock is helping the Australian government evaluate the ban's impact.",
-       "zh": "CHATTERJEE：汉考克正在帮助澳大利亚政府评估禁令的影响。"
-      },
-      {
-       "en": "HANCOCK: It's a decline. But it's not like all kids between 10 and 15 are now no longer able to get on social media - far from it.",
-       "zh": "HANCOCK: 这是一个下降。但并不是说所有10到15岁的孩子现在都无法使用社交媒体——完全不是这样。"
-      },
-      {
-       "en": "CHATTERJEE: And that's concerning, says psychologist Mitch Prinstein at the University of North Carolina, Chapel Hill. He's also advising the Australian government.",
-       "zh": "CHATTERJEE：北卡罗来纳大学教堂山分校的心理学家米奇·普林斯坦表示，这令人担忧。他也在为澳大利亚政府提供建议。"
-      },
-      {
-       "en": "MITCH PRINSTEIN: Seems like a lot of kids are - either have never been asked to verify their age, have never been prompted to get off.",
-       "zh": "米奇·普林斯坦：看起来很多孩子——要么从未被要求验证他们的年龄，要么从未被提示退出。"
-      },
-      {
-       "en": "CHATTERJEE: Or, he says, kids have been able to find easy workarounds. Prinstein says a more effective tool to make social media safer would be to make the platforms' design less addictive.",
-       "zh": "CHATTERJEE：或者，他说，孩子们已经能够找到简单的规避方法。Prinstein 说，使社交媒体更安全的更有效工具是让平台的设计不那么具有成瘾性。"
-      },
-      {
-       "en": "PRINSTEIN: That would mean taking away the likes, the notifications, especially at night - taking away the AI-driven content that brings kids to things that might be dangerous they never asked for, helping them to stay off during the evening so that way they can get their sleep.",
-       "zh": "普林斯坦：那意味着要取消点赞、通知，尤其是在晚上——取消那些由人工智能驱动、引导孩子接触他们从未要求过的、可能有危险的内容，帮助他们在晚上保持离线，这样他们就能获得睡眠。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "social",
-       "pos": "adj.",
-       "zh": "社会的；社交的",
-       "ex": "Australia banned social media for all kids under age 16 a year ago.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "Australia banned social media for all kids under age 16 a year ago.",
-       "forms": []
-      },
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "Data released from the government shows moderate impact.",
-       "forms": []
-      },
-      {
-       "w": "impact",
-       "pos": "n.",
-       "zh": "影响；冲击",
-       "ex": "Data released from the government shows moderate impact.",
-       "forms": []
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "Early results are in.",
-       "forms": [
-        "results"
-       ]
-      },
-      {
-       "w": "effect",
-       "pos": "n.",
-       "zh": "影响；效果",
-       "ex": "RHITU CHATTERJEE, BYLINE: Before Australia's social media ban took effect, nearly half of the country's kids aged 10 to 15 had accounts on social media platforms.",
-       "forms": []
-      },
-      {
-       "w": "platform",
-       "pos": "n.",
-       "zh": "平台",
-       "ex": "RHITU CHATTERJEE, BYLINE: Before Australia's social media ban took effect, nearly half of the country's kids aged 10 to 15 had accounts on social media platforms.",
-       "forms": [
-        "platforms"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "The new report released by Australia's eSafety Commissioner captures the ban's impact six months later.",
-       "forms": []
-      },
-      {
-       "w": "decline",
-       "pos": "n.",
-       "zh": "下降；衰退",
-       "ex": "HANCOCK: It's a decline.",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "CHATTERJEE: And that's concerning, says psychologist Mitch Prinstein at the University of North Carolina, Chapel Hill.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "social",
-      "media",
-      "data",
-      "impact",
-      "result"
-     ],
-     "keyVocab": [
-      "social",
-      "media",
-      "data",
-      "impact",
-      "result",
-      "effect",
-      "platform",
-      "report"
-     ]
-    },
-    {
-     "id": "2026-12-12-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Oil slicks in the Strait of Hormuz are harming the environment",
-     "dek": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
-     "byline": "Aya Batrawy",
-     "dateLabel": "2026-12-12",
-     "words": 409,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "zh": "随着战争和油轮袭击将重要水域变成环境灾难，霍尔木兹海峡超过600个油污威胁海洋生物。"
-      },
-      {
-       "en": "Iran's Revolutionary Guard Corps has been attacking oil tankers at a record pace. The IRGC says it's hitting several tankers a day. That's despite U.S. military efforts to guide ships through the Strait of Hormuz. NPR's Aya Batrawy saw oil washing ashore in the nearby United Arab Emirates.",
-       "zh": "伊朗革命卫队一直以创纪录的速度袭击油轮。伊朗革命卫队表示，它每天攻击几艘油轮。尽管美国军方努力指导船只通过霍尔木兹海峡，袭击仍在发生。NPR的Aya Batrawy在邻近的阿拉伯联合酋长国看到油漂到海岸上。"
-      },
-      {
-       "en": "AYA BATRAWY, BYLINE: It's a bright and sunny day here in Khor Fakkan in the United Arab Emirates. And this beach is open, there's families here, the water is clear. But there are several stretches of the beach in the United Arab Emirates that are now closed because of oil spills because Iran continues to attack oil tankers trying to go in or out of the Strait of Hormuz.",
-       "zh": "阿亚·巴特拉维，署名：在阿拉伯联合酋长国的霍尔法坎，今天阳光明媚。这片海滩对公众开放，这里有家庭，水很清澈。但阿联酋有几段海滩由于石油泄漏而关闭，因为伊朗继续袭击试图进出霍尔木兹海峡的油轮。"
-      },
-      {
-       "en": "BATRAWY: The U.N. has tracked around 150 attacks on ships since the start of the war. Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles. Inesaf Benzaki is a campaigner with Greenpeace Middle East and North Africa.",
-       "zh": "巴特拉维：联合国自战争开始以来已经追踪到大约150起针对船只的攻击。绿色和平组织表示，其卫星监测已经在波斯湾水域发现了600多处可能的油污，这些都是由这些攻击和战争造成的，总面积约为8,000平方英里。伊内萨夫·本扎基是绿色和平中东和北非的活动人员。"
-      },
-      {
-       "en": "INESAF BENZAKI: It is really the repeated aspect of it in such a small area that compounds the scale of the damage. And yes, of course long-term monitoring, environmental monitoring is essential. But we can gauge that recovery will need a lot of time.",
-       "zh": "INESAF BENZAKI：就是在这么小的区域内反复发生，使得损害的规模加剧。是的，当然，长期监测、环境监测是必不可少的。但我们可以判断，恢复将需要很长时间。"
-      },
-      {
-       "en": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on. One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude. That oil washed up on the UAE's shores a couple weeks later. The entire coast of the emirate of Umm Al Quwain has been closed to the public ever since. The sand has dark brown hues, and the smell of oil permeates the air.",
-       "zh": "BATRAWY：她说，这些反复发生的石油泄漏造成的损害不仅破坏了海洋生物和红树林等敏感生态系统，还影响了海湾所依赖的食物链和饮用水供应。伊朗在10月2日的一次攻击击中了一艘运输200万桶原油的船只。几周后，这些石油冲上了阿联酋的海岸。从那以后，整个乌姆盖万酋长国的海岸都对公众关闭。沙子呈深棕色，空气中弥漫着石油的气味。"
-      },
-      {
-       "en": "I can see a clean-up crew. I can see men in, you know, these hazard outfits cleaning up the coast. There's some kind of generator running and a hose to sort of suck, I guess, the oil, the petrol out of the water.",
-       "zh": "我能看到一支清理队。我能看到一些穿着防护服的男人在清理海岸。有某种发电机在运行，还有一根软管，用来吸出水里的石油，汽油之类的东西。我猜是这样。"
-      },
-      {
-       "en": "To draw attention to the environmental costs of the war, British endurance swimmer Lewis Pugh swam in the Strait of Hormuz this month. Pugh describes the experience for The Associated Press.",
-       "zh": "为了引起人们对战争环境代价的关注，英国耐力泳者刘易斯·普夫本月在霍尔木兹海峡游泳。普夫向美联社描述了这一经历。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": []
-      },
-      {
-       "w": "vital",
-       "pos": "adj.",
-       "zh": "至关重要的",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-       "forms": [
-        "waters"
-       ]
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "military efforts to guide ships through the Strait of Hormuz.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "And this beach is open, there's families here, the water is clear.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "satellite",
-       "pos": "n.",
-       "zh": "卫星",
-       "ex": "Greenpeace says its satellite monitoring has identified more than 600 possible oil slicks across Gulf waters from these attacks and the war, stretching some 8,000 square miles.",
-       "forms": []
-      },
-      {
-       "w": "essential",
-       "pos": "adj.",
-       "zh": "必不可少的",
-       "ex": "And yes, of course long-term monitoring, environmental monitoring is essential.",
-       "forms": []
-      },
-      {
-       "w": "recovery",
-       "pos": "n.",
-       "zh": "复苏；恢复",
-       "ex": "But we can gauge that recovery will need a lot of time.",
-       "forms": []
-      },
-      {
-       "w": "ecosystem",
-       "pos": "n.",
-       "zh": "生态系统",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": [
-        "ecosystems"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": []
-      },
-      {
-       "w": "supply",
-       "pos": "n.",
-       "zh": "供应；供给",
-       "ex": "BATRAWY: She says the damage from these repeated oil spills is not only harming marine life and sensitive ecosystems like mangroves, but also the food chain and drinking water supplies the Gulf relies on.",
-       "forms": [
-        "supplies"
-       ]
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "One of Iran's attacks on October 2 struck a ship carrying 2 million barrels of crude.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "oil",
-      "vital",
-      "water",
-      "military",
-      "family"
-     ],
-     "keyVocab": [
-      "oil",
-      "vital",
-      "water",
-      "military",
-      "family",
-      "satellite",
-      "essential",
-      "recovery"
-     ]
-    },
-    {
-     "id": "2026-12-12-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Chef José Andrés talks about the chaos of working dinner service early in his career",
-     "dek": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/11/nx-s1-6069864/chef-jose-andres-talks-about-the-chaos-of-working-dinner-service-early-in-his-career",
-     "byline": "Rachel Martin",
-     "dateLabel": "2026-12-12",
-     "words": 282,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
-       "zh": "何塞·安德烈斯以喂养人们为职业，无论是在他的米其林星级餐厅还是通过他的援助组织世界中央厨房。"
-      },
-      {
-       "en": "Each week, a guest draws a card from NPR's Wild Card deck and answers a big question about their life. José Andrés has made a career of feeding people, whether at his Michelin-starred restaurants or with his aid organization World Central Kitchen. He joined Wild Card host Rachel Martin onstage at the Atlas Performing Arts Center in Washington, D.C., where he talked about the chaos of working dinner service early in his career.",
-       "zh": "每周，一位嘉宾都会从NPR的“万能牌”牌组中抽一张牌，并回答一个关于他们生活的大问题。何塞·安德烈斯无论是在米其林星级餐厅还是通过他的援助组织“世界中央厨房”，都致力于为人们提供食物。他与《万能牌》主持人蕾切尔·马丁在华盛顿特区阿特拉斯表演艺术中心的舞台上同台亮相，谈到了他职业生涯早期在晚餐服务中经历的混乱。"
-      },
-      {
-       "en": "RACHEL MARTIN, BYLINE: When have you been in over your head?",
-       "zh": "瑞秋·马丁，署名：你什么时候感到力不从心？"
-      },
-      {
-       "en": "JOSÉ ANDRÉS: Oh, my God, so many. So all of you love to come at the restaurants at the same hour.",
-       "zh": "何塞·安德烈斯：哦，天哪，太多人了。你们所有人都喜欢在同一时间来餐厅。"
-      },
-      {
-       "en": "ANDRÉS: Because all of you are VIP - 7:30, Friday and you are six. And you're showing up, and then, even if the chef spent all his life making and writing the perfect menu, all of you people have an idea of what the dish should be like.",
-       "zh": "安德烈斯：因为你们都是贵宾——星期五早上七点半，你们有六个人。你们出现了，即使厨师花了他一生的时间制作并写下完美的菜单，你们每个人对菜肴应该是什么样子都有自己的想法。"
-      },
-      {
-       "en": "ANDRÉS: I don't want butter. I don't want garlic. I don't want the steak rare. I want it well done. Garlic shrimp without shrimp or garlic. Then everything comes in the kitchen. Order after order, pa, pa, pa. Those tickets keep popping up, pa, pa, pa. Ticket, ticket, ticket. No more space. Where to put the tickets? And every ticket has something else that somebody wants to change. Why? Because they can.",
-       "zh": "安德烈斯：我不要黄油。我不要大蒜。我不想要少熟的牛排。我想要全熟的。大蒜虾，没有虾也没有大蒜。然后所有东西都进厨房。一个接一个的订单，啪啪啪啪。那些票一直冒出来，啪啪啪啪。票，票，票。没有更多空间了。票放哪儿？而且每张票上都有别人想要改的东西。为什么？因为他们可以。"
-      },
-      {
-       "en": "ANDRÉS: And all of a sudden, the computer crashes. Why? Because they do crash. When? - 7:30 p.m. on a Friday night.",
-       "zh": "安德烈斯：突然间，电脑崩溃了。为什么？因为它们确实会崩溃。什么时候？——星期五晚上七点半。"
-      },
-      {
-       "en": "MARTIN: I feel like this question was triggering in some way.",
-       "zh": "马丁：我觉得这个问题在某种程度上触发了我的情绪。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "career",
-       "pos": "n.",
-       "zh": "职业；生涯",
-       "ex": "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "He joined Wild Card host Rachel Martin onstage at the Atlas Performing Arts Center in Washington, D.C., where he talked about the chaos of working dinner service early in his career.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "And every ticket has something else that somebody wants to change.",
-       "forms": []
-      },
-      {
-       "w": "crash",
-       "pos": "n.",
-       "zh": "崩盘；暴跌",
-       "ex": "ANDRÉS: And all of a sudden, the computer crashes.",
-       "forms": [
-        "crashes"
-       ]
-      },
-      {
-       "w": "trigger",
-       "pos": "v.",
-       "zh": "引发；触发",
-       "ex": "MARTIN: I feel like this question was triggering in some way.",
-       "forms": [
-        "triggering"
-       ]
-      }
-     ],
-     "homeWords": [
-      "career",
-      "service",
-      "change",
-      "crash",
-      "trigger"
-     ],
-     "keyVocab": [
-      "career",
-      "service",
-      "change",
-      "crash",
-      "trigger"
      ]
     }
    ]
