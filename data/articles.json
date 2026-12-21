@@ -1,6 +1,766 @@
 {
- "updated": "2026-12-20T05:27:03.665063+00:00",
+ "updated": "2026-12-21T05:59:25.593985+00:00",
  "days": [
+  {
+   "date": "2026-12-21",
+   "articles": [
+    {
+     "id": "2026-12-21-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+     "dek": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+     "byline": "Jeffrey Pierre",
+     "dateLabel": "2026-12-21",
+     "words": 387,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+       "zh": "NPR 的 Felix Contreras 与国际救援委员会驻海地项目副主任 Allie Pasieka 交谈，她详细说明了在猖獗的帮派暴力中提供援助的困难。"
+      },
+      {
+       "en": "Over half the population of Haiti is going hungry, according to the U.N. Children in particular are suffering from malnutrition, and the situation is still getting worse. For years now, the Haitian capital of Port-au-Prince has been mostly under the control of criminal gangs. El Salvador sent a deployment of a couple of thousand troops in October, which some Haitians celebrated.",
+       "zh": "根据联合国的数据显示，超过一半的海地人口正面临饥饿问题。尤其是儿童正遭受营养不良，而且情况仍在恶化。多年来，海地首都太子港大部分时间都受到犯罪团伙的控制。萨尔瓦多在十月派遣了几千名部队，一些海地人对此表示庆祝。"
+      },
+      {
+       "en": "CONTRERAS: But violent instability continues. A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
+       "zh": "CONTRERAS：但是暴力的不稳定仍然存在。总统选举日期已定于明年七月，这带来了一些希望，因为自2016年以来还没有进行过投票——权威的缺失助长了该国本已面临的挑战。"
+      },
+      {
+       "en": "ALLIE PASIEKA: All civilians who are living in areas where the gang violence is operating are victims of that violence.",
+       "zh": "ALLIE PASIEKA：所有生活在帮派暴力活动区域的平民都是该暴力的受害者。"
+      },
+      {
+       "en": "CONTRERAS: That's Allie Pasieka. She's the deputy director of programs in Haiti for the International Rescue Committee, or IRC. She works to distribute aid from her base in Port-au-Prince.",
+       "zh": "CONTRERAS：那是阿莉·帕西卡。她是国际救援委员会（IRC）在海地的项目副主任。她在太子港的基地工作以分发援助。"
+      },
+      {
+       "en": "PASIEKA: A lot of the food that used to arrive in Port-au-Prince arrived from the southern part of the city, and then, when the gangs took over the control of that route, we went months without fresh fruit and vegetables, for example, and then that blows up the price of those that are available.",
+       "zh": "PASIEKA：以前送到太子港的很多食物是从城市南部运来的，然后，当帮派接管了那条路线的控制权时，例如，我们几个月都买不到新鲜水果和蔬菜，然后这又会推高现有食物的价格。"
+      },
+      {
+       "en": "CONTRERAS: I asked her what Haitians face just to get through each day.",
+       "zh": "CONTRERAS：我问她海地人每天只是为了度过一天要面对什么。"
+      },
+      {
+       "en": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food. So what we have seen is that because the gang violence is leading to roads being cut off, the cost of getting food to different parts of Haiti has absolutely blown up. And this is obviously worsened by a global rise in fuel prices, which means that families are increasingly unable to feed their households and have to make very difficult decisions about foregoing food to feed their children. And because a lot of people in Haiti actually live in quite rural settings, access to healthcare centers is harder. And as the state has less and less resources available to provide these services, the distance between people and the healthcare service that could support them is growing.",
+       "zh": "PASIEKA：人们面临的最大问题之一是失业和食品价格上涨。我们所看到的是，由于帮派暴力导致道路被切断，将食物运送到海地不同地区的成本已经大幅增加。显然，全球燃料价格上涨也使情况更糟，这意味着家庭越来越难以养活自己，不得不做出非常艰难的决定，在喂养孩子和满足自身需求之间取舍。由于海地很多人实际上生活在相当偏远的地区，医疗中心的可及性更难。而随着国家可用资源越来越少以提供这些服务，人们与能够支持他们的医疗服务之间的距离正在拉大。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+       "forms": []
+      },
+      {
+       "w": "troops",
+       "pos": "n.",
+       "zh": "部队；军队",
+       "ex": "El Salvador sent a deployment of a couple of thousand troops in October, which some Haitians celebrated.",
+       "forms": []
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
+       "forms": []
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
+       "forms": []
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
+       "forms": []
+      },
+      {
+       "w": "challenge",
+       "pos": "n.",
+       "zh": "挑战",
+       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
+       "forms": [
+        "challenges"
+       ]
+      },
+      {
+       "w": "victim",
+       "pos": "n.",
+       "zh": "受害者",
+       "ex": "ALLIE PASIEKA: All civilians who are living in areas where the gang violence is operating are victims of that violence.",
+       "forms": [
+        "victims"
+       ]
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "PASIEKA: A lot of the food that used to arrive in Port-au-Prince arrived from the southern part of the city, and then, when the gangs took over the control of that route, we went months without fresh fruit and vegetables, for example, and then that blows up the price of those that are available.",
+       "forms": []
+      },
+      {
+       "w": "price",
+       "pos": "n.",
+       "zh": "价格",
+       "ex": "PASIEKA: A lot of the food that used to arrive in Port-au-Prince arrived from the southern part of the city, and then, when the gangs took over the control of that route, we went months without fresh fruit and vegetables, for example, and then that blows up the price of those that are available.",
+       "forms": [
+        "prices"
+       ]
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food.",
+       "forms": [
+        "issues"
+       ]
+      },
+      {
+       "w": "rise",
+       "pos": "n.",
+       "zh": "上升；上涨",
+       "ex": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food.",
+       "forms": []
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "international",
+      "troops",
+      "election",
+      "vote",
+      "authority"
+     ],
+     "keyVocab": [
+      "international",
+      "troops",
+      "election",
+      "vote",
+      "authority",
+      "challenge",
+      "victim",
+      "food"
+     ]
+    },
+    {
+     "id": "2026-12-21-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "New York City Council passes rules restricting Amazon's use of third-party drivers",
+     "dek": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
+     "byline": "Ayesha Rascoe",
+     "dateLabel": "2026-12-21",
+     "words": 382,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+       "zh": "纽约市的新立法可能会颠覆包裹递送行业，但预计将为工人提供更强的保护。"
+      },
+      {
+       "en": "New York City has passed a bill restricting Amazon's use of third-party delivery drivers. The move potentially upends the retailer's business model in the city. It's the latest in a string of efforts by state and local lawmakers across the country to protect some of the contractors that Amazon relies on. WNYC's Walter Wuthmann has been following the story and joins us now. Good morning.",
+       "zh": "纽约市已经通过了一项限制亚马逊使用第三方送货司机的法案。这一举措可能颠覆该零售商在该市的商业模式。这是全国各地州和地方立法者为保护亚马逊所依赖的一些承包商而采取的一系列努力中的最新行动。WNYC的沃尔特·伍特曼一直在关注这件事，现在加入我们。早上好。"
+      },
+      {
+       "en": "RASCOE: So New York City Mayor Zohran Mamdani has promised to sign this bill into law. How does the new rule work?",
+       "zh": "RASCOE：所以纽约市长佐赫兰·曼达尼已经承诺将签署这项法案成为法律。新规则是如何运作的？"
+      },
+      {
+       "en": "WUTHMANN: The bill aims to disrupt Amazon's control over third-party contractors. So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners. The legislation would give Amazon a few options. They could either hire the delivery drivers directly, they could use common carriers like UPS or the Postal Service, or they could employ truly independent third-party companies.",
+       "zh": "WUTHMANN：这项法案旨在打破亚马逊对第三方承包商的控制。所以，即使你在街上看到所有那些穿着亚马逊背心送货的员工，实际上绝大多数人都是为被称为配送服务合作伙伴的公司工作。该立法将为亚马逊提供几种选择。他们可以直接雇佣送货司机，也可以使用像UPS或邮政服务这样的公共承运人，或者他们可以雇佣真正独立的第三方公司。"
+      },
+      {
+       "en": "RASCOE: What's the current issue with Amazon using third-party delivery drivers?",
+       "zh": "RASCOE：亚马逊使用第三方快递司机目前存在什么问题？"
+      },
+      {
+       "en": "WUTHMANN: Well, advocates say under Amazon's current model, the third-party companies that make deliveries are basically Amazon shell companies. Amazon sets the routes, monitors the drivers' locations, how many deliveries they're making and how quickly. They can recommend drivers be disciplined or terminated. So the advocates argue Amazon acts like an employer but doesn't have to pay workers fair wages and isn't on the hook legally when they get into crashes.",
+       "zh": "WUTHMANN：好吧，支持者表示，根据亚马逊目前的模式，进行配送的第三方公司基本上是亚马逊的空壳公司。亚马逊设定路线，监控司机的位置、他们完成的配送数量以及速度。他们可以建议对司机进行处罚或解雇。因此，支持者认为亚马逊的行为像雇主，但不必支付工人公平的工资，并且在他们发生交通事故时在法律上不承担责任。"
+      },
+      {
+       "en": "WUTHMANN: Mayor Zohran Mamdani, for one. A previous version of the Delivery Protection Act was filed last year, but it really picked up momentum after he came into office. He rallied on the steps of City Hall with delivery workers, and he's made videos calling on the City Council to pass it. It's also been a major priority for the International Brotherhood of Teamsters. Teamsters represent truck drivers and other delivery drivers across the country. They think this legislation will immediately provide new workplace protections for drivers and also make it easier for them to organize.",
+       "zh": "WUTHMANN：例如市长Zohran Mamdani。去年曾提交过《配送保护法案》的早期版本，但在他上任后，该法案真正获得了动力。他曾与配送员们一起在市政厅的台阶上集会，并制作视频呼吁市议会通过该法案。这也是国际卡车司机兄弟会（International Brotherhood of Teamsters）的主要优先事项之一。卡车司机兄弟会代表全国的卡车司机和其他配送司机。他们认为这项立法将立即为司机提供新的工作场所保护，并且也使他们更容易组织起来。"
+      },
+      {
+       "en": "Reginald Ellis is a driver who works for a third-party provider and operates out of an Amazon warehouse in Queens.",
+       "zh": "雷金纳德·埃利斯是一名司机，他为第三方供应商工作，并在皇后区的亚马逊仓库工作。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "legislation",
+       "pos": "n.",
+       "zh": "立法；法规",
+       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+       "forms": []
+      },
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+       "forms": [
+        "expected"
+       ]
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "restrict",
+       "pos": "v.",
+       "zh": "限制",
+       "ex": "New York City has passed a bill restricting Amazon's use of third-party delivery drivers.",
+       "forms": [
+        "restricting"
+       ]
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "It's the latest in a string of efforts by state and local lawmakers across the country to protect some of the contractors that Amazon relies on.",
+       "forms": []
+      },
+      {
+       "w": "vast",
+       "pos": "adj.",
+       "zh": "巨大的；广阔的",
+       "ex": "So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners.",
+       "forms": []
+      },
+      {
+       "w": "majority",
+       "pos": "n.",
+       "zh": "多数；大多数",
+       "ex": "So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners.",
+       "forms": []
+      },
+      {
+       "w": "service",
+       "pos": "n.",
+       "zh": "服务",
+       "ex": "So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "RASCOE: What's the current issue with Amazon using third-party delivery drivers?",
+       "forms": []
+      },
+      {
+       "w": "advocate",
+       "pos": "v.",
+       "zh": "倡导；拥护",
+       "ex": "WUTHMANN: Well, advocates say under Amazon's current model, the third-party companies that make deliveries are basically Amazon shell companies.",
+       "forms": [
+        "advocates"
+       ]
+      },
+      {
+       "w": "argue",
+       "pos": "v.",
+       "zh": "主张；争论",
+       "ex": "So the advocates argue Amazon acts like an employer but doesn't have to pay workers fair wages and isn't on the hook legally when they get into crashes.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "legislation",
+      "industry",
+      "expect",
+      "worker",
+      "restrict"
+     ],
+     "keyVocab": [
+      "legislation",
+      "industry",
+      "expect",
+      "worker",
+      "restrict",
+      "local",
+      "vast",
+      "majority"
+     ]
+    },
+    {
+     "id": "2026-12-21-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+     "dek": "On Saturday Night Live's Christmas episode on Saturday, guest host Timothéee Chalamet made a plea during the show's final moments.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+     "byline": "Jordan-Marie Smith",
+     "dateLabel": "2026-12-21",
+     "words": 296,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "On Saturday Night Live's Christmas episode on Saturday, guest host Timothéee Chalamet made a plea during the show's final moments.",
+       "zh": "在周六的《周六夜现场》圣诞特别节目中，嘉宾主持提莫西·查拉梅在节目最后时刻发表了呼吁。"
+      },
+      {
+       "en": "\"Hey, now I want to say one thing. I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight.",
+       "zh": "“嘿，现在我想说一件事。我并不是想扫大家的兴，但这是一个很大的平台，”查拉梅在《周六夜现场》的传统嘉宾主持告别时说道。"
+      },
+      {
+       "en": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
+       "zh": "SNL的收视率尼尔森数据要到本周晚些时候才会公布，但考虑到每个周六晚间的节目平均有超过400万观众观看，猜测Chalamet在那一刻确实有很大的曝光率是合理的，正如他继续表示的那样。"
+      },
+      {
+       "en": "\"I'm no expert on this subject. I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said. \"I'm no expert on this. I basically have no clue what I'm talking about. But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\"",
+       "zh": "“我不是这个领域的专家。我没有道德制高点，但那些人工智能方面的专家们说，我们需要安全防护措施，”他说。“我不是这方面的专家。我基本上对自己说的话一无所知。但那些真正掌握这件事的人，如果专家们说需要防护措施，请设立一些防护措施，因为我们可不想都他妈的死。”"
+      },
+      {
+       "en": "The Oscar-winning actor and lead in director Denis Villeneuve's Dune 3 used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.",
+       "zh": "这位奥斯卡获奖演员，也是导演丹尼斯·维伦纽瓦《沙丘3》的主演，利用一个瞬间和一次机会向数百万观众谈论他对人工智能的恐惧。"
+      },
+      {
+       "en": "In so many words, Chalamet said artificial intelligence could result in casualties. The scale? Unknown. The likelihood that a doomsday event may occur due to AI? Some experts and AI workers have said there's a 10% chance an artificial intelligence crisis could threaten aspects of modern-day livelihood.",
+       "zh": "用几句话来说，查拉梅特表示人工智能可能导致人员伤亡。规模？未知。一些专家和人工智能工作者表示，由于人工智能可能发生末日事件的可能性有多大？他们认为人工智能危机可能威胁现代生活方式的可能性有10%。"
+      },
+      {
+       "en": "Chalamet is not alone in believing something like this could happen.",
+       "zh": "查拉梅特并不是唯一一个认为这种事情可能发生的人。"
+      },
+      {
+       "en": "Jeff Klingner worked at Google for over a decade. He served as a senior software engineer on Google Translate models, a department he characterized as on the periphery of Google's AI projects. That was, until artificial intelligence spilled into his own work.",
+       "zh": "杰夫·克林格纳在谷歌工作了十多年。他曾担任谷歌翻译模型的高级软件工程师，他将该部门描述为谷歌人工智能项目的边缘。然而，直到人工智能渗入到他自己的工作中。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "platform",
+       "pos": "n.",
+       "zh": "平台",
+       "ex": "I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight.",
+       "forms": []
+      },
+      {
+       "w": "data",
+       "pos": "n.",
+       "zh": "数据",
+       "ex": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
+       "forms": []
+      },
+      {
+       "w": "average",
+       "pos": "n.",
+       "zh": "平均值",
+       "ex": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\" The Oscar-winning actor and lead in director Denis Villeneuve's Dune 3 used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.",
+       "forms": []
+      },
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\" The Oscar-winning actor and lead in director Denis Villeneuve's Dune 3 used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.",
+       "forms": []
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "In so many words, Chalamet said artificial intelligence could result in casualties.",
+       "forms": []
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "Some experts and AI workers have said there's a 10% chance an artificial intelligence crisis could threaten aspects of modern-day livelihood.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "software",
+       "pos": "n.",
+       "zh": "软件",
+       "ex": "He served as a senior software engineer on Google Translate models, a department he characterized as on the periphery of Google's AI projects.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "platform",
+      "data",
+      "average",
+      "million",
+      "artificial"
+     ],
+     "keyVocab": [
+      "platform",
+      "data",
+      "average",
+      "million",
+      "artificial",
+      "intelligence",
+      "power",
+      "actor"
+     ]
+    },
+    {
+     "id": "2026-12-21-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Engineers create revolutionary new sound technology that could transform music",
+     "dek": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an…",
+     "source": "ScienceDaily",
+     "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+     "byline": "",
+     "dateLabel": "2026-12-21",
+     "words": 349,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+       "zh": "研究人员开发了一种革命性的扬声器技术，该技术通过操控空气中的声波来产生丰富、沉浸式的音效，而无需任何活动部件。这一创新可能为音乐制作和表演开辟一个全新的领域。"
+      },
+      {
+       "en": "Electronic engineers at the University of Nottingham have developed a new approach to creating musical sound effects by controlling how sound waves interact in the air. The technology could expand the creative possibilities available to musicians, performers, and music producers.",
+       "zh": "诺丁汉大学的电子工程师开发了一种通过控制声波在空气中相互作用来创造音乐音效的新方法。这项技术可能会扩展音乐家、表演者和音乐制作人可用的创作可能性。"
+      },
+      {
+       "en": "Developed within the university's Faculty of Engineering, the technique bridges the gap between traditional mechanical sound effects and modern electronic and digital audio processing. The research was published in the Journal of the Audio Engineering Society.",
+       "zh": "该技术在大学工程学院内开发，弥合了传统机械音效与现代电子和数字音频处理之间的差距。该研究发表在《音频工程学会杂志》上。"
+      },
+      {
+       "en": "The team drew inspiration from a classic electromechanical device (the Leslie speaker) to create a solid-state rotary speaker. Rather than relying on physically moving components, the new design consists of multiple speakers arranged in a circle.",
+       "zh": "团队从经典的机电设备（莱斯利音箱）中汲取灵感，创造了一种固态旋转音箱。新的设计不依赖于物理移动组件，而是由多个围成圆形排列的扬声器组成。"
+      },
+      {
+       "en": "By electronically shifting the audio signal around the array, the system recreates the effect of a moving sound source. Instead of altering the phase of an electronic signal before it reaches a single speaker, the technology manipulates the physical sound waves as they travel toward and around the listener. This approach produces a more natural sound with a greater sense of depth.",
+       "zh": "通过在阵列周围电子地移动音频信号，该系统重现了移动声源的效果。该技术不是在电子信号到达单个扬声器之前改变其相位，而是操纵声波在传播向听众及其周围时的物理行为。这种方法产生了更自然的声音，并具有更强的深度感。"
+      },
+      {
+       "en": "Originally developed in the 1930s for electric organs, the Leslie speaker, also known as a rotary speaker, generates its distinctive sound by using motors and belts to rotate horns and baffles, continuously altering the sound reaching the listener.",
+       "zh": "最初在1930年代为电子风琴开发的Leslie音箱，也被称为旋转音箱，通过使用电机和皮带旋转喇叭和挡板来产生其独特的声音，不断改变到达听众的声音。"
+      },
+      {
+       "en": "The invention profoundly influenced popular music, and its legacy lives on through numerous electronic and digital imitations, including software plugins and related effects (phasers, chorus, etc). However, the distinctive acoustic qualities produced by physically moving sound sources are widely regarded as superior to those of their electronic and digital alternatives.",
+       "zh": "这一发明深刻影响了流行音乐，其影响通过众多电子和数字仿制品延续至今，包括软件插件和相关效果（移相器、合唱等）。然而，由物理移动的声源产生的独特声学特性被普遍认为优于其电子和数字替代品。"
+      },
+      {
+       "en": "The Nottingham researchers describe their solid-state rotary speaker as the first attempt to capture the distinctive character of the original Leslie speaker while eliminating the practical limitations of its mechanical components. They regard the approach as the first major innovation in sound effects since digital modeling emerged in the 1990s.",
+       "zh": "诺丁汉的研究人员将他们的固态旋转扬声器描述为首次尝试在消除机械部件实际限制的同时捕捉原始莱斯利扬声器独特音色的产品。他们认为这种方法是自1990年代数字建模出现以来声音效果领域的第一次重大创新。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts.",
+       "forms": [
+        "researchers"
+       ]
+      },
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts.",
+       "forms": []
+      },
+      {
+       "w": "effect",
+       "pos": "n.",
+       "zh": "影响；效果",
+       "ex": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts.",
+       "forms": [
+        "effects"
+       ]
+      },
+      {
+       "w": "innovation",
+       "pos": "n.",
+       "zh": "创新",
+       "ex": "The innovation could open up an entirely new frontier in music production and performance.",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "Electronic engineers at the University of Nottingham have developed a new approach to creating musical sound effects by controlling how sound waves interact in the air.",
+       "forms": []
+      },
+      {
+       "w": "expand",
+       "pos": "v.",
+       "zh": "扩大；扩张",
+       "ex": "The technology could expand the creative possibilities available to musicians, performers, and music producers.",
+       "forms": []
+      },
+      {
+       "w": "musician",
+       "pos": "n.",
+       "zh": "音乐家",
+       "ex": "The technology could expand the creative possibilities available to musicians, performers, and music producers.",
+       "forms": [
+        "musicians"
+       ]
+      },
+      {
+       "w": "digital",
+       "pos": "adj.",
+       "zh": "数字的",
+       "ex": "Developed within the university's Faculty of Engineering, the technique bridges the gap between traditional mechanical sound effects and modern electronic and digital audio processing.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "The research was published in the Journal of the Audio Engineering Society.",
+       "forms": []
+      },
+      {
+       "w": "device",
+       "pos": "n.",
+       "zh": "设备；装置",
+       "ex": "The team drew inspiration from a classic electromechanical device (the Leslie speaker) to create a solid-state rotary speaker.",
+       "forms": []
+      },
+      {
+       "w": "shift",
+       "pos": "n.",
+       "zh": "转变；转移",
+       "ex": "By electronically shifting the audio signal around the array, the system recreates the effect of a moving sound source.",
+       "forms": [
+        "shifting"
+       ]
+      },
+      {
+       "w": "software",
+       "pos": "n.",
+       "zh": "软件",
+       "ex": "The invention profoundly influenced popular music, and its legacy lives on through numerous electronic and digital imitations, including software plugins and related effects (phasers, chorus, etc).",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "researcher",
+      "technology",
+      "effect",
+      "innovation",
+      "university"
+     ],
+     "keyVocab": [
+      "researcher",
+      "technology",
+      "effect",
+      "innovation",
+      "university",
+      "expand",
+      "musician",
+      "digital"
+     ]
+    },
+    {
+     "id": "2026-12-21-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+     "dek": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-21",
+     "words": 245,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays might lead to lasting peace.",
+       "zh": "罗马——教皇利奥十四周日欢迎古巴在圣诞节赦免中释放数百名囚犯的决定，并希望宣布的俄罗斯在乌克兰假日期间的停火可能带来持久和平。"
+      },
+      {
+       "en": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+       "zh": "利奥是在他每周周日中午祈福的结束时发表这些评论的，这是他本周主持梵蒂冈盛大圣诞庆祝活动前的最后一次祈福。"
+      },
+      {
+       "en": "The American pope welcomed the pair of ceasefires over Christmas and New Year's in Ukraine that President Donald Trump announced following a call Friday with Russian President Vladimir Putin.",
+       "zh": "这位美国教皇对乌克兰在圣诞节和新年期间的两次停火表示欢迎，这些停火是唐纳德·特朗普总统在周五与俄罗斯总统弗拉基米尔·普京通话后宣布的。"
+      },
+      {
+       "en": "\"I hope that the commitments made will be honored so that the guns may truly fall silent,\" Leo said. \"May the people, exhausted by the war, find some peace, and may the faithful participate in liturgical celebrations without fear.",
+       "zh": "“我希望所做的承诺能够得到遵守，这样枪支才能真正沉默，”列奥说。“愿因战争而疲惫的百姓找到一些和平，愿信徒们能够无所畏惧地参与礼仪庆典。”"
+      },
+      {
+       "en": "\"I pray that this truce will pave the way for a permanent ceasefire and for dialogue leading to a just and lasting peace,\" he added.",
+       "zh": "他补充道：“我祈祷这次休战能为持久停火铺平道路，并为通向公正持久的和平的对话创造条件。”"
+      },
+      {
+       "en": "Leo also welcomed word that Cuba would grant pardons to 709 prisoners and said he hoped other countries would consider similar initiatives.",
+       "zh": "Leo 也对古巴将赦免 709 名囚犯的消息表示欢迎，并表示希望其他国家也能考虑类似的举措。"
+      },
+      {
+       "en": "Christmas, which commemorates the birth of Christ, \"reminds us that no one should be denied the chance for a new beginning, which invites everyone to move forward on the path of reconciliation and peace among nations,\" he said.",
+       "zh": "他说：“圣诞节纪念基督的诞生，提醒我们无人应被剥夺新的开始的机会，这邀请每个人在各国之间走向和解与和平的道路上前进。”"
+      },
+      {
+       "en": "In the past, Cuba has timed announcements of prisoner releases to coincide with important Vatican initiatives, such as a papal visit or a Jubilee year.",
+       "zh": "过去，古巴曾将囚犯释放的公告时机与重要的梵蒂冈举措相协调，例如教皇访问或禧年。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays might lead to lasting peace.",
+       "forms": [
+        "announced"
+       ]
+      },
+      {
+       "w": "ceasefire",
+       "pos": "n.",
+       "zh": "停火；停战",
+       "ex": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays might lead to lasting peace.",
+       "forms": [
+        "ceasefires"
+       ]
+      },
+      {
+       "w": "comment",
+       "pos": "n.",
+       "zh": "评论；意见",
+       "ex": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+       "forms": [
+        "comments"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "The American pope welcomed the pair of ceasefires over Christmas and New Year's in Ukraine that President Donald Trump announced following a call Friday with Russian President Vladimir Putin.",
+       "forms": []
+      },
+      {
+       "w": "fall",
+       "pos": "n.",
+       "zh": "下降；下跌",
+       "ex": "\"I hope that the commitments made will be honored so that the guns may truly fall silent,\" Leo said.",
+       "forms": []
+      },
+      {
+       "w": "deny",
+       "pos": "v.",
+       "zh": "否认",
+       "ex": "Christmas, which commemorates the birth of Christ, \"reminds us that no one should be denied the chance for a new beginning, which invites everyone to move forward on the path of reconciliation and peace among nations,\" he said.",
+       "forms": [
+        "denied"
+       ]
+      },
+      {
+       "w": "announcement",
+       "pos": "n.",
+       "zh": "公告；声明",
+       "ex": "In the past, Cuba has timed announcements of prisoner releases to coincide with important Vatican initiatives, such as a papal visit or a Jubilee year.",
+       "forms": [
+        "announcements"
+       ]
+      }
+     ],
+     "homeWords": [
+      "announce",
+      "ceasefire",
+      "comment",
+      "president",
+      "fall"
+     ],
+     "keyVocab": [
+      "announce",
+      "ceasefire",
+      "comment",
+      "president",
+      "fall",
+      "deny",
+      "announcement"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "articles": [
@@ -4642,764 +5402,6 @@
       "history",
       "education",
       "park"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "articles": [
-    {
-     "id": "2026-12-13-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-     "dek": "For the first time in more than a decade an American has been named the oldest person in the world.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-     "byline": "Chandelis Duster",
-     "dateLabel": "2026-12-13",
-     "words": 292,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "For the first time in more than a decade an American has been named the oldest person in the world.",
-       "zh": "十多年来，首次有一位美国人被评为世界上最年长的人。"
-      },
-      {
-       "en": "Naomi Whitehead of Greenville, Pennsylvania, who is 116 years old, has been confirmed the world's oldest person by LongeviQuest, a global research and database group that verifies ages. Whitehead is also the oldest living Black American, according to the organization, which confirmed the story on Friday.",
-       "zh": "来自宾夕法尼亚州格林维尔的娜奥米·怀特黑德，现年116岁，已被全球研究和数据库组织LongeviQuest确认为世界上最长寿的人。根据该组织的说法，怀特黑德也是现存最年长的黑人美国人，该组织在周五确认了这一消息。"
-      },
-      {
-       "en": "Whitehead gained the title after the death of Ethel Caterham, a 117-year-old woman from the U.K. who died on Thursday.",
-       "zh": "怀特黑德在英国一位117岁妇女埃塞尔·卡特汉去世后获得了这一称号，她于星期四去世。"
-      },
-      {
-       "en": "Born Naomi Washington on Sep. 26, 1910 on a farm in Patterson, Ga., she helped her family pick tobacco and cotton. When she was born, Black Americans were restricted by Jim Crow laws and segregation, 27th U.S. President William Howard Taft was in the White House and women did not have the right to vote.",
-       "zh": "1910年9月26日出生于佐治亚州帕特森的一个农场，原名奈奥米·华盛顿，她帮助家人采摘烟草和棉花。她出生时，美国黑人受到吉姆·克劳法和种族隔离的限制，第27任美国总统威廉·霍华德·塔夫脱在白宫，而女性尚无投票权。"
-      },
-      {
-       "en": "Whitehead has 28 great-grandchildren, more than 50 great-great-grandchildren and three great-great-great-grandchildren, according to LongeviQuest.",
-       "zh": "根据 LongeviQuest 的数据，怀特黑德有 28 个曾孙、50 多个玄孙和三个来孙。"
-      },
-      {
-       "en": "Guinness World Records says Whitehead credits her long life to her genes, that her family has a long history of longevity including her father who lived into his 90s. She has also never drank alcohol or smoked and lives a healthy lifestyle. Her hobbies include drawing, baking, listening to music and cooking, according to Guinness World Records.",
-       "zh": "吉尼斯世界纪录称，怀特黑德将她的长寿归功于基因，她的家族有长寿的历史，包括她活到90多岁的父亲。她也从未饮酒或吸烟，并且过着健康的生活方式。据吉尼斯世界纪录，她的爱好包括画画、烘焙、听音乐和烹饪。"
-      },
-      {
-       "en": "Before Whitehead, the last American to be considered the world's oldest person was Susannah Mushatt Jones, who was born in Alabama in the year 1899. Jones held the title of the world's oldest person for just over a year, until she died at 116 years old, in New York in 2016.",
-       "zh": "在怀特黑德之前，最后一位被认为是世界上最年长的美国人是苏珊娜·穆沙特·琼斯，她于1899年出生在阿拉巴马州。琼斯保持世界最年长者的称号刚好一年多，直到她于2016年在纽约去世，享年116岁。"
-      },
-      {
-       "en": "Not only is Whitehead the world's oldest living person, she also holds the record for 27th oldest person in world history, and the 7th oldest person in U.S. history.",
-       "zh": "怀特黑德不仅是世界上最长寿的人，她还保持着世界历史上第27长寿的记录，以及美国历史上第7长寿的记录。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "confirm",
-       "pos": "v.",
-       "zh": "证实；确认",
-       "ex": "Naomi Whitehead of Greenville, Pennsylvania, who is 116 years old, has been confirmed the world's oldest person by LongeviQuest, a global research and database group that verifies ages.",
-       "forms": [
-        "confirmed"
-       ]
-      },
-      {
-       "w": "global",
-       "pos": "adj.",
-       "zh": "全球的",
-       "ex": "Naomi Whitehead of Greenville, Pennsylvania, who is 116 years old, has been confirmed the world's oldest person by LongeviQuest, a global research and database group that verifies ages.",
-       "forms": []
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "Naomi Whitehead of Greenville, Pennsylvania, who is 116 years old, has been confirmed the world's oldest person by LongeviQuest, a global research and database group that verifies ages.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "26, 1910 on a farm in Patterson, Ga., she helped her family pick tobacco and cotton.",
-       "forms": []
-      },
-      {
-       "w": "restrict",
-       "pos": "v.",
-       "zh": "限制",
-       "ex": "When she was born, Black Americans were restricted by Jim Crow laws and segregation, 27th U.S.",
-       "forms": [
-        "restricted"
-       ]
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "President William Howard Taft was in the White House and women did not have the right to vote.",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "President William Howard Taft was in the White House and women did not have the right to vote.",
-       "forms": []
-      },
-      {
-       "w": "credit",
-       "pos": "n.",
-       "zh": "信贷；信用",
-       "ex": "Guinness World Records says Whitehead credits her long life to her genes, that her family has a long history of longevity including her father who lived into his 90s.",
-       "forms": [
-        "credits"
-       ]
-      },
-      {
-       "w": "gene",
-       "pos": "n.",
-       "zh": "基因",
-       "ex": "Guinness World Records says Whitehead credits her long life to her genes, that her family has a long history of longevity including her father who lived into his 90s.",
-       "forms": [
-        "genes"
-       ]
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "Guinness World Records says Whitehead credits her long life to her genes, that her family has a long history of longevity including her father who lived into his 90s.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "confirm",
-      "global",
-      "research",
-      "family",
-      "restrict"
-     ],
-     "keyVocab": [
-      "confirm",
-      "global",
-      "research",
-      "family",
-      "restrict",
-      "president",
-      "vote",
-      "credit"
-     ]
-    },
-    {
-     "id": "2026-12-13-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "How poetry can help you when you have a beauty emergency",
-     "dek": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-     "byline": "Sarah Robbins",
-     "dateLabel": "2026-12-13",
-     "words": 383,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
-       "zh": "NPR的Felix Contreras与Maggie Smith交谈，Maggie Smith是WBUR播客《You Could Make This Beautiful》的联合主持人，该播客关于通过诗歌让生活更美好。"
-      },
-      {
-       "en": "Prayers and hymns are a big part of the Feast of Our Lady of Guadalupe. That act, reciting words as a ritual, is kind of a cousin to a different kind of spoken word - poetry. And in a similar way to prayers, some poems stay inside you. And for me, that was William Ernest Henley's \"Invictus.\" I learned it way back in middle school, which was a long time ago.",
-       "zh": "祈祷和圣歌是瓜达卢佩圣母节的重要组成部分。那种以仪式形式诵读词句的行为，有点像另一种口头表达——诗歌。就像祈祷一样，有些诗会留在你的心里。对我来说，那就是威廉·欧内斯特·亨利的《不可征服》。我很早就在初中学会了它，那已经是很久以前的事了。"
-      },
-      {
-       "en": "But one day, I was watching a movie with my family, and it was called, well, \"Invictus.\" It's about South Africa after apartheid, their National Rugby team and Nelson Mandela. My family and I are watching, and then this scene comes on.",
-       "zh": "但是有一天，我和家人一起看电影，那部电影叫做《坚不可摧》。它讲述的是南非种族隔离后的情况，他们的国家橄榄球队和纳尔逊·曼德拉。我和家人正在观看，然后出现了这个场景。"
-      },
-      {
-       "en": "MORGAN FREEMAN: (As Nelson Mandela) How charged with punishment...",
-       "zh": "摩根·弗里曼：（饰纳尔逊·曼德拉）多么充满惩罚的意味……"
-      },
-      {
-       "en": "The poem just spilled out of my mouth, man. Like, my family was staring at me, like, what on Earth is going on? They didn't think I was a big poetry guy. But that's the power of a good poem. The podcast You Could Make This Beautiful explores that power. It's from WBUR in Boston and co-hosted by journalist Faith Salie and the poet Maggie Smith. Maggie Smith joins me now. Welcome.",
-       "zh": "这首诗就从我嘴里蹦出来了，伙计。就像，我的家人都盯着我看，心想，究竟发生了什么？他们一直认为我不是特别喜欢诗歌的人。但这就是一首好诗的力量。播客《你可以让这变得美丽》探讨了这种力量。它来自波士顿的WBUR，由记者菲斯·萨利和诗人玛吉·史密斯共同主持。现在玛吉·史密斯加入了我。欢迎你。"
-      },
-      {
-       "en": "CONTRERAS: Of course. OK, one of the central ideas in the podcast is how poetry - it's much more than just rhyming. What do you mean by that? What is that?",
-       "zh": "CONTRERAS：当然可以。好的，播客中的一个核心观点是诗歌——它远不只是押韵。你这话是什么意思？那是什么？"
-      },
-      {
-       "en": "SMITH: I don't even rhyme my poems. I'm going to admit that. On the podcast, Faith Salie and I really wanted to focus on poetry broadly defined - not just literal poems on the page, but the poetry of our everyday lives, you know, the parts of our days that help us pause and notice and reflect.",
-       "zh": "史密斯：我的诗歌甚至不押韵。我得承认这一点。在播客中，我和费思·萨利真的想广泛地关注诗歌——不仅仅是纸上的字面诗歌，还有我们日常生活中的诗意，你知道的，就是那些让我们停下来、注意并反思的日常片段。"
-      },
-      {
-       "en": "CONTRERAS: In one of the episodes, you and your co-host, Faith Salie, talk with actor Henry Winkler, aka the Fonz from the sitcom \"Happy Days.\" OK, I want to play a bit of tape from Winkler from your conversation.",
-       "zh": "CONTRERAS：在其中一集节目中，你和你的联合主持人Faith Salie与演员亨利·温克勒，也就是情景喜剧《欢乐时光》中的Fonzie，对话。好的，我想播放你们对话中温克勒的一段录音。"
-      },
-      {
-       "en": "HENRY WINKLER: Fly-fishing is poetry. The movement of it, the stillness of it, the sound of it, the sadness that the fish got away, and you never saw it, and it was so big, and it's gone.",
-       "zh": "亨利·温克勒：飞蝇钓是一种诗。它的动作，它的静止，它的声音，那种鱼逃走了的悲伤，而你从未见过它，它那么大，现在却不见了。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "poetry",
-       "pos": "n.",
-       "zh": "诗歌",
-       "ex": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
-       "forms": []
-      },
-      {
-       "w": "ritual",
-       "pos": "n.",
-       "zh": "仪式；惯例",
-       "ex": "That act, reciting words as a ritual, is kind of a cousin to a different kind of spoken word - poetry.",
-       "forms": []
-      },
-      {
-       "w": "school",
-       "pos": "n.",
-       "zh": "学校",
-       "ex": "And for me, that was William Ernest Henley's \"Invictus.\" I learned it way back in middle school, which was a long time ago.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "But one day, I was watching a movie with my family, and it was called, well, \"Invictus.\" It's about South Africa after apartheid, their National Rugby team and Nelson Mandela.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "But one day, I was watching a movie with my family, and it was called, well, \"Invictus.\" It's about South Africa after apartheid, their National Rugby team and Nelson Mandela.",
-       "forms": []
-      },
-      {
-       "w": "charge",
-       "pos": "v.",
-       "zh": "指控；收费",
-       "ex": "MORGAN FREEMAN: (As Nelson Mandela) How charged with punishment...",
-       "forms": [
-        "charged"
-       ]
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "But that's the power of a good poem.",
-       "forms": []
-      },
-      {
-       "w": "journalist",
-       "pos": "n.",
-       "zh": "记者；新闻工作者",
-       "ex": "It's from WBUR in Boston and co-hosted by journalist Faith Salie and the poet Maggie Smith.",
-       "forms": []
-      },
-      {
-       "w": "admit",
-       "pos": "v.",
-       "zh": "承认；准许进入",
-       "ex": "I'm going to admit that.",
-       "forms": []
-      },
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "CONTRERAS: In one of the episodes, you and your co-host, Faith Salie, talk with actor Henry Winkler, aka the Fonz from the sitcom \"Happy Days.\" OK, I want to play a bit of tape from Winkler from your conversation.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "poetry",
-      "ritual",
-      "school",
-      "family",
-      "national"
-     ],
-     "keyVocab": [
-      "poetry",
-      "ritual",
-      "school",
-      "family",
-      "national",
-      "charge",
-      "power",
-      "journalist"
-     ]
-    },
-    {
-     "id": "2026-12-13-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
-     "dek": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
-     "byline": "Sarah Petrowich",
-     "dateLabel": "2026-12-13",
-     "words": 333,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
-       "zh": "随着超过十几个州可能面临对失业救济或工资系统的数字威胁，马里兰州州长宣布进入紧急状态以应对这一问题。"
-      },
-      {
-       "en": "Hackers have been targeting state websites, causing outages in payroll and unemployment insurance services. Many states froze those sites this week because of the disruptions across the country. Concerns are rising about how AI is exposing digital vulnerabilities. In Maryland, the governor declared an emergency to protect against cyber threats. Sarah Petrowich of member station WYPR in Baltimore has more.",
-       "zh": "黑客一直在攻击州政府网站，导致工资和失业保险服务中断。由于全国范围内的中断，许多州本周冻结了这些网站。人们对人工智能如何暴露数字漏洞的担忧正在增加。在马里兰州，州长已宣布进入紧急状态以防范网络威胁。巴尔的摩会员电台WYPR的Sarah Petrowich有更多报道。"
-      },
-      {
-       "en": "SARAH PETROWICH, BYLINE: Maryland Governor Wes Moore said his state and others experienced a, quote, \"coordinated AI-driven cybersecurity incident.\" It prompted Maryland to take its unemployment claims portal offline earlier in the week.",
-       "zh": "莎拉·佩特罗维奇，署名：马里兰州州长韦斯·摩尔表示，他所在的州以及其他州经历了一次，引用，‘协调的人工智能驱动的网络安全事件。’这促使马里兰州在本周早些时候将其失业救济申请门户网站下线。"
-      },
-      {
-       "en": "WES MOORE: As technology rapidly advances, our public systems and defenses have got to advance right along with it. And we cannot use yesterday's playbook to fight tomorrow's threats.",
-       "zh": "韦斯·摩尔：随着技术的迅速发展，我们的公共系统和防御也必须与之同步进步。我们不能用昨日的策略来应对明天的威胁。"
-      },
-      {
-       "en": "PETROWICH: He said his emergency declaration will allow a faster response. He's calling up cybersecurity experts from the Maryland National Guard to support state staff responding to the threats. He says roughly 90% of those seeking unemployment benefits had already gotten their claims in and will receive their checks as scheduled for food and rent during the holidays.",
-       "zh": "PETROWICH：他说他的紧急状态声明将允许更快速的响应。他正在召集来自马里兰国民警卫队的网络安全专家来支持应对威胁的州工作人员。他说，大约90%申请失业救济的人已经提交了他们的申请，并将在假日期间按计划收到用于食物和租金的支票。"
-      },
-      {
-       "en": "Most of the other states affected still appear to be issuing unemployment benefits. But the Associated Press reports the personal data of some claimants in South Carolina and New Jersey has been compromised. The U.S. Department of Labor says it is now leading an active criminal investigation. Though it's not certain AI was using these attacks, Moore says more regulation is needed.",
-       "zh": "大多数受影响的其他州似乎仍在发放失业救济金。但美联社报道，南卡罗来纳州和新泽西州一些申请人的个人数据已被泄露。美国劳工部表示，目前正在主导一项积极的刑事调查。虽然尚不确定人工智能是否在利用这些攻击，穆尔表示需要更多监管。"
-      },
-      {
-       "en": "MOORE: When the CEOs of the companies that are building this new technology tell us that there must be a legally binding limits and regulations to this work, we've got to believe them.",
-       "zh": "穆尔：当那些正在开发这项新技术的公司的首席执行官告诉我们，这项工作必须有法律约束的限制和法规时，我们必须相信他们。"
-      },
-      {
-       "en": "PETROWICH: Jen Golbeck is a professor in the College of Information at the University of Maryland. She says AI is rapidly changing the game when it comes to cybersecurity.",
-       "zh": "PETROWICH：Jen Golbeck 是马里兰大学信息学院的教授。她表示，人工智能正在迅速改变网络安全领域的游戏规则。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "digital",
-       "pos": "adj.",
-       "zh": "数字的",
-       "ex": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
-       "forms": []
-      },
-      {
-       "w": "threat",
-       "pos": "n.",
-       "zh": "威胁",
-       "ex": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
-       "forms": [
-        "threats"
-       ]
-      },
-      {
-       "w": "unemployment",
-       "pos": "n.",
-       "zh": "失业（率）",
-       "ex": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "Hackers have been targeting state websites, causing outages in payroll and unemployment insurance services.",
-       "forms": [
-        "services"
-       ]
-      },
-      {
-       "w": "disruption",
-       "pos": "n.",
-       "zh": "颠覆；中断；扰乱",
-       "ex": "Many states froze those sites this week because of the disruptions across the country.",
-       "forms": [
-        "disruptions"
-       ]
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "Concerns are rising about how AI is exposing digital vulnerabilities.",
-       "forms": [
-        "rising"
-       ]
-      },
-      {
-       "w": "cybersecurity",
-       "pos": "n.",
-       "zh": "网络安全",
-       "ex": "SARAH PETROWICH, BYLINE: Maryland Governor Wes Moore said his state and others experienced a, quote, \"coordinated AI-driven cybersecurity incident.\" It prompted Maryland to take its unemployment claims portal offline earlier in the week.",
-       "forms": []
-      },
-      {
-       "w": "claim",
-       "pos": "v.",
-       "zh": "声称；主张",
-       "ex": "SARAH PETROWICH, BYLINE: Maryland Governor Wes Moore said his state and others experienced a, quote, \"coordinated AI-driven cybersecurity incident.\" It prompted Maryland to take its unemployment claims portal offline earlier in the week.",
-       "forms": [
-        "claims"
-       ]
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "WES MOORE: As technology rapidly advances, our public systems and defenses have got to advance right along with it.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "WES MOORE: As technology rapidly advances, our public systems and defenses have got to advance right along with it.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "He's calling up cybersecurity experts from the Maryland National Guard to support state staff responding to the threats.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "digital",
-      "threat",
-      "unemployment",
-      "problem",
-      "service"
-     ],
-     "keyVocab": [
-      "digital",
-      "threat",
-      "unemployment",
-      "problem",
-      "service",
-      "disruption",
-      "rise",
-      "cybersecurity"
-     ]
-    },
-    {
-     "id": "2026-12-13-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "A new law promises speedy construction — but will it harm endangered species?",
-     "dek": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
-     "byline": "Sacha Pfeiffer",
-     "dateLabel": "2026-12-13",
-     "words": 383,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "zh": "我们与一位环境律师核实，新的《两党美国可负担性与就业法案》将对濒危物种产生什么影响。"
-      },
-      {
-       "en": "Cut all the red tape, build more and build faster - that's the goal of the recently passed Bipartisan American Affordability and Jobs Act, known as BAAJA. It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "zh": "削减所有繁文缛节，多建并更快建设——这就是最近通过的两党支持的《美国可负担性与就业法案》（BAAJA）的目标。它旨在打破建设各种基础设施和能源项目的障碍。"
-      },
-      {
-       "en": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction. That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
-       "zh": "但是为了简化新建工程的许可审批，该法案正在削减环境保护措施，例如《濒危物种法》，这是保护濒临灭绝的鱼类、野生动物和植物最重要的法律之一。该法案于1973年由理查德·尼克松总统签署成为法律，而今天，共和党人通常认为它是一种负担。"
-      },
-      {
-       "en": "How would the Endangered Species Act be affected by this permit reform bill? We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line. Professor Sivas, thanks for making time for us.",
-       "zh": "濒危物种法将如何受到这项许可改革法案的影响？我们将把这个问题交给斯坦福大学环境法教授黛博拉·西瓦斯，她现在在线。西瓦斯教授，感谢您抽出时间接受我们的采访。"
-      },
-      {
-       "en": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act. But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
-       "zh": "PFEIFFER：我假设作为一名环境法律专家，您通常支持《濒危物种法》。但您能向我们解释一下，它是如何因所施加的繁文缛节而被认为有些麻烦的吗？"
-      },
-      {
-       "en": "SIVAS: So the first thing to say is the statute only applies to a species that gets listed as endangered or threatened, so that's the first threshold. And if you're a species on that list and there's a project that's being proposed - a federal project, could be a state project - the first thing that you need to do as a developer is figure out, do you have endangered species on your property that could be affected by that project?",
-       "zh": "SIVAS：首先要说的是，该法规只适用于被列为濒危或受威胁的物种，所以这是第一个门槛。如果你的物种在这个名单上，并且有一个项目正在提出——可能是联邦项目，也可能是州项目——作为开发者，你首先需要做的就是弄清楚，你的物业上是否有可能受到该项目影响的濒危物种？"
-      },
-      {
-       "en": "And if the answer to that is yes, then you have to go to a federal agency - generally, the U.S. Fish and Wildlife Service - to get consultation with that agency to determine whether your project is going to have adverse impacts on the species. And I think that's where it gets its reputation as slowing things down.",
-       "zh": "如果答案是肯定的，那么你就必须去联邦机构——通常是美国鱼类和野生动物管理局——与该机构进行磋商，以确定你的项目是否会对该物种产生不利影响。我认为这就是它被认为会拖慢进程的原因。"
-      },
-      {
-       "en": "PFEIFFER: Well, we've all heard the uncharitable view - some little salamander ends up throwing off or slowing down a big project. But what is your view of the good that it does despite that slowing down?",
-       "zh": "PFEIFFER：嗯，我们都听过那种不太友善的看法——某只小蜥蜴最终会打乱或拖慢一个大项目。但你如何看待它尽管拖慢进度仍带来的好处呢？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "impact",
-       "pos": "n.",
-       "zh": "影响；冲击",
-       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "forms": [
-        "impacts"
-       ]
-      },
-      {
-       "w": "species",
-       "pos": "n.",
-       "zh": "物种",
-       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "wildlife",
-       "pos": "n.",
-       "zh": "野生动物",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": [
-        "plants"
-       ]
-      },
-      {
-       "w": "extinction",
-       "pos": "n.",
-       "zh": "灭绝",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
-       "forms": []
-      },
-      {
-       "w": "reform",
-       "pos": "n.",
-       "zh": "改革",
-       "ex": "How would the Endangered Species Act be affected by this permit reform bill?",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act.",
-       "forms": []
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "impact",
-      "species",
-      "infrastructure",
-      "energy",
-      "wildlife"
-     ],
-     "keyVocab": [
-      "impact",
-      "species",
-      "infrastructure",
-      "energy",
-      "wildlife",
-      "plant",
-      "extinction",
-      "president"
-     ]
-    },
-    {
-     "id": "2026-12-13-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Listen to Truman Capote's holiday classic, 'A Christmas Memory'",
-     "dek": "We hear a recording of Truman Capote's holiday classic, \"A Christmas Memory.\"",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6069794/listen-to-truman-capotes-holiday-classic-a-christmas-memory",
-     "byline": "Scott Simon",
-     "dateLabel": "2026-12-13",
-     "words": 519,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "We hear a recording of Truman Capote's holiday classic, \"A Christmas Memory.\"",
-       "zh": "我们听到特鲁曼·卡波特的节日经典《圣诞记忆》的录音。"
-      },
-      {
-       "en": "Every year, my family and I read \"A Christmas Memory.\" Truman Capote first wrote and published the holiday short story in Mademoiselle magazine in 1958. It was made into a television special in the 1960s. Truman Capote, of course, was one of America's great writers and also wrote \"Breakfast At Tiffany's\" and \"In Cold Blood,\" as well as short stories. He was acclaimed for his stylistic elegance and a pioneer of first-person journalism. In 1976, he told a writers conference at the University of North Dakota what kind of story moved him.",
-       "zh": "每年，我和家人都会阅读《圣诞记忆》。特鲁曼·卡波特于1958年首次在《小姐》杂志上撰写并发表了这篇节日短篇小说。1960年代，这篇小说被改编成电视特辑。当然，特鲁曼·卡波特是美国伟大的作家之一，还写过《蒂凡尼的早餐》和《冷血》，以及许多短篇小说。他因文风优雅而获得称赞，并且是第一人称新闻写作的先驱。1976年，他在北达科他大学的作家会议上讲述了什么样的故事能打动他。"
-      },
-      {
-       "en": "TRUMAN CAPOTE: It has to have, for me, some universality of feeling or appeal. And this story that I want to read to you tonight combines, for me, several qualities. One is it's an autobiographical story, and it's about me and a woman who was a elderly cousin of mine. This woman had taught me to read.",
-       "zh": "特鲁曼·卡波特：对我来说，它必须具有某种普遍的情感或吸引力。而今晚我想为你们朗读的这个故事，对我来说结合了几种特质。首先，它是一个自传性质的故事，讲述的是我和一位年长的女性亲戚的故事。这位女性教会了我阅读。"
-      },
-      {
-       "en": "SIMON: I thought about reading a Christmas memory on air. But really, who wants to hear me when the author's own reading is available? And so, with particular thanks to the Truman Capote Literary Trust for permission to share this recording of \"A Christmas Memory, \" we will hear an excerpt read by the author himself. But first, Tison Pugh, author of \"Truman Capote: A Literary Life At The Movies,\" joined us in our studios to describe Capote's life at the time the story was published.",
-       "zh": "西蒙：我本来想在广播中朗读一段圣诞记忆。但说实话，当作者自己朗读已经可以听的时候，谁还想听我朗读呢？因此，特别感谢特鲁曼·卡波特文学信托允许我们分享这段《圣诞记忆》的录音，我们将听到作者本人朗读的节选。但首先，《特鲁曼·卡波特：电影中的文学人生》一书的作者蒂森·普格来到我们的录音室，讲述卡波特在这篇故事发表时的生活。"
-      },
-      {
-       "en": "TISON PUGH: He's had a lot of success at this point of his life. He published his first novel, \"Other Voices, Other Rooms,\" in 1948. He's recognized as one of the rising literary talents of his generation, and so he's looking to, you know, kind of expand his reach in a way. \"Other Voices, Other Rooms\" was definitely in the Southern gothic tradition, whereas \"Breakfast At Tiffany's\" is very much more a cosmopolitan novel - obviously just the difference in setting between the South and New York City. But \"A Christmas Memory\" I see as a piece where he tries to modulate his identity. He's not letting go of the South, but he's presenting it in a completely different, very non-gothic way, a very sentimental family story he's telling here.",
-       "zh": "TISON PUGH: 到了他生命的这个阶段，他已经取得了很多成功。他在1948年出版了他的第一部小说《异声异境》。他被公认为是他那一代新兴文学才俊之一，因此他希望以某种方式扩大自己的影响力。《异声异境》无疑属于南方哥特式传统，而《蒂凡尼的早餐》则更像是一本国际化的小说——显然，这只是南方与纽约市之间环境差异的体现。但我认为《圣诞记忆》是他尝试调整自身身份的一部作品。他并没有放弃南方，但他以一种完全不同的、非常非哥特式的方式呈现它，这里讲述的是一个非常感伤的家庭故事。"
-      },
-      {
-       "en": "SIMON: Yeah. And help us understand the commonality and the differences between Truman Capote and Buddy.",
-       "zh": "西蒙：是的。并帮助我们了解特鲁曼·卡波特和巴迪之间的共同点和差异。"
-      },
-      {
-       "en": "PUGH: Buddy is, if we take him at his word, him. It's a story, a recollection from his childhood. It's a Christmas memory. Truman Capote is just also a great fabulist. And so for anyone, self-presentation of themselves, whether as an adult or as a child, I think we can take it as an authentic recollection of his relationship with his cousin Sook Faulk. There's just something so true and deeply resonant about his affection for this woman and the friendship that they had. I think we can be suspicious of a few details of the story, that maybe he felt free to embellish some of the details in a way. But I think we are seeing an idealized version of his childhood in this story.",
-       "zh": "普格：巴迪，如果我们相信他的话，就是他本人。那是一个故事，是他童年的回忆。这是一段圣诞记忆。特鲁曼·卡波特也是一位伟大的虚构者。所以对于任何人来说，无论作为成人还是孩子对自己的自我呈现，我认为我们都可以将其视为他与表妹苏克·福克的真实回忆。他对这位女性以及他们之间友谊的感情，有一种非常真实且深刻的共鸣。我认为我们可以对故事中的一些细节保持怀疑，可能他在某些地方自由地添加了一些细节。但我认为我们在这个故事中看到了他童年的理想化版本。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "We hear a recording of Truman Capote's holiday classic, \"A Christmas Memory.\" Every year, my family and I read \"A Christmas Memory.\" Truman Capote first wrote and published the holiday short story in Mademoiselle magazine in 1958.",
-       "forms": []
-      },
-      {
-       "w": "acclaim",
-       "pos": "n.",
-       "zh": "赞誉；好评",
-       "ex": "He was acclaimed for his stylistic elegance and a pioneer of first-person journalism.",
-       "forms": [
-        "acclaimed"
-       ]
-      },
-      {
-       "w": "journalism",
-       "pos": "n.",
-       "zh": "新闻业；新闻报道",
-       "ex": "He was acclaimed for his stylistic elegance and a pioneer of first-person journalism.",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "In 1976, he told a writers conference at the University of North Dakota what kind of story moved him.",
-       "forms": []
-      },
-      {
-       "w": "appeal",
-       "pos": "n.",
-       "zh": "上诉；呼吁",
-       "ex": "TRUMAN CAPOTE: It has to have, for me, some universality of feeling or appeal.",
-       "forms": []
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "But first, Tison Pugh, author of \"Truman Capote: A Literary Life At The Movies,\" joined us in our studios to describe Capote's life at the time the story was published.",
-       "forms": []
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "He's recognized as one of the rising literary talents of his generation, and so he's looking to, you know, kind of expand his reach in a way.",
-       "forms": [
-        "rising"
-       ]
-      },
-      {
-       "w": "generation",
-       "pos": "n.",
-       "zh": "一代人；世代",
-       "ex": "He's recognized as one of the rising literary talents of his generation, and so he's looking to, you know, kind of expand his reach in a way.",
-       "forms": []
-      },
-      {
-       "w": "expand",
-       "pos": "v.",
-       "zh": "扩大；扩张",
-       "ex": "He's recognized as one of the rising literary talents of his generation, and so he's looking to, you know, kind of expand his reach in a way.",
-       "forms": []
-      },
-      {
-       "w": "tradition",
-       "pos": "n.",
-       "zh": "传统",
-       "ex": "\"Other Voices, Other Rooms\" was definitely in the Southern gothic tradition, whereas \"Breakfast At Tiffany's\" is very much more a cosmopolitan novel - obviously just the difference in setting between the South and New York City.",
-       "forms": []
-      },
-      {
-       "w": "child",
-       "pos": "n.",
-       "zh": "儿童；孩子",
-       "ex": "And so for anyone, self-presentation of themselves, whether as an adult or as a child, I think we can take it as an authentic recollection of his relationship with his cousin Sook Faulk.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "family",
-      "acclaim",
-      "journalism",
-      "university",
-      "appeal"
-     ],
-     "keyVocab": [
-      "family",
-      "acclaim",
-      "journalism",
-      "university",
-      "appeal",
-      "describe",
-      "rise",
-      "generation"
      ]
     }
    ]
