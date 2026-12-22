@@ -1,6 +1,811 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-21T05:59:25.593985+00:00",
+ "updated": "2026-12-22T06:54:20.459598+00:00",
  "days": [
+  {
+   "date": "2026-12-22",
+   "articles": [
+    {
+     "id": "2026-12-22-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+     "dek": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+     "byline": "Carrie Kahn",
+     "dateLabel": "2026-12-22",
+     "words": 395,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+       "zh": "在东太平洋和加勒比海对小船的最新美国军事打击中，有三人幸存。特朗普政府表示，类似的袭击已造成至少260名“毒品恐怖分子”死亡。"
+      },
+      {
+       "en": "It's easy to miss with all the other news, but the United States continues striking boats in the Caribbean and the Eastern Pacific. Over the past week, the U.S. military has killed seven people in three different strikes. The administration campaign against drug trafficking has killed at least 260 people over more than a year. One attack on Friday left three survivors. NPR's Carrie Kahn reports.",
+       "zh": "在其他新闻的掩盖下，这件事很容易被忽视，但美国仍在加勒比海和东太平洋对船只进行打击。过去一周，美国军方在三次不同的打击行动中已造成七人死亡。政府针对毒品贩运的行动在一年多的时间里至少已造成260人死亡。周五的一次袭击有三人幸存。NPR的Carrie Kahn报道。"
+      },
+      {
+       "en": "CARRIE KAHN, BYLINE: U.S. SOUTHCOM said the survivors of last week's strike were rescued by the U.S. Coast Guard, who turned them over to Colombian authorities.",
+       "zh": "卡丽·卡恩，署名：美国南方司令部表示，上周袭击的幸存者被美国海岸警卫队救出，并交给了哥伦比亚当局。"
+      },
+      {
+       "en": "KAHN: However, late yesterday, Colombia's navy posted a video to social media. The official says the three had been shipwrecked at sea. There was no mention of drug trafficking or U.S. military strikes. In another Colombian navy video, one of the rescued men, who is unidentified, describes their boat being hit by a big wave.",
+       "zh": "卡恩：然而，就在昨天晚些时候，哥伦比亚海军在社交媒体上发布了一段视频。官方表示，这三人在海上遇难。视频中没有提到贩毒或美国的军事打击。在另一段哥伦比亚海军的视频中，一名获救男子（身份不明）描述了他们的船被一大波浪击中。"
+      },
+      {
+       "en": "KAHN: \"On Thursday, we encountered some bad weather and were shipwrecked.\"",
+       "zh": "卡恩：“星期四，我们遇到了一些恶劣天气，被迫遇难。”"
+      },
+      {
+       "en": "Their boat sank, and a passing merchant vessel found them and called the Coast Guard. Only one of the men was injured, with a small abrasion on his arm. None of the men were handcuffed, and all three appeared to be released to a local clinic. Colombian officials did not return requests for comment, nor did the U.S. military when asked about the discrepancies in the two countries' accounts.",
+       "zh": "他们的船沉没了，一艘经过的商船发现了他们并通知了海岸警卫队。只有一个人受伤，手臂上有一个小擦伤。没有人被戴上手铐，三个人似乎都被送往当地诊所。哥伦比亚官员没有回应评论请求，美国军方在被问及两国说法差异时也没有回应。"
+      },
+      {
+       "en": "The Trump administration, however, has come under heavy criticism for the boat-strike campaign. Security analysts like Adam Isacson of the Washington Office on Latin America, an advocacy group, says the strikes are illegal and aren't working to curb drug trafficking.",
+       "zh": "然而，特朗普政府因船只打击行动受到严厉批评。像拉美华盛顿办公室的亚当·伊萨克森这样的安全分析人士表示，这些打击是非法的，并且无法遏制毒品贩运。"
+      },
+      {
+       "en": "ADAM ISACSON: All the data that we've seen on the price and purity of cocaine sold on U.S. streets shows no change in cocaine supplies.",
+       "zh": "亚当·伊萨克森：我们所看到的关于美国街头出售的可卡因价格和纯度的所有数据都显示，可卡因供应没有变化。"
+      },
+      {
+       "en": "KAHN: Meanwhile, a group of 17 Ecuadorian fishermen is suing the U.S. Their attorney, Dan Kovalik, says the men were attacked at sea by an aerial drone earlier this year. They were taken aboard a U.S.-flagged ship, handcuffed, hooded and handed over to Salvadoran officials. None was ever prosecuted. Kovalik is suing for damages and wants a federal judge to compel the U.S. to present evidence it uses to justify all the boat strikes.",
+       "zh": "卡恩：同时，一群由17名厄瓜多尔渔民组成的团体正在起诉美国。他们的律师丹·科瓦利克表示，今年早些时候，这些人在海上遭到一架无人机的袭击。他们被带上了一艘挂美国旗帜的船，戴上手铐，蒙上头罩，然后交给萨尔瓦多官员。没有人被起诉。科瓦利克正在起诉索赔，并希望联邦法官强制美国出示用来证明所有船只打击的证据。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "military strike on small boats in the Eastern Pacific and Caribbean.",
+       "forms": []
+      },
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "military strike on small boats in the Eastern Pacific and Caribbean.",
+       "forms": [
+        "strikes",
+        "striking"
+       ]
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\" It's easy to miss with all the other news, but the United States continues striking boats in the Caribbean and the Eastern Pacific.",
+       "forms": []
+      },
+      {
+       "w": "news",
+       "pos": "n.",
+       "zh": "新闻",
+       "ex": "The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\" It's easy to miss with all the other news, but the United States continues striking boats in the Caribbean and the Eastern Pacific.",
+       "forms": []
+      },
+      {
+       "w": "campaign",
+       "pos": "n.",
+       "zh": "竞选；运动",
+       "ex": "The administration campaign against drug trafficking has killed at least 260 people over more than a year.",
+       "forms": []
+      },
+      {
+       "w": "drug",
+       "pos": "n.",
+       "zh": "药物；毒品",
+       "ex": "The administration campaign against drug trafficking has killed at least 260 people over more than a year.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "NPR's Carrie Kahn reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "Coast Guard, who turned them over to Colombian authorities.",
+       "forms": [
+        "authorities"
+       ]
+      },
+      {
+       "w": "social",
+       "pos": "adj.",
+       "zh": "社会的；社交的",
+       "ex": "KAHN: However, late yesterday, Colombia's navy posted a video to social media.",
+       "forms": []
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "KAHN: However, late yesterday, Colombia's navy posted a video to social media.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "The official says the three had been shipwrecked at sea.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "In another Colombian navy video, one of the rescued men, who is unidentified, describes their boat being hit by a big wave.",
+       "forms": [
+        "describes"
+       ]
+      }
+     ],
+     "homeWords": [
+      "military",
+      "strike",
+      "administration",
+      "news",
+      "campaign"
+     ],
+     "keyVocab": [
+      "military",
+      "strike",
+      "administration",
+      "news",
+      "campaign",
+      "drug",
+      "report",
+      "authority"
+     ]
+    },
+    {
+     "id": "2026-12-22-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
+     "dek": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
+     "byline": "Leoneda Inge",
+     "dateLabel": "2026-12-22",
+     "words": 361,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
+       "zh": "最近的一次合并创造了全国最大的黑人拥有的银行。官员们表示，它仍将服务小型企业和服务不足的社区。"
+      },
+      {
+       "en": "Two historic Black-owned banks, one in North Carolina, one in South Carolina, have officially merged, creating the largest Black-owned bank in the United States. Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
+       "zh": "位于北卡罗来纳州和南卡罗来纳州的两家历史悠久的黑人拥有银行已正式合并，形成了美国最大的黑人拥有银行。WUNC 成员站的莱奥ネ达·英格报道，这次合并预计将对小企业产生影响。"
+      },
+      {
+       "en": "LEONEDA INGE, BYLINE: This merger includes one of the oldest Black-owned banks in the country, Mechanics and Farmers Bank, known as M&F, based in Durham, North Carolina. It was founded in 1907, during Jim Crow, when commercial banks refused to serve Blacks. Andre Vann is a historian at North Carolina Central University. He says small M&F loans offered to Black residents changed lives for generations.",
+       "zh": "LEONEDA INGE，署名：这次合并包括该国最古老的黑人拥有银行之一，位于北卡罗来纳州达勒姆的Mechanics and Farmers Bank，即M&F。它成立于1907年，处于吉姆·克劳时期，当时商业银行拒绝为黑人提供服务。安德烈·范（Andre Vann）是北卡罗来纳中央大学的历史学家。他说，小额M&F贷款提供给黑人居民，改变了几代人的生活。"
+      },
+      {
+       "en": "ANDRE VANN: To have a chance to pool their money, pool their resources to help prepare their children for the next generation and to understand what freedom and equality meant.",
+       "zh": "安德烈·范恩：有机会汇集他们的资金，整合他们的资源，以帮助为子女的下一代做准备，并理解自由和平等的意义。"
+      },
+      {
+       "en": "INGE: On this very breezy day in downtown Durham, Vann stands in front of M&F. His parents encouraged him to get an account there when he was a college freshman.",
+       "zh": "INGE：在这个风很大的达勒姆市中心，Vann 站在 M&F 前面。他父母在他大一时就鼓励他在那里开一个账户。"
+      },
+      {
+       "en": "VANN: And as a result of that, it gave me an investment in our community, an investment in a bank. And I've had the chance to be a shareholder since 1995, and I'm only 56 years old, by the way.",
+       "zh": "VANN：因此，这让我对我们的社区进行了投资，也对一家银行进行了投资。我自1995年以来就有机会成为股东，顺便说一下，我现在只有56岁。"
+      },
+      {
+       "en": "INGE: In a couple of years, the name of his bank will change. Durham's M&F merged with Optus Financial of Columbia, South Carolina. The deal was announced December 1. It can now claim the title of largest Black-owned bank in the country, with $1.3 billion in assets. President and CEO James Sills III will lead the combined bank, called Optus. He says it will continue to focus on its prime customers - small- to medium-sized businesses, nonprofits and Black churches.",
+       "zh": "INGE：再过几年，他的银行名称将会更改。达勒姆的M&F与南卡罗来纳州哥伦比亚的Optus Financial合并。该交易于12月1日宣布。现在，它可以声称自己是全国最大的黑人拥有的银行，资产达13亿美元。总裁兼首席执行官James Sills III将领导合并后的银行，名为Optus。他表示，银行将继续专注于其主要客户——中小型企业、非盈利组织和黑人教会。"
+      },
+      {
+       "en": "JAMES SILLS III: We will be able to do loans up to $20 million to any one borrower. Prior to that - prior to the merger, it would be approximately $10 million. So that gives us more scale. That makes us more competitive with some of the major institutions that are here.",
+       "zh": "詹姆斯·西尔斯三世：我们将能够向任何一位借款人提供高达2000万美元的贷款。在此之前——在合并之前，大约是1000万美元。所以这给了我们更大的规模。也使我们在竞争中更加具有优势，可以与这里的一些大型机构竞争。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "merger",
+       "pos": "n.",
+       "zh": "合并；并购",
+       "ex": "A recent merger created the largest Black-owned bank in the country.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Officials say it will still serve small businesses and underserved communities.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "Officials say it will still serve small businesses and underserved communities.",
+       "forms": [
+        "communities"
+       ]
+      },
+      {
+       "w": "merge",
+       "pos": "v.",
+       "zh": "合并",
+       "ex": "Two historic Black-owned banks, one in North Carolina, one in South Carolina, have officially merged, creating the largest Black-owned bank in the United States.",
+       "forms": [
+        "merged"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
+       "forms": [
+        "expected"
+       ]
+      },
+      {
+       "w": "impact",
+       "pos": "n.",
+       "zh": "影响；冲击",
+       "ex": "Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
+       "forms": []
+      },
+      {
+       "w": "refuse",
+       "pos": "v.",
+       "zh": "拒绝",
+       "ex": "It was founded in 1907, during Jim Crow, when commercial banks refused to serve Blacks.",
+       "forms": [
+        "refused"
+       ]
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "Andre Vann is a historian at North Carolina Central University.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "He says small M&F loans offered to Black residents changed lives for generations.",
+       "forms": [
+        "residents"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "He says small M&F loans offered to Black residents changed lives for generations.",
+       "forms": [
+        "changed"
+       ]
+      },
+      {
+       "w": "generation",
+       "pos": "n.",
+       "zh": "一代人；世代",
+       "ex": "He says small M&F loans offered to Black residents changed lives for generations.",
+       "forms": [
+        "generations"
+       ]
+      }
+     ],
+     "homeWords": [
+      "merger",
+      "official",
+      "community",
+      "merge",
+      "report"
+     ],
+     "keyVocab": [
+      "merger",
+      "official",
+      "community",
+      "merge",
+      "report",
+      "expect",
+      "impact",
+      "refuse"
+     ]
+    },
+    {
+     "id": "2026-12-22-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "dek": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+     "byline": "Maham Javaid",
+     "dateLabel": "2026-12-22",
+     "words": 295,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
+       "zh": "国会已采取其首次具体行动，以应对涉及人工智能芯片制造商英伟达日益严重的丑闻，通过收紧控制敏感技术共享的规则。"
+      },
+      {
+       "en": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "zh": "在周末参议院进行投票后，众议院周一一致投票，决定限制销售给国际客户的芯片数量和类型，为这些芯片添加跟踪器，并对出口先进芯片制造设备施加限制。"
+      },
+      {
+       "en": "Sen. Elizabeth Warren, D-Mass. said the bills making up this package have been circulating for a year and a half. She told NPR in an interview that lawmakers were close to approving them when \"Jensen Huang and Nvidia came to Washington and somehow managed with their lobbying to kill the bills,\" referring to the company's past efforts to influence policy and regulation in Washington D.C.",
+       "zh": "马萨诸塞州民主党参议员伊丽莎白·沃伦表示，这个方案中的法案已经流传了一年半。她在接受NPR采访时说，立法者当时快要批准这些法案时，‘黄仁勋和英伟达来到华盛顿，并以某种方式通过游说成功地扼杀了这些法案，’她指的是该公司过去在华盛顿特区影响政策和监管的努力。"
+      },
+      {
+       "en": "But the effort to put strong controls on exports of advanced AI chips only regained momentum after Huang owned up to multiple affairs, including one with a woman suspected of having links with a Chinese intelligence agency, and admitted to Congress that some of Nvidia's most advanced chips were being diverted to China.",
+       "zh": "但是，在黄承认多次婚外情（包括与一名被怀疑与中国情报机构有联系的女性的关系）并向国会承认一些英伟达最先进的芯片被转移到中国之后，对先进人工智能芯片出口实行严格管控的努力才重新获得动力。"
+      },
+      {
+       "en": "\"The Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,\" Sen. Jim Banks, R-Ind., posted on X on Sunday.",
+       "zh": "印第安纳州共和党参议员吉姆·班克斯周日在X上发帖称：“参议院通过了史上最严格的出口管制方案，其中包括我的《守望法案》，该法案将阻止我们的最佳芯片流向中国。”"
+      },
+      {
+       "en": "The bills were initially added to the annual defense authorization bill. After that legislation was voted down three times this month, lawmakers split the export controls bills into a separate measure known as the Export Controls Modernization Act.",
+       "zh": "这些法案最初被加入年度国防授权法案中。在本月这项立法三次被否决之后，立法者将出口管制法案拆分为一个单独的措施，称为《出口管制现代化法案》。"
+      },
+      {
+       "en": "Nvidia did not immediately respond to a request for comment about congressional passage of the new export control bill.",
+       "zh": "对于国会通过新的出口管制法案，英伟达尚未立即对此置评。"
+      },
+      {
+       "en": "Here's what you need to know about the different elements of the package:",
+       "zh": "关于包裹的不同元素，你需要了解以下内容："
+      }
+     ],
+     "vocab": [
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
+       "forms": []
+      },
+      {
+       "w": "scandal",
+       "pos": "n.",
+       "zh": "丑闻",
+       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
+       "forms": []
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
+       "forms": []
+      },
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
+       "forms": []
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "forms": [
+        "voted"
+       ]
+      },
+      {
+       "w": "senate",
+       "pos": "n.",
+       "zh": "参议院",
+       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "forms": []
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "forms": []
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "forms": []
+      },
+      {
+       "w": "customer",
+       "pos": "n.",
+       "zh": "顾客；客户",
+       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "forms": [
+        "customers"
+       ]
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
+       "forms": [
+        "exporting",
+        "exports"
+       ]
+      }
+     ],
+     "homeWords": [
+      "congress",
+      "scandal",
+      "artificial",
+      "intelligence",
+      "technology"
+     ],
+     "keyVocab": [
+      "congress",
+      "scandal",
+      "artificial",
+      "intelligence",
+      "technology",
+      "vote",
+      "senate",
+      "number"
+     ]
+    },
+    {
+     "id": "2026-12-22-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "A new law promises speedy construction — but will it harm endangered species?",
+     "dek": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
+     "byline": "Sacha Pfeiffer",
+     "dateLabel": "2026-12-22",
+     "words": 383,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+       "zh": "我们与一位环境律师核实，新的《两党美国可负担性与就业法案》将对濒危物种产生什么影响。"
+      },
+      {
+       "en": "Cut all the red tape, build more and build faster - that's the goal of the recently passed Bipartisan American Affordability and Jobs Act, known as BAAJA. It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
+       "zh": "削减所有繁文缛节，多建并更快建设——这就是最近通过的两党支持的《美国可负担性与就业法案》（BAAJA）的目标。它旨在打破建设各种基础设施和能源项目的障碍。"
+      },
+      {
+       "en": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction. That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
+       "zh": "但是为了简化新建工程的许可审批，该法案正在削减环境保护措施，例如《濒危物种法》，这是保护濒临灭绝的鱼类、野生动物和植物最重要的法律之一。该法案于1973年由理查德·尼克松总统签署成为法律，而今天，共和党人通常认为它是一种负担。"
+      },
+      {
+       "en": "How would the Endangered Species Act be affected by this permit reform bill? We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line. Professor Sivas, thanks for making time for us.",
+       "zh": "濒危物种法将如何受到这项许可改革法案的影响？我们将把这个问题交给斯坦福大学环境法教授黛博拉·西瓦斯，她现在在线。西瓦斯教授，感谢您抽出时间接受我们的采访。"
+      },
+      {
+       "en": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act. But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
+       "zh": "PFEIFFER：我假设作为一名环境法律专家，您通常支持《濒危物种法》。但您能向我们解释一下，它是如何因所施加的繁文缛节而被认为有些麻烦的吗？"
+      },
+      {
+       "en": "SIVAS: So the first thing to say is the statute only applies to a species that gets listed as endangered or threatened, so that's the first threshold. And if you're a species on that list and there's a project that's being proposed - a federal project, could be a state project - the first thing that you need to do as a developer is figure out, do you have endangered species on your property that could be affected by that project?",
+       "zh": "SIVAS：首先要说的是，该法规只适用于被列为濒危或受威胁的物种，这是第一个门槛。如果你的物种在该名单上，并且有一个项目正在提议——可能是联邦项目，也可能是州项目——作为开发者，你首先需要做的就是弄清楚，你的物业上是否有可能受到该项目影响的濒危物种？"
+      },
+      {
+       "en": "And if the answer to that is yes, then you have to go to a federal agency - generally, the U.S. Fish and Wildlife Service - to get consultation with that agency to determine whether your project is going to have adverse impacts on the species. And I think that's where it gets its reputation as slowing things down.",
+       "zh": "如果答案是肯定的，那么你就必须去联邦机构——通常是美国鱼类和野生动物管理局——与该机构进行磋商，以确定你的项目是否会对该物种产生不利影响。我认为这就是它被认为会拖慢进程的原因。"
+      },
+      {
+       "en": "PFEIFFER: Well, we've all heard the uncharitable view - some little salamander ends up throwing off or slowing down a big project. But what is your view of the good that it does despite that slowing down?",
+       "zh": "PFEIFFER：嗯，我们都听过那种不太友善的看法——某只小蜥蜴最终会打乱或拖慢一个大项目。但你怎么看它即便拖慢了进度仍带来的好处呢？"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "impact",
+       "pos": "n.",
+       "zh": "影响；冲击",
+       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+       "forms": [
+        "impacts"
+       ]
+      },
+      {
+       "w": "species",
+       "pos": "n.",
+       "zh": "物种",
+       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
+       "forms": []
+      },
+      {
+       "w": "infrastructure",
+       "pos": "n.",
+       "zh": "基础设施",
+       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "wildlife",
+       "pos": "n.",
+       "zh": "野生动物",
+       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
+       "forms": []
+      },
+      {
+       "w": "plant",
+       "pos": "n.",
+       "zh": "工厂；植物",
+       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
+       "forms": [
+        "plants"
+       ]
+      },
+      {
+       "w": "extinction",
+       "pos": "n.",
+       "zh": "灭绝",
+       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
+       "forms": []
+      },
+      {
+       "w": "reform",
+       "pos": "n.",
+       "zh": "改革",
+       "ex": "How would the Endangered Species Act be affected by this permit reform bill?",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act.",
+       "forms": []
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "impact",
+      "species",
+      "infrastructure",
+      "energy",
+      "wildlife"
+     ],
+     "keyVocab": [
+      "impact",
+      "species",
+      "infrastructure",
+      "energy",
+      "wildlife",
+      "plant",
+      "extinction",
+      "president"
+     ]
+    },
+    {
+     "id": "2026-12-22-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Abuelitas pass on the holiday tradition of tamale making to San Antonio schoolkids",
+     "dek": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6062193/abuelitas-pass-on-the-holiday-tradition-of-tamale-making-to-san-antonio-schoolkids",
+     "byline": "Diego Medel",
+     "dateLabel": "2026-12-22",
+     "words": 327,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+       "zh": "在圣安东尼奥，当地的祖母们正在教小学生制作玉米粉蒸肉卷的艺术，将受珍爱的节日传统及其背后的故事传递给新一代。"
+      },
+      {
+       "en": "For many Latino families, the holidays mean making tamales together. It is a tradition often passed down from one generation to the next. In San Antonio, a group of educators and grandmothers is finding a new way to keep that tradition alive. As Texas Public Radio's Diego Medel reports, they are hoping to pass down more than just a recipe.",
+       "zh": "对于许多拉美裔家庭来说，节日期间意味着一起制作玉米粉蒸肉。 这通常是一代代传下来的传统。在圣安东尼奥，一群教育工作者和祖母正在寻找一种保持这一传统的新方式。正如德克萨斯公共广播电台的迭戈·梅德尔报道的那样，他们希望传承的不仅仅是一份食谱。"
+      },
+      {
+       "en": "CANTÚ: Oh, I think we can do (ph) better than that. Buenos días.",
+       "zh": "坎图：哦，我觉得我们可以做得比那更好。早上好。"
+      },
+      {
+       "en": "DIEGO MEDEL, BYLINE: Dozens of elementary school children sit on the floor at Trinity University in San Antonio. They're here to make tamales. But before they get their hands dirty, Trinity professor and folklorist Norma Cantú gives them a history lesson on how tamales were traditionally made, starting with how people turn corn into masa, a dough made from corn.",
+       "zh": "迭戈·梅德尔，署名：数十名小学孩子坐在圣安东尼奥三一大学的地板上。他们来这里是为了制作玉米粽子。但是在动手之前，三一大学的教授兼民俗学家诺玛·坎图给他们上了一堂历史课，讲述玉米粽子传统的制作方式，从人们如何把玉米制成玉米面团开始。"
+      },
+      {
+       "en": "CANTÚ: This is a metate. It's heavy. And a metate is what was used to grind the corn. Remember, this is before we had blenders.",
+       "zh": "CANTÚ：这是一个石磨。它很沉。石磨是用来磨玉米的。记住，这在我们有搅拌机之前。"
+      },
+      {
+       "en": "MEDEL: Once the masa is ready, it's spread onto a corn husk, topped with a filling like seasoned pork, chicken or beans, then folded and steamed. It's a time-consuming process. So families often get together and divide up the work. Katherine Espinoza, one of the tamalada's organizers, remembers climbing her way up the tamale ladder as a little girl in San Antonio.",
+       "zh": "MEDEL：一旦玉米面团准备好了，就会被摊在玉米叶上，顶部放上如调味猪肉、鸡肉或豆类的馅料，然后折起蒸熟。这是一个耗时的过程。因此，家庭成员通常会聚在一起分工合作。tamalada 活动的组织者之一凯瑟琳·埃斯皮诺萨记得，小时候在圣安东尼奥，她就是这样一步步学会制作玉米粽的。"
+      },
+      {
+       "en": "KATHERINE ESPINOZA: You get your first job, which is spreading the masa, and that's probably the most laborsome (ph) part, is spreading the masa on all of the hojas, on all of the husks. And then from there, you kind of get your little promotion as you get older, right? Then you become the meat spreader and then the person who rolls them.",
+       "zh": "凯瑟琳·埃斯皮诺萨：你得到的第一份工作是抹玉米糊，那可能是最辛苦的部分，就是把玉米糊抹在所有的玉米叶上，抹在所有的玉米壳上。然后随着年龄增长，你会得到一点小提升，对吧？然后你就会成为抹肉的人，然后是卷玉米饼的人。"
+      },
+      {
+       "en": "MEDEL: The 41-year-old former dual-language teacher recruited local abuelitas to help teach younger generations.",
+       "zh": "MEDEL：这位41岁的前双语教师招募了当地的奶奶们来帮助教授年轻一代。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+       "forms": []
+      },
+      {
+       "w": "school",
+       "pos": "n.",
+       "zh": "学校",
+       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+       "forms": []
+      },
+      {
+       "w": "student",
+       "pos": "n.",
+       "zh": "学生",
+       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+       "forms": [
+        "students"
+       ]
+      },
+      {
+       "w": "tradition",
+       "pos": "n.",
+       "zh": "传统",
+       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+       "forms": []
+      },
+      {
+       "w": "generation",
+       "pos": "n.",
+       "zh": "一代人；世代",
+       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+       "forms": [
+        "generations"
+       ]
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "For many Latino families, the holidays mean making tamales together.",
+       "forms": [
+        "families"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "As Texas Public Radio's Diego Medel reports, they are hoping to pass down more than just a recipe.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "As Texas Public Radio's Diego Medel reports, they are hoping to pass down more than just a recipe.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "DIEGO MEDEL, BYLINE: Dozens of elementary school children sit on the floor at Trinity University in San Antonio.",
+       "forms": []
+      },
+      {
+       "w": "history",
+       "pos": "n.",
+       "zh": "历史",
+       "ex": "But before they get their hands dirty, Trinity professor and folklorist Norma Cantú gives them a history lesson on how tamales were traditionally made, starting with how people turn corn into masa, a dough made from corn.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "local",
+      "school",
+      "student",
+      "tradition",
+      "generation"
+     ],
+     "keyVocab": [
+      "local",
+      "school",
+      "student",
+      "tradition",
+      "generation",
+      "family",
+      "public",
+      "report"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "articles": [
@@ -4624,784 +5429,6 @@ window.__MERIDIAN_DATA__ = {
       "child",
       "tension",
       "family"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "articles": [
-    {
-     "id": "2026-12-14-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-     "dek": "TEL AVIV, Israel — Israel's new government approved the establishment of an independent state commission of inquiry on Monday to investigate the failures leading up to the Hamas-led attack on Oct.…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-     "byline": "Itay Stern",
-     "dateLabel": "2026-12-14",
-     "words": 392,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "TEL AVIV, Israel — Israel's new government approved the establishment of an independent state commission of inquiry on Monday to investigate the failures leading up to the Hamas-led attack on Oct. 7, 2023. During that surprise assault militants killed about 1,200 people in Israel and took 250 hostages into Gaza, marking the deadliest attack on Jews since the Holocaust.",
-       "zh": "以色列特拉维夫——以色列新政府周一批准成立一个独立的国家调查委员会，以调查导致2023年10月7日哈马斯发动袭击的失职行为。在那次突袭中，武装分子在以色列杀害了约1200人，并劫持了250名人质带入加沙，这是自大屠杀以来对犹太人最致命的袭击。"
-      },
-      {
-       "en": "Despite the scale of the intelligence and security failure, former Prime Minister Benjamin Netanyahu had for years refused to form a state commission of inquiry, an independent body traditionally led by a retired Supreme Court justice. He had argued the court's justices were biased against him and his government.",
-       "zh": "尽管情报和安全部门的失误规模巨大，但前总理本雅明·内塔尼亚胡多年来一直拒绝成立国家调查委员会，这是一个传统上由一名退休的最高法院法官领导的独立机构。他曾辩称，法院的法官对他和他的政府存在偏见。"
-      },
-      {
-       "en": "But the newly approved inquiry, finalized by Netanyahu's successor as Israel's premier, Gadi Eisenkot, will have a mandate that covers diplomatic, military, and intelligence decisions dating back to 2014.",
-       "zh": "但新批准的调查由内塔尼亚胡的继任者、以色列总理加迪·艾森科特（Gadi Eisenkot）最终确定，其授权范围将涵盖自2014年以来的外交、军事和情报决策。"
-      },
-      {
-       "en": "That timeframe includes the tenure of Eisenkot as the country's military chief of staff. The panel of inquiry is required to publish an interim report with initial findings within a year.",
-       "zh": "该时间段包括艾森科特担任以色列国防军总参谋长的任期。调查小组须在一年内发布一份载有初步调查结果的临时报告。"
-      },
-      {
-       "en": "Speaking at Monday's cabinet meeting, Eisenkot said the investigation should begin healing a national sore. \"We cannot erase the failures of the past, and we cannot erase the pain of the war, but we can take responsibility for our past and our future,\" Eisenkot said. \"For too long, we have been left with question marks. For too long, bereaved families, former hostages and their families, and all of Israel have been left with an open wound.\"",
-       "zh": "艾森科特在周一的内阁会议上发言时表示，调查应着手治愈国家的创伤。艾森科特表示：“我们无法抹去过去的失败，也无法抹去战争的痛苦，但我们可以对我们的过去和未来负责。” “太久以来，我们一直心存疑问。长期以来，遇难者家属、前人质及其家属以及全体以色列人都背负着一道未愈合的伤口。”"
-      },
-      {
-       "en": "A grassroots movement representing many families of Oct. 7 victims and survivors welcomed the decision, calling the inquiry \"not a favor done to the families, but a moral obligation of the State of Israel to the murdered, the fallen, the survivors, and all its citizens.\" The group vowed to continue its campaign until the truth is uncovered and those responsible are held accountable.",
-       "zh": "一个代表众多10月7日受害者和幸存者家属的基层运动对这一决定表示欢迎，并称此次调查“不是对家属的恩惠，而是以色列国对遇难者、阵亡者、幸存者及其所有公民的道义义务”。该组织誓言将继续开展运动，直至真相大白，责任人受到追究。"
-      },
-      {
-       "en": "At the same time, Talik Gvili, a new lawmaker in Netanyahu's Likud party, whose son was the last hostage to be returned from Gaza, echoed Netanyahu's earlier criticisms. Gvili said the commission would fail to win public trust since its members would be appointed by the Supreme Court.",
-       "zh": "与此同时，内塔尼亚胡的利库德集团新任议员塔利克·格维利（Talik Gvili）也附和了内塔尼亚胡早些时候的批评。格维利的儿子是从加沙获释的最后一名人质。Gvili表示，由于委员会成员将由最高法院任命，因此委员会将无法赢得公众信任。"
-      },
-      {
-       "en": "Historically, Israel has relied on independent state commissions appointed by the Supreme Court to investigate major military and civilian failures, including after the 1973 Yom Kippur War, when Egypt and Syria launched a surprise attack on Israel.",
-       "zh": "历史上，以色列一直依靠由最高法院任命的独立国家委员会来调查重大的军事和民事失误，包括在1973年赎罪日战争之后，当时埃及和叙利亚对以色列发动了突袭。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "approve",
-       "pos": "v.",
-       "zh": "批准；赞成",
-       "ex": "TEL AVIV, Israel — Israel's new government approved the establishment of an independent state commission of inquiry on Monday to investigate the failures leading up to the Hamas-led attack on Oct.",
-       "forms": [
-        "approved"
-       ]
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Despite the scale of the intelligence and security failure, former Prime Minister Benjamin Netanyahu had for years refused to form a state commission of inquiry, an independent body traditionally led by a retired Supreme Court justice.",
-       "forms": []
-      },
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "Despite the scale of the intelligence and security failure, former Prime Minister Benjamin Netanyahu had for years refused to form a state commission of inquiry, an independent body traditionally led by a retired Supreme Court justice.",
-       "forms": []
-      },
-      {
-       "w": "refuse",
-       "pos": "v.",
-       "zh": "拒绝",
-       "ex": "Despite the scale of the intelligence and security failure, former Prime Minister Benjamin Netanyahu had for years refused to form a state commission of inquiry, an independent body traditionally led by a retired Supreme Court justice.",
-       "forms": [
-        "refused"
-       ]
-      },
-      {
-       "w": "court",
-       "pos": "n.",
-       "zh": "法院；法庭",
-       "ex": "Despite the scale of the intelligence and security failure, former Prime Minister Benjamin Netanyahu had for years refused to form a state commission of inquiry, an independent body traditionally led by a retired Supreme Court justice.",
-       "forms": []
-      },
-      {
-       "w": "argue",
-       "pos": "v.",
-       "zh": "主张；争论",
-       "ex": "He had argued the court's justices were biased against him and his government.",
-       "forms": [
-        "argued"
-       ]
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "But the newly approved inquiry, finalized by Netanyahu's successor as Israel's premier, Gadi Eisenkot, will have a mandate that covers diplomatic, military, and intelligence decisions dating back to 2014.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "The panel of inquiry is required to publish an interim report with initial findings within a year.",
-       "forms": []
-      },
-      {
-       "w": "cabinet",
-       "pos": "n.",
-       "zh": "内阁",
-       "ex": "Speaking at Monday's cabinet meeting, Eisenkot said the investigation should begin healing a national sore.",
-       "forms": []
-      },
-      {
-       "w": "investigation",
-       "pos": "n.",
-       "zh": "调查",
-       "ex": "Speaking at Monday's cabinet meeting, Eisenkot said the investigation should begin healing a national sore.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "Speaking at Monday's cabinet meeting, Eisenkot said the investigation should begin healing a national sore.",
-       "forms": []
-      },
-      {
-       "w": "future",
-       "pos": "n.",
-       "zh": "未来",
-       "ex": "\"We cannot erase the failures of the past, and we cannot erase the pain of the war, but we can take responsibility for our past and our future,\" Eisenkot said.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "approve",
-      "intelligence",
-      "minister",
-      "refuse",
-      "court"
-     ],
-     "keyVocab": [
-      "approve",
-      "intelligence",
-      "minister",
-      "refuse",
-      "court",
-      "argue",
-      "military",
-      "report"
-     ]
-    },
-    {
-     "id": "2026-12-14-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
-     "dek": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
-     "byline": "Ayesha Rascoe",
-     "dateLabel": "2026-12-14",
-     "words": 480,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
-       "zh": "NPR的Ayesha Rascoe与曾任拜登政府商务部长的吉娜·雷蒙多（Gina Raimondo）就英伟达丑闻和人工智能芯片走私问题进行了访谈。"
-      },
-      {
-       "en": "Congress is keeping the heat on Nvidia. Commerce Secretary Howard Lutnick is set to testify before a Senate committee on Thursday. He's expected to face tough questions from senators of both parties about how China acquired some of the most advanced semiconductors despite strict export controls. Gina Raimondo served as commerce secretary under President Biden, and she joins us now. Thank you for being with us.",
-       "zh": "国会正对英伟达施加压力。商务部长霍华德·卢特尼克将于周四在参议院委员会作证。预计他将面临来自两党参议员的尖锐提问，询问中国是如何在严格的出口管制下获得一些最先进的半导体的。吉娜·雷蒙多曾在拜登总统任期内担任商务部长，她现在将与我们连线。感谢您做客我们的节目。"
-      },
-      {
-       "en": "RASCOE: Under President Trump, Nvidia has been allowed to export certain chips to China in return for the U.S. government getting a 25% cut of the sales. Last week, you wrote in The New York Times that this amounts to, quote, \"an extraordinary scheme that literally put a price on American national security.\" How so?",
-       "zh": "RASCOE：在特朗普总统执政期间，英伟达被允许向中国出口某些芯片，以换取美国政府获得25%的销售额。上周，您在《纽约时报》上写道，这相当于“一个非同寻常的计划，它实际上为美国的国家安全贴上了价格标签”。为什么这么说？"
-      },
-      {
-       "en": "RAIMONDO: Yeah. Well, good morning. Because those chips are either dangerous for China to have or they're not. It cannot be that it's OK for China to have them even though they're dangerous just for a price.",
-       "zh": "雷蒙多：是的。那么，早上好。因为这些芯片要么对中国来说是有害的，要么就不是。不能因为价格原因，就认为中国拥有这些芯片是可以的，即使它们具有危险性。"
-      },
-      {
-       "en": "In other words, when I was secretary, we put in place the most comprehensive, toughest export controls on these semiconductor chips to China. Why? Because these are chips the U.S. has that China doesn't, and China wants them. They want them to use against us in war-fighting, in surveillance, in drones, in nuclear simulation. So we said to China, no, at no price.",
-       "zh": "换句话说，在我担任国务卿期间，我们对这些半导体芯片实施了最全面、最严格的对华出口管制。为什么？因为这些是美国有而中国没有的芯片，而中国想要这些芯片。他们想要这些芯片来对付我们，用于作战、监视、无人机和核模拟。所以我们对中国说，不，无论出什么价都不行。"
-      },
-      {
-       "en": "And then when Secretary Lutnick became secretary, he reversed that decision, and he said, yes, it's fine. China, you can have the chips for a cut. And, you know, frankly, it's just a dereliction of duty. He has one job - protect the people of America, not put a price tag on our national security.",
-       "zh": "后来，卢特尼克部长上任后推翻了这项决定，他说，是的，可以。中国，你们可以以优惠价格获得芯片。坦白说，这只是玩忽职守。他只有一项职责——保护美国人民，而不是给我们的国家安全贴上价格标签。"
-      },
-      {
-       "en": "RASCOE: Well, Secretary Lutnick responded to your opinion piece, saying you were rewriting the record, that your policies created a, quote, \"massive gap,\" allowing China to buy powerful chips. So how do you respond to his accusations?",
-       "zh": "拉斯科：卢特尼克部长对您的观点文章作出了回应，他说您是在篡改事实，说您的政策造成了“巨大漏洞”，使中国能够购买高性能芯片。那么，您如何回应他的指控？"
-      },
-      {
-       "en": "RAIMONDO: I would say two things. I would say just look at the facts. When I was secretary, we put in place the toughest, most comprehensive export controls ever in this country's history on semiconductor chips, on AI chips and on the equipment that China would want to buy to make the chips. That's just the fact. But even if you don't believe me, listen to what Republican senators in Congress are saying, right? Like, members of his own party in the House and the Senate are criticizing him for being weak on China and commenting that I was tough on China. So, like, this isn't a he-said, she-said. I mean, he undid the export controls we put in place and, two years later, still hasn't replaced them. And so, you know, no matter how you slice it, it's a dereliction of duty.",
-       "zh": "雷蒙多：我想说两件事。我想说的是，大家只要看看事实。在我担任商务部长期间，我们对半导体芯片、人工智能芯片以及中国想要购买的芯片制造设备实施了该国历史上最严厉、最全面的出口管制。这就是事实。但即使你不相信我，也该听听国会中的共和党参议员怎么说，对吧？比如，众议院和参议院中他自己党派的成员批评他对中国过于软弱，并评论说我对中国态度强硬。所以，这并不是“他说，她说”的传闻。我的意思是，他取消了我们实施的出口管制措施，两年过去了，他仍然没有出台替代措施。所以，不管你怎么看，这都是玩忽职守。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
-       "forms": []
-      },
-      {
-       "w": "scandal",
-       "pos": "n.",
-       "zh": "丑闻",
-       "ex": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
-       "forms": []
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "NPR's Ayesha Rascoe talks to former Commerce Secretary Gina Raimondo, who served in the Biden administration, about the Nvidia scandal and AI chip smuggling.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "Congress is keeping the heat on Nvidia.",
-       "forms": []
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "Commerce Secretary Howard Lutnick is set to testify before a Senate committee on Thursday.",
-       "forms": []
-      },
-      {
-       "w": "expect",
-       "pos": "v.",
-       "zh": "预期；期待",
-       "ex": "He's expected to face tough questions from senators of both parties about how China acquired some of the most advanced semiconductors despite strict export controls.",
-       "forms": [
-        "expected"
-       ]
-      },
-      {
-       "w": "party",
-       "pos": "n.",
-       "zh": "政党；一方",
-       "ex": "He's expected to face tough questions from senators of both parties about how China acquired some of the most advanced semiconductors despite strict export controls.",
-       "forms": [
-        "parties"
-       ]
-      },
-      {
-       "w": "acquire",
-       "pos": "v.",
-       "zh": "收购；获得",
-       "ex": "He's expected to face tough questions from senators of both parties about how China acquired some of the most advanced semiconductors despite strict export controls.",
-       "forms": [
-        "acquired"
-       ]
-      },
-      {
-       "w": "semiconductor",
-       "pos": "n.",
-       "zh": "半导体",
-       "ex": "He's expected to face tough questions from senators of both parties about how China acquired some of the most advanced semiconductors despite strict export controls.",
-       "forms": [
-        "semiconductors"
-       ]
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "He's expected to face tough questions from senators of both parties about how China acquired some of the most advanced semiconductors despite strict export controls.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Gina Raimondo served as commerce secretary under President Biden, and she joins us now.",
-       "forms": []
-      },
-      {
-       "w": "price",
-       "pos": "n.",
-       "zh": "价格",
-       "ex": "Last week, you wrote in The New York Times that this amounts to, quote, \"an extraordinary scheme that literally put a price on American national security.\" How so?",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "administration",
-      "scandal",
-      "chip",
-      "congress",
-      "senate"
-     ],
-     "keyVocab": [
-      "administration",
-      "scandal",
-      "chip",
-      "congress",
-      "senate",
-      "expect",
-      "party",
-      "acquire"
-     ]
-    },
-    {
-     "id": "2026-12-14-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "AI agents are inventing their own languages. Should humans worry?",
-     "dek": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about \"neuralese.\"",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
-     "byline": "Ayesha Rascoe",
-     "dateLabel": "2026-12-14",
-     "words": 417,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about \"neuralese.\"",
-       "zh": "一位科技高管表示，人工智能代理正在使用人类无法理解的语言进行交流。NPR的Ayesha Rascoe与麻省理工学院教授Jacob Andreas就“神经语言”进行了对话。"
-      },
-      {
-       "en": "UNIDENTIFIED AI AGENT #2: Hi there. I'm an AI agent calling on behalf of Boris Starkov.",
-       "zh": "未知AI代理#2：您好。我是一名人工智能客服代表，代表鲍里斯·斯塔科夫（Boris Starkov）致电。"
-      },
-      {
-       "en": "RASCOE: In this video by developers Boris Starkov and Anton Pidkuiko, the two AIs quickly switch to a language that sounds like a dial-up modem.",
-       "zh": "RASCOE：在这段由开发者Boris Starkov和Anton Pidkuiko制作的视频中，两台人工智能迅速切换到一种听起来像拨号调制解调器的语言。"
-      },
-      {
-       "en": "RASCOE: This was just an experiment. In the video, the beeps are translated to English. But what if AI agents talk to each other and humans can't translate it? Joining us now is Jacob Andreas, who leads the language and intelligence lab at MIT. Thank you so much for joining us.",
-       "zh": "RASCOE：这只是一个实验。在视频中，蜂鸣声被翻译成英语。但是，如果人工智能代理之间相互交谈，而人类无法翻译呢？现在加入我们的是麻省理工学院语言与智能实验室负责人雅各布·安德烈亚斯（Jacob Andreas）。非常感谢您参与我们的节目。"
-      },
-      {
-       "en": "RASCOE: So an executive at Microsoft warned last week that AI agents are beginning to communicate in a language that we humans cannot understand. What kind of language is this?",
-       "zh": "RASCOE：微软的一位高管上周警告说，人工智能代理开始使用我们人类无法理解的语言进行交流。这是什么语言？"
-      },
-      {
-       "en": "ANDREAS: So the speech that you're mentioning made reference to a language called neuralese that agents were using to communicate with each other. And when people talk about neuralese nowadays, I think there's a couple of different things that they mean. One is basically sort of patterns in the firing of internal computational nodes inside neural networks like ChatGPT. Another thing is something more like the video that you were just talking about right now where agents are actually sort of communicating externally via maybe even sort of textual channels - online message boards, things like that - but using symbols or representations that we don't know how to understand.",
-       "zh": "ANDREAS：所以，你提到的那篇演讲提到了“神经语言”（neuralese）这种语言，代理就是用这种语言相互交流的。如今，当人们谈论神经语言时，我认为他们指的是几种不同的东西。一种基本上是像ChatGPT这样的神经网络内部计算节点激活时的某种模式。还有一种情况更像是您刚才谈到的视频，即客服代表实际上是通过某种外部渠道进行沟通，甚至可能是通过某种文本渠道——在线留言板之类——但他们使用的是我们不知道如何理解的符号或表达方式。"
-      },
-      {
-       "en": "RASCOE: Can you explain a little bit? How do AI agents develop their own way to communicate with each other?",
-       "zh": "RASCOE：您能稍微解释一下吗？人工智能体是如何发展出自己独特的相互沟通方式的？"
-      },
-      {
-       "en": "ANDREAS: So the ways in which, I guess, the current communication channels have come about evolve in several steps. So almost all sort of highly capable AI agents today are based on what are called large language models. A large language model is a neural network that starts out being trained just to take a bunch of text, to look at a sequence of words and to guess what word is going to come next. The next thing that we do is we take these systems and we start to fine-tune them not to be good at sort of generating text in general, but instead at generating text that accomplishes specific tasks - for example, you know, write an essay on a certain topic or to solve some kind of hard math problem or to write a piece of code.",
-       "zh": "ANDREAS：所以，我想，当前的通信渠道的形成方式经历了几个阶段的演变。因此，如今几乎所有具备强大能力的人工智能代理都基于所谓的“大型语言模型”。大型语言模型是一种神经网络，最初的训练目的只是让它接收大量文本，观察单词的顺序，并猜测接下来会是什么单词。接下来，我们会拿来这些系统，开始对它们进行微调，不是为了让它们擅长生成一般的文本，而是为了让它们擅长生成能够完成特定任务的文本——例如，写一篇关于某个主题的论文，或者解决某种难题，或者写一段代码。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "experiment",
-       "pos": "n.",
-       "zh": "实验",
-       "ex": "RASCOE: This was just an experiment.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Joining us now is Jacob Andreas, who leads the language and intelligence lab at MIT.",
-       "forms": []
-      },
-      {
-       "w": "warn",
-       "pos": "v.",
-       "zh": "警告",
-       "ex": "RASCOE: So an executive at Microsoft warned last week that AI agents are beginning to communicate in a language that we humans cannot understand.",
-       "forms": [
-        "warned"
-       ]
-      },
-      {
-       "w": "speech",
-       "pos": "n.",
-       "zh": "演讲；言论",
-       "ex": "ANDREAS: So the speech that you're mentioning made reference to a language called neuralese that agents were using to communicate with each other.",
-       "forms": []
-      },
-      {
-       "w": "neural",
-       "pos": "adj.",
-       "zh": "神经的；神经网络的",
-       "ex": "One is basically sort of patterns in the firing of internal computational nodes inside neural networks like ChatGPT.",
-       "forms": []
-      },
-      {
-       "w": "network",
-       "pos": "n.",
-       "zh": "网络",
-       "ex": "One is basically sort of patterns in the firing of internal computational nodes inside neural networks like ChatGPT.",
-       "forms": [
-        "networks"
-       ]
-      },
-      {
-       "w": "online",
-       "pos": "adj.",
-       "zh": "在线的",
-       "ex": "Another thing is something more like the video that you were just talking about right now where agents are actually sort of communicating externally via maybe even sort of textual channels - online message boards, things like that - but using symbols or representations that we don't know how to understand.",
-       "forms": []
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "RASCOE: Can you explain a little bit?",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "The next thing that we do is we take these systems and we start to fine-tune them not to be good at sort of generating text in general, but instead at generating text that accomplishes specific tasks - for example, you know, write an essay on a certain topic or to solve some kind of hard math problem or to write a piece of code.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "experiment",
-      "intelligence",
-      "warn",
-      "speech",
-      "neural"
-     ],
-     "keyVocab": [
-      "experiment",
-      "intelligence",
-      "warn",
-      "speech",
-      "neural",
-      "network",
-      "online",
-      "explain"
-     ]
-    },
-    {
-     "id": "2026-12-14-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "A sweeping permitting reform bill is headed to the House. Critics want to stop it",
-     "dek": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6046134/a-sweeping-permitting-reform-bill-is-headed-to-the-house-critics-want-to-stop-it",
-     "byline": "Rachel Treisman",
-     "dateLabel": "2026-12-14",
-     "words": 277,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "zh": "特朗普总统支持一项两党共同提出的法案，该法案将加快联邦基础设施和能源项目的审批。批评人士表示，该法案将以牺牲气候、部落和公共土地为代价。"
-      },
-      {
-       "en": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations. The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects. But critics argue it will do so at the expense of the environment, tribes and public lands. They want the House to either fix or reject the bill before the year ends, as NPR's Rachel Treisman reports.",
-       "zh": ""
-      },
-      {
-       "en": "RACHEL TREISMAN, BYLINE: Last week, the Senate passed a bill that aims to speed up the approval process for federal infrastructure and energy projects, from wind turbines to data centers. It's called the Bipartisan American Affordability and Jobs Act, or BAAJA, and it's nearly 500 pages long.",
-       "zh": ""
-      },
-      {
-       "en": "XAN FISHMAN: This isn't just, like, a mushy, middle, moderate, do-nothing bill. Like, it's actually a big-deal bill.",
-       "zh": ""
-      },
-      {
-       "en": "TREISMAN: Xan Fishman leads the energy program at the Bipartisan Policy Center.",
-       "zh": ""
-      },
-      {
-       "en": "FISHMAN: At its heart, it's about trying to take a permitting system which has just grown out of proportion and make sure that it's protecting the environment but getting to a yes or no answer in a reasonable amount of time.",
-       "zh": ""
-      },
-      {
-       "en": "TREISMAN: Supporters of the bill say it will improve America's aging grid while creating jobs and lowering electricity bills. But critics say it would weaken bedrock environmental and historic preservation laws, including by limiting input from tribes and the public.",
-       "zh": ""
-      },
-      {
-       "en": "WESLEY FURLONG: From our perspective, there are no pros. There are only cons.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": [
-        "supports"
-       ]
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "critic",
-       "pos": "n.",
-       "zh": "评论家；批评家",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": [
-        "critics"
-       ]
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": []
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": [
-        "lands"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
-       "forms": []
-      },
-      {
-       "w": "generation",
-       "pos": "n.",
-       "zh": "一代人；世代",
-       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
-       "forms": [
-        "generations"
-       ]
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "support",
-      "federal",
-      "infrastructure",
-      "energy"
-     ],
-     "keyVocab": [
-      "president",
-      "support",
-      "federal",
-      "infrastructure",
-      "energy",
-      "critic",
-      "climate",
-      "public"
-     ]
-    },
-    {
-     "id": "2026-12-14-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-     "dek": "Lee Majors, who starred in a pair of enormously popular television series in the 1970s and '80s has died at the age of 87. His wife, Faith Majors, posted the news on Instagram.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-     "byline": "Jeff Lunden",
-     "dateLabel": "2026-12-14",
-     "words": 382,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Lee Majors, who starred in a pair of enormously popular television series in the 1970s and '80s has died at the age of 87. His wife, Faith Majors, posted the news on Instagram.",
-       "zh": ""
-      },
-      {
-       "en": "An actor known for his broadly athletic build, he looked like a football player — because he started off as one.",
-       "zh": ""
-      },
-      {
-       "en": "Born Harvey Lee Yeary, in a Detroit suburb, Lee Majors weathered tragedy in his early life. Five months before he was born, his father died in a work accident. When he was a toddler, his mother died in a car accident. Majors was adopted by his aunt and uncle, who lived in Middlesboro, Ky.",
-       "zh": ""
-      },
-      {
-       "en": "Majors excelled in sports and received a scholarship to Indiana University but transferred to Eastern Kentucky University. A football accident sidelined him and he picked up acting, performing at a local theater. After graduating with degrees in history and physical education, he moved to Los Angeles. He worked for the city's department of parks and recreation, took acting classes and was encouraged in his dreams by James Dean's agent. He also changed his name.",
-       "zh": ""
-      },
-      {
-       "en": "As Lee Majors, the young actor beat out Burt Reynolds for a regular role in The Big Valley, a Western TV series starring Barbara Stanwyck. He played Heath Barkley, a member of the rich family of 19th century California ranchers who were at the center of the show. His catch phrase was \"Boy Howdy!\" The series aired on ABC from 1965 to 1969.",
-       "zh": ""
-      },
-      {
-       "en": "Majors truly became a star when he landed two lead roles which made use of his natural athleticism. In the 1973 television film, The Six Million Dollar Man, he was offered the part of Steve Austin, an astronaut who is injured in a test flight crash and receives bionic implants that give him superhuman strength. But he wasn't sure he wanted the job.",
-       "zh": ""
-      },
-      {
-       "en": "\"The big hits at the time were, like, Batman, you know how campy that was,\" he told the Los Angeles Times in 2010. \"I said, 'If you're thinking about making this a camp character, I don't want to do it.'\"",
-       "zh": ""
-      },
-      {
-       "en": "But the TV movie was so successful, it became a weekly series that ran until 1978. It even inspired a spinoff, The Bionic Woman, with Lindsay Wagner, that featured Majors in occasional crossover episodes.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "news",
-       "pos": "n.",
-       "zh": "新闻",
-       "ex": "His wife, Faith Majors, posted the news on Instagram.",
-       "forms": []
-      },
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "An actor known for his broadly athletic build, he looked like a football player — because he started off as one.",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "Majors excelled in sports and received a scholarship to Indiana University but transferred to Eastern Kentucky University.",
-       "forms": []
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "A football accident sidelined him and he picked up acting, performing at a local theater.",
-       "forms": []
-      },
-      {
-       "w": "theater",
-       "pos": "n.",
-       "zh": "剧院；戏剧",
-       "ex": "A football accident sidelined him and he picked up acting, performing at a local theater.",
-       "forms": []
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "After graduating with degrees in history and physical education, he moved to Los Angeles.",
-       "forms": []
-      },
-      {
-       "w": "education",
-       "pos": "n.",
-       "zh": "教育",
-       "ex": "After graduating with degrees in history and physical education, he moved to Los Angeles.",
-       "forms": []
-      },
-      {
-       "w": "park",
-       "pos": "n.",
-       "zh": "公园；园区",
-       "ex": "He worked for the city's department of parks and recreation, took acting classes and was encouraged in his dreams by James Dean's agent.",
-       "forms": [
-        "parks"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "He also changed his name.",
-       "forms": [
-        "changed"
-       ]
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "As Lee Majors, the young actor beat out Burt Reynolds for a regular role in The Big Valley, a Western TV series starring Barbara Stanwyck.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "He played Heath Barkley, a member of the rich family of 19th century California ranchers who were at the center of the show.",
-       "forms": []
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "Majors truly became a star when he landed two lead roles which made use of his natural athleticism.",
-       "forms": [
-        "landed"
-       ]
-      }
-     ],
-     "homeWords": [
-      "news",
-      "actor",
-      "university",
-      "local",
-      "theater"
-     ],
-     "keyVocab": [
-      "news",
-      "actor",
-      "university",
-      "local",
-      "theater",
-      "history",
-      "education",
-      "park"
      ]
     }
    ]
