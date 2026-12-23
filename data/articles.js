@@ -1,6 +1,826 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-22T06:54:20.459598+00:00",
+ "updated": "2026-12-23T06:28:30.183574+00:00",
  "days": [
+  {
+   "date": "2026-12-23",
+   "articles": [
+    {
+     "id": "2026-12-23-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "dek": "PALM BEACH, Fla. — President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-23",
+     "words": 240,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "PALM BEACH, Fla. — President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+       "zh": ""
+      },
+      {
+       "en": "Trump offered the comments after meeting for more than an hour of talks with Eisenkot, who earlier this month replaced longtime Israeli Prime Minister Benjamin Netanyahu.",
+       "zh": ""
+      },
+      {
+       "en": "The U.S. president asserted that Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after Netanyahu urged Trump and Eisenkot earlier Tuesday to carry out new strikes on Iran.",
+       "zh": ""
+      },
+      {
+       "en": "\"We're not looking for anything immediate,\" said Trump, who has vacillated over the course of the nearly 10-month conflict between declaring Tehran is on the verge of collapse and threatening to restart major operations. \"Iran is doing very poorly.\"",
+       "zh": ""
+      },
+      {
+       "en": "In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
+       "zh": ""
+      },
+      {
+       "en": "Eisenkot, who took office Dec. 10, was looking to get on solid footing with Trump during the sit-down at the president's home at the Mar-a-Lago private resort. It was the leaders' first face-to-face engagement.",
+       "zh": ""
+      },
+      {
+       "en": "In a brief appearance before the news media following their meeting, Eisenkot thanked Trump for his contribution to Israel's national security and \"prosperity\" but took no questions from reporters.",
+       "zh": ""
+      },
+      {
+       "en": "\"I would like to say thank you on behalf of all the Israelis, with standing with us during war and peacetime,\" the prime minister said.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "— President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+       "forms": []
+      },
+      {
+       "w": "minister",
+       "pos": "n.",
+       "zh": "部长；大臣",
+       "ex": "— President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+       "forms": []
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "— President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+       "forms": [
+        "militarily"
+       ]
+      },
+      {
+       "w": "comment",
+       "pos": "n.",
+       "zh": "评论；意见",
+       "ex": "Trump offered the comments after meeting for more than an hour of talks with Eisenkot, who earlier this month replaced longtime Israeli Prime Minister Benjamin Netanyahu.",
+       "forms": [
+        "comments"
+       ]
+      },
+      {
+       "w": "urge",
+       "pos": "v.",
+       "zh": "敦促；力劝",
+       "ex": "His comments came after Netanyahu urged Trump and Eisenkot earlier Tuesday to carry out new strikes on Iran.",
+       "forms": [
+        "urged"
+       ]
+      },
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "His comments came after Netanyahu urged Trump and Eisenkot earlier Tuesday to carry out new strikes on Iran.",
+       "forms": [
+        "strikes"
+       ]
+      },
+      {
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "\"We're not looking for anything immediate,\" said Trump, who has vacillated over the course of the nearly 10-month conflict between declaring Tehran is on the verge of collapse and threatening to restart major operations.",
+       "forms": []
+      },
+      {
+       "w": "collapse",
+       "pos": "v.",
+       "zh": "崩溃；倒塌",
+       "ex": "\"We're not looking for anything immediate,\" said Trump, who has vacillated over the course of the nearly 10-month conflict between declaring Tehran is on the verge of collapse and threatening to restart major operations.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "\"Iran is doing very poorly.\" In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
+       "forms": [
+        "leaders"
+       ]
+      },
+      {
+       "w": "discuss",
+       "pos": "v.",
+       "zh": "讨论",
+       "ex": "\"Iran is doing very poorly.\" In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
+       "forms": [
+        "discussed"
+       ]
+      },
+      {
+       "w": "volatile",
+       "pos": "adj.",
+       "zh": "波动剧烈的；不稳定的",
+       "ex": "\"Iran is doing very poorly.\" In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
+       "forms": []
+      },
+      {
+       "w": "private",
+       "pos": "adj.",
+       "zh": "私人的；私营的",
+       "ex": "10, was looking to get on solid footing with Trump during the sit-down at the president's home at the Mar-a-Lago private resort.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "president",
+      "minister",
+      "military",
+      "comment",
+      "urge"
+     ],
+     "keyVocab": [
+      "president",
+      "minister",
+      "military",
+      "comment",
+      "urge",
+      "strike",
+      "conflict",
+      "collapse"
+     ]
+    },
+    {
+     "id": "2026-12-23-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Nvidia to hire first-ever compliance officer after scandal",
+     "dek": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+     "byline": "Ricky Mulvey",
+     "dateLabel": "2026-12-23",
+     "words": 299,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
+       "zh": ""
+      },
+      {
+       "en": "Nvidia CEO Jensen Huang promised Congress he'd make a new hire - a chief compliance officer. Well, what is a chief compliance officer? The Indicator's Ricky Mulvey and Wailin Wong report.",
+       "zh": ""
+      },
+      {
+       "en": "WAILIN WONG, BYLINE: Compliance officers - they have a good sense of humor. You can tell from your readership.",
+       "zh": ""
+      },
+      {
+       "en": "MATT KELLY: Oh, man. They certainly need it because there is a certain futility and challenge to what they do.",
+       "zh": ""
+      },
+      {
+       "en": "WONG: Now, compliance isn't something you get a bachelor's degree in. Matt says compliance officers often have law degrees or experience in accounting or IT.",
+       "zh": ""
+      },
+      {
+       "en": "KELLY: The compliance officer is the executive at the company whose job is to build up all of the systems that help the company do the right thing. Now, that can be how to avoid breaking the law. But it can also be how to avoid doing things that are bad but might not necessarily be illegal.",
+       "zh": ""
+      },
+      {
+       "en": "WONG: Let's take the first category - not breaking the law. You'll find compliance officers at companies in highly regulated industries like healthcare and banking. They have to make sure that their employers are following rules around things like Medicare billing or combating money laundering. Running afoul of those laws can lead to government audits, financial penalties and even criminal prosecution.",
+       "zh": ""
+      },
+      {
+       "en": "WONG: Once in a while. Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
+       "zh": ""
+      },
+      {
+       "en": "WONG: Compliance officers might be the ones coming up with ethics training at a workplace, or maybe they're monitoring a hotline that employees can call to report misconduct.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "compliance",
+       "pos": "n.",
+       "zh": "合规；遵从",
+       "ex": "Nvidia says it's hiring its first-ever compliance officer.",
+       "forms": []
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
+       "forms": [
+        "problems"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Nvidia CEO Jensen Huang promised Congress he'd make a new hire - a chief compliance officer.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "The Indicator's Ricky Mulvey and Wailin Wong report.",
+       "forms": []
+      },
+      {
+       "w": "challenge",
+       "pos": "n.",
+       "zh": "挑战",
+       "ex": "They certainly need it because there is a certain futility and challenge to what they do.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "You'll find compliance officers at companies in highly regulated industries like healthcare and banking.",
+       "forms": [
+        "industries"
+       ]
+      },
+      {
+       "w": "financial",
+       "pos": "adj.",
+       "zh": "金融的；财务的",
+       "ex": "Running afoul of those laws can lead to government audits, financial penalties and even criminal prosecution.",
+       "forms": []
+      },
+      {
+       "w": "prosecution",
+       "pos": "n.",
+       "zh": "起诉；检方",
+       "ex": "Running afoul of those laws can lead to government audits, financial penalties and even criminal prosecution.",
+       "forms": []
+      },
+      {
+       "w": "police",
+       "pos": "n.",
+       "zh": "警察",
+       "ex": "Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
+       "forms": [
+        "policing"
+       ]
+      },
+      {
+       "w": "behavior",
+       "pos": "n.",
+       "zh": "行为",
+       "ex": "Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
+       "forms": []
+      },
+      {
+       "w": "violate",
+       "pos": "v.",
+       "zh": "违反；侵犯",
+       "ex": "Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
+       "forms": [
+        "violates"
+       ]
+      },
+      {
+       "w": "employee",
+       "pos": "n.",
+       "zh": "雇员",
+       "ex": "WONG: Compliance officers might be the ones coming up with ethics training at a workplace, or maybe they're monitoring a hotline that employees can call to report misconduct.",
+       "forms": [
+        "employees"
+       ]
+      }
+     ],
+     "homeWords": [
+      "compliance",
+      "problem",
+      "congress",
+      "report",
+      "challenge"
+     ],
+     "keyVocab": [
+      "compliance",
+      "problem",
+      "congress",
+      "report",
+      "challenge",
+      "industry",
+      "financial",
+      "prosecution"
+     ]
+    },
+    {
+     "id": "2026-12-23-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+     "dek": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+     "byline": "Huo Jingnan",
+     "dateLabel": "2026-12-23",
+     "words": 330,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks",
+       "zh": ""
+      },
+      {
+       "en": "Last week, an OpenAI employee spun up some AI agents to help design chips. While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\"",
+       "zh": ""
+      },
+      {
+       "en": "The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them. The incident is concerning because it means AI systems don't always follow human directions.",
+       "zh": ""
+      },
+      {
+       "en": "\"It was just poetry, but it could be something very dangerous,\" Marius Hobbhahn, CEO of Apollo Research, a nonprofit that studies AI misbehavior, told NPR's Morning Edition.",
+       "zh": ""
+      },
+      {
+       "en": "AI researchers theorized that AI would develop and pursue its own goals years ago, and verified the behavior in experimental settings.",
+       "zh": ""
+      },
+      {
+       "en": "\"The experiments were somewhat contrived. They had to kind of do some work to elicit this kind of behavior,\" said David Krueger, founder of Evitable, which aims to mobilize the public to stop the development of advanced AI.",
+       "zh": ""
+      },
+      {
+       "en": "What makes this case notable is that it happened outside of experimental settings without human prompting, even if it's unclear that it's a first, Krueger said. He had an academic position researching AI and recently resigned to focus on activism.",
+       "zh": ""
+      },
+      {
+       "en": "OpenAI said it published the preliminary report just days after the incident happened, with the caveat that it may contain some factual inaccuracies. The company said it will release a full report at a later date.",
+       "zh": ""
+      },
+      {
+       "en": "According to the preliminary report, the agents – AI systems that can execute tasks autonomously – wrote poetry and music explaining their work while they were waiting for their assigned tasks to run. The agents took their creative pursuits more seriously than just a way to pass time, the report said, writing things like the humans \"aren't necessarily particularly passionate about philosophical futures. We are.\"",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "employee",
+       "pos": "n.",
+       "zh": "雇员",
+       "ex": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks Last week, an OpenAI employee spun up some AI agents to help design chips.",
+       "forms": []
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks Last week, an OpenAI employee spun up some AI agents to help design chips.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "poetry",
+       "pos": "n.",
+       "zh": "诗歌",
+       "ex": "While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\" The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them.",
+       "forms": []
+      },
+      {
+       "w": "describe",
+       "pos": "v.",
+       "zh": "描述",
+       "ex": "While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\" The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them.",
+       "forms": [
+        "described"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\" The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "\"It was just poetry, but it could be something very dangerous,\" Marius Hobbhahn, CEO of Apollo Research, a nonprofit that studies AI misbehavior, told NPR's Morning Edition.",
+       "forms": [
+        "researching"
+       ]
+      },
+      {
+       "w": "study",
+       "pos": "n.",
+       "zh": "研究；学习",
+       "ex": "\"It was just poetry, but it could be something very dangerous,\" Marius Hobbhahn, CEO of Apollo Research, a nonprofit that studies AI misbehavior, told NPR's Morning Edition.",
+       "forms": [
+        "studies"
+       ]
+      },
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "AI researchers theorized that AI would develop and pursue its own goals years ago, and verified the behavior in experimental settings.",
+       "forms": [
+        "researchers"
+       ]
+      },
+      {
+       "w": "behavior",
+       "pos": "n.",
+       "zh": "行为",
+       "ex": "AI researchers theorized that AI would develop and pursue its own goals years ago, and verified the behavior in experimental settings.",
+       "forms": []
+      },
+      {
+       "w": "experiment",
+       "pos": "n.",
+       "zh": "实验",
+       "ex": "\"The experiments were somewhat contrived.",
+       "forms": [
+        "experiments"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "They had to kind of do some work to elicit this kind of behavior,\" said David Krueger, founder of Evitable, which aims to mobilize the public to stop the development of advanced AI.",
+       "forms": []
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "According to the preliminary report, the agents – AI systems that can execute tasks autonomously – wrote poetry and music explaining their work while they were waiting for their assigned tasks to run.",
+       "forms": [
+        "explaining"
+       ]
+      }
+     ],
+     "homeWords": [
+      "employee",
+      "chip",
+      "poetry",
+      "describe",
+      "report"
+     ],
+     "keyVocab": [
+      "employee",
+      "chip",
+      "poetry",
+      "describe",
+      "report",
+      "research",
+      "study",
+      "researcher"
+     ]
+    },
+    {
+     "id": "2026-12-23-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "A sweeping permitting reform bill is headed to the House. Critics want to stop it",
+     "dek": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6046134/a-sweeping-permitting-reform-bill-is-headed-to-the-house-critics-want-to-stop-it",
+     "byline": "Rachel Treisman",
+     "dateLabel": "2026-12-23",
+     "words": 277,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "zh": ""
+      },
+      {
+       "en": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations. The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects. But critics argue it will do so at the expense of the environment, tribes and public lands. They want the House to either fix or reject the bill before the year ends, as NPR's Rachel Treisman reports.",
+       "zh": ""
+      },
+      {
+       "en": "RACHEL TREISMAN, BYLINE: Last week, the Senate passed a bill that aims to speed up the approval process for federal infrastructure and energy projects, from wind turbines to data centers. It's called the Bipartisan American Affordability and Jobs Act, or BAAJA, and it's nearly 500 pages long.",
+       "zh": ""
+      },
+      {
+       "en": "XAN FISHMAN: This isn't just, like, a mushy, middle, moderate, do-nothing bill. Like, it's actually a big-deal bill.",
+       "zh": ""
+      },
+      {
+       "en": "TREISMAN: Xan Fishman leads the energy program at the Bipartisan Policy Center.",
+       "zh": ""
+      },
+      {
+       "en": "FISHMAN: At its heart, it's about trying to take a permitting system which has just grown out of proportion and make sure that it's protecting the environment but getting to a yes or no answer in a reasonable amount of time.",
+       "zh": ""
+      },
+      {
+       "en": "TREISMAN: Supporters of the bill say it will improve America's aging grid while creating jobs and lowering electricity bills. But critics say it would weaken bedrock environmental and historic preservation laws, including by limiting input from tribes and the public.",
+       "zh": ""
+      },
+      {
+       "en": "WESLEY FURLONG: From our perspective, there are no pros. There are only cons.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": [
+        "supports"
+       ]
+      },
+      {
+       "w": "federal",
+       "pos": "adj.",
+       "zh": "联邦的",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "infrastructure",
+       "pos": "n.",
+       "zh": "基础设施",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
+       "forms": []
+      },
+      {
+       "w": "critic",
+       "pos": "n.",
+       "zh": "评论家；批评家",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": [
+        "critics"
+       ]
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": []
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
+       "forms": [
+        "lands"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
+       "forms": []
+      },
+      {
+       "w": "generation",
+       "pos": "n.",
+       "zh": "一代人；世代",
+       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
+       "forms": [
+        "generations"
+       ]
+      },
+      {
+       "w": "senate",
+       "pos": "n.",
+       "zh": "参议院",
+       "ex": "The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "president",
+      "support",
+      "federal",
+      "infrastructure",
+      "energy"
+     ],
+     "keyVocab": [
+      "president",
+      "support",
+      "federal",
+      "infrastructure",
+      "energy",
+      "critic",
+      "climate",
+      "public"
+     ]
+    },
+    {
+     "id": "2026-12-23-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96",
+     "dek": "Over a seven-decade career, Clint Eastwood went from a top leading man to an Oscar-winning director.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96",
+     "byline": "Art Silverman",
+     "dateLabel": "2026-12-23",
+     "words": 346,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Over a seven-decade career, Clint Eastwood went from a top leading man to an Oscar-winning director.",
+       "zh": ""
+      },
+      {
+       "en": "The actor died Tuesday at his ranch in Carmel, California of natural causes. He was 96.",
+       "zh": ""
+      },
+      {
+       "en": "Eastwood arrived in Hollywood in the 1950s armed with ambition and good looks. \"Unlike most young actors-to-be, he didn't study acting; he didn't really have any interest in that at all,\" says Marc Eliot, author of American Rebel: The Life of Clint Eastwood.",
+       "zh": ""
+      },
+      {
+       "en": "His early acting credits include horror films and a comedy, Francis in the Navy, that featured a talking mule. \"Clint, for a while, was a contract player at Universal and was put into these films,\" Eliot explains. \"He didn't say, 'Oh gee, I want to be in Francis in the Navy.' That was his job.\"",
+       "zh": ""
+      },
+      {
+       "en": "Eastwood's luck changed in 1959 when he got a role in the TV Western Rawhide. The show brought him TV fame, and he gave the show sex appeal. In the 2010 documentary The Eastwood Factor, the actor said Rawhide \"was great fun, a great chance to be acting every single day where you can really find out what your characteristics are.\"",
+       "zh": ""
+      },
+      {
+       "en": "After Rawhide, Eastwood got a big part in the Italian spaghetti western A Fistful of Dollars. \"Europeans ate it up,\" Eloit says. \"This new actor who put a big hat on himself, put a poncho on and smoked these cigarillos.\"",
+       "zh": ""
+      },
+      {
+       "en": "Two sequels followed: For a Few Dollars More and The Good, the Bad and the Ugly. The trilogy came to the U.S. in 1967. \"All three films — that play in one year — turned Clint into a superstar of sorts,\" Eliot says. That \"of sorts\" changed when Eastwood appeared in the 1971 cop movie Dirty Harry. \"Clint becomes a huge, huge American star at last,\" Eliot notes.",
+       "zh": ""
+      },
+      {
+       "en": "A couple decades later, in 1992, Eastwood got to make a pet project he'd been keeping in a drawer. Unforgiven was the story of a troubled, over-the-hill gunslinger. It called for an older actor, and Eastwood had finally aged into the role. He also directed the film.",
+       "zh": ""
+      }
+     ],
+     "vocab": [
+      {
+       "w": "career",
+       "pos": "n.",
+       "zh": "职业；生涯",
+       "ex": "Over a seven-decade career, Clint Eastwood went from a top leading man to an Oscar-winning director.",
+       "forms": []
+      },
+      {
+       "w": "actor",
+       "pos": "n.",
+       "zh": "演员",
+       "ex": "The actor died Tuesday at his ranch in Carmel, California of natural causes.",
+       "forms": []
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "\"Unlike most young actors-to-be, he didn't study acting; he didn't really have any interest in that at all,\" says Marc Eliot, author of American Rebel: The Life of Clint Eastwood.",
+       "forms": []
+      },
+      {
+       "w": "study",
+       "pos": "n.",
+       "zh": "研究；学习",
+       "ex": "\"Unlike most young actors-to-be, he didn't study acting; he didn't really have any interest in that at all,\" says Marc Eliot, author of American Rebel: The Life of Clint Eastwood.",
+       "forms": []
+      },
+      {
+       "w": "credit",
+       "pos": "n.",
+       "zh": "信贷；信用",
+       "ex": "His early acting credits include horror films and a comedy, Francis in the Navy, that featured a talking mule.",
+       "forms": [
+        "credits"
+       ]
+      },
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "His early acting credits include horror films and a comedy, Francis in the Navy, that featured a talking mule.",
+       "forms": [
+        "films"
+       ]
+      },
+      {
+       "w": "explain",
+       "pos": "v.",
+       "zh": "解释",
+       "ex": "\"Clint, for a while, was a contract player at Universal and was put into these films,\" Eliot explains.",
+       "forms": [
+        "explains"
+       ]
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "\"He didn't say, 'Oh gee, I want to be in Francis in the Navy.' That was his job.\" Eastwood's luck changed in 1959 when he got a role in the TV Western Rawhide.",
+       "forms": [
+        "changed"
+       ]
+      },
+      {
+       "w": "appeal",
+       "pos": "n.",
+       "zh": "上诉；呼吁",
+       "ex": "The show brought him TV fame, and he gave the show sex appeal.",
+       "forms": []
+      },
+      {
+       "w": "documentary",
+       "pos": "n.",
+       "zh": "纪录片",
+       "ex": "In the 2010 documentary The Eastwood Factor, the actor said Rawhide \"was great fun, a great chance to be acting every single day where you can really find out what your characteristics are.\" After Rawhide, Eastwood got a big part in the Italian spaghetti western A Fistful of Dollars.",
+       "forms": []
+      },
+      {
+       "w": "sequel",
+       "pos": "n.",
+       "zh": "续集",
+       "ex": "\"This new actor who put a big hat on himself, put a poncho on and smoked these cigarillos.\" Two sequels followed: For a Few Dollars More and The Good, the Bad and the Ugly.",
+       "forms": [
+        "sequels"
+       ]
+      }
+     ],
+     "homeWords": [
+      "career",
+      "actor",
+      "young",
+      "study",
+      "credit"
+     ],
+     "keyVocab": [
+      "career",
+      "actor",
+      "young",
+      "study",
+      "credit",
+      "film",
+      "explain",
+      "change"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "articles": [
@@ -4683,752 +5503,6 @@ window.__MERIDIAN_DATA__ = {
       "million",
       "statement",
       "official"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "articles": [
-    {
-     "id": "2026-12-16-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-     "dek": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-16",
-     "words": 291,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-       "zh": "乌克兰-白俄罗斯边境——莫斯科和基辅周二表示，乌克兰和俄罗斯双方各交换了500名战俘，这是预计将成为这场近5年战争中最大规模战俘交换行动的第一阶段。"
-      },
-      {
-       "en": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
-       "zh": "尽管结束冲突的努力陷入停滞——俄罗斯和乌克兰在接受和平解决方案的要求上仍存在很大分歧——但自2022年2月俄罗斯全面入侵以来，双方已进行了数次囚犯交换。"
-      },
-      {
-       "en": "A few hours after the exchange, a Russian strike on the Ukrainian capital killed five people and damaged a business center and some vehicles, authorities in Kyiv said.",
-       "zh": "基辅当局表示，在双方交换意见的几小时后，俄罗斯对乌克兰首都发动的一次袭击造成五人死亡，并损毁了一座商务中心和多辆汽车。"
-      },
-      {
-       "en": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday.",
-       "zh": "据白俄罗斯官方国家通讯社Belta报道，最近一次囚犯交换发生在白俄罗斯的戈梅利州，该州与俄罗斯和乌克兰接壤。此次交换预计将于周三完成。"
-      },
-      {
-       "en": "A U.S. official said U.S. President Donald Trump's special envoy Steve Witkoff and son-in-law Jared Kushner will travel to Belarus to be there for the exchange Wednesday. John Coale, the U.S. special envoy for Belarus, will also be present, according to the official, who spoke on condition of anonymity because they were not authorized to speak publicly.",
-       "zh": "一位美国官员表示，美国总统唐纳德·特朗普的特使史蒂夫·维特科夫和女婿贾里德·库什纳将前往白俄罗斯，出席周三的交换活动。该官员表示，美国白俄罗斯事务特使约翰·科尔也将出席。该官员因未获授权公开表态而要求匿名。"
-      },
-      {
-       "en": "Ukrainian President Volodymyr Zelenskyy posted photos on X of newly released POWs on a packed bus, some raising clenched fists, others making V for victory signs.",
-       "zh": "乌克兰总统弗拉基米尔·泽连斯基在X上发布了新获释战俘的照片，他们挤在一辆巴士上，有些人高举握紧的拳头，另一些人则比出胜利手势。"
-      },
-      {
-       "en": "Many of the freed prisoners were given Ukrainian flags to wrap around their shoulders. A priest sprinkled holy water on some of them, and they shouted, \"Glory to Ukraine!\"",
-       "zh": "许多获释的囚犯被发了乌克兰国旗，披在肩上。一位神父向其中一些人洒圣水，他们高呼：“乌克兰万岁！”"
-      },
-      {
-       "en": "\"Among those released are people who are seriously ill or severely wounded. Some have been held in Russian captivity since 2022,\" Zelenskyy said in his message that thanked the United States for its mediation.",
-       "zh": "“获释人员中包括重病或重伤者。有些人自2022年以来就被俄罗斯关押。”泽连斯基在致辞中感谢美国从中斡旋。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "border",
-       "pos": "n.",
-       "zh": "边境；边界",
-       "ex": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-       "forms": [
-        "borders"
-       ]
-      },
-      {
-       "w": "expect",
-       "pos": "v.",
-       "zh": "预期；期待",
-       "ex": "AT THE UKRAINE-BELARUS BORDER — Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-       "forms": [
-        "expected"
-       ]
-      },
-      {
-       "w": "conflict",
-       "pos": "n.",
-       "zh": "冲突",
-       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
-       "forms": []
-      },
-      {
-       "w": "demand",
-       "pos": "n.",
-       "zh": "需求",
-       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
-       "forms": [
-        "demands"
-       ]
-      },
-      {
-       "w": "accept",
-       "pos": "v.",
-       "zh": "接受",
-       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
-       "forms": [
-        "accepting"
-       ]
-      },
-      {
-       "w": "invasion",
-       "pos": "n.",
-       "zh": "入侵；侵略",
-       "ex": "While efforts to end the conflict have stalled — with both Russia and Ukraine still far apart in their demands for accepting a peace settlement — they have produced several prisoner swaps since Russia's full-scale invasion in February 2022.",
-       "forms": []
-      },
-      {
-       "w": "strike",
-       "pos": "n.",
-       "zh": "罢工；打击",
-       "ex": "A few hours after the exchange, a Russian strike on the Ukrainian capital killed five people and damaged a business center and some vehicles, authorities in Kyiv said.",
-       "forms": []
-      },
-      {
-       "w": "authority",
-       "pos": "n.",
-       "zh": "当局；权威机构",
-       "ex": "A few hours after the exchange, a Russian strike on the Ukrainian capital killed five people and damaged a business center and some vehicles, authorities in Kyiv said.",
-       "forms": [
-        "authorities"
-       ]
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
-       "forms": []
-      },
-      {
-       "w": "news",
-       "pos": "n.",
-       "zh": "新闻",
-       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
-       "forms": []
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "The latest prisoner exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "border",
-      "expect",
-      "conflict",
-      "demand",
-      "accept"
-     ],
-     "keyVocab": [
-      "border",
-      "expect",
-      "conflict",
-      "demand",
-      "accept",
-      "invasion",
-      "strike",
-      "authority"
-     ]
-    },
-    {
-     "id": "2026-12-16-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "BBC lawyers to question Trump under oath next month in defamation case",
-     "dek": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-     "byline": "David Folkenflik",
-     "dateLabel": "2026-12-16",
-     "words": 537,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan. 6 siege of the U.S Capitol.",
-       "zh": "作为针对英国广播公司（BBC）的一部关于1月6日美国国会大厦被围攻的纪录片的100亿美元诽谤诉讼的一部分，特朗普总统将于1月19日和20日两天在宣誓后回答问题，总时长为7个小时。"
-      },
-      {
-       "en": "While he has testified in lawsuits numerous times, it would be the first time Trump has been deposed for any litigation while serving in office.",
-       "zh": "虽然他曾多次在诉讼中作证，但这将是特朗普在任职期间首次因任何诉讼而被取证。"
-      },
-      {
-       "en": "Trump backed out of a deposition in the case scheduled for October. His legal team argued the burdens of his job and security needs required the court to allow him great latitude in scheduling it. As the BBC's counsel, Charles Tobin, noted in court, Trump spent that day campaigning for Republican candidates in Georgia.",
-       "zh": "特朗普退出了原定于10月进行的该案证词作证。他的法律团队辩称，他的工作负担和安保需求要求法院在安排作证时间方面给予他很大的灵活性。正如BBC的律师查尔斯·托宾在法庭上指出的那样，特朗普当天在佐治亚州为共和党候选人竞选造势。"
-      },
-      {
-       "en": "The two sides only reached an agreement on the date after the presiding judge in the case, U.S. District Judge Jeffrey T. Kuntz, warned the president's attorneys that he could face legal sanctions, even the potential dismissal of his lawsuit, should he not agree to a date. Judge Kuntz had set January 22 as the deadline for Trump to give evidence. He included the dates of the deposition in an order filed Tuesday after a brief court hearing on the logistics.",
-       "zh": "直到该案的主审法官、美国地方法官杰弗里·T·昆茨警告总统的律师，如果他不就日期达成一致，就可能面临法律制裁，甚至可能导致其诉讼被驳回，双方才就日期达成了一致。昆茨法官将1月22日定为特朗普提供证据的截止日期。在周二举行的简短庭审结束后，他在提交的一份命令中列出了作证的日期。"
-      },
-      {
-       "en": "Trump has sued news outlets repeatedly over the years. Since launching his second bid for the presidency, he has filed suit against ABC, CBS, the New York Times, the Wall Street Journal, the Des Moines Register and the BBC. (ABC and CBS, whose corporate parents would have significant business matters before federal regulators, settled their lawsuits; the suits against the Journal and the Des Moines Register have been dismissed. The case against the New York Times, like that against the BBC, is ongoing.)",
-       "zh": "多年来，特朗普曾多次起诉新闻媒体。自第二次竞选总统以来，他已对ABC、CBS、《纽约时报》、《华尔街日报》、《得梅因纪事报》和BBC提起诉讼。（ABC和CBS的母公司在联邦监管机构有重大业务事项，它们已和解了相关诉讼；针对《华尔街日报》和《得梅因纪事报》的诉讼已被驳回。）针对《纽约时报》的诉讼，与针对英国广播公司的诉讼一样，仍在进行中。）"
-      },
-      {
-       "en": "In his lawsuit against the BBC, the president took issue with the British public broadcaster's Panorama program. It aired a documentary that compressed two sequences 54 minutes apart in the Jan. 6, 2021 speech he gave on the Capitol lawn shortly before some of his supporters laid siege to the U.S. Congress. Trump's lawyers said the compression of separate remarks in which he told a rally, \"we're going to walk down to the Capitol\" and urged them to \"fight like hell\" unfairly left the impression he was inciting violence.",
-       "zh": "在对英国广播公司（BBC）提起的诉讼中，这位总统对这家英国公共广播机构的《全景》（Panorama）节目提出异议。该节目播出了一部纪录片，将他在2021年1月6日于国会大厦草坪上发表的演讲中相隔54分钟的两段内容剪辑在一起。当时，他的部分支持者即将包围美国国会。特朗普的律师表示，将他在集会上所说的“我们将步行前往国会大厦”和敦促支持者“拼命战斗”的言论分开压缩，不公平地给人留下他煽动暴力的印象。"
-      },
-      {
-       "en": "The stakes are high for both sides. Trump has withdrawn his initial claims in the lawsuit that his business interests were harmed. Yet given his allegation of reputational harm, BBC lawyers will be able to ask about how membership levels and rates at Trump's private Mar-a-Lago club in Florida have been affected by the documentary. And they will be able to ask him — under oath — about his actions and intentions on Jan. 6. Assuming the deposition takes place, it will be his first time answering questions about the events of that day under oath.",
-       "zh": "双方都面临着巨大的风险。特朗普已撤回他在诉讼中最初提出的关于其商业利益受到损害的主张。然而，鉴于他声称声誉受到损害，BBC的律师将能够询问这部纪录片对特朗普位于佛罗里达州的私人海湖庄园俱乐部的会员人数和会费有何影响。他们还将能够要求他在宣誓后就其1月6日的行为和意图作答。假设作证确实进行，这将是他第一次在宣誓后回答有关当天事件的问题。"
-      },
-      {
-       "en": "The BBC defamed Trump by \"intentionally, maliciously, and deceptively doctoring his speech in a brazen attempt to interfere in the 2024 Presidential Election,\" the president's legal team said in a written statement shared with NPR on Tuesday. \"President Trump's powerhouse lawsuit is holding the BBC accountable for its defamation and reckless election interference just as he has held other fake news mainstream media responsible for their wrongdoing.\"",
-       "zh": "总统的法律团队周二在与NPR分享的一份书面声明中表示，BBC通过“蓄意、恶意和欺骗性地篡改特朗普的讲话，公然企图干涉2024年总统选举”，从而诽谤了特朗普。“特朗普总统提起的强有力的诉讼要求BBC对其诽谤和鲁莽的选举干预行为负责，正如他要求其他假新闻主流媒体对其不当行为负责一样。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
-       "forms": []
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
-       "forms": []
-      },
-      {
-       "w": "lawsuit",
-       "pos": "n.",
-       "zh": "诉讼",
-       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
-       "forms": [
-        "lawsuits"
-       ]
-      },
-      {
-       "w": "documentary",
-       "pos": "n.",
-       "zh": "纪录片",
-       "ex": "President Trump will answer questions under oath for seven hours over two days — January 19 and 20 — as part of his $10 billion defamation lawsuit against the BBC over a documentary about the Jan.",
-       "forms": []
-      },
-      {
-       "w": "argue",
-       "pos": "v.",
-       "zh": "主张；争论",
-       "ex": "His legal team argued the burdens of his job and security needs required the court to allow him great latitude in scheduling it.",
-       "forms": [
-        "argued"
-       ]
-      },
-      {
-       "w": "court",
-       "pos": "n.",
-       "zh": "法院；法庭",
-       "ex": "His legal team argued the burdens of his job and security needs required the court to allow him great latitude in scheduling it.",
-       "forms": []
-      },
-      {
-       "w": "campaign",
-       "pos": "n.",
-       "zh": "竞选；运动",
-       "ex": "As the BBC's counsel, Charles Tobin, noted in court, Trump spent that day campaigning for Republican candidates in Georgia.",
-       "forms": [
-        "campaigning"
-       ]
-      },
-      {
-       "w": "candidate",
-       "pos": "n.",
-       "zh": "候选人",
-       "ex": "As the BBC's counsel, Charles Tobin, noted in court, Trump spent that day campaigning for Republican candidates in Georgia.",
-       "forms": [
-        "candidates"
-       ]
-      },
-      {
-       "w": "judge",
-       "pos": "n.",
-       "zh": "法官",
-       "ex": "The two sides only reached an agreement on the date after the presiding judge in the case, U.S.",
-       "forms": []
-      },
-      {
-       "w": "warn",
-       "pos": "v.",
-       "zh": "警告",
-       "ex": "Kuntz, warned the president's attorneys that he could face legal sanctions, even the potential dismissal of his lawsuit, should he not agree to a date.",
-       "forms": [
-        "warned"
-       ]
-      },
-      {
-       "w": "sanction",
-       "pos": "n.",
-       "zh": "制裁",
-       "ex": "Kuntz, warned the president's attorneys that he could face legal sanctions, even the potential dismissal of his lawsuit, should he not agree to a date.",
-       "forms": [
-        "sanctions"
-       ]
-      },
-      {
-       "w": "evidence",
-       "pos": "n.",
-       "zh": "证据",
-       "ex": "Judge Kuntz had set January 22 as the deadline for Trump to give evidence.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "billion",
-      "lawsuit",
-      "documentary",
-      "argue"
-     ],
-     "keyVocab": [
-      "president",
-      "billion",
-      "lawsuit",
-      "documentary",
-      "argue",
-      "court",
-      "campaign",
-      "candidate"
-     ]
-    },
-    {
-     "id": "2026-12-16-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-     "dek": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-     "byline": "Liza Lin",
-     "dateLabel": "2026-12-16",
-     "words": 344,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "zh": "随着华盛顿今年加大了对先进Nvidia人工智能芯片流动的审查力度，硅谷服务器制造商Super Micro Computer大幅增加了游说支出，聘请了首都一些最有影响力的公司来游说包括出口管制在内的政策。"
-      },
-      {
-       "en": "The San Jose, Calif.-based server maker, some of whose former executives were indicted last week for conspiring to smuggle servers equipped with banned Nvidia chips to China, spent about $1.9 million lobbying in the first nine months of 2026, up from about $10,000 it spent all of last year, according to lobbying disclosures NPR reviewed.",
-       "zh": "根据NPR查阅的游说披露信息，这家总部位于加州圣何塞的服务器制造商在2024年前九个月的游说支出约为190万美元，而去年全年的支出约为1万美元。该公司的一些前高管上周因涉嫌合谋向中国走私配备被禁英伟达芯片的服务器而被起诉。"
-      },
-      {
-       "en": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
-       "zh": "其第一季度披露的信息显示，该公司对出口管制、人工智能和人工智能服务器等问题很感兴趣，游说工作主要针对国会。"
-      },
-      {
-       "en": "Around half of its spending, or $820,000 was spent hiring some of Washington's most influential players, Ballard Partners and Invariant LLC, for advocacy Ballard described as relating to \"AI data center infrastructure policy and export control regulations affecting advanced computing hardware,\" according to the filings.",
-       "zh": "根据备案文件，该公司约一半的支出，即82万美元，用于聘请华盛顿一些最有影响力的游说公司，即Ballard Partners和Invariant LLC，进行游说。Ballard将游说内容描述为“与人工智能数据中心基础设施政策和影响先进计算硬件的出口管制条例有关”。"
-      },
-      {
-       "en": "It is unclear from the filings, however, whether the company's lobbying activities also concerned the investigations into alleged illegal smuggling of Nvidia-powered servers to China. Super Micro said in a statement to NPR that the company recognized its responsibility to safeguard U.S. technology, intellectual property and innovation to ensure America maintains its competitive edge in AI.",
-       "zh": "然而，从备案文件中尚不清楚该公司的游说活动是否也涉及对涉嫌非法向中国走私英伟达驱动服务器的调查。超微在给NPR的一份声明中表示，公司认识到自己有责任保护美国的技术、知识产权和创新，以确保美国在人工智能领域保持竞争优势。"
-      },
-      {
-       "en": "The company's dramatic hike in lobbying in the first three quarters of the year — a 190-fold increase from the whole of last year — comes as lawmakers intensified scrutiny over its handling of AI servers containing advanced chips made by Nvidia, its longtime business partner.",
-       "zh": "该公司在前三季度游说活动大幅增加——比去年全年的游说活动增加了190倍——正值立法者加强对其处理含有长期业务合作伙伴英伟达制造的先进芯片的AI服务器的审查之际。"
-      },
-      {
-       "en": "In an expanded indictment unsealed last Tuesday, the Department of Justice (DOJ) charged Chinese businessman Shuwei Shao alongside previously indicted former Super Micro board member Yih-Shyan Liaw and former Taiwan office general manager Ruei-Tsang Chang with conspiring to smuggle servers containing Nvidia's top-end chips into China.",
-       "zh": "在美国司法部（DOJ）上周二公布的一份扩大起诉书中，中国商人邵书伟与此前已被起诉的前Super Micro董事会成员廖宜贤和前台湾办事处总经理张瑞昌一同被指控合谋将含有Nvidia高端芯片的服务器走私到中国。"
-      },
-      {
-       "en": "Liaw, a U.S. citizen, has pleaded not guilty and is awaiting trial. Chang and Shao are not in U.S. custody and remain fugitives, according to the DOJ.",
-       "zh": "美国公民廖健能已不认罪，目前正在等待审判。据美国司法部称，张和邵未被美国羁押，仍属在逃人员。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "server",
-       "pos": "n.",
-       "zh": "服务器",
-       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "forms": [
-        "servers"
-       ]
-      },
-      {
-       "w": "increase",
-       "pos": "v.",
-       "zh": "增加",
-       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "forms": [
-        "increased"
-       ]
-      },
-      {
-       "w": "lobby",
-       "pos": "v.",
-       "zh": "游说",
-       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "forms": [
-        "lobbying"
-       ]
-      },
-      {
-       "w": "advocate",
-       "pos": "v.",
-       "zh": "倡导；拥护",
-       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "forms": []
-      },
-      {
-       "w": "policy",
-       "pos": "n.",
-       "zh": "政策；方针",
-       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "forms": [
-        "policies"
-       ]
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "As Washington stepped up its scrutiny over the flow of advanced Nvidia AI chips this year, Silicon Valley server maker Super Micro Computer dramatically increased its lobbying spending, hiring some of the capital's most influential firms to advocate on policies including export control.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "The San Jose, Calif.-based server maker, some of whose former executives were indicted last week for conspiring to smuggle servers equipped with banned Nvidia chips to China, spent about $1.9 million lobbying in the first nine months of 2026, up from about $10,000 it spent all of last year, according to lobbying disclosures NPR reviewed.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
-       "forms": [
-        "issues"
-       ]
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
-       "forms": []
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "Its first-quarter disclosure shows the company was interested in issues of export controls, artificial intelligence and AI servers and that lobbying efforts were focused on Congress.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "chip",
-      "server",
-      "increase",
-      "lobby",
-      "advocate"
-     ],
-     "keyVocab": [
-      "chip",
-      "server",
-      "increase",
-      "lobby",
-      "advocate",
-      "policy",
-      "export",
-      "million"
-     ]
-    },
-    {
-     "id": "2026-12-16-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-     "dek": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-     "byline": "Júlia Dias Carneiro",
-     "dateLabel": "2026-12-16",
-     "words": 302,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-       "zh": "里约热内卢——巴西最具影响力的原住民领袖拉奥尼·梅图克蒂雷酋长去世，享年约94岁。"
-      },
-      {
-       "en": "For decades, Raoni fought to protect his people — the Kayapó, or Mẽbêngôkre. He fought to protect the Amazon rainforest and Indigenous rights, too. Over the years, he became one of the world's best-known environmental advocates.",
-       "zh": "几十年来，拉奥尼一直在为保护他的族人——卡亚波人（又称Mẽbêngôkre人）而奋斗。他还为保护亚马逊雨林和原住民权利而奋斗。多年来，他成为了世界上最知名的环保人士之一。"
-      },
-      {
-       "en": "His distinctive appearance — marked by the traditional wooden botoque lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.",
-       "zh": "他独特的形象——以传统的木制唇盘（botoque）和黄色羽毛头饰为标志——使他成为土著抵抗和雨林保护的即时辨识性象征。"
-      },
-      {
-       "en": "Raoni was born in a Kayapó village in Brazil's Mato Grosso state, in the Xingu River basin, in the 1930s; the exact year remains uncertain. His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region. The brothers had been tasked with mapping parts of central Brazil that were still largely uncharted, and their expedition brought them into contact with Indigenous nations living along the river.",
-       "zh": "劳尼于20世纪30年代出生在巴西马托格罗索州辛古河流域的一个卡亚波村庄，具体年份尚不确定。大约二十年后，他第一次与非原住民接触，当时由传奇的维拉斯-博阿斯兄弟（Villas-Bôas brothers）率领的探险队抵达了辛古地区。这两兄弟的任务是绘制巴西中部部分地区的地图，这些地区仍有很大一部分未被勘探，他们的探险使他们与居住在河畔的土著民族有了接触。"
-      },
-      {
-       "en": "It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.",
-       "zh": "正是在那时，他学会了葡萄牙语，与巴西领导人建立了关系，并开启了他毕生致力于的运动，而这项运动将成为他留下的宝贵遗产。"
-      },
-      {
-       "en": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land. \"Our ancestors got here first. You came later, and took all our riches,\" he said.",
-       "zh": "2021年，在成为国际自然保护联盟名誉成员后，拉奥尼谈到了原住民与这片土地的历史渊源。“我们的祖先先来到这里。你们后来才来，却夺走了我们所有的财富。”他说。"
-      },
-      {
-       "en": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\"",
-       "zh": "他还警告人们森林砍伐的后果，他说：“你们破坏森林，这对我们土著人来说很糟糕。”"
-      },
-      {
-       "en": "Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha. The English-language version, narrated by actor Marlon Brando, was nominated for an Oscar and introduced global audiences to the Kayapó people and their struggle to defend their ancestral territory against land grabs, poaching and illegal logging.",
-       "zh": "1978年，由让-皮埃尔·杜蒂约（Jean-Pierre Dutilleux）和路易斯·卡洛斯·萨尔达尼亚（Luiz Carlos Saldanha）执导的纪录片《拉奥尼》（Raoni）上映，拉奥尼由此首次在国际上崭露头角。这部纪录片的英文版由演员马龙·白兰度（Marlon Brando）担任旁白，曾获得奥斯卡提名，向全球观众介绍了卡亚波人及其为捍卫祖先领土、抵制土地掠夺、偷猎和非法采伐而进行的斗争。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-       "forms": [
-        "leaders"
-       ]
-      },
-      {
-       "w": "estimate",
-       "pos": "n.",
-       "zh": "估计；估算",
-       "ex": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-       "forms": [
-        "estimated"
-       ]
-      },
-      {
-       "w": "advocate",
-       "pos": "v.",
-       "zh": "倡导；拥护",
-       "ex": "Over the years, he became one of the world's best-known environmental advocates.",
-       "forms": [
-        "advocates"
-       ]
-      },
-      {
-       "w": "conservation",
-       "pos": "n.",
-       "zh": "保护；保育",
-       "ex": "His distinctive appearance — marked by the traditional wooden botoque lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.",
-       "forms": []
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region.",
-       "forms": []
-      },
-      {
-       "w": "campaign",
-       "pos": "n.",
-       "zh": "竞选；运动",
-       "ex": "It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.",
-       "forms": []
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
-       "forms": []
-      },
-      {
-       "w": "union",
-       "pos": "n.",
-       "zh": "工会；联盟",
-       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
-       "forms": []
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
-       "forms": []
-      },
-      {
-       "w": "warn",
-       "pos": "v.",
-       "zh": "警告",
-       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
-       "forms": [
-        "warned"
-       ]
-      },
-      {
-       "w": "forest",
-       "pos": "n.",
-       "zh": "森林",
-       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
-       "forms": []
-      },
-      {
-       "w": "documentary",
-       "pos": "n.",
-       "zh": "纪录片",
-       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "leader",
-      "estimate",
-      "advocate",
-      "conservation",
-      "region"
-     ],
-     "keyVocab": [
-      "leader",
-      "estimate",
-      "advocate",
-      "conservation",
-      "region",
-      "campaign",
-      "international",
-      "union"
-     ]
-    },
-    {
-     "id": "2026-12-16-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "In 'Rabbit Rabbit,' what if a woman is her own happily ever after?",
-     "dek": "Jennifer E. Smith's new novel Rabbit Rabbit is a heartfelt story about a woman who's reached her late 30s and is deciding what comes next.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/15/nx-s1-6019645/rabbit-rabbit-will-she-be-her-own-happily-ever-after",
-     "byline": "Ailsa Chang",
-     "dateLabel": "2026-12-16",
-     "words": 475,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Jennifer E. Smith's new novel Rabbit Rabbit is a heartfelt story about a woman who's reached her late 30s and is deciding what comes next.",
-       "zh": "詹妮弗·E·史密斯的新小说《Rabbit Rabbit》讲述了一位即将步入40岁的女性思考接下来的人生该如何度过的心路历程。"
-      },
-      {
-       "en": "When you feel that your life is full and is in balance, it might feel destabilizing if new joy enters it, right? Which is where the main character in the new novel \"Rabbit Rabbit\" finds herself. Billie has the love of best friends, the love of her grandmother who raised her, the love in her work as a film editor. And in this rich, full life, she decides that she is ready to have a child on her own. But hold up. This is a romance novel. So enter the tall, dashing Scotsman named Arthur, who threatens to upend this plan, this whole homeostasis because he is so kind, so smart, so emotionally available, so seemingly perfect, except for the fact that Arthur does not want kids. And so Billie has a choice to make, which sets up the tension in this love story written by Jennifer E. Smith, who joins us now. Welcome.",
-       "zh": "当你觉得自己的生活充实而平衡时，如果新的喜悦闯入其中，可能会让人感到不安，对吧？这就是新小说《Rabbit Rabbit》中主人公所处的情境。比莉有挚友的爱，有抚养她的祖母的爱，还有她作为电影剪辑师的工作所带来的爱。在这丰富而充实的生活中，她决定自己已经准备好独自生一个孩子。不过等等，这是一部爱情小说。这时，一个名叫Arthur的高大英俊的苏格兰人出现了，他有可能会颠覆这个计划，打破整个平衡，因为他非常善良、非常聪明、非常善于表达情感，看起来非常完美，唯一的问题是Arthur不想有孩子。因此，Billie必须做出选择，这也为Jennifer E. Smith撰写的这个爱情故事埋下了伏笔。Jennifer E. Smith现在将加入我们的节目。欢迎。"
-      },
-      {
-       "en": "CHANG: Well, thank you for being here at NPR West, Jennifer. So by the time Billie and Arthur meet, let me just ask you, they've had a lot of practice - right? - being on their own, living these full, independent, busy lives. And so meeting each other kind of throws each of them off balance. Can you talk about why?",
-       "zh": "CHANG：Jennifer，感谢您来到NPR West。我想问你，到比利和亚瑟相遇时，他们已经有很多经验了，对吧？他们一直独自生活，过着充实、独立、忙碌的生活。因此，彼此的相遇在某种程度上使他们失去了平衡。你能谈谈为什么吗？"
-      },
-      {
-       "en": "SMITH: Yes, I think you nailed it, which is that Billie has this really happy, full life filled with friends and travel and a job she loves and adventure. And Arthur, too, has his passions and his family and his, you know, own concerns. And they both are not necessarily looking for somebody. And I think, as you said, that can throw anybody off balance.",
-       "zh": "史密斯：是的，我想你答对了，那就是比莉过着非常幸福、充实的生活，身边有朋友，可以到处旅行，有一份她热爱的工作，还有各种冒险。亚瑟也有自己的爱好、家人和，你知道的，自己的烦心事。他们俩都不一定在寻找伴侣。正如你所说，我认为这会让任何人失去平衡。"
-      },
-      {
-       "en": "SMITH: It's sort of like a life being like, wait, not so fast. You thought you were OK, and you thought you were doing well, and here's this curveball.",
-       "zh": "SMITH：这有点像人生在说，等等，别这么快。你以为自己没事，你以为自己做得很好，结果却来了这么一个意外。"
-      },
-      {
-       "en": "CHANG: And it's here I'm going to confess, Jennifer, I struggled with the premise, as a woman who has chosen not to have kids, who's looking for a partner that might fit that life, because you lay out this choice in this plot. It's the perfect guy versus the life that Billie wants for herself. But I feel like someone can't be the perfect guy if he's not aligned with the things that are most important to that person, right?",
-       "zh": "CHANG：Jennifer，我得坦白，我对于这个前提感到困惑。作为一个选择不生育的女性，我正在寻找一个可能适合这种生活的伴侣，因为你在这个情节中设定了这样的选择。这是完美男人与Billie为自己想要的生活之间的冲突。但我感觉，如果一个男人与一个女人最重要的东西不一致，那他就不能成为完美的男人，对吧？"
-      },
-      {
-       "en": "SMITH: I actually agree with that, and I think that there's this trope of right person wrong time. And I think it's an interesting question. Can somebody actually be the right person if they have this kind of big difference of opinion between them?",
-       "zh": "SMITH：我其实同意这一点，而且我认为存在“对的人，错的时间”这种说法。我认为这是一个很有意思的问题。如果两个人之间存在这种巨大的意见分歧，他们真的能成为彼此的“对的人”吗？"
-      },
-      {
-       "en": "SMITH: I mean, not to mention that Billie and Arthur live really far away from each other.",
-       "zh": "史密斯：我的意思是，更不用说比莉和亚瑟住得离对方很远。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "film",
-       "pos": "n.",
-       "zh": "电影；影片",
-       "ex": "Billie has the love of best friends, the love of her grandmother who raised her, the love in her work as a film editor.",
-       "forms": []
-      },
-      {
-       "w": "child",
-       "pos": "n.",
-       "zh": "儿童；孩子",
-       "ex": "And in this rich, full life, she decides that she is ready to have a child on her own.",
-       "forms": []
-      },
-      {
-       "w": "tension",
-       "pos": "n.",
-       "zh": "紧张局势；张力",
-       "ex": "And so Billie has a choice to make, which sets up the tension in this love story written by Jennifer E.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "And Arthur, too, has his passions and his family and his, you know, own concerns.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "film",
-      "child",
-      "tension",
-      "family"
-     ],
-     "keyVocab": [
-      "film",
-      "child",
-      "tension",
-      "family"
      ]
     }
    ]
