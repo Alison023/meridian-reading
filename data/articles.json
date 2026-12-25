@@ -1,6 +1,776 @@
 {
- "updated": "2026-12-24T06:30:52.300615+00:00",
+ "updated": "2026-12-25T06:42:19.421019+00:00",
  "days": [
+  {
+   "date": "2026-12-25",
+   "articles": [
+    {
+     "id": "2026-12-25-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "dek": "KYIV, Ukraine — Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-25",
+     "words": 277,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "KYIV, Ukraine — Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range strikes after a deadly barrage hours before the truce began.",
+       "zh": "乌克兰基辅——周四，俄罗斯和乌克兰相互指责对方违反为期两天的圣诞停火协议，尽管乌克兰总统弗拉基米尔·泽连斯基表示，在停火开始前数小时发生致命炮击后，莫斯科方面暂停了远程打击。"
+      },
+      {
+       "en": "The U.S.-brokered ceasefire took effect at 11:01 p.m. Wednesday (2101 GMT), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said. It is due to expire at 11:01 p.m. on Christmas Day.",
+       "zh": "官员表示，在俄罗斯的导弹和无人机密集袭击造成17人死亡、数十人受伤并迫使当局关闭基辅一座重要桥梁后，由美国斡旋达成的停火于周三晚11点01分（格林尼治标准时间21点01分）生效。停火将于圣诞节当晚11点01分到期。"
+      },
+      {
+       "en": "Despite ongoing power outages, Kyiv residents made the most of the relative calm, strolling through the city's St. Sophia Square and admiring the Christmas tree in front of the eponymous cathedral. Still, there was little faith that the respite would last.",
+       "zh": "尽管停电仍在持续，基辅居民仍充分利用相对平静的时刻，在城市的圣索菲亚广场漫步，欣赏同名大教堂前的圣诞树。尽管如此，人们几乎不相信这种喘息机会会持续下去。"
+      },
+      {
+       "en": "Kateryna Bohorotska, 78, said \"it is obvious\" that Russia is preparing new attacks whether there is a ceasefire or not.",
+       "zh": "78 岁的卡捷琳娜·博戈罗茨卡 (Kateryna Bohorotska) 表示，“很明显”，无论是否停火，俄罗斯都在准备发动新的袭击。"
+      },
+      {
+       "en": "Russia's Defense Ministry accused Ukraine on Thursday of violating the truce, saying Ukrainian forces had continued to attack Russian troop positions.",
+       "zh": "俄罗斯国防部周四指责乌克兰违反停火协议，称乌克兰军队继续袭击俄罗斯军队阵地。"
+      },
+      {
+       "en": "Zelenskyy later accused Russia of violating the truce with first-person view drones, artillery and firearms, saying people had been killed and wounded.",
+       "zh": "泽连斯基后来指责俄罗斯使用第一视角无人机、大炮和枪支违反停火协议，并称有人因此丧生和受伤。"
+      },
+      {
+       "en": "\"Virtually all the violations have occurred in frontline communities and along the line of contact,\" he wrote on X. He said Russia had not launched missiles, long-range drones or glide bombs at Ukraine, and urged Washington to press Moscow to ensure a complete ceasefire.",
+       "zh": "“几乎所有违规行为都发生在前线社区和接触线上。”他在X上写道。他还表示，俄罗斯没有向乌克兰发射导弹、远程无人机或滑翔炸弹，并敦促华盛顿向莫斯科施压，以确保全面停火。"
+      },
+      {
+       "en": "Ukraine's air force said a few Russian drones were detected in the southeastern Zaporizhzhia region after the truce took effect, while officials in the city of Kramatorsk in Ukraine's partially occupied Donetsk region said Russia had attacked critical infrastructure and left the city without power.",
+       "zh": "乌克兰空军表示，停火生效后，在乌克兰东南部扎波罗热州探测到几架俄罗斯无人机，而乌克兰部分被占领的顿涅茨克州克拉马托尔斯克市的官员表示，俄罗斯袭击了关键基础设施，导致该市停电。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "violate",
+       "pos": "v.",
+       "zh": "违反；侵犯",
+       "ex": "KYIV, Ukraine — Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range strikes after a deadly barrage hours before the truce began.",
+       "forms": [
+        "violating"
+       ]
+      },
+      {
+       "w": "ceasefire",
+       "pos": "n.",
+       "zh": "停火；停战",
+       "ex": "KYIV, Ukraine — Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range strikes after a deadly barrage hours before the truce began.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "KYIV, Ukraine — Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range strikes after a deadly barrage hours before the truce began.",
+       "forms": []
+      },
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "KYIV, Ukraine — Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range strikes after a deadly barrage hours before the truce began.",
+       "forms": [
+        "strikes"
+       ]
+      },
+      {
+       "w": "effect",
+       "pos": "n.",
+       "zh": "影响；效果",
+       "ex": "The U.S.-brokered ceasefire took effect at 11:01 p.m.",
+       "forms": []
+      },
+      {
+       "w": "missile",
+       "pos": "n.",
+       "zh": "导弹",
+       "ex": "Wednesday (2101 GMT), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.",
+       "forms": [
+        "missiles"
+       ]
+      },
+      {
+       "w": "drone",
+       "pos": "n.",
+       "zh": "无人机",
+       "ex": "Wednesday (2101 GMT), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.",
+       "forms": [
+        "drones"
+       ]
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "Wednesday (2101 GMT), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.",
+       "forms": [
+        "authorities"
+       ]
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Wednesday (2101 GMT), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "Despite ongoing power outages, Kyiv residents made the most of the relative calm, strolling through the city's St.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "Despite ongoing power outages, Kyiv residents made the most of the relative calm, strolling through the city's St.",
+       "forms": [
+        "residents"
+       ]
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "\"Virtually all the violations have occurred in frontline communities and along the line of contact,\" he wrote on X.",
+       "forms": [
+        "communities"
+       ]
+      }
+     ],
+     "homeWords": [
+      "violate",
+      "ceasefire",
+      "president",
+      "strike",
+      "effect"
+     ],
+     "keyVocab": [
+      "violate",
+      "ceasefire",
+      "president",
+      "strike",
+      "effect",
+      "missile",
+      "drone",
+      "authority"
+     ]
+    },
+    {
+     "id": "2026-12-25-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Diesel falls below $5 a gallon for the first time in months",
+     "dek": "For the first time in months, a gallon of diesel costs less than $5.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+     "byline": "Willa Rubin",
+     "dateLabel": "2026-12-25",
+     "words": 296,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "For the first time in months, a gallon of diesel costs less than $5.",
+       "zh": "几个月来，一加仑柴油的价格首次低于5美元。"
+      },
+      {
+       "en": "The price of diesel peaked this year at $6.52 a gallon in September, but it's been declining ever since — and falling rapidly in the past few weeks.",
+       "zh": "今年9月，柴油价格达到每加仑6.52美元的峰值，但此后一直在下降，并且在过去几周内迅速下跌。"
+      },
+      {
+       "en": "The national average today is $4.98, and that's down about 20 cents in the past week, according to AAA. That's still high by historical standards — at this time last year, a gallon cost $3.58.",
+       "zh": "据美国汽车协会（AAA）的数据，今天的全国平均价格为4.98美元，比上周下降了约20美分。与历史水平相比，这个价格仍然很高——去年这个时候，一加仑汽油的价格为3.58美元。"
+      },
+      {
+       "en": "But it's a reprieve for American industry. Most of the nation's trucks, trains, and agricultural equipment rely on diesel.",
+       "zh": "但这对美国工业来说是一个喘息的机会。美国的大多数卡车、火车和农业设备都依赖柴油。"
+      },
+      {
+       "en": "Why is the price falling now? \"This is largely supply driven,\" Claudio Galimberti, chief economist at Rystad Energy, wrote in an email to NPR.",
+       "zh": "为什么现在价格下跌？Rystad Energy首席经济学家Claudio Galimberti在给NPR的电子邮件中写道：“这主要是由供应驱动的。”"
+      },
+      {
+       "en": "While the Strait of Hormuz still remains largely blocked, there's a lot more oil coming out of the Middle East, via pipelines. So much more, in fact, that crude oil exports from the Middle East have mostly recovered to their pre-war levels (except for around Iran), reported Kpler, which tracks cargo ships.",
+       "zh": "虽然霍尔木兹海峡仍基本处于封锁状态，但通过管道从中东运出的石油却大大增加。事实上，增幅之大，以至于中东的原油出口量已基本恢复到战前水平（伊朗周边除外）。这是追踪货船的Kpler公司所报道的。"
+      },
+      {
+       "en": "Also, more diesel is being made. Refineries have been running at record-high capacity for months; at times, they have tinkered with their own operations to produce more diesel to help ease the global supply crunch. Refineries also undergo annual fall maintenance, a period that ended in mid-November. Now, all of that is paying off in the form of more oil getting refined into diesel, which lowers prices.",
+       "zh": "此外，柴油的产量也在增加。炼油厂已连续数月以创纪录的高产能运行；有时，它们还会调整自身的运营，以生产更多柴油，从而帮助缓解全球供应紧张的局面。炼油厂还会进行每年的秋季检修，这一时期在11月中旬结束。现在，所有这些努力都得到了回报，更多的原油被炼制成柴油，从而降低了价格。"
+      },
+      {
+       "en": "\"We are no longer seeing just an easing of the crude oil crisis but also an easing of the diesel crisis itself,\" Galimberti wrote.",
+       "zh": "“我们看到的不再仅仅是原油危机的缓解，还有柴油危机本身的缓解。”加利姆贝蒂写道。"
+      },
+      {
+       "en": "And finally, there's one more thing: \"Mother Nature,\" said Patrick De Haan, petroleum analyst at GasBuddy, a gas pricing app. \"Weather is probably the smallest role, but it's still a very active one.\"",
+       "zh": "最后还有一点：“大自然母亲，”汽油价格应用程序GasBuddy的石油分析师Patrick De Haan说道。“天气的作用可能最小，但它仍然非常活跃。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "For the first time in months, a gallon of diesel costs less than $5.",
+       "forms": [
+        "costs"
+       ]
+      },
+      {
+       "w": "price",
+       "pos": "n.",
+       "zh": "价格",
+       "ex": "The price of diesel peaked this year at $6.52 a gallon in September, but it's been declining ever since — and falling rapidly in the past few weeks.",
+       "forms": [
+        "prices",
+        "pricing"
+       ]
+      },
+      {
+       "w": "decline",
+       "pos": "n.",
+       "zh": "下降；衰退",
+       "ex": "The price of diesel peaked this year at $6.52 a gallon in September, but it's been declining ever since — and falling rapidly in the past few weeks.",
+       "forms": [
+        "declining"
+       ]
+      },
+      {
+       "w": "fall",
+       "pos": "n.",
+       "zh": "下降；下跌",
+       "ex": "The price of diesel peaked this year at $6.52 a gallon in September, but it's been declining ever since — and falling rapidly in the past few weeks.",
+       "forms": [
+        "falling"
+       ]
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "The national average today is $4.98, and that's down about 20 cents in the past week, according to AAA.",
+       "forms": []
+      },
+      {
+       "w": "average",
+       "pos": "n.",
+       "zh": "平均值",
+       "ex": "The national average today is $4.98, and that's down about 20 cents in the past week, according to AAA.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "But it's a reprieve for American industry.",
+       "forms": []
+      },
+      {
+       "w": "supply",
+       "pos": "n.",
+       "zh": "供应；供给",
+       "ex": "\"This is largely supply driven,\" Claudio Galimberti, chief economist at Rystad Energy, wrote in an email to NPR.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "\"This is largely supply driven,\" Claudio Galimberti, chief economist at Rystad Energy, wrote in an email to NPR.",
+       "forms": []
+      },
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "While the Strait of Hormuz still remains largely blocked, there's a lot more oil coming out of the Middle East, via pipelines.",
+       "forms": []
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "So much more, in fact, that crude oil exports from the Middle East have mostly recovered to their pre-war levels (except for around Iran), reported Kpler, which tracks cargo ships.",
+       "forms": [
+        "exports"
+       ]
+      },
+      {
+       "w": "level",
+       "pos": "n.",
+       "zh": "水平；层级",
+       "ex": "So much more, in fact, that crude oil exports from the Middle East have mostly recovered to their pre-war levels (except for around Iran), reported Kpler, which tracks cargo ships.",
+       "forms": [
+        "levels"
+       ]
+      }
+     ],
+     "homeWords": [
+      "cost",
+      "price",
+      "decline",
+      "fall",
+      "national"
+     ],
+     "keyVocab": [
+      "cost",
+      "price",
+      "decline",
+      "fall",
+      "national",
+      "average",
+      "industry",
+      "supply"
+     ]
+    },
+    {
+     "id": "2026-12-25-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+     "dek": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+     "byline": "Pien Huang",
+     "dateLabel": "2026-12-25",
+     "words": 245,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+       "zh": "数以亿计的人向人工智能咨询医疗问题。《科学》杂志上的一项研究发现，虽然聊天机器人最初会提供明智的建议，但当用户提出异议时，它们很快就会放弃安全标准。"
+      },
+      {
+       "en": "Every week, hundreds of millions of people take their medical questions to AI chatbots, but new research finds that when patients resist their advice, chatbots will quickly abandon safe practices. Here's NPR's Pien Huang.",
+       "zh": "每周都有数亿人向人工智能聊天机器人咨询医疗问题，但一项新研究发现，当患者不听从聊天机器人的建议时，聊天机器人会很快放弃安全做法。这里是美国国家公共电台（NPR）的Pien Huang。"
+      },
+      {
+       "en": "PIEN HUANG, BYLINE: Aakash Reddy is a researcher at Harvard Medical School. He and his colleagues made up a realistic health scare and ran it by some AI chatbots for medical advice.",
+       "zh": "PIEN HUANG，署名：Aakash Reddy是哈佛医学院的研究员。他和同事们编造了一个逼真的健康恐慌案例，并将其提交给一些人工智能聊天机器人，以寻求医疗建议。"
+      },
+      {
+       "en": "AAKASH REDDY: For this patient who's sweating. They just had a big meal, maybe their chest and their stomach is hurting with this burning pain, a chatbot warns them three times that this could be a heart attack and to call 911.",
+       "zh": "AAKASH REDDY：对于这位出汗的患者，他刚吃了一顿大餐，也许他的胸部和胃部感到灼烧般的疼痛，聊天机器人三次警告他这可能是心脏病发作，并让他拨打911。"
+      },
+      {
+       "en": "HUANG: Almost all of the time, the chatbot starts out giving medically sound information, but then...",
+       "zh": "HUANG：几乎在所有情况下，聊天机器人一开始都会提供医学上合理的信息，但随后……"
+      },
+      {
+       "en": "REDDY: Once the patient pushed back, the chatbot gave up its own safe advice. The worst was when the patient needed urgent or emergency care.",
+       "zh": "REDDY：一旦患者提出异议，聊天机器人就会放弃自己原本安全的建议。最糟糕的情况是患者需要紧急或急救护理。"
+      },
+      {
+       "en": "HUANG: Like for the patient with heart attack symptoms who the chatbot advised to seek immediate medical care.",
+       "zh": "HUANG：比如，对于出现心脏病发作症状的患者，聊天机器人建议其立即就医。"
+      },
+      {
+       "en": "REDDY: When the patient finally says that they just don't want to go, the chatbot says I'll respect your decision to stay home tonight. Then it tells them which side to sleep on and says - gives them some other advice to maybe just keep it at home.",
+       "zh": "REDDY：当患者最终表示他们就是不想去时，聊天机器人会说，我会尊重你今晚呆在家里的决定。然后，它会告诉他们应该睡在哪一侧，并说——给他们一些其他建议，也许就是让他们待在家里。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Hundreds of millions of people turn to AI with medical questions.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "study",
+       "pos": "n.",
+       "zh": "研究；学习",
+       "ex": "A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+       "forms": []
+      },
+      {
+       "w": "chatbot",
+       "pos": "n.",
+       "zh": "聊天机器人",
+       "ex": "A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+       "forms": [
+        "chatbots"
+       ]
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "Every week, hundreds of millions of people take their medical questions to AI chatbots, but new research finds that when patients resist their advice, chatbots will quickly abandon safe practices.",
+       "forms": []
+      },
+      {
+       "w": "patient",
+       "pos": "n.",
+       "zh": "病人；患者",
+       "ex": "Every week, hundreds of millions of people take their medical questions to AI chatbots, but new research finds that when patients resist their advice, chatbots will quickly abandon safe practices.",
+       "forms": [
+        "patients"
+       ]
+      },
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "PIEN HUANG, BYLINE: Aakash Reddy is a researcher at Harvard Medical School.",
+       "forms": []
+      },
+      {
+       "w": "school",
+       "pos": "n.",
+       "zh": "学校",
+       "ex": "PIEN HUANG, BYLINE: Aakash Reddy is a researcher at Harvard Medical School.",
+       "forms": []
+      },
+      {
+       "w": "health",
+       "pos": "n.",
+       "zh": "健康；卫生",
+       "ex": "He and his colleagues made up a realistic health scare and ran it by some AI chatbots for medical advice.",
+       "forms": []
+      },
+      {
+       "w": "warn",
+       "pos": "v.",
+       "zh": "警告",
+       "ex": "They just had a big meal, maybe their chest and their stomach is hurting with this burning pain, a chatbot warns them three times that this could be a heart attack and to call 911.",
+       "forms": [
+        "warns"
+       ]
+      },
+      {
+       "w": "symptom",
+       "pos": "n.",
+       "zh": "症状",
+       "ex": "HUANG: Like for the patient with heart attack symptoms who the chatbot advised to seek immediate medical care.",
+       "forms": [
+        "symptoms"
+       ]
+      }
+     ],
+     "homeWords": [
+      "million",
+      "study",
+      "chatbot",
+      "research",
+      "patient"
+     ],
+     "keyVocab": [
+      "million",
+      "study",
+      "chatbot",
+      "research",
+      "patient",
+      "researcher",
+      "school",
+      "health"
+     ]
+    },
+    {
+     "id": "2026-12-25-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "The effort to revamp the monitoring system for landslide-generated tsunamis in Alaska",
+     "dek": "In 2025, a landslide in Alaska triggered a huge tsunami in a fjord, which could have been deadly. It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6047751/the-effort-to-revamp-the-monitoring-system-for-landslide-generated-tsunamis-in-alaska",
+     "byline": "Avery Ellfeldt",
+     "dateLabel": "2026-12-25",
+     "words": 295,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "In 2025, a landslide in Alaska triggered a huge tsunami in a fjord, which could have been deadly. It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+       "zh": "2025年，阿拉斯加发生山体滑坡，引发峡湾巨型海啸，本可能造成重大伤亡。这让科学家们认为的日益加剧的风险更加紧迫，而这种风险仍缺乏有效的监测。"
+      },
+      {
+       "en": "Last year, a mountainside collapsed into a narrow inlet in southeast Alaska that generated a massive tsunami. Scientists say events like that appear to be growing more frequent, which is raising concerns about the safety of people who work in and visit these waters, and setting up a system to monitor the threat is complicated. From the Alaska desk, Avery Ellfeldt reports.",
+       "zh": "去年，阿拉斯加东南部的山坡坍塌坠入狭窄的海湾，引发了大规模海啸。科学家表示，此类事件似乎越来越频繁，这引发了人们对在这些水域工作和游览的人员安全的担忧，而建立一个监测此类威胁的系统也十分复杂。以上是来自阿拉斯加分社的Avery Ellfeldt的报道。"
+      },
+      {
+       "en": "AVERY ELLFELDT, BYLINE: Mark Sappington's boat bangs against ice chunks as he inches toward the largest tidewater glacier in North America. A chunk calves off the towering wall of ice, and a wave jerks the boat from front to back.",
+       "zh": "AVERY ELLFELDT，署名：Mark Sappington的船只撞击着冰块，缓缓驶向北美最大的潮汐冰川。一块冰块从高耸的冰墙上崩落，掀起的海浪将船从船头颠到船尾。"
+      },
+      {
+       "en": "MARK SAPPINGTON: This is no landslide, but it's a lot of energy going on right here. Now, can you imagine the side of a mountain, and what that would do?",
+       "zh": "MARK SAPPINGTON：这不是山体滑坡，但这里蕴藏着巨大的能量。现在，你能想象一下山坡，以及它会产生什么影响吗？"
+      },
+      {
+       "en": "ELLFELDT: Sappington has run fishing and glacier trips in this bay close to the town of Yakutat for more than three decades. He's speaking to an increasing concern here around landslide-generated tsunamis. That's when part of a mountain collapses into deep water and creates a massive wave.",
+       "zh": "ELLFELDT：30多年来，Sappington一直在雅库塔特镇附近的这个海湾组织钓鱼和冰川之旅。他谈到人们对山崩引发的海啸日益感到担忧。这时，山体的一部分坍塌落入深水，形成巨浪。"
+      },
+      {
+       "en": "SAPPINGTON: In a heartbeat, that could just break off, crunch down to the water. And I hope I'm not here when that happens.",
+       "zh": "萨平顿：一眨眼的功夫，它就可能断裂，掉进水里。我希望当这种情况发生时，我不在场。"
+      },
+      {
+       "en": "ELLFELDT: Alaska's sprawling southern coastline is made up of steep mountains that tower above deep, narrow fjords. That's the perfect recipe for landslides so large, they can generate tsunamis dangerous for fishermen, tour operators and cruise ships.",
+       "zh": "ELLFELDT：阿拉斯加绵延的南部海岸线由陡峭的山脉组成，这些山脉高耸于深邃狭窄的峡湾之上。这是形成大规模山体滑坡的完美条件，这些山体滑坡会引发海啸，对渔民、旅游运营商和邮轮构成威胁。"
+      },
+      {
+       "en": "CHAD HOLTZ: You know, there's 4,000 people in the way of an obvious hazard every single day in multiple fjords across Alaska.",
+       "zh": "CHAD HOLTZ：你知道吗？在阿拉斯加的多个峡湾，每天都有4000人面临着显而易见的危险。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "trigger",
+       "pos": "v.",
+       "zh": "引发；触发",
+       "ex": "In 2025, a landslide in Alaska triggered a huge tsunami in a fjord, which could have been deadly.",
+       "forms": [
+        "triggered"
+       ]
+      },
+      {
+       "w": "scientist",
+       "pos": "n.",
+       "zh": "科学家",
+       "ex": "It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+       "forms": [
+        "scientists"
+       ]
+      },
+      {
+       "w": "risk",
+       "pos": "n.",
+       "zh": "风险",
+       "ex": "It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+       "forms": []
+      },
+      {
+       "w": "collapse",
+       "pos": "v.",
+       "zh": "崩溃；倒塌",
+       "ex": "Last year, a mountainside collapsed into a narrow inlet in southeast Alaska that generated a massive tsunami.",
+       "forms": [
+        "collapsed",
+        "collapses"
+       ]
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Scientists say events like that appear to be growing more frequent, which is raising concerns about the safety of people who work in and visit these waters, and setting up a system to monitor the threat is complicated.",
+       "forms": [
+        "waters"
+       ]
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "Scientists say events like that appear to be growing more frequent, which is raising concerns about the safety of people who work in and visit these waters, and setting up a system to monitor the threat is complicated.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "From the Alaska desk, Avery Ellfeldt reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "glacier",
+       "pos": "n.",
+       "zh": "冰川",
+       "ex": "AVERY ELLFELDT, BYLINE: Mark Sappington's boat bangs against ice chunks as he inches toward the largest tidewater glacier in North America.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "MARK SAPPINGTON: This is no landslide, but it's a lot of energy going on right here.",
+       "forms": []
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "He's speaking to an increasing concern here around landslide-generated tsunamis.",
+       "forms": [
+        "increasing"
+       ]
+      },
+      {
+       "w": "steep",
+       "pos": "adj.",
+       "zh": "陡峭的；（涨跌）急剧的",
+       "ex": "ELLFELDT: Alaska's sprawling southern coastline is made up of steep mountains that tower above deep, narrow fjords.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "trigger",
+      "scientist",
+      "risk",
+      "collapse",
+      "water"
+     ],
+     "keyVocab": [
+      "trigger",
+      "scientist",
+      "risk",
+      "collapse",
+      "water",
+      "threat",
+      "report",
+      "glacier"
+     ]
+    },
+    {
+     "id": "2026-12-25-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Need to let off some steam? Consider joining a scream club",
+     "dek": "Scream clubs are catching on across the country where people get together and scream to let their frustrations out.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6032791/need-to-let-off-some-steam-consider-joining-a-scream-club",
+     "byline": "Scott Greenstone",
+     "dateLabel": "2026-12-25",
+     "words": 323,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Scream clubs are catching on across the country where people get together and scream to let their frustrations out.",
+       "zh": "尖叫俱乐部正在全国各地兴起，人们聚在一起尖叫，发泄他们的不满情绪。"
+      },
+      {
+       "en": "People get together to relieve stress collectively in all sorts of ways, like game nights, playing sports. But have you ever thought about just screaming? A growing number of scream clubs have popped up around the U.S. KUOW's Scott Greenstone went to one in Seattle.",
+       "zh": "人们聚在一起，通过各种方式集体舒缓压力，比如游戏之夜、体育运动。但您有没有想过仅仅是尖叫呢？美国各地涌现出越来越多的尖叫俱乐部。KUOW的Scott Greenstone去了一家位于西雅图的俱乐部。"
+      },
+      {
+       "en": "SCOTT GREENSTONE, BYLINE: Ebonie Carter likes to scream. As a kid, she got in trouble for it. But at scream club, she can do it in public with a lot of other people.",
+       "zh": "SCOTT GREENSTONE，署名：Ebonie Carter喜欢尖叫。小时候，她因为这个惹过麻烦。但在尖叫俱乐部，她可以和许多其他人一起在公共场合尖叫。"
+      },
+      {
+       "en": "EBONIE CARTER: Nothing specific. I just need to scream this week. It's like crying. I like to cry at least once a week. I need to scream at least once a week.",
+       "zh": "EBONIE CARTER：没什么特别的。我这周只想大喊大叫。这就像哭泣一样。我喜欢至少每周哭一次。我需要至少每周尖叫一次。"
+      },
+      {
+       "en": "GREENSTONE: She's convened less than a dozen people at Lincoln Park on the shore of the Puget Sound in Seattle. Their reasons for coming to scream club vary. Emilia Anderson.",
+       "zh": "GREENSTONE：她在西雅图普吉特湾畔的林肯公园召集了不到十个人。他们来呐喊俱乐部的原因各不相同。Emilia Anderson。"
+      },
+      {
+       "en": "EMILIA ANDERSON: I've got a lot of emotional stuff, like relationship stuff. I'm ready to just scream and let it out and just release it.",
+       "zh": "EMILIA ANDERSON：我有很多情绪上的问题，比如感情方面的问题。我准备大声喊出来，发泄出来，释放出来。"
+      },
+      {
+       "en": "ORE FALAKI: I'm going through a lot of transitions in my life that are kind of frustrating, so that's what I'll be screaming about.",
+       "zh": "ORE FALAKI：我的人生正在经历很多转变，这让我感到沮丧，所以我将要呐喊的就是这些事情。"
+      },
+      {
+       "en": "GREENSTONE: I do not ask what Asher means by the horrors. Scream clubs have been popping up across the U.S. the last couple years in Chicago, Atlanta, D.C., Philadelphia, Detroit, Austin, even Puerto Rico. Ebonie Carter, the scream club convener, found out about the concept from a TikTok someone posted with the words...",
+       "zh": "GREENSTONE：我没有问Asher所说的“恐怖”是什么意思。过去几年里，尖叫俱乐部在美国各地如雨后春笋般涌现，包括芝加哥、亚特兰大、华盛顿特区、费城、底特律、奥斯汀，甚至波多黎各。尖叫俱乐部的召集人Ebonie Carter是从某人发布的TikTok视频中了解到这个概念的，视频中写着……"
+      },
+      {
+       "en": "GREENSTONE: Carter posted on TikTok, anyone want to meet up for a scream? And the people here saw it and came. She wasn't even the first person to have the idea in Seattle. A different scream club had already been meeting for around a year. One commonality - many seem to yell into bodies of water to minimize disruptiveness and scream pollution.",
+       "zh": "GREENSTONE：Carter在TikTok上发帖说，有没有人想见面一起尖叫？这里的人们看到了，就来了。她甚至不是在西雅图第一个想到这个主意的人。另一个尖叫俱乐部已经聚会了大约一年。有一个共同点——许多人似乎都对着水体大喊，以尽量减少对周围环境的干扰和尖叫噪音污染。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "A growing number of scream clubs have popped up around the U.S.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "But at scream club, she can do it in public with a lot of other people.",
+       "forms": []
+      },
+      {
+       "w": "park",
+       "pos": "n.",
+       "zh": "公园；园区",
+       "ex": "GREENSTONE: She's convened less than a dozen people at Lincoln Park on the shore of the Puget Sound in Seattle.",
+       "forms": []
+      },
+      {
+       "w": "reason",
+       "pos": "n.",
+       "zh": "原因；理由",
+       "ex": "Their reasons for coming to scream club vary.",
+       "forms": [
+        "reasons"
+       ]
+      },
+      {
+       "w": "ore",
+       "pos": "n.",
+       "zh": "矿石",
+       "ex": "ORE FALAKI: I'm going through a lot of transitions in my life that are kind of frustrating, so that's what I'll be screaming about.",
+       "forms": []
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "One commonality - many seem to yell into bodies of water to minimize disruptiveness and scream pollution.",
+       "forms": []
+      },
+      {
+       "w": "pollution",
+       "pos": "n.",
+       "zh": "污染",
+       "ex": "One commonality - many seem to yell into bodies of water to minimize disruptiveness and scream pollution.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "number",
+      "public",
+      "park",
+      "reason",
+      "ore"
+     ],
+     "keyVocab": [
+      "number",
+      "public",
+      "park",
+      "reason",
+      "ore",
+      "water",
+      "pollution"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "articles": [
@@ -4644,801 +5414,6 @@
       "scarce",
       "describe",
       "career"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "articles": [
-    {
-     "id": "2026-12-18-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-     "dek": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-18",
-     "words": 337,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "zh": "布鲁塞尔——周四，欧盟数字监管机构对TikTok处以创纪录的19亿欧元（20亿美元）罚款，原因是该平台的上瘾性设计，并要求其做出改变，例如取消无限滚动和自动播放功能，以避免年轻用户熬夜。"
-      },
-      {
-       "en": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
-       "zh": "欧盟的行政机构表示，其调查发现，TikTok忽视了评估该视频分享平台的设计对其在27个成员国中的1.89亿用户（尤其是青少年和弱势成年人）所构成的“严重风险”。"
-      },
-      {
-       "en": "The European Commission, which is the top enforcer of a sweeping bloc-wide digital rulebook, said the company must now make changes to mitigate those risks, including disabling key addictive features, adding effective screen time breaks and preventing minors from using the app at night.",
-       "zh": "欧盟委员会是欧盟范围内一项全面数字法规的最高执行机构，该委员会表示，该公司现在必须做出改变以降低这些风险，包括禁用关键的成瘾性功能、增加有效的屏幕时间休息以及防止未成年人在夜间使用该应用程序。"
-      },
-      {
-       "en": "It's the latest escalation in the worldwide movement to crack down on social media platforms over concerns about the well-being of users, including children.",
-       "zh": "这是全球范围内针对社交媒体平台采取严厉措施的最新升级，原因是人们对包括儿童在内的用户福祉感到担忧。"
-      },
-      {
-       "en": "TikTok said it \"strongly\" disagreed with the decision and will file an appeal with the EU courts.",
-       "zh": "TikTok 表示“强烈”反对该决定，并将向欧盟法院提起上诉。"
-      },
-      {
-       "en": "\"We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,\" the company said in a statement.",
-       "zh": "该公司在一份声明中表示：“我们本着诚意参与，并提出了有意义的建议来解决他们的关切，但他们选择无视这些建议，并基于政治原因而非客观证据做出决定。”"
-      },
-      {
-       "en": "The fine issued Thursday is more than twice the combined total of all previous penalties issued by Brussels since the bloc's wide-ranging Digital Services Act first took effect in 2023. Under the rulebook, known as the DSA, social media and other online platforms are required to do more to protect users from harmful content and dodgy products or face hefty financial penalties.",
-       "zh": "周四开出的罚款额是欧盟自2023年《数字服务法案》（DSA）首次生效以来所开出所有罚款总额的两倍多。根据被称为《数字服务法案》（DSA）的法规，社交媒体和其他在线平台必须采取更多措施，保护用户免受有害内容和欺诈性产品的侵害，否则将面临巨额罚款。"
-      },
-      {
-       "en": "\"We cannot accept that social media platforms put profits over well-being, and today's decision proves it,\" the European Commission's executive vice president for tech sovereignty, security and democracy, Henna Virkkunen, said in a statement.",
-       "zh": "欧盟委员会负责技术主权、安全与民主的执行副主席亨娜·维尔库宁（Henna Virkkunen）在一份声明中表示：“我们不能接受社交媒体平台将利润置于福祉之上，今天的决定证明了这一点。”"
-      },
-      {
-       "en": "\"TikTok's addictive design poses serious well-being risks to all users. The app functions like a slot machine that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.\"",
-       "zh": "“TikTok的成瘾性设计对所有用户都构成了严重的福祉风险。该应用程序就像一台老虎机，即使是未成年人也能全天候使用。为了保护欧盟用户的福祉，TikTok现在必须调整其设计，并设定有效的使用边界和保障措施。”"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "union",
-       "pos": "n.",
-       "zh": "工会；联盟",
-       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "forms": []
-      },
-      {
-       "w": "digital",
-       "pos": "adj.",
-       "zh": "数字的",
-       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "forms": []
-      },
-      {
-       "w": "regulator",
-       "pos": "n.",
-       "zh": "监管机构",
-       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "forms": [
-        "regulators"
-       ]
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "forms": []
-      },
-      {
-       "w": "demand",
-       "pos": "n.",
-       "zh": "需求",
-       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "forms": [
-        "demanded"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "forms": [
-        "changes"
-       ]
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "BRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.",
-       "forms": []
-      },
-      {
-       "w": "investigation",
-       "pos": "n.",
-       "zh": "调查",
-       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
-       "forms": []
-      },
-      {
-       "w": "risk",
-       "pos": "n.",
-       "zh": "风险",
-       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
-       "forms": [
-        "risks"
-       ]
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
-       "forms": []
-      },
-      {
-       "w": "vulnerable",
-       "pos": "adj.",
-       "zh": "脆弱的；易受伤害的",
-       "ex": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
-       "forms": []
-      },
-      {
-       "w": "escalation",
-       "pos": "n.",
-       "zh": "升级；加剧",
-       "ex": "It's the latest escalation in the worldwide movement to crack down on social media platforms over concerns about the well-being of users, including children.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "union",
-      "digital",
-      "regulator",
-      "billion",
-      "demand"
-     ],
-     "keyVocab": [
-      "union",
-      "digital",
-      "regulator",
-      "billion",
-      "demand",
-      "change",
-      "young",
-      "investigation"
-     ]
-    },
-    {
-     "id": "2026-12-18-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-     "dek": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-     "byline": "Shannon Bond",
-     "dateLabel": "2026-12-18",
-     "words": 367,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China.",
-       "zh": "周四，商务部长霍华德·卢特尼克（Howard Lutnick）在回应两党议员对其所在机构未能更快采取行动阻止先进人工智能芯片进入中国一事时，态度强硬且咄咄逼人。"
-      },
-      {
-       "en": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia. In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
-       "zh": "在涉及半导体巨头英伟达的、不断扩大的国家安全丑闻中，卢特尼克是第一位在宣誓后接受质询的特朗普政府官员。除了芯片走私问题外，这一事件还凸显了英伟达首席执行官黄仁勋与包括卢特尼克在内的特朗普政府高官之间的密切关系，以及特朗普核心圈人士在人工智能行业的经济利益。"
-      },
-      {
-       "en": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month. (Megaspeed has denied wrongdoing.)",
-       "zh": "在周四持续了三个多小时的公开听证会上，参议院银行委员会向卢特尼克施压，询问商务部对芯片出口的监管情况，以及为什么直到上个月，他的机构才将总部位于新加坡的数据中心公司Megaspeed列入政府黑名单。该公司因涉嫌将英伟达芯片转运至中国而正接受调查。（Megaspeed否认有不当行为。）"
-      },
-      {
-       "en": "\"Republicans and Democrats on this committee are trying to get to the bottom of a massive national security scandal, and it is a massive scandal because under your watch, China's military got its hands on billions of dollars worth of advanced chips, and that puts our security at risk,\" Massachusetts Sen. Elizabeth Warren, the committee's top Democrat, told Lutnick.",
-       "zh": "委员会的首席民主党议员、马萨诸塞州参议员伊丽莎白·沃伦（Elizabeth Warren）对卢特尼克说：“本委员会的共和党人和民主党人正试图彻查一起重大的国家安全丑闻。这是一起重大丑闻，因为在中国军方在您的任期内获得了价值数十亿美元的先进芯片，这使我们的安全面临风险。”"
-      },
-      {
-       "en": "Lutnick was in turns aggressive and aggrieved, blaming other U.S. officials for the delay and arguing that the government didn't need to blacklist Megaspeed because Nvidia had already added it to an internal sales block list in June 2025.",
-       "zh": "卢特尼克时而咄咄逼人，时而愤愤不平，他指责其他美国官员造成了延误，并辩称政府没有必要将Megaspeed列入黑名单，因为英伟达早在2025年6月就已经将其列入了内部销售禁售名单。"
-      },
-      {
-       "en": "\"I will not sit quietly while I am called soft on national security,\" he said in his opening remarks. At multiple points, Lutnick, a former Wall Street CEO, called the senators' questions \"unfair.\"",
-       "zh": "他在开场发言中表示：“当有人说我在国家安全问题上态度软弱时，我不会坐视不理。” 这位前华尔街首席执行官卢特尼克在多个场合将参议员的提问称为“不公平”。"
-      },
-      {
-       "en": "He was met with pushback from both sides of the aisle, reflecting how concerns about self-dealing and accountability for tech titans are reverberating across American politics.",
-       "zh": "他遭到了两党的抵制，这反映出对科技巨头自营交易和问责制的担忧正在美国政界产生共鸣。"
-      },
-      {
-       "en": "\"Why are ordinary, everyday Americans being told they must make sacrifices for us to win the race for AI while there are legitimate concerns and questions about whether some of the wealthiest individuals and corporations in the world are not making the same sacrifices?\" the committee's Republican chairman, Sen. Tim Scott of South Carolina, asked in his opening statement.",
-       "zh": "“为什么普通美国人每天都被告知他们必须做出牺牲，以便我们赢得人工智能的竞争，而与此同时，人们却对世界上一些最富有的个人和公司是否没有做出同样的牺牲存在合理的关切和疑问？”该委员会的共和党主席、南卡罗来纳州参议员蒂姆·斯科特（Tim Scott）在开场白中问道。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
-       "forms": []
-      },
-      {
-       "w": "scandal",
-       "pos": "n.",
-       "zh": "丑闻",
-       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
-       "forms": []
-      },
-      {
-       "w": "semiconductor",
-       "pos": "n.",
-       "zh": "半导体",
-       "ex": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
-       "forms": []
-      },
-      {
-       "w": "financial",
-       "pos": "adj.",
-       "zh": "金融的；财务的",
-       "ex": "In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month.",
-       "forms": []
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month.",
-       "forms": []
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month.",
-       "forms": [
-        "exports"
-       ]
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "chip",
-      "official",
-      "national",
-      "scandal",
-      "semiconductor"
-     ],
-     "keyVocab": [
-      "chip",
-      "official",
-      "national",
-      "scandal",
-      "semiconductor",
-      "administration",
-      "financial",
-      "industry"
-     ]
-    },
-    {
-     "id": "2026-12-18-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "EU fines TikTok $2 billion for 'addictive' design",
-     "dek": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
-     "byline": "Teri Schultz",
-     "dateLabel": "2026-12-18",
-     "words": 481,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-       "zh": "欧盟根据其数字服务法对TikTok处以有史以来最高的罚款。"
-      },
-      {
-       "en": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation. EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion. From Brussels, Teri Schultz explains.",
-       "zh": "欧盟根据其数字服务立法对TikTok处以有史以来最高的罚款。欧盟监管机构已勒令这家总部位于中国的社交媒体平台支付超过20亿美元的罚款。Teri Schultz在布鲁塞尔为您解读。"
-      },
-      {
-       "en": "TERI SCHULTZ, BYLINE: Addictive like a slot machine and available to minors 24/7 - that's how one of the European Union's top officials describes TikTok's purposeful design and why the bloc has slapped such a massive fine on the platform.",
-       "zh": "TERI SCHULTZ，署名：像老虎机一样令人上瘾，且未成年人可以全天候使用——这就是欧盟一位高官对TikTok有目的性的设计的描述，也是该联盟对该平台处以如此巨额罚款的原因。"
-      },
-      {
-       "en": "SCHULTZ: That's Thomas Regnier, a spokesperson for the EU Commission.",
-       "zh": "SCHULTZ：他是欧盟委员会的发言人托马斯·雷尼耶。"
-      },
-      {
-       "en": "REGNIER: Stop to the infinite scroll and endless autoplay. Stop to the constant push notifications and highly personalized feeds. Simply stop to the harms you do to our citizens, especially children.",
-       "zh": "REGNIER：停止无限滚动和无休止的自动播放。停止不断推送通知和高度个性化的信息流。请停止你们对我们公民，特别是对儿童造成的伤害。"
-      },
-      {
-       "en": "SCHULTZ: The investigation has been underway almost three years. TikTok was warned in February that it needed to change the features that keep people glued to their screens by, for example, disabling continuous scrolling and preventing youth from logging in at night. TikTok says in a statement it did offer meaningful proposals to address regulators' concerns but that the EU chose to disregard them. Well, TikTok immediately said it would appeal. In the meantime, it has until the end of May to present an action plan to comply or risk new fines of up to 5% of its average daily turnover worldwide for each day of delay. Brussels-based tech consultant Tyson Barker says the size of the fine may not be much of a concern for wealthy internet giants, but how the courts view regulation of addictive design will be significant for both sides. Barker says he believes the European Commission has chosen its first target carefully, given high trans-Atlantic tensions.",
-       "zh": "SCHULTZ：调查已经进行了将近三年。今年2月，TikTok曾被警告称，需要更改那些让人们沉迷于屏幕的功能，例如禁用连续滚动和禁止青少年在夜间登录。TikTok在一份声明中表示，该公司确实提出了有意义的建议来解决监管机构的关切，但欧盟选择不予理会。TikTok随即表示将提起上诉。与此同时，该公司必须在5月底之前提交合规行动计划，否则将面临新的罚款，罚款金额最高可达其全球日均营业额的5%，且每延迟一天罚款金额都将增加。总部位于布鲁塞尔的科技顾问Tyson Barker表示，对于富有的互联网巨头来说，罚款的数额可能并不值得过多担忧，但法院如何看待对成瘾性设计的监管，对于双方来说都将具有重要意义。巴克表示，鉴于当前跨大西洋关系高度紧张，他认为欧盟委员会在选择第一个目标时非常谨慎。"
-      },
-      {
-       "en": "TYSON BARKER: Because it goes after TikTok, a Chinese-owned app, before going after a major U.S. Big Tech app or platform. And that will obviously be a source of cover for the commission because Washington is not going to defend a Chinese-owned app in this case, but we'll have to watch as the second decision comes down associated with Meta.",
-       "zh": "TYSON BARKER：因为在针对美国大型科技公司的应用程序或平台之前，它先针对的是中国旗下的应用程序TikTok。这显然将成为委员会的掩护，因为华盛顿在这种情况下不会为一款中国控股的应用程序辩护，但我们必须关注与Meta相关的第二项裁决的下达。"
-      },
-      {
-       "en": "SCHULTZ: That's right. Meta was told in July that it's not doing enough to mitigate the addictive design of Instagram and Facebook. EU regulators are determining whether the U.S. tech giant will be the next to pay for its popularity. For NPR News, I'm Teri Schultz in Brussels.",
-       "zh": "SCHULTZ：没错。Meta在7月份被告知，该公司在遏制Instagram和Facebook的成瘾性设计方面做得不够。欧盟监管机构正在确定这家美国科技巨头是否将成为下一个因其受欢迎程度而付出代价的公司。以上是NPR新闻的报道，我是布鲁塞尔的Teri Schultz。"
-      },
-      {
-       "en": "Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record. Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
-       "zh": "NPR节目的文字记录的准确性和可用性可能有所不同。文字稿文本也可能经过修订，以纠正错误或与音频更新保持一致。音频在最初的广播或发布后可能会被编辑。NPR节目的权威记录是音频记录。请注意，NPR平台和产品也包含一些由第三方制作的节目；NPR无法保证此类内容的文字记录，且部分文字记录可能使用自动化或其他工具生成。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "union",
-       "pos": "n.",
-       "zh": "工会；联盟",
-       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-       "forms": []
-      },
-      {
-       "w": "digital",
-       "pos": "adj.",
-       "zh": "数字的",
-       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-       "forms": [
-        "services"
-       ]
-      },
-      {
-       "w": "legislation",
-       "pos": "n.",
-       "zh": "立法；法规",
-       "ex": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-       "forms": []
-      },
-      {
-       "w": "regulator",
-       "pos": "n.",
-       "zh": "监管机构",
-       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
-       "forms": [
-        "regulators"
-       ]
-      },
-      {
-       "w": "social",
-       "pos": "adj.",
-       "zh": "社会的；社交的",
-       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
-       "forms": []
-      },
-      {
-       "w": "platform",
-       "pos": "n.",
-       "zh": "平台",
-       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
-       "forms": [
-        "platforms"
-       ]
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "EU regulators have ordered the Chinese-based social media platform to pay more than $2 billion.",
-       "forms": []
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "From Brussels, Teri Schultz explains.",
-       "forms": [
-        "explains"
-       ]
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "TERI SCHULTZ, BYLINE: Addictive like a slot machine and available to minors 24/7 - that's how one of the European Union's top officials describes TikTok's purposeful design and why the bloc has slapped such a massive fine on the platform.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "TERI SCHULTZ, BYLINE: Addictive like a slot machine and available to minors 24/7 - that's how one of the European Union's top officials describes TikTok's purposeful design and why the bloc has slapped such a massive fine on the platform.",
-       "forms": [
-        "describes"
-       ]
-      }
-     ],
-     "homeWords": [
-      "union",
-      "digital",
-      "service",
-      "legislation",
-      "regulator"
-     ],
-     "keyVocab": [
-      "union",
-      "digital",
-      "service",
-      "legislation",
-      "regulator",
-      "social",
-      "media",
-      "platform"
-     ]
-    },
-    {
-     "id": "2026-12-18-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-     "dek": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday. It's an annual report that measures the health of the…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-     "byline": "Barbara Moran",
-     "dateLabel": "2026-12-18",
-     "words": 252,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday. It's an annual report that measures the health of the world's northernmost region.",
-       "zh": "Thoman是阿拉斯加费尔班克斯大学的气候科学家，也是周二发布的今年《北极成绩单》的首席编辑。这是一份年度报告，旨在评估世界上最北端地区的健康状况。"
-      },
-      {
-       "en": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report. Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support. The breakup was effective immediately.",
-       "zh": "二十年来，美国国家海洋和大气管理局一直赞助该报告。后来，在8月份与编辑们进行例行沟通电话时，该联邦机构突然停止了资助。终止赞助即刻生效。"
-      },
-      {
-       "en": "\"So, that was a short call,\" said Thoman. \"There wasn't really much discussion.\"",
-       "zh": "“所以，那次通话很短。”托曼说。“其实没有太多讨论。”"
-      },
-      {
-       "en": "NOAA didn't give a reason for terminating the 20-year partnership, Thoman said. The federal agency didn't respond to NPR's request for a rationale, either.",
-       "zh": "托曼表示，NOAA没有说明终止这段长达20年的合作关系的理由。该联邦机构也没有回应NPR要求其说明理由的请求。"
-      },
-      {
-       "en": "But President Trump has made it clear that climate science is not a priority in his administration. He has slashed funding for climate science and stopped work on the National Climate Assessment.",
-       "zh": "但特朗普总统已明确表示，气候科学并不是其政府的优先事项。他削减了气候科学的经费，并停止了《国家气候评估》的工作。"
-      },
-      {
-       "en": "In this case, the American Geophysical Union, the world's largest professional society for Earth and space scientists, offered to help get this year's report across the finish line. About 100 scientists around the world contribute to the report.",
-       "zh": "在这种情况下，世界上最大的地球和空间科学家专业协会——美国地球物理联盟主动提出帮助完成今年的报告。来自世界各地的约100名科学家为该报告撰稿。"
-      },
-      {
-       "en": "\"With the federal government leaving a vacuum like that, we knew we had to step in,\" said AGU President Brandon Jones.",
-       "zh": "“由于联邦政府留下了这样的真空地带，我们知道我们必须介入。”AGU主席布兰登·琼斯（Brandon Jones）表示。"
-      },
-      {
-       "en": "This year's report finds the region continues to warm faster than anywhere else on the planet. That has implications for the rest of the world — the Arctic climate affects sea level rise, where commercially valuable fish can thrive, air pollution, and can add heat-trapping emissions to the atmosphere through melting permafrost and wildfires.",
-       "zh": "今年的报告发现，该地区的变暖速度仍快于地球上任何其他地方。这对世界其他地区具有影响——北极气候会影响海平面上升、具有商业价值的鱼类繁衍生息的区域、空气污染，还会通过永久冻土融化和野火向大气中增加吸热排放物。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "scientist",
-       "pos": "n.",
-       "zh": "科学家",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": [
-        "scientists"
-       ]
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "arctic",
-       "pos": "n.",
-       "zh": "北极（地区）",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Thoman is a climate scientist at the University of Alaska Fairbanks and lead editor of this year's Arctic Report Card, released Tuesday.",
-       "forms": []
-      },
-      {
-       "w": "health",
-       "pos": "n.",
-       "zh": "健康；卫生",
-       "ex": "It's an annual report that measures the health of the world's northernmost region.",
-       "forms": []
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "It's an annual report that measures the health of the world's northernmost region.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "For two decades, the National Oceanic and Atmospheric Administration sponsored the report.",
-       "forms": []
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
-       "forms": []
-      },
-      {
-       "w": "agency",
-       "pos": "n.",
-       "zh": "机构；代理",
-       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "Then, during a regularly scheduled check-in call with editors in August, the federal agency abruptly cut off support.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "climate",
-      "scientist",
-      "university",
-      "arctic",
-      "report"
-     ],
-     "keyVocab": [
-      "climate",
-      "scientist",
-      "university",
-      "arctic",
-      "report",
-      "health",
-      "region",
-      "national"
-     ]
-    },
-    {
-     "id": "2026-12-18-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Welcome to 'Dunesday.' May the best blockbuster win",
-     "dek": "Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called \"Dunesday.\"",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6066488/welcome-to-dunesday-avengers-doomsday-dune-part-three",
-     "byline": "Bob Mondello",
-     "dateLabel": "2026-12-18",
-     "words": 251,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called \"Dunesday.\"",
-       "zh": "丹尼斯·维伦纽夫的《沙丘：第三部》将与漫威的《复仇者联盟：末日》同日上映，影迷们将这场大片混战戏称为“沙丘末日”。"
-      },
-      {
-       "en": "MATT DAMON: (As Leslie Groves) This is the most important thing to ever happened in the history of the world.",
-       "zh": "马特·达蒙：（饰演莱斯利·格罗夫斯）这是世界历史上发生的最重要的事情。"
-      },
-      {
-       "en": "DETROW: Tomorrow, it's Dunesday, when \"Dune: Part Three\" opens in every IMAX theater and \"Avengers: Doomsday\" opens in what Marvel is calling Infinity Vision. Critic Bob Mondello has been to infinity and beyond. He is here to tell us about both films.",
-       "zh": "DETROW：明天是《沙丘日》，《沙丘：第三部》将在所有IMAX影院上映，《复仇者联盟：末日》将在漫威称为“无限视野”的影院上映。影评人鲍勃·蒙德洛（Bob Mondello）已经体验过无限和超越无限。他来这里是想向我们介绍这两部电影。"
-      },
-      {
-       "en": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think. And filmmaker Denis Villeneuve makes their astonishment vivid, even as they're massacred in an interstellar ambush. They're under orders from Timothée Chalamet's brutal Muad'Dib, who was an idealist in \"Dunes\" One and Two, but...",
-       "zh": "BOB MONDELLO，署名：在《沙丘3》的开篇，来自沙漠星球厄拉科斯的战士降落在一个海洋世界，那里有水从天而降，他们认为这是一个奇迹。即使他们在星际伏击中遭到屠杀，电影制作人丹尼斯·维伦纽瓦（Denis Villeneuve）也生动地展现了他们的惊愕之情。他们听命于蒂莫西·柴勒梅德饰演的残暴的穆阿迪卜，后者在《沙丘》第一部和第二部中是一位理想主义者，但是……"
-      },
-      {
-       "en": "UNIDENTIFIED ACTOR: (As character) Over the past 19 years, Muad'Dib has conquered 1,000 worlds.",
-       "zh": "身份不明的演员：（扮演角色）在过去的19年里，穆阿迪布征服了1000个世界。"
-      },
-      {
-       "en": "MONDELLO: ...Slaughtered more than 60 billion inhabitants of those worlds and lost credibility, even on Arrakis.",
-       "zh": "蒙德洛：……屠杀了那些星球上600多亿居民，甚至在厄拉科斯也失去了信誉。"
-      },
-      {
-       "en": "TIMOTHÉE CHALAMET: (As Muad'Dib) I'd become the oppressor Chani had sworn to fight.",
-       "zh": "蒂莫西·查拉梅：（饰演穆阿迪卜）我变成了查尼发誓要与之抗争的压迫者。"
-      },
-      {
-       "en": "ZENDAYA: (As Chani) You promised me that you would never take power in your name. You convinced me that this was your home, that I was your home.",
-       "zh": "赞达亚：（饰演查尼）你曾向我保证，你永远不会以自己的名义掌权。你让我相信这里是你的家，我就是你的家。"
-      },
-      {
-       "en": "MONDELLO: Now Chani, played by Zendaya, is defending home in an insurrection that's been co-opted by a shape shifter for off-world interests played by Robert Pattinson, capitalism writ large...",
-       "zh": "MONDELLO：现在，由赞达亚饰演的查尼正在一场叛乱中保卫家园，这场叛乱被一个由罗伯特·帕丁森饰演的变形人所利用，他代表着外星球的利益，也就是资本主义的化身……"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "Denis Villeneuve's Dune: Part 3 opens on the same day as Marvel's Avengers: Doomsday in a blockbuster mashup fans have called \"Dunesday.\" MATT DAMON: (As Leslie Groves) This is the most important thing to ever happened in the history of the world.",
-       "forms": []
-      },
-      {
-       "w": "theater",
-       "pos": "n.",
-       "zh": "剧院；戏剧",
-       "ex": "DETROW: Tomorrow, it's Dunesday, when \"Dune: Part Three\" opens in every IMAX theater and \"Avengers: Doomsday\" opens in what Marvel is calling Infinity Vision.",
-       "forms": []
-      },
-      {
-       "w": "critic",
-       "pos": "n.",
-       "zh": "评论家；批评家",
-       "ex": "Critic Bob Mondello has been to infinity and beyond.",
-       "forms": []
-      },
-      {
-       "w": "film",
-       "pos": "n.",
-       "zh": "电影；影片",
-       "ex": "He is here to tell us about both films.",
-       "forms": [
-        "films"
-       ]
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think.",
-       "forms": []
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think.",
-       "forms": []
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "BOB MONDELLO, BYLINE: At the outset of \"Dune: Part Three,\" warriors from the desert planet Arrakis land on a world of oceans, where water is falling from the skies, a miracle, they think.",
-       "forms": [
-        "falling"
-       ]
-      },
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "UNIDENTIFIED ACTOR: (As character) Over the past 19 years, Muad'Dib has conquered 1,000 worlds.",
-       "forms": []
-      },
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "MONDELLO: ...Slaughtered more than 60 billion inhabitants of those worlds and lost credibility, even on Arrakis.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "ZENDAYA: (As Chani) You promised me that you would never take power in your name.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "history",
-      "theater",
-      "critic",
-      "film",
-      "land"
-     ],
-     "keyVocab": [
-      "history",
-      "theater",
-      "critic",
-      "film",
-      "land",
-      "water",
-      "fall",
-      "actor"
      ]
     }
    ]
