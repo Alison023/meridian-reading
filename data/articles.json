@@ -1,6 +1,782 @@
 {
- "updated": "2026-12-25T06:42:19.421019+00:00",
+ "updated": "2026-12-26T06:26:07.921565+00:00",
  "days": [
+  {
+   "date": "2026-12-26",
+   "articles": [
+    {
+     "id": "2026-12-26-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+     "dek": "VATICAN CITY (AP) — Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-26",
+     "words": 304,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "VATICAN CITY (AP) — Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+       "zh": "梵蒂冈城（美联社）——教宗利奥十四世在传统的圣诞节文告中呼吁唤醒世界的良知，对乌克兰、加沙和苏丹的儿童所遭受的“黑暗和寒冷”表示痛惜。"
+      },
+      {
+       "en": "\"Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,\" Leo told some 25,000 faithful gathered in St. Peter's Square for the \"Urbi et Orbi\" address, Latin for \"To the City and to the World.\"",
+       "zh": "“让我们醒来，让我们站起来，让我们重新认识‘身为人类’和‘以人道行事’的意义。”教宗在圣彼得广场向约2.5万名信众发表了“Urbi et Orbi”（拉丁语，意为“致罗马城和全世界”）讲话。"
+      },
+      {
+       "en": "The first American pope decried civilian casualties in Ukraine, insufficient humanitarian aid and recent rains that have worsened the plight of Palestinians in Gaza and the \"seemingly endless war\" in Sudan that has left millions without food or medicine.",
+       "zh": "这位首位美籍教宗谴责了乌克兰的平民伤亡、人道主义援助不足，以及最近的降雨加剧了加沙地带巴勒斯坦人的困境，还有苏丹的“似乎无休止的战争”，这场战争使数百万人陷入缺粮少药的境地。"
+      },
+      {
+       "en": "\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our consciences,\" the pope said.",
+       "zh": "“我们生活的这个时代，既有非凡的技术进步，也有诸多矛盾，需要我们唤醒良知。”教皇说道。"
+      },
+      {
+       "en": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.",
+       "zh": "传统的信息并不是列举地缘政治危机，而是提醒人们人类在哪些方面存在不足。"
+      },
+      {
+       "en": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born. He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\"",
+       "zh": "利奥以黑暗为喻，痛斥许多全球冲突中发生的违反国际法行为，以及被遗弃的儿童和孤儿以及被剥夺出生权的儿童所遭受的苦难。他还惦念那些孤独、无家可归或失去生活乐趣的人，并批评资本主义创造的社会“更多地受追逐利润和成功的欲望驱使，而非共同建设美好未来的愿望”。"
+      },
+      {
+       "en": "\"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God. \"This is the true light that illuminates the world.\"",
+       "zh": "“然而，在漆黑的夜晚，一颗星星闪耀着光芒，召唤我们醒来，超越黑暗的阴霾。”教宗说，耶稣降生彰显了上帝的存在。“这是照亮世界的真光。”"
+      },
+      {
+       "en": "Leo continued the practice of offering Christmas greetings in multiple languages, which he renewed during his first Christmas as pope last year.",
+       "zh": "利奥十三世延续了以多种语言送上圣诞祝福的惯例，他在去年担任教宗后的第一个圣诞节就再次采用了这一做法。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "rise",
+       "pos": "n.",
+       "zh": "上升；上涨",
+       "ex": "\"Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,\" Leo told some 25,000 faithful gathered in St.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Peter's Square for the \"Urbi et Orbi\" address, Latin for \"To the City and to the World.\" The first American pope decried civilian casualties in Ukraine, insufficient humanitarian aid and recent rains that have worsened the plight of Palestinians in Gaza and the \"seemingly endless war\" in Sudan that has left millions without food or medicine.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "food",
+       "pos": "n.",
+       "zh": "食物",
+       "ex": "Peter's Square for the \"Urbi et Orbi\" address, Latin for \"To the City and to the World.\" The first American pope decried civilian casualties in Ukraine, insufficient humanitarian aid and recent rains that have worsened the plight of Palestinians in Gaza and the \"seemingly endless war\" in Sudan that has left millions without food or medicine.",
+       "forms": []
+      },
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our consciences,\" the pope said.",
+       "forms": [
+        "demands"
+       ]
+      },
+      {
+       "w": "fall",
+       "pos": "n.",
+       "zh": "下降；下跌",
+       "ex": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.",
+       "forms": [
+        "falling"
+       ]
+      },
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
+       "forms": []
+      },
+      {
+       "w": "global",
+       "pos": "adj.",
+       "zh": "全球的",
+       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
+       "forms": []
+      },
+      {
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
+       "forms": []
+      },
+      {
+       "w": "deny",
+       "pos": "v.",
+       "zh": "否认",
+       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
+       "forms": [
+        "denied"
+       ]
+      },
+      {
+       "w": "profit",
+       "pos": "n.",
+       "zh": "利润",
+       "ex": "He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\" \"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God.",
+       "forms": []
+      },
+      {
+       "w": "future",
+       "pos": "n.",
+       "zh": "未来",
+       "ex": "He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\" \"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God.",
+       "forms": []
+      },
+      {
+       "w": "reveal",
+       "pos": "v.",
+       "zh": "揭示；透露",
+       "ex": "He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\" \"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God.",
+       "forms": [
+        "revealed"
+       ]
+      }
+     ],
+     "homeWords": [
+      "rise",
+      "million",
+      "food",
+      "demand",
+      "fall"
+     ],
+     "keyVocab": [
+      "rise",
+      "million",
+      "food",
+      "demand",
+      "fall",
+      "international",
+      "global",
+      "conflict"
+     ]
+    },
+    {
+     "id": "2026-12-26-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+     "dek": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+     "byline": "Drew Hawkins",
+     "dateLabel": "2026-12-26",
+     "words": 337,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+       "zh": "自科技公司Meta两年前开始在路易斯安那州北部建造耗资500亿美元的数据中心以来，该地区周边道路的交通事故急剧增加。"
+      },
+      {
+       "en": "In the two years since Meta, the tech company, started building a $50 billion data center in north Louisiana, there have been a lot more trucks on nearby roads. Thousands of workers and vehicles have come to the small rural area. An investigation by the Gulf States Newsroom found a surge in crashes on surrounding roadways and dozens of drivers without valid licenses. Drew Hawkins has the story.",
+       "zh": "自科技公司Meta开始在路易斯安那州北部建造一座价值500亿美元的数据中心以来的两年里，附近的道路上出现了更多的卡车。数千名工人及车辆涌入了这个小小的乡村地区。海湾州新闻中心的一项调查发现，周边道路上的交通事故激增，还有数十名司机没有有效驾照。Drew Hawkins将为您报道此事。"
+      },
+      {
+       "en": "STEPHEN LAGARDE: Easy on your brake. Easy, easy. Brake it, brake it, brake it.",
+       "zh": "STEPHEN LAGARDE：刹车轻一点。轻点，轻点。刹车，刹车，刹车。"
+      },
+      {
+       "en": "DREW HAWKINS, BYLINE: Two students are wrapping up weeks of classroom instruction at Safe Road Truck Driving School in New Orleans with practice behind the wheel of a semitruck. Instructor Stephen Lagarde says he trains his students hard so they're confident on the road.",
+       "zh": "DREW HAWKINS，署名：两名学生正在新奥尔良的Safe Road卡车驾驶学校结束为期数周的课堂教学，他们正在驾驶一辆半挂卡车进行练习。教练Stephen Lagarde表示，他严格训练学生，让他们在路上充满信心。"
+      },
+      {
+       "en": "LAGARDE: Just four weeks ago, this was his first time ever sitting in an 18-wheeler, driving an 18-wheeler. How you feeling now?",
+       "zh": "拉加德：就在四周前，这是他有生以来第一次坐进18轮大卡车，第一次驾驶18轮大卡车。你现在感觉怎么样？"
+      },
+      {
+       "en": "HAWKINS: When they complete the training, the students can get a commercial driver's license, or CDL. That allows them to drive big trucks like 18-wheelers and dump trucks. Companies are supposed to only hire drivers with a commercial license, Lagarde says.",
+       "zh": "HAWKINS：完成培训后，学员可以获得商业驾驶执照（CDL）。有了这张驾照，他们就可以驾驶18轮大卡车和自卸卡车等大型卡车。Lagarde表示，公司理应只雇用持有商业驾照的司机。"
+      },
+      {
+       "en": "LAGARDE: By them not having a CDL just says that they didn't get properly trained.",
+       "zh": "拉加德：他们没有商业驾驶执照，这只能说明他们没有接受过正规培训。"
+      },
+      {
+       "en": "HAWKINS: More than 100 drivers around the Meta site were pulled over without having a valid license, sometimes no license at all, including nearly two dozen dump trucks and 18-wheelers without a commercial license. That's from records obtained by the Gulf States Newsroom and Type Investigations. And crashes are up more than 3,200% over the last year in the community surrounding the data center. In one crash in June, right next to the site, both drivers had no license. That leaves residents like Erica Henderson terrified. When we spoke outside her home in Holly Ridge, multiple dump trucks and 18-wheelers went zooming by.",
+       "zh": "霍金斯：在Meta工地周边，有100多名司机因无有效驾照而被拦下，有时甚至完全没有驾照，其中包括近20辆无商业驾照的自卸卡车和18轮大卡车。这是《海湾州新闻室》和Type Investigations获得的记录。在数据中心周边的社区，过去一年交通事故增加了3200%以上。6月份，在工地旁边发生了一起车祸，两名司机都没有驾照。这让Erica Henderson这样的居民感到恐惧。我们在霍利里奇的她家外面交谈时，多辆自卸卡车和18轮大卡车呼啸而过。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+       "forms": []
+      },
+      {
+       "w": "data",
+       "pos": "n.",
+       "zh": "数据",
+       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+       "forms": []
+      },
+      {
+       "w": "surge",
+       "pos": "n.",
+       "zh": "激增；飙升",
+       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+       "forms": []
+      },
+      {
+       "w": "crash",
+       "pos": "n.",
+       "zh": "崩盘；暴跌",
+       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+       "forms": [
+        "crashes"
+       ]
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "Thousands of workers and vehicles have come to the small rural area.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "An investigation by the Gulf States Newsroom found a surge in crashes on surrounding roadways and dozens of drivers without valid licenses.",
+       "forms": [
+        "investigations"
+       ]
+      },
+      {
+       "w": "student",
+       "pos": "n.",
+       "zh": "学生",
+       "ex": "DREW HAWKINS, BYLINE: Two students are wrapping up weeks of classroom instruction at Safe Road Truck Driving School in New Orleans with practice behind the wheel of a semitruck.",
+       "forms": [
+        "students"
+       ]
+      },
+      {
+       "w": "school",
+       "pos": "n.",
+       "zh": "学校",
+       "ex": "DREW HAWKINS, BYLINE: Two students are wrapping up weeks of classroom instruction at Safe Road Truck Driving School in New Orleans with practice behind the wheel of a semitruck.",
+       "forms": []
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "And crashes are up more than 3,200% over the last year in the community surrounding the data center.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "That leaves residents like Erica Henderson terrified.",
+       "forms": [
+        "residents"
+       ]
+      }
+     ],
+     "homeWords": [
+      "billion",
+      "data",
+      "surge",
+      "crash",
+      "worker"
+     ],
+     "keyVocab": [
+      "billion",
+      "data",
+      "surge",
+      "crash",
+      "worker",
+      "investigation",
+      "student",
+      "school"
+     ]
+    },
+    {
+     "id": "2026-12-26-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Faith leaders warn AI personhood would harm society",
+     "dek": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence. In an open letter this month, they say AI is…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+     "byline": "Jennifer Ludden",
+     "dateLabel": "2026-12-26",
+     "words": 344,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence. In an open letter this month, they say AI is not a living being and treating it as such would harm youth and society at large.",
+       "zh": "来自不同宗教和政治派别的数十位宗教领袖纷纷发声，反对赋予人工智能人格的概念。在本月的一封公开信中，他们表示人工智能不是有生命的个体，将人工智能视为有生命的个体将对青少年和整个社会造成危害。"
+      },
+      {
+       "en": "\"AI should not be designed to imitate human personality and solicit human empathy,\" the letter said. \"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\"",
+       "zh": "信中写道：“人工智能不应被设计成模仿人类个性并寻求人类的同情。” “如果企业的\n设计选择误导数百万名日常人工智能聊天机器人用户，让他们相信人工智能是具有道德权利的人，那么他们将容易受到心理和情感操纵。”"
+      },
+      {
+       "en": "The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+       "zh": "宗教领袖还警告说，此类技术可能会破坏浪漫关系和家庭的形成。"
+      },
+      {
+       "en": "\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in an interview with NPR. \"What does it mean to be conscious? What does it mean to be alive, in fact?\"",
+       "zh": "“我们必须扪心自问的根本问题是，拥有体验意味着什么？”美国天主教大学道德神学教授查尔斯·卡莫西（Charles Camosy）在接受NPR采访时表示。他是该声明的签署人之一。“有意识意味着什么？事实上，活着意味着什么？”"
+      },
+      {
+       "en": "Camosy noted that several current and former employees with AI companies also signed the letter against personhood. That includes David Robinson, who quit OpenAI this year over safety concerns.",
+       "zh": "Camosy指出，几位人工智能公司的现任和前任员工也签署了这封反对人格地位的信。其中包括今年因安全问题而辞职离开OpenAI的David Robinson。"
+      },
+      {
+       "en": "The open letter notes that the state of Delaware is considering allowing the creation of companies that would be run solely by AI agents. The faith leaders write that \"This would trigger revolutionary social effects, including AI companies being shielded from product liability for harms caused by their systems.\"",
+       "zh": "这封公开信指出，特拉华州正在考虑允许成立完全由人工智能代理人运营的公司。宗教领袖们写道：“这将引发革命性的社会影响，包括人工智能公司免于承担其系统所造成损害的产品责任。”"
+      },
+      {
+       "en": "The Delaware proposal has \"no overarching regulatory plan here for dealing with the fallout that AI-governed companies could bring,\" University of Georgia law professor Christopher Bruner told WHYY.",
+       "zh": "佐治亚大学法学教授Christopher Bruner在接受WHYY采访时表示，特拉华州的提案“没有一个全面的监管计划来应对由人工智能主导的公司可能带来的后果”。"
+      },
+      {
+       "en": "Other scholars argue such a legal status could actually help to hold AI companies accountable. And Lawrence Cunningham, director of the University of Delaware's John L. Weinberg Center for Corporate Governance, told WHYY that the state should be on the cutting edge of creating AI-run companies.",
+       "zh": "其他学者则认为，这样的法律地位实际上有助于追究人工智能公司的责任。特拉华大学约翰·L·温伯格公司治理中心主任劳伦斯·坎宁安（Lawrence Cunningham）对WHYY表示，该州应该走在创建由人工智能运营的公司的最前沿。"
+      },
+      {
+       "en": "\"Delaware is the number one place where people form [limited liability companies], when they're thinking about forming a business and the number one place where larger companies are incorporated,\" he said.",
+       "zh": "“当人们考虑成立企业时，特拉华州是他们成立[有限责任公司]的首选之地，也是大型公司注册成立的首选之地。”他说。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
+       "forms": [
+        "leaders"
+       ]
+      },
+      {
+       "w": "oppose",
+       "pos": "v.",
+       "zh": "反对",
+       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
+       "forms": []
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "chatbot",
+       "pos": "n.",
+       "zh": "聊天机器人",
+       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+       "forms": []
+      },
+      {
+       "w": "warn",
+       "pos": "v.",
+       "zh": "警告",
+       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+       "forms": []
+      },
+      {
+       "w": "technology",
+       "pos": "n.",
+       "zh": "技术；科技",
+       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+       "forms": []
+      },
+      {
+       "w": "undermine",
+       "pos": "v.",
+       "zh": "削弱；破坏",
+       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in an interview with NPR.",
+       "forms": []
+      },
+      {
+       "w": "interview",
+       "pos": "n.",
+       "zh": "采访；面试",
+       "ex": "\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in an interview with NPR.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "leader",
+      "oppose",
+      "artificial",
+      "intelligence",
+      "million"
+     ],
+     "keyVocab": [
+      "leader",
+      "oppose",
+      "artificial",
+      "intelligence",
+      "million",
+      "chatbot",
+      "warn",
+      "technology"
+     ]
+    },
+    {
+     "id": "2026-12-26-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+     "dek": "New York City spent much of 2026 dealing with water where it didn't belong. Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+     "byline": "Steve Kastenbaum",
+     "dateLabel": "2026-12-26",
+     "words": 438,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "New York City spent much of 2026 dealing with water where it didn't belong. Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer. It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September.",
+       "zh": "2026 年，纽约市的大部分时间都在处理不该出现的水。皇后区和布鲁克林的街道变成了河流，地铁站被淹，美国国家气象局在夏季为该地区发布了 13 次洪涝警报。这是该市五年来最潮湿的夏天，雨水一直下到秋天，包括9月下旬一场缓慢移动的东北风暴，使该地区一片汪洋。"
+      },
+      {
+       "en": "Heavy rains are an increasing problem for a city whose sewers were built for a different era. Parts of the system are more than a century old, designed to handle about 1.75 inches of rain an hour. Over the summer, storms dumped rain on the city at a rate of two inches or more per hour on at least six occasions, according to rain gauges across the city. Then another one hit on Thanksgiving, prompting the postponement of the annual parade. More than two inches of rain fell on the city, the most ever recorded on the holiday.",
+       "zh": "对于一座下水道建于另一个时代的城市来说，大雨正成为一个日益严重的问题。该系统部分设施已有百年历史，设计用于处理每小时约1.75英寸的降雨量。根据全市各处雨量计的记录，夏季期间，暴雨至少有六次以每小时两英寸或以上的速度倾泻在城市上空。随后，感恩节又遭遇了一场暴雨，导致年度游行被迫推迟。该市降雨量超过两英寸，是有记录以来该节假日期间的最大降雨量。"
+      },
+      {
+       "en": "Warmer oceans send more moisture into the air, and a warmer atmosphere has more room for it: up to 4% more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration. When a storm taps into that moisture, the result can be a torrential downpour that overwhelms a city's sewers.",
+       "zh": "美国国家海洋和大气管理局的数据显示，海洋变暖会使更多水分进入大气，而变暖的大气有更大的容纳空间：每升高1华氏度，水汽含量就会增加多达4%。当风暴利用这些水分时，可能会造成倾盆大雨，使城市的下水道不堪重负。"
+      },
+      {
+       "en": "Storms that produce dangerous flash floods are becoming more common, and no part of the country has seen a bigger jump than the Northeast. Extreme precipitation there is up by about 60% since the late 1950s, according to the Fifth National Climate Assessment, a federal report released in 2023. The Midwest is up about 45%.",
+       "zh": "引发危险山洪的暴雨正变得越来越常见，而美国东北部地区的暴雨增幅最大。根据2023年发布的联邦报告《第五次国家气候评估》的数据，自20世纪50年代末以来，该地区的极端降水量增加了约60%。中西部地区的降水量增加了约45%。"
+      },
+      {
+       "en": "That amount of water exceeds the New York City sewer system's capacity. The overflow backs up into streets, basements and subway stations. The rain can also bring deadly flash floods. In 2021, the remnants of Hurricane Ida killed 11 people in flooded basement apartments in the city.",
+       "zh": "这么多的雨水超出了纽约市下水道系统的承载能力。溢出的雨水倒灌到街道、地下室和地铁站。降雨还可能引发致命的山洪。2021年，飓风“艾达”的残余影响导致该市11人在被淹的地下室公寓中丧生。"
+      },
+      {
+       "en": "The obvious solution, bigger pipes, is also the hardest. Replacing sewers, water mains and the streets above them costs tens and sometimes hundreds of millions of dollars, takes years to complete and tears up neighborhoods along the way.",
+       "zh": "最显而易见的解决方案——使用更大的管道——也是最难实现的。更换下水道、供水干管以及其上方的街道需要耗费数千万美元，有时甚至高达数亿美元，需要数年时间才能完成，并且在此过程中会破坏周边街区。"
+      },
+      {
+       "en": "Meanwhile, New York has installed thousands of smaller, less costly fixes. Each one addresses a specific, localized issue. Raised steps at subway entrances and sidewalk rain gardens now dot the cityscape. Some paved courtyards have been turned into underground holding tanks. Taken together, they're low-cost climate solutions, helping the city adapt to more extreme rainfalls.",
+       "zh": "与此同时，纽约已经实施了数千项规模较小、成本较低的改造措施。每个设施都针对一个具体的局部问题。地铁入口处的抬高台阶和人行道雨水花园如今已点缀在城市景观中。一些铺设了路面的庭院已被改造成地下蓄水池。总的来说，这些都是低成本的气候解决方案，有助于城市适应更加极端的降雨。"
+      },
+      {
+       "en": "Cities across the country and around the world are trying the same approach, including dozens in China, where they're known as \"sponge cities.\"",
+       "zh": "全国乃至全世界的城市都在尝试同样的方法，包括中国的数十个城市，它们被称为“海绵城市”。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "New York City spent much of 2026 dealing with water where it didn't belong.",
+       "forms": []
+      },
+      {
+       "w": "flood",
+       "pos": "n.",
+       "zh": "洪水",
+       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
+       "forms": [
+        "flooded",
+        "floods"
+       ]
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
+       "forms": []
+      },
+      {
+       "w": "service",
+       "pos": "n.",
+       "zh": "服务",
+       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
+       "forms": [
+        "issued"
+       ]
+      },
+      {
+       "w": "fall",
+       "pos": "n.",
+       "zh": "下降；下跌",
+       "ex": "It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September.",
+       "forms": []
+      },
+      {
+       "w": "region",
+       "pos": "n.",
+       "zh": "地区；区域",
+       "ex": "It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September.",
+       "forms": []
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "Heavy rains are an increasing problem for a city whose sewers were built for a different era.",
+       "forms": [
+        "increasing"
+       ]
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "Heavy rains are an increasing problem for a city whose sewers were built for a different era.",
+       "forms": []
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "Over the summer, storms dumped rain on the city at a rate of two inches or more per hour on at least six occasions, according to rain gauges across the city.",
+       "forms": []
+      },
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "Warmer oceans send more moisture into the air, and a warmer atmosphere has more room for it: up to 4% more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration.",
+       "forms": []
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "When a storm taps into that moisture, the result can be a torrential downpour that overwhelms a city's sewers.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "water",
+      "flood",
+      "national",
+      "service",
+      "issue"
+     ],
+     "keyVocab": [
+      "water",
+      "flood",
+      "national",
+      "service",
+      "issue",
+      "fall",
+      "region",
+      "increase"
+     ]
+    },
+    {
+     "id": "2026-12-26-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "A growing movement urges people to mend their clothes instead of buying new",
+     "dek": "Each year tons of old clothes end up in landfills. There's a growing movement to change that by learning how to mend clothing instead of throwing items away.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6085477/a-growing-movement-urges-people-to-mend-their-clothes-instead-of-buying-new",
+     "byline": "Isabel Nissley",
+     "dateLabel": "2026-12-26",
+     "words": 302,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Each year tons of old clothes end up in landfills. There's a growing movement to change that by learning how to mend clothing instead of throwing items away.",
+       "zh": "每年都有数以吨计的旧衣服被送往垃圾填埋场。如今，人们越来越倾向于学习如何修补衣物，而不是将它们扔掉，以期改变这一现状。"
+      },
+      {
+       "en": "What happens to old clothes when people no longer wear them? The majority ends up in landfills, though there is a growing mending movement where people armed with needles and thread resist throwaway fashion. From member station WVXU, Isabel Nissley reports.",
+       "zh": "当人们不再穿旧衣服时，这些旧衣服会怎么样？大多数旧衣最终被送往垃圾填埋场，不过，一场修补运动正在兴起，人们拿起针线，抵制一次性时尚。成员电台WVXU的Isabel Nissley为您报道。"
+      },
+      {
+       "en": "ISABEL NISSLEY, BYLINE: A lot of clothing comes through the doors of Goodwill donation centers every year.",
+       "zh": "ISABEL NISSLEY，署名：每年都有大量衣物进入Goodwill捐赠中心。"
+      },
+      {
+       "en": "NISSLEY: The Ohio Valley Goodwill, just outside of Cincinnati, receives about 43 million pounds of textiles annually. Vice president of marketing Sherwood MacVeigh says that includes everything from last-season styles to outgrown concert tees and ripped jeans.",
+       "zh": "NISSLEY：位于辛辛那提郊外的俄亥俄谷地善意组织（Ohio Valley Goodwill）每年接收约4300万磅纺织品。营销副总裁Sherwood MacVeigh表示，这些衣物包括从上一季的款式到不再合身的演唱会T恤和破洞牛仔裤等各种衣物。"
+      },
+      {
+       "en": "SHERWOOD MACVEIGH: We have to turn that quickly. And so it takes a lot of people, and they go through each item one by one. Every T-shirt has to be pressed out and looked at. Does it have a stain? Does it have a hole? How can we use this? How does it need to be tagged?",
+       "zh": "SHERWOOD MACVEIGH：我们必须迅速完成这项工作。因此，需要很多人手，他们一件一件地检查每件商品。每件T恤都必须熨平并仔细查看。有没有污渍？有没有破洞？我们该如何使用这件衣服？需要如何贴标签？"
+      },
+      {
+       "en": "NISSLEY: Only about half of all clothing donations are quality enough to go to the sales floor. The rest is sent out for recycling. Partners turn things like old cotton shirts into insulation for houses and cars. MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem. The majority of those garments end up in landfills or are shipped to countries like India or Kenya, where they're dumped or burned.",
+       "zh": "NISSLEY：所有捐赠的衣物中，只有大约一半的质量好到可以上架销售。其余的则被送去回收。合作伙伴将旧棉衬衫等物品转化为房屋和汽车的隔热材料。MacVeigh表示，无法出售或回收的旧衣物是全球纺织品污染问题的一部分。这些衣物中绝大多数最终被送往垃圾填埋场，或被运往印度或肯尼亚等国家，在那里被弃置或焚烧。"
+      },
+      {
+       "en": "MACVEIGH: When we think of textiles and these materials, we have to start figuring out what to do with them next.",
+       "zh": "MACVEIGH：当我们想到纺织品和这些材料时，我们必须开始思考接下来该如何处理它们。"
+      },
+      {
+       "en": "NISSLEY: Now Goodwill, libraries and other groups around Cincinnati hold mending workshops to reduce waste by teaching people how to repair their clothes.",
+       "zh": "NISSLEY：现在，辛辛那提周边的善意商店、图书馆和其他团体举办缝补工作坊，通过教人们如何修补衣物来减少浪费。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "There's a growing movement to change that by learning how to mend clothing instead of throwing items away.",
+       "forms": []
+      },
+      {
+       "w": "majority",
+       "pos": "n.",
+       "zh": "多数；大多数",
+       "ex": "The majority ends up in landfills, though there is a growing mending movement where people armed with needles and thread resist throwaway fashion.",
+       "forms": []
+      },
+      {
+       "w": "fashion",
+       "pos": "n.",
+       "zh": "时尚；时装",
+       "ex": "The majority ends up in landfills, though there is a growing mending movement where people armed with needles and thread resist throwaway fashion.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "From member station WVXU, Isabel Nissley reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "NISSLEY: The Ohio Valley Goodwill, just outside of Cincinnati, receives about 43 million pounds of textiles annually.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Vice president of marketing Sherwood MacVeigh says that includes everything from last-season styles to outgrown concert tees and ripped jeans.",
+       "forms": []
+      },
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "Vice president of marketing Sherwood MacVeigh says that includes everything from last-season styles to outgrown concert tees and ripped jeans.",
+       "forms": [
+        "marketing"
+       ]
+      },
+      {
+       "w": "global",
+       "pos": "adj.",
+       "zh": "全球的",
+       "ex": "MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem.",
+       "forms": []
+      },
+      {
+       "w": "pollution",
+       "pos": "n.",
+       "zh": "污染",
+       "ex": "MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem.",
+       "forms": []
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "change",
+      "majority",
+      "fashion",
+      "report",
+      "million"
+     ],
+     "keyVocab": [
+      "change",
+      "majority",
+      "fashion",
+      "report",
+      "million",
+      "president",
+      "market",
+      "global"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "articles": [
@@ -4659,761 +5435,6 @@
       "musician",
       "young",
       "explain"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "articles": [
-    {
-     "id": "2026-12-19-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-     "dek": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-     "byline": "Megan Williams",
-     "dateLabel": "2026-12-19",
-     "words": 368,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-       "zh": "随着欧洲为应对俄罗斯在乌克兰的战争而重新武装，一代新的意大利和平活动家正在宣布拒绝参战，敦促年轻人成为良心拒服兵役者。"
-      },
-      {
-       "en": "Russia's war in Ukraine is prompting European countries to rearm at a pace not seen in decades. Some are expanding or reintroducing military service. In Italy, a new generation of peace activists is pushing back, declaring in advance that they will not take up arms. Megan Williams reports from Rome.",
-       "zh": "俄罗斯在乌克兰的战争正在促使欧洲国家以数十年未见的速度重新武装。一些国家正在扩大或重新引入兵役。在意大利，新一代和平活动家正在反击，提前声明他们不会拿起武器。梅根·威廉姆斯从罗马报道。"
-      },
-      {
-       "en": "MEGAN WILLIAMS, BYLINE: On a weekend afternoon in a parish office near Rome's Colosseum, two dozen mostly young people move chairs into a circle and sit down to strategize how to stay out of a war that hasn't even begun.",
-       "zh": "梅根·威廉姆斯，署名：在罗马斗兽场附近的一座教区办公室的一个周末下午，二十多名大多是年轻人将椅子搬成一圈，坐下来策划如何避免卷入一场尚未开始的战争。"
-      },
-      {
-       "en": "WILLIAMS: \"I don't want to do military service. I don't want to go to war,\" says 27-year-old political science student Leonardo Messedaglia. It's a prospect that, until recently, seemed remote to most young Western Europeans. But Russia's invasion of Ukraine, uncertainty over America's long-term commitment to European security and pressure from Washington for Europe to shoulder more of its own defense are reshaping the continent. Early this month, NATO Secretary General Mark Rutte warned that Europe itself is increasingly vulnerable.",
-       "zh": "威廉姆斯：“我不想服兵役。我不想参战，”27岁的政治学学生莱昂纳多·梅萨达利亚说道。这个前景直到最近，对大多数年轻的西欧人来说还显得遥远。但俄罗斯入侵乌克兰、对美国对欧洲长期安全承诺的不确定性以及华盛顿对欧洲承担更多自身防务压力的影响正在重塑整个欧洲。本月初，北约秘书长马克·鲁特警告称，欧洲自身的脆弱性日益增加。"
-      },
-      {
-       "en": "MARK RUTTE: We are strengthening our deterrence and defense posture, enhancing our shared security by increasing defense investments and production.",
-       "zh": "马克·吕特：我们正在强化我们的威慑和防御姿态，通过增加防御投资和生产来增强我们的共同安全。"
-      },
-      {
-       "en": "WILLIAMS: The best way to prevent war, Rutte argues, is to prepare for one. Germany is expanding military recruitment. And here in Italy, Defense Minister Guido Crosetto has proposed a new voluntary military service, though he insisted earlier this month a draft isn't the answer.",
-       "zh": "威廉姆斯：鲁特认为，防止战争的最好方法就是为战争做好准备。德国正在扩大军事招募。而在意大利，国防部长圭多·克罗塞托提出了一项新的志愿兵役计划，尽管他本月早些时候坚称征兵并不是答案。"
-      },
-      {
-       "en": "WILLIAMS: \"War these days requires professionals,\" he says. \"We need people specialized in technology and robotics who carry out war from remote positions.\" Italy suspended compulsory military service in 2005, but never actually abolished it. Every year, town halls still draw lists of male 17-year-olds, potential military recruits. A new national campaign called Sollèvati - Rise Up - is urging Italian men age 17 to 45 to write letters to their mayors declaring themselves conscientious objectors.",
-       "zh": "威廉姆斯：“如今的战争需要专业人士，”他说。“我们需要在技术和机器人方面有专长的人，从远程位置执行战争任务。”意大利在2005年暂停了强制兵役，但实际上从未真正废除它。每年，市政府仍会列出17岁男性的名单，作为潜在的征兵对象。一项名为“Sollèvati——站起来”的新全国性活动正在敦促年龄在17至45岁的意大利男性写信给市长，声明自己是良心拒服兵役者。"
-      },
-      {
-       "en": "WILLIAMS: The idea that preparing for war can prevent one doesn't wash with Andrea Maccari of the Catholic peace movement Pax Christi, a founder of Rise Up.",
-       "zh": "威廉姆斯：为战争做准备可以防止战争的想法，在天主教和平运动Pax Christi的安德里亚·马卡里（Andrea Maccari）看来并不成立，他也是Rise Up的创始人之一。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "generation",
-       "pos": "n.",
-       "zh": "一代人；世代",
-       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-       "forms": []
-      },
-      {
-       "w": "activist",
-       "pos": "n.",
-       "zh": "活动家；积极分子",
-       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-       "forms": [
-        "activists"
-       ]
-      },
-      {
-       "w": "urge",
-       "pos": "v.",
-       "zh": "敦促；力劝",
-       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-       "forms": [
-        "urging"
-       ]
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-       "forms": []
-      },
-      {
-       "w": "expand",
-       "pos": "v.",
-       "zh": "扩大；扩张",
-       "ex": "Some are expanding or reintroducing military service.",
-       "forms": [
-        "expanding"
-       ]
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "Some are expanding or reintroducing military service.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "Some are expanding or reintroducing military service.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Megan Williams reports from Rome.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "student",
-       "pos": "n.",
-       "zh": "学生",
-       "ex": "I don't want to go to war,\" says 27-year-old political science student Leonardo Messedaglia.",
-       "forms": []
-      },
-      {
-       "w": "invasion",
-       "pos": "n.",
-       "zh": "入侵；侵略",
-       "ex": "But Russia's invasion of Ukraine, uncertainty over America's long-term commitment to European security and pressure from Washington for Europe to shoulder more of its own defense are reshaping the continent.",
-       "forms": []
-      },
-      {
-       "w": "warn",
-       "pos": "v.",
-       "zh": "警告",
-       "ex": "Early this month, NATO Secretary General Mark Rutte warned that Europe itself is increasingly vulnerable.",
-       "forms": [
-        "warned"
-       ]
-      },
-      {
-       "w": "vulnerable",
-       "pos": "adj.",
-       "zh": "脆弱的；易受伤害的",
-       "ex": "Early this month, NATO Secretary General Mark Rutte warned that Europe itself is increasingly vulnerable.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "generation",
-      "activist",
-      "urge",
-      "young",
-      "expand"
-     ],
-     "keyVocab": [
-      "generation",
-      "activist",
-      "urge",
-      "young",
-      "expand",
-      "military",
-      "service",
-      "report"
-     ]
-    },
-    {
-     "id": "2026-12-19-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-     "dek": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-     "byline": "Camila Domonoske",
-     "dateLabel": "2026-12-19",
-     "words": 336,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
-       "zh": "2026 年农业法案有一项旨在降低汽油价格的规定：它允许全年销售 E15，这是一种含有更高比例乙醇的汽油混合燃料。"
-      },
-      {
-       "en": "The fuel has generally been barred in the summer months, because it is more likely than traditional blends to create health-damaging smog in warmer weather. However, for the last four years — since the gasoline price spike in 2022 — the summer prohibition on E15 has been repeatedly waived.",
-       "zh": "这种燃料通常在夏季被禁止使用，因为它比传统混合燃料更可能在天气较暖时产生有害健康的烟雾。然而，在过去四年里——自2022年汽油价格飙升以来——对E15的夏季禁令已被多次豁免。"
-      },
-      {
-       "en": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk. Here's what you need to know about the provision that makes the E15 waiver permanent.",
-       "zh": "国会两院都已投票赞成农业法案，该法案现已送交特朗普总统审议。以下是您需要了解的有关使E15豁免永久化的条款内容。"
-      },
-      {
-       "en": "E15 fuel is a blend of gasoline that has up to 15% ethanol, a biofuel typically derived from corn.",
-       "zh": "E15 燃料是一种汽油混合物，含有最多 15% 的乙醇，这是一种通常由玉米提取的生物燃料。"
-      },
-      {
-       "en": "Nearly all gasoline sold in the U.S. contains some ethanol. A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
-       "zh": "几乎所有在美国销售的汽油都含有一定量的乙醇。少量乙醇有助于减少发动机爆震等好处，但乙醇存在于我们的汽油中的主要原因是国会已经强制要求了超过20年；它实际上成为了玉米行业的一项重大补贴。"
-      },
-      {
-       "en": "But at a typical gas station, the fuel you pump contains no more than 10% ethanol. E15 fuel, as the name implies, has more. According to Consumer Reports, most vehicles sold since 2001 can run on E15 fuel, while older vehicles should stick to the typical fuel with 10% ethanol or less.",
-       "zh": "但在典型的加油站，你加的燃料含有的乙醇不超过10%。正如名称所示，E15燃料含量更高。根据《消费者报告》，自2001年以来销售的大多数车辆可以使用E15燃料，而较老的车辆应坚持使用乙醇含量为10%或更低的常规燃料。"
-      },
-      {
-       "en": "E15 has been on the market for years, but the government has not allowed its sale during the warmer summer months. That's because the fuel is more volatile, and on hot days, a more volatile blend of gasoline creates more health-damaging ozone. It's the same reason why gasoline stations in general switch over to a slightly costlier \"summer blend\" of gas in warmer months; it protects human health.",
-       "zh": "E15 多年来一直在市场上销售，但政府不允许在炎热的夏季销售。这是因为这种燃料更容易挥发，而在炎热的日子里，挥发性更高的汽油混合物会产生更多对健康有害的臭氧。这也是为什么汽油站通常在温暖的月份改用稍微昂贵一些的“夏季混合”汽油的原因；它可以保护人体健康。"
-      },
-      {
-       "en": "According to the Renewable Fuels Association (RFA), which advocates for greater use of fuels like ethanol, E15 fuel is, on average, about 10% cheaper than the typical 10% ethanol blend.",
-       "zh": "根据可再生燃料协会（RFA）的说法，该协会提倡更多使用乙醇等燃料，E15 燃料的平均价格比典型的 10% 乙醇混合燃料低约 10% 。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "price",
-       "pos": "n.",
-       "zh": "价格",
-       "ex": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
-       "forms": [
-        "prices"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
-       "forms": [
-        "voted"
-       ]
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
-       "forms": []
-      },
-      {
-       "w": "reason",
-       "pos": "n.",
-       "zh": "原因；理由",
-       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
-       "forms": []
-      },
-      {
-       "w": "substantial",
-       "pos": "adj.",
-       "zh": "大量的；可观的",
-       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
-       "forms": []
-      },
-      {
-       "w": "subsidy",
-       "pos": "n.",
-       "zh": "补贴；津贴",
-       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "A small amount can be helpful to reduce engine knock, among other benefits, but the primary reason ethanol is present in our gasoline is because Congress has mandated it for more than 20 years; it has effectively been a substantial subsidy for the corn industry.",
-       "forms": []
-      },
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "But at a typical gas station, the fuel you pump contains no more than 10% ethanol.",
-       "forms": []
-      },
-      {
-       "w": "consumer",
-       "pos": "n.",
-       "zh": "消费者",
-       "ex": "According to Consumer Reports, most vehicles sold since 2001 can run on E15 fuel, while older vehicles should stick to the typical fuel with 10% ethanol or less.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "According to Consumer Reports, most vehicles sold since 2001 can run on E15 fuel, while older vehicles should stick to the typical fuel with 10% ethanol or less.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "E15 has been on the market for years, but the government has not allowed its sale during the warmer summer months.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "price",
-      "congress",
-      "vote",
-      "president",
-      "reason"
-     ],
-     "keyVocab": [
-      "price",
-      "congress",
-      "vote",
-      "president",
-      "reason",
-      "substantial",
-      "subsidy",
-      "industry"
-     ]
-    },
-    {
-     "id": "2026-12-19-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-     "dek": "AI is reshaping our lives at such a dizzying speed that any movie on the subject might already qualify as a period piece. That's true to some extent of Luca Guadagnino's new film, Artificial.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-     "byline": "Justin Chang",
-     "dateLabel": "2026-12-19",
-     "words": 535,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "AI is reshaping our lives at such a dizzying speed that any movie on the subject might already qualify as a period piece. That's true to some extent of Luca Guadagnino's new film, Artificial.",
-       "zh": "人工智能正在以令人眩晕的速度重塑我们的生活，以至于任何关于这个主题的电影可能已经可以算作一部时代作品。卢卡·瓜达尼诺的新片《人工智能》在某种程度上也是如此。"
-      },
-      {
-       "en": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight. And it ends in 2023, which, given the AI-related headlines of the past few weeks alone — from Nvidia becoming embroiled in scandal to Anthropic CEO Dario Amodei being named Time's Person of the Year — might already sound out of date.",
-       "zh": "这部电影始于2003年，那时大多数人还没有担心自动驾驶汽车、深度伪造骗局、致命聊天机器人、流氓网络攻击或整条职业生涯和行业会在一夜之间变得过时。它在2023年结束，鉴于过去几周关于人工智能的头条新闻——从英伟达卷入丑闻到Anthropic的首席执行官达里奥·阿莫代被评为《时代》年度人物——现在看来可能已经显得过时。"
-      },
-      {
-       "en": "But Guadagnino, working from a sharp script by Simon Rich, isn't aiming for up-to-the-minute. If anything, this clear-eyed yet queasily entertaining movie suggests we all might do well to pause and reflect on the past, rather than race heedlessly into the future.",
-       "zh": "但是，瓜达尼诺在西蒙·里奇的尖锐剧本基础上创作，并不是为了追求最新潮。如果说有什么目的的话，这部清醒却又令人不安地娱乐的电影暗示，我们都可能需要停下来反思过去，而不是盲目地冲向未来。"
-      },
-      {
-       "en": "Guadagnino wants to convey a sense of how we got here and where we're headed — nowhere good, it seems. But he also wants us to laugh and shudder at the technological dystopia that awaits us all and the people who made it happen. Artificial could be the funniest horror movie or the scariest comedy of the year.",
-       "zh": "瓜达吉诺想要传达一种我们是如何走到这一步以及我们将走向何方的感觉——似乎不会有好结果。但他也希望我们对等待着我们的技术反乌托邦以及造成这一切的人既发笑又感到胆寒。《人工》可能是今年最搞笑的恐怖电影，也可能是最可怕的喜剧。"
-      },
-      {
-       "en": "At the heart of the story is Ilya Sutskever, a Soviet-born computer scientist, played by Yura Borisov, a recent Oscar nominee for Anora. When we meet Ilya in 2003, he's a student at the University of Toronto. He's extraordinarily gifted and joins the research team of professor Geoffrey Hinton, a future Nobel laureate who will come to be known as \"the godfather of AI.\"",
-       "zh": "故事的核心人物是伊利亚·苏茨凯弗，一位出生于苏联的计算机科学家，由尤拉·鲍里索夫饰演，他因《阿诺拉》获得过奥斯卡提名。当我们在2003年见到伊利亚时，他是多伦多大学的一名学生。他天赋异禀，并加入了杰弗里·欣顿教授的研究团队，后者将成为未来的诺贝尔奖得主，被誉为“人工智能教父”."
-      },
-      {
-       "en": "As played by Mark Rylance with his usual twinkle of wisdom and mischief, Hinton is a pretty benevolent godfather. A decade later, when he and Ilya are running an AI startup at Google, Hinton urges caution with such an untested and potentially dangerous technology. But Ilya is genuinely excited by the possibilities of AI, which he believes could change the world for the better. \"Soon AI will learn to understand us as no person has before. ... It will start to give us what we want unprompted, heal wounds we didn't know existed,\" he says. \"All suffering will cease. All pain, all loneliness. We will be free.\"",
-       "zh": "马克·里朗斯以他常有的智慧与顽皮神情饰演的欣顿，是一个相当仁慈的教父。十年后，当他和伊利亚正在谷歌经营一家人工智能初创公司时，欣顿对这种未经测试且潜在危险的技术表示谨慎。但伊利亚对人工智能的可能性充满真正的兴奋，他相信人工智能可以让世界变得更好。“很快，人工智能将学会理解我们，就像没有人类曾经做到的那样……它将开始主动满足我们的需求，治愈我们未曾察觉的创伤，”他说。“所有的痛苦都将消失。所有的疼痛，所有的孤独。我们将获得自由。”"
-      },
-      {
-       "en": "Ilya's idealism makes him an easy mark for the tech entrepreneur Sam Altman, who pries him away from Google and installs him as a co-founder and, eventually, chief scientist of their new venture, OpenAI. As played by Andrew Garfield in a wickedly funny but increasingly unnerving performance, Sam is a soulless manipulator — the green-juice-sipping public face of a technology that he has no interest in reining in.",
-       "zh": "伊利亚的理想主义使他成为科技企业家山姆·奥特曼的易受利用的对象，奥特曼将他从谷歌挖走，并任命他为新创公司 OpenAI 的联合创始人，最终成为首席科学家。在安德鲁·加菲尔德的精彩演绎中，山姆既滑稽又令人不安，他是一个没有灵魂的操纵者——一个喝着绿色果汁、作为技术的公众面孔的人，而他对限制这项技术根本毫无兴趣。"
-      },
-      {
-       "en": "Artificial is basically an origin story for the popular OpenAI platform ChatGPT, and it shrewdly packages that story as a tech-bro frat-house comedy — an unholy mix of coding and gaming, trash talk and testosterone. The supporting performances have a touch of Saturday Night Live sketchiness, in a good way. Merciless drive-by satire, Guadagnino implies, is the best way to treat someone like Elon Musk. He's played, hilariously, by Ike Barinholtz as a guy who talks about envisioning the future one minute and struggles to open a mini-jar of ketchup the next.",
-       "zh": "《Artificial》基本上是流行的 OpenAI 平台 ChatGPT 的起源故事，它巧妙地将这个故事包装成一部科技宅兄弟风格的搞笑片——编码与游戏、胡扯与睾酮的不圣洁混合。配角的表演带有一点《周六夜现场》小品的风格，而且是那种好的感觉。瓜达尼诺暗示，无情的顺手讽刺，是对待像埃隆·马斯克这样的人最好的方式。伊克·巴林霍尔茨滑稽地扮演他，角色一会儿谈论着设想未来，一会儿又挣扎着打不开一小瓶番茄酱罐子。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "film",
-       "pos": "n.",
-       "zh": "电影；影片",
-       "ex": "That's true to some extent of Luca Guadagnino's new film, Artificial.",
-       "forms": []
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "That's true to some extent of Luca Guadagnino's new film, Artificial.",
-       "forms": []
-      },
-      {
-       "w": "chatbot",
-       "pos": "n.",
-       "zh": "聊天机器人",
-       "ex": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight.",
-       "forms": [
-        "chatbots"
-       ]
-      },
-      {
-       "w": "career",
-       "pos": "n.",
-       "zh": "职业；生涯",
-       "ex": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight.",
-       "forms": [
-        "careers"
-       ]
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "The film begins in 2003, long before most of us worried about self-driving cars, deepfake scams, lethal chatbots, rogue cyberattacks or whole careers and industries becoming obsolete overnight.",
-       "forms": [
-        "industries"
-       ]
-      },
-      {
-       "w": "scandal",
-       "pos": "n.",
-       "zh": "丑闻",
-       "ex": "And it ends in 2023, which, given the AI-related headlines of the past few weeks alone — from Nvidia becoming embroiled in scandal to Anthropic CEO Dario Amodei being named Time's Person of the Year — might already sound out of date.",
-       "forms": []
-      },
-      {
-       "w": "sharp",
-       "pos": "adj.",
-       "zh": "急剧的；锋利的",
-       "ex": "But Guadagnino, working from a sharp script by Simon Rich, isn't aiming for up-to-the-minute.",
-       "forms": []
-      },
-      {
-       "w": "suggest",
-       "pos": "v.",
-       "zh": "表明；建议",
-       "ex": "If anything, this clear-eyed yet queasily entertaining movie suggests we all might do well to pause and reflect on the past, rather than race heedlessly into the future.",
-       "forms": [
-        "suggests"
-       ]
-      },
-      {
-       "w": "future",
-       "pos": "n.",
-       "zh": "未来",
-       "ex": "If anything, this clear-eyed yet queasily entertaining movie suggests we all might do well to pause and reflect on the past, rather than race heedlessly into the future.",
-       "forms": []
-      },
-      {
-       "w": "scientist",
-       "pos": "n.",
-       "zh": "科学家",
-       "ex": "At the heart of the story is Ilya Sutskever, a Soviet-born computer scientist, played by Yura Borisov, a recent Oscar nominee for Anora.",
-       "forms": []
-      },
-      {
-       "w": "student",
-       "pos": "n.",
-       "zh": "学生",
-       "ex": "When we meet Ilya in 2003, he's a student at the University of Toronto.",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "When we meet Ilya in 2003, he's a student at the University of Toronto.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "film",
-      "artificial",
-      "chatbot",
-      "career",
-      "industry"
-     ],
-     "keyVocab": [
-      "film",
-      "artificial",
-      "chatbot",
-      "career",
-      "industry",
-      "scandal",
-      "sharp",
-      "suggest"
-     ]
-    },
-    {
-     "id": "2026-12-19-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
-     "dek": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
-     "byline": "Julie Grant",
-     "dateLabel": "2026-12-19",
-     "words": 426,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
-       "zh": "宾夕法尼亚州大约有 27,000 口废弃的石油和天然气井，这些井可能会污染空气和水。每个月都有更多的井被废弃，其速度超过各州能够封闭它们的速度。"
-      },
-      {
-       "en": "When companies stop using oil and gas wells, they are supposed to plug them. But plugging can cost tens of thousands of dollars per well. So sometimes companies just walk away. Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane. As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
-       "zh": "当公司停止使用石油和天然气井时，他们应该把井封闭。但封闭每口井可能花费数万美元。因此，有时公司干脆离开。这些未封闭的油井会向空气和水中泄漏有害化学物质，以及像甲烷这样的导致地球变暖的温室气体。正如阿勒格尼前线的朱莉·格兰特报道的那样，每个月都有更多的油井被遗弃。"
-      },
-      {
-       "en": "JULIE GRANT, BYLINE: At a summer camp in western Pennsylvania, operations manager Jeff Hand walks past the cabins to where, until recently, there was an old, unplugged oil well.",
-       "zh": "朱莉·格兰特，署名：在宾夕法尼亚州西部的一个夏令营，运营经理杰夫·汉德走过小屋，走向直到最近还有一口旧的、未接通电源的油井的地方。"
-      },
-      {
-       "en": "GRANT: Hand didn't even know it was there, hidden in the woods for decades, until the Well Done Foundation, a nonprofit that plugs abandoned oil and gas wells nationwide, told them about it. The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
-       "zh": "格兰特：汉德甚至不知道它的存在，它在树林中隐藏了几十年，直到全国性封堵废弃油井和天然气井的非营利组织“井然完成基金会”告诉他们。该基金会的柯蒂斯·沙克表示，宾夕法尼亚州的监管机构发现该油井是因为它在湿地的高质量溪流附近泄漏天然气和井水。"
-      },
-      {
-       "en": "CURTIS SHUCK: It was an open well bore, so there was no well control at the top. And so it was just a hot mess.",
-       "zh": "柯蒂斯·沙克：那是一个开放式井眼，所以井口没有井控。结果就是一团乱麻。"
-      },
-      {
-       "en": "GRANT: To plug the well, Shuck's team cleared the woods and cleaned out the well bore - that's the hole where the oil is extracted from deep underground - and filled it with cement. With 27,000 documented abandoned wells, Pennsylvania has more than most states. Shuck says the number of abandoned wells nationwide is daunting. By some counts, there are millions of them. They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change. Shuck, who used to work in the oil and gas industry, started the Well Done Foundation in 2019 after seeing oil field trash on farms in northern Montana. He could smell gas from old wells and saw rods, tubing and pump jacks littering the ground.",
-       "zh": "授予：为了封井，Shuck的团队清理了林地并清理了井眼——也就是深地下提取石油的孔——并用水泥填充了它。宾夕法尼亚州有2.7万个有记录的废弃油井，比大多数州都多。Shuck说，全国废弃油井的数量令人望而生畏。据一些统计，可能有数百万口。它们可能向地下水和空气泄漏有毒化学物质，包括甲烷，这是一种强效的温室气体，会促成气候变化。Shuck曾在石油和天然气行业工作，他在2019年看到蒙大拿州北部农场上的油田垃圾后，创立了Well Done基金会。他能闻到旧油井的天然气味，还看到杆子、管道和抽油机散落在地面上。"
-      },
-      {
-       "en": "SHUCK: It was really like, this is an embarrassment for the industry. And I'm really surprised that nobody had, like, really taken these guys to task over it because it was such a wreck.",
-       "zh": "SHUCK：这真的就像，这是对整个行业的耻辱。我真的很惊讶居然没有人真的去追究这些家伙的责任，因为这实在是一团糟。"
-      },
-      {
-       "en": "GRANT: The federal government estimates that of the millions of abandoned oil and gas wells, there are as many as 800,000 with no known owner. Typically, those are called orphan wells. Taxpayers are on the hook for cleaning those up. During the Biden administration, Congress approved $4.7 billion to plug orphan wells through the bipartisan infrastructure law.",
-       "zh": "授予：联邦政府估计，在数百万废弃的油气井中，多达80万口油气井无人认领。通常，这些被称为孤井。清理这些油气井的费用由纳税人承担。在拜登政府期间，国会通过两党支持的基础设施法案批准了47亿美元用于封闭孤井。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
-       "forms": []
-      },
-      {
-       "w": "gas",
-       "pos": "n.",
-       "zh": "天然气；气体",
-       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
-       "forms": [
-        "gases"
-       ]
-      },
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
-       "forms": []
-      },
-      {
-       "w": "rate",
-       "pos": "n.",
-       "zh": "比率；速度",
-       "ex": "More are abandoned every month, at a rate faster than states can plug them.",
-       "forms": []
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "But plugging can cost tens of thousands of dollars per well.",
-       "forms": []
-      },
-      {
-       "w": "methane",
-       "pos": "n.",
-       "zh": "甲烷",
-       "ex": "Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "regulator",
-       "pos": "n.",
-       "zh": "监管机构",
-       "ex": "The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
-       "forms": [
-        "regulators"
-       ]
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "Shuck says the number of abandoned wells nationwide is daunting.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "By some counts, there are millions of them.",
-       "forms": [
-        "millions"
-       ]
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
-       "forms": []
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "oil",
-      "gas",
-      "water",
-      "rate",
-      "cost"
-     ],
-     "keyVocab": [
-      "oil",
-      "gas",
-      "water",
-      "rate",
-      "cost",
-      "methane",
-      "report",
-      "regulator"
-     ]
-    },
-    {
-     "id": "2026-12-19-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "'The Intangibles': A memoir that captures the magic of beer league hockey",
-     "dek": "NPR's Scott Detrow talks with New Yorker writer Nick Paumgarten about his new memoir about hockey, The Intangibles.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6045872/the-intangibles-a-memoir-that-captures-the-magic-of-beer-league-hockey",
-     "byline": "Scott Detrow",
-     "dateLabel": "2026-12-19",
-     "words": 514,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "NPR's Scott Detrow talks with New Yorker writer Nick Paumgarten about his new memoir about hockey, The Intangibles.",
-       "zh": "NPR的Scott Detrow与《纽约客》作家Nick Paumgarten谈论他关于冰球的新回忆录《无形的东西》。"
-      },
-      {
-       "en": "Growing up, very few things in my life were more important than hockey. I lived on a dead end suburban street, the perfect place to set up a net, put on roller blades and spend hours playing street hockey. I played on the ice, too, through high school, and as an adult, I spent a couple glorious seasons playing beer league. It is called beer league because, well, you almost always spend an hour or so after the late night game standing around the parking lot, drinking beer. So I felt like I had met a kindred spirit when I picked up New Yorker writer Nick Paumgarten's new memoir about hockey, \"The Intangibles.\" Welcome to ALL THINGS CONSIDERED.",
-       "zh": "在成长过程中，我生活中很少有事情比冰球更重要。我住在一个死胡同的郊区街道上，那是搭建球网、穿上轮滑鞋、花几个小时打街头冰球的完美地方。我在高中期间也在冰面上打球，成年后，我还在啤酒联赛中度过了几个辉煌的赛季。之所以叫啤酒联赛，是因为嘛，晚间比赛结束后，你几乎总是会花一个小时左右站在停车场里喝啤酒。所以当我拿起《纽约客》作家尼克·庞加滕（Nick Paumgarten）关于冰球的新回忆录《无形的因素》时，我觉得自己遇到了志同道合的灵魂。欢迎收听《综合观察》节目。"
-      },
-      {
-       "en": "DETROW: You start playing - like a lot of people who play hockey, you start playing pretty young. Give me the quick overview of when you started playing and just how long you've been continuing to play.",
-       "zh": "DETROW：你开始玩——就像许多打曲棍球的人一样，你很年轻就开始玩。给我一个快速概述，你是什么时候开始玩的，以及你玩了多久。"
-      },
-      {
-       "en": "PAUMGARTEN: So I started playing in the mid-'70s when I was, you know, 6, 7, 8 years old. I lived in New York City. There wasn't a lot of ice. It was hard to come by. So, you know, the ice hockey was scarce. I got to play, but not as much as I wanted to. I also went to hockey camps for - what? - six or seven years in the summertime. But I played a lot of roller hockey, played a lot of street hockey. I played a lot of floor hockey. By the time I got to prep school, I'd sort of aged out of it. I'd quit playing my freshman year. And then I took it back up in college sort of recreationally. And then when I moved back to New York City, really, in my mid-20s, I discovered beer league hockey, and then I became obsessed again and played probably several nights a week for 25 years.",
-       "zh": "保姆加滕：所以我是在70年代中期开始打球的，那时候我大概6、7、8岁。我住在纽约市。那儿冰面不多，很难找到。所以，你知道，冰球比较稀少。我有机会打，但没有我想打的那么多。我还去参加过夏天的冰球训练营——大概六七年吧。但我也打了很多滚轴冰球，街头冰球打得也不少。我还打了很多地面冰球。等我进入预备学校时，我差不多已经过了适合年龄，不再参与了。我大一那年就停止了。然后我在大学时又以休闲的方式重新开始打冰球。等我二十多岁回到纽约市时，我才真正发现了啤酒联赛冰球，然后又重新迷上了，可能每周打几晚，持续了25年。"
-      },
-      {
-       "en": "DETROW: I do want to get you to describe one specific moment in the book. It's the first scene of the book. It's late at night. No one is in the stands. Your teenage son is on the bench playing on your beer league team, and you are so revved up by the competition that you find yourself in the middle of a brawl. Tell us about it.",
-       "zh": "DETROW：我确实想让你描述书中的一个特定时刻。那是书的第一幕。深夜，看台上一个人都没有。你的青少年儿子坐在板凳上，在你的啤酒联盟球队中比赛，而你被比赛激起了如此大的热情，以至于你发现自己卷入了一场争斗中。告诉我们那是怎么回事。"
-      },
-      {
-       "en": "PAUMGARTEN: Well, it was the end of the game. We were way behind. It was basically over. I came out of the penalty box to find a guy who had been menacing me all game on a breakaway. And I made the split-second decision to check him, a blind side hit, and it was a nonchecking league, mind you, so this was beyond the pale. And he got up and basically beat the crap out of me. And I was not prepared for that. I'm a lover, not a fighter. And that set off sort of a cycle of concussions that ultimately put an end to my career, my so-called career.",
-       "zh": "保姆加滕：好吧，那是比赛的最后阶段。我们远远落后，基本上已经结束了。我刚从罚球区出来，就遇到了一个一直在威胁我的家伙，他在快攻中带球。我做出了瞬间的决定去撞他，发起了一个盲侧冲撞，而请注意，这是一个不允许身体检查的联赛，所以这已经超出了底线。他站起来之后基本上把我打得一塌糊涂。而我对此完全没有准备。我是个爱好和平的人，不是好斗的人。这引发了一系列脑震荡，最终结束了我的职业生涯，我所谓的职业生涯。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "memoir",
-       "pos": "n.",
-       "zh": "回忆录",
-       "ex": "NPR's Scott Detrow talks with New Yorker writer Nick Paumgarten about his new memoir about hockey, The Intangibles.",
-       "forms": []
-      },
-      {
-       "w": "school",
-       "pos": "n.",
-       "zh": "学校",
-       "ex": "I played on the ice, too, through high school, and as an adult, I spent a couple glorious seasons playing beer league.",
-       "forms": []
-      },
-      {
-       "w": "park",
-       "pos": "n.",
-       "zh": "公园；园区",
-       "ex": "It is called beer league because, well, you almost always spend an hour or so after the late night game standing around the parking lot, drinking beer.",
-       "forms": [
-        "parking"
-       ]
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "DETROW: You start playing - like a lot of people who play hockey, you start playing pretty young.",
-       "forms": []
-      },
-      {
-       "w": "scarce",
-       "pos": "adj.",
-       "zh": "稀缺的",
-       "ex": "So, you know, the ice hockey was scarce.",
-       "forms": []
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "DETROW: I do want to get you to describe one specific moment in the book.",
-       "forms": []
-      },
-      {
-       "w": "career",
-       "pos": "n.",
-       "zh": "职业；生涯",
-       "ex": "And that set off sort of a cycle of concussions that ultimately put an end to my career, my so-called career.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "memoir",
-      "school",
-      "park",
-      "young",
-      "scarce"
-     ],
-     "keyVocab": [
-      "memoir",
-      "school",
-      "park",
-      "young",
-      "scarce",
-      "describe",
-      "career"
      ]
     }
    ]
