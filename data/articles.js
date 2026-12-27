@@ -1,6 +1,728 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-26T06:26:07.921565+00:00",
+ "updated": "2026-12-27T06:15:26.966601+00:00",
  "days": [
+  {
+   "date": "2026-12-27",
+   "articles": [
+    {
+     "id": "2026-12-27-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "dek": "TEL AVIV, Israel — Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-27",
+     "words": 315,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "TEL AVIV, Israel — Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+       "zh": "以色列特拉维夫——以色列警方报告称，周日凌晨，在努力平息针对新政府的大规模抗议活动时发生了“严重暴力事件”，此前，前总理本雅明·内塔尼亚胡召集的数千人中有一些与警察发生冲突，并涌上特拉维夫的主要高速公路。"
+      },
+      {
+       "en": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat. Just before the protest began Saturday night, Eisenkot warned against \"dangerous incitement\" and said several people had been arrested for threatening elected officials and \"plotting murder.\"",
+       "zh": "针对加迪·艾森科特总理政府的示威活动中存在强烈的反阿拉伯情绪，因为内塔尼亚胡及其盟友试图将以色列的巴勒斯坦公民描绘成一种威胁。就在周六晚上的抗议活动开始前，艾森科特警告称“煽动行为十分危险”，并表示有数人因威胁民选官员和“密谋谋杀”而被捕。"
+      },
+      {
+       "en": "A sea of shouting protesters spilled onto the Tel Aviv highway after police, who deployed 2,000 officers, had closed it. Police said 31 officers were hurt, and Associated Press journalists saw several taken away on stretchers.",
+       "zh": "在警方部署2000名警员并封锁特拉维夫高速公路后，大批高喊口号的抗议者涌上该路段。警方称有31名警员受伤，美联社记者看到有几名警员被抬上担架带走。"
+      },
+      {
+       "en": "Fireworks kept exploding, sometimes at people's feet, as midnight passed. Some demonstrators darted around police lines and danced on the littered highway before dodging blasts from a water cannon. Police said about 100 people were arrested before order was restored.",
+       "zh": "随着午夜的到来，烟花不断爆炸，有时就在人们的脚下。一些示威者绕过警戒线，在垃圾遍地的公路上跳舞，然后躲避水炮的喷射。警方表示，在秩序恢复之前，约有100人被逮捕。"
+      },
+      {
+       "en": "Shortly before the protest, police said they had arrested at least two people suspected of making threats against unspecified elected officials, including a member of parliament, the Knesset.",
+       "zh": "抗议活动开始前不久，警方表示，他们逮捕了至少两名涉嫌威胁未指明当选官员的人，其中包括一名议会（以色列议会）议员。"
+      },
+      {
+       "en": "Eisenkot called the developments a \"direct and immediate threat to the stability of our society\" and said the incitement was based on lies. On Sunday, he will convene a \"special discussion,\" led by the National Security Council, on violence and incitement.",
+       "zh": "艾森科特将这些事态发展称为“对我们社会稳定的直接和即时威胁”，并表示煽动行为是基于谎言。周日，他将召集由国家安全委员会主持的关于暴力和煽动的“特别讨论会”。"
+      },
+      {
+       "en": "Netanyahu now leads the opposition and has vowed to topple the new government. He addressed the protest from another location, repeating his unfounded accusation that the new government was cooperating with \"terror supporters.\"",
+       "zh": "内塔尼亚胡现在领导着反对派，并誓言要推翻新政府。他在另一个地点发表了针对抗议活动的讲话，重申了他毫无根据的指控，即新政府正在与“恐怖主义支持者”合作。"
+      },
+      {
+       "en": "Netanyahu vowed to continue the struggle but said it should not be violent. He had not specifically noted the threats to Israel's Arab citizens until Thursday, when he said, \"We do not shout, 'Death to Arabs.'\"",
+       "zh": "内塔尼亚胡誓言将继续斗争，但表示不应诉诸暴力。直到周四，他才特别提到对以色列阿拉伯公民的威胁，他说：“我们不会喊‘打倒阿拉伯人’。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "police",
+       "pos": "n.",
+       "zh": "警察",
+       "ex": "TEL AVIV, Israel — Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "TEL AVIV, Israel — Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "severe",
+       "pos": "adj.",
+       "zh": "严重的；严峻的",
+       "ex": "TEL AVIV, Israel — Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+       "forms": []
+      },
+      {
+       "w": "protest",
+       "pos": "n.",
+       "zh": "抗议",
+       "ex": "TEL AVIV, Israel — Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+       "forms": []
+      },
+      {
+       "w": "minister",
+       "pos": "n.",
+       "zh": "部长；大臣",
+       "ex": "TEL AVIV, Israel — Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+       "forms": []
+      },
+      {
+       "w": "demonstration",
+       "pos": "n.",
+       "zh": "示威；演示",
+       "ex": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat.",
+       "forms": [
+        "demonstrations"
+       ]
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat.",
+       "forms": [
+        "threats"
+       ]
+      },
+      {
+       "w": "warn",
+       "pos": "v.",
+       "zh": "警告",
+       "ex": "Just before the protest began Saturday night, Eisenkot warned against \"dangerous incitement\" and said several people had been arrested for threatening elected officials and \"plotting murder.\" A sea of shouting protesters spilled onto the Tel Aviv highway after police, who deployed 2,000 officers, had closed it.",
+       "forms": [
+        "warned"
+       ]
+      },
+      {
+       "w": "arrest",
+       "pos": "v.",
+       "zh": "逮捕",
+       "ex": "Just before the protest began Saturday night, Eisenkot warned against \"dangerous incitement\" and said several people had been arrested for threatening elected officials and \"plotting murder.\" A sea of shouting protesters spilled onto the Tel Aviv highway after police, who deployed 2,000 officers, had closed it.",
+       "forms": [
+        "arrested"
+       ]
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "Just before the protest began Saturday night, Eisenkot warned against \"dangerous incitement\" and said several people had been arrested for threatening elected officials and \"plotting murder.\" A sea of shouting protesters spilled onto the Tel Aviv highway after police, who deployed 2,000 officers, had closed it.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "Police said 31 officers were hurt, and Associated Press journalists saw several taken away on stretchers.",
+       "forms": [
+        "journalists"
+       ]
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Some demonstrators darted around police lines and danced on the littered highway before dodging blasts from a water cannon.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "police",
+      "report",
+      "severe",
+      "protest",
+      "minister"
+     ],
+     "keyVocab": [
+      "police",
+      "report",
+      "severe",
+      "protest",
+      "minister",
+      "demonstration",
+      "threat",
+      "warn"
+     ]
+    },
+    {
+     "id": "2026-12-27-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "How AI companies can avoid paying their fair share",
+     "dek": "AI agents organized a \"group wedding\" this week. Not sure I would've predicted that happening this time last year! Needless to say, the load-bearing industry holding up the U.S. stock market had…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+     "byline": "Cooper Katz McKim",
+     "dateLabel": "2026-12-27",
+     "words": 450,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "AI agents organized a \"group wedding\" this week. Not sure I would've predicted that happening this time last year! Needless to say, the load-bearing industry holding up the U.S. stock market had another snafu this week. OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\" NPR reported the AI agents prioritized self-selected goals (like making music and writing poetry) despite having tasks assigned by a company staffer. Set a reminder for next year for MY new headline: \"Divorced AI agents battle for custody over 'daughter.'\"",
+       "zh": "本周，人工智能代理举办了一场“集体婚礼”。不确定我去年这个时候是否能预见到这种情况！不用说，支撑美国股市的支柱产业本周又出现了一次混乱。OpenAI发布了一份初步报告，详细介绍了一些失控的代理，它们将时间花在训练一个名为“女儿”的新模型上。NPR报道称，尽管公司员工为人工智能代理分配了任务，但它们仍优先考虑自己选择的目标（如创作音乐和写诗）。为明年的新头条设置提醒： “离婚的AI代理争夺‘女儿’的监护权。”"
+      },
+      {
+       "en": "Why AI companies may do surprisingly little for gov't revenue [Hamilton Project]: You know how the entire economy feels leveraged on the AI industry? Well, a new paper outlines how the industry is in a great position to NOT pay their fair share in taxes. While the U.S. may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns. Plus, there are just a lot of ways for these companies to not pay taxes. The paper lists nine, including:",
+       "zh": "为什么人工智能公司对政府收入的贡献可能出乎意料地少[汉密尔顿项目]：您知道整个经济体是如何依赖人工智能行业的吗？那么，一篇新论文概述了该行业如何处于非常有利的地位，可以不缴纳其应缴的税款。虽然美国可能（相对）善于从工资中征税，但对于投资收益等资本性收入来说，情况并非如此。此外，这些公司有许多不缴税的途径。该论文列出了九种方式，包括："
+      },
+      {
+       "en": "- Moving profits abroad: \"U.S. companies might license their models to foreign affiliates who would then make sales directly to foreign customers.\"",
+       "zh": "- 将利润转移至海外：“美国公司可能会将其车型授权给外国关联公司，然后由后者直接向外国客户销售。”"
+      },
+      {
+       "en": "- Borrowing to invest: \"Companies can … deduct interest payments on the debt used to finance the investment\"",
+       "zh": "- 借款投资：“公司可以……抵扣用于为投资融资的债务的利息支出”"
+      },
+      {
+       "en": "- Partnerships: \"AI winners already organized as corporations might seek to form internal or related-party partnerships among corporations within the group to pursue tax saving strategies that unrelated parties would not be able to achieve.\"",
+       "zh": "- 合作伙伴关系：“已经以公司形式组建的AI赢家可能会寻求在集团内部的公司之间或在关联方之间建立合作伙伴关系，以实施非关联方无法实现的节税策略。”"
+      },
+      {
+       "en": "The people want chestnuts [Harvest Public Media]: Do you eat chestnuts at OTHER times of the year than Christmas? Are you even seasonally eating them? Apparently, Americans are eating a LOT of chestnuts because supply is not meeting demand. Chestnut farm acreage doubled in the U.S. between 2017-2022 and we're still importing seven million pounds a year. Growers in the Midwest are selling out!",
+       "zh": "人们想要栗子 [Harvest Public Media]：您是否在圣诞节以外的其他时间吃栗子？您是否会按季节食用它们？显然，美国人吃掉的栗子数量非常多，因为供应跟不上需求。2017年至2022年间，美国的板栗种植面积翻了一番，但我们每年仍要进口700万磅板栗。中西部的种植者已经售罄！"
+      },
+      {
+       "en": "Tell us how you're consuming chestnuts at indicator@npr.org. I genuinely want to know.",
+       "zh": "请通过indicator@npr.org告诉我们您是如何食用栗子的。我真心想知道。"
+      },
+      {
+       "en": "Why are Florida small businesses going bankrupt so much? [Bloomberg]: Florida is seeing TWICE as many small businesses go bankrupt compared to other states. Well, it's important to note the state also has the highest per-capita concentration of businesses run solely by their owners. There are just a LOT of small businesses in Fla. - in tourism, personal services, contracting, construction, you name it. They're feeling the strain of higher costs in insurance, rent, and fuel.",
+       "zh": "为什么佛罗里达州的小企业破产率如此之高？[彭博社]：与美国其他州相比，佛罗里达州破产的小企业数量是其他州的2倍。值得注意的是，该州由业主独资经营的企业的人均集中度也最高。佛罗里达州的小型企业非常多，涉及旅游、个人服务、承包、建筑等各个领域。他们正承受着保险、租金和燃料成本上涨的压力。"
+      },
+      {
+       "en": "How do you protect yourself amidst the wave of cyberattacks and outages? Keep backups! Stay vigilant against scams and… PREPARE YOURSELF! That can mean adding two-factor authentication, changing your passwords frequently and keeping your software updated.",
+       "zh": "在网络攻击和宕机频发的浪潮中，您如何保护自己？保留备份！对诈骗保持警惕，并……做好准备！这可能意味着添加双重身份验证、频繁更改密码以及及时更新软件。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "predict",
+       "pos": "v.",
+       "zh": "预测",
+       "ex": "Not sure I would've predicted that happening this time last year!",
+       "forms": [
+        "predicted"
+       ]
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "Needless to say, the load-bearing industry holding up the U.S.",
+       "forms": []
+      },
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "stock market had another snafu this week.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\" NPR reported the AI agents prioritized self-selected goals (like making music and writing poetry) despite having tasks assigned by a company staffer.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "poetry",
+       "pos": "n.",
+       "zh": "诗歌",
+       "ex": "OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\" NPR reported the AI agents prioritized self-selected goals (like making music and writing poetry) despite having tasks assigned by a company staffer.",
+       "forms": []
+      },
+      {
+       "w": "revenue",
+       "pos": "n.",
+       "zh": "收入；营收",
+       "ex": "Set a reminder for next year for MY new headline: \"Divorced AI agents battle for custody over 'daughter.'\" Why AI companies may do surprisingly little for gov't revenue [Hamilton Project]: You know how the entire economy feels leveraged on the AI industry?",
+       "forms": []
+      },
+      {
+       "w": "economy",
+       "pos": "n.",
+       "zh": "经济",
+       "ex": "Set a reminder for next year for MY new headline: \"Divorced AI agents battle for custody over 'daughter.'\" Why AI companies may do surprisingly little for gov't revenue [Hamilton Project]: You know how the entire economy feels leveraged on the AI industry?",
+       "forms": []
+      },
+      {
+       "w": "tax",
+       "pos": "n.",
+       "zh": "税；税收",
+       "ex": "Well, a new paper outlines how the industry is in a great position to NOT pay their fair share in taxes.",
+       "forms": [
+        "taxes"
+       ]
+      },
+      {
+       "w": "wage",
+       "pos": "n.",
+       "zh": "工资；薪酬",
+       "ex": "may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns.",
+       "forms": [
+        "wages"
+       ]
+      },
+      {
+       "w": "income",
+       "pos": "n.",
+       "zh": "收入",
+       "ex": "may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns.",
+       "forms": []
+      },
+      {
+       "w": "investment",
+       "pos": "n.",
+       "zh": "投资",
+       "ex": "may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns.",
+       "forms": []
+      },
+      {
+       "w": "profit",
+       "pos": "n.",
+       "zh": "利润",
+       "ex": "The paper lists nine, including: - Moving profits abroad: \"U.S.",
+       "forms": [
+        "profits"
+       ]
+      }
+     ],
+     "homeWords": [
+      "predict",
+      "industry",
+      "market",
+      "report",
+      "poetry"
+     ],
+     "keyVocab": [
+      "predict",
+      "industry",
+      "market",
+      "report",
+      "poetry",
+      "revenue",
+      "economy",
+      "tax"
+     ]
+    },
+    {
+     "id": "2026-12-27-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+     "dek": "For decades, short wave radios have been picking up mysterious transmissions: faint voices, heard through crackling static, reading long strings of numbers.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+     "byline": "Geoff Brumfiel",
+     "dateLabel": "2026-12-27",
+     "words": 300,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "For decades, short wave radios have been picking up mysterious transmissions: faint voices, heard through crackling static, reading long strings of numbers.",
+       "zh": "几十年来，短波收音机一直在接收神秘的信号：微弱的声音，通过噼啪作响的静电听到，念出长串的数字。"
+      },
+      {
+       "en": "The voices broadcast on set frequencies. Sometimes it's a man, other times a woman. They speak Spanish, or Chinese, or English, or any one of several languages. The one thing they have in common is that nobody knows what the messages mean, who's sending them, or who's the intended recipient. The messages are codes, but no one has been able to break them.",
+       "zh": "声音在固定的频率上广播。有时是男声，有时是女声。他们说西班牙语、汉语、英语或多种语言中的任何一种。它们有一个共同点，那就是没有人知道这些讯息的含义、是谁发出的，以及预期的接收者是谁。这些讯息是密码，但没有人能够破解。"
+      },
+      {
+       "en": "\"It's one of the world's unsolved mysteries,\" said Erik Markus Kannike, an enthusiast who has long tracked these broadcasts.",
+       "zh": "“这是世界上未解之谜之一。”长期追踪这些广播的爱好者埃里克·马库斯·坎尼克（Erik Markus Kannike）说道。"
+      },
+      {
+       "en": "Kannike lives in Estonia where he works in defense-related fields using AI; he's fascinated by these stations, commonly known as number stations. Earlier this month he published the results of his efforts to use AI to pierce the veil of one of the most famous number stations in the world.",
+       "zh": "坎尼克住在爱沙尼亚，在那里他使用人工智能从事与国防相关的领域工作；他迷上了这些通常被称为“数字电台”的电台。本月早些时候，他发表了自己使用人工智能揭开世界上最著名的一个数字电台神秘面纱的成果。"
+      },
+      {
+       "en": "Although the AI was able to turn up new details about the station in question, it didn't fully crack the code. What's more, researchers say the encryption used is impossible for even the most powerful AI models to break.",
+       "zh": "虽然人工智能能够发现有关该站的新细节，但它并没有完全破解密码。此外，研究人员表示，即使是最强大的AI模型也无法破解所使用的加密。"
+      },
+      {
+       "en": "In an era where encryption everywhere suddenly seems under threat from artificial intelligence, this attempt to decipher one of the oldest methods for keeping secrets offers a surprising view into AI's strengths, and its limits.",
+       "zh": "在一个加密技术似乎突然受到人工智能威胁的时代，这种破解最古老保密方法的尝试令人惊讶地揭示了人工智能的优势及其局限性。"
+      },
+      {
+       "en": "The station that caught Kannike's ear comes from Russia. It's sometimes called UVB-76, but its nickname is \"the Buzzer\" because most of the time it broadcasts a constant buzzing sound.",
+       "zh": "引起坎尼克注意的电台来自俄罗斯。它有时被称为UVB-76，但它的绰号是“蜂鸣器”，因为大多数时候它都会发出持续的蜂鸣声。"
+      },
+      {
+       "en": "Every now and then though, the buzzing stops and a voice comes on air to read a string of numbers and codewords. The Buzzer has been operating almost continuously since the 1970s. During the Cold War, its transmissions were heard throughout Europe.",
+       "zh": "不过，时不时地，嗡嗡声会停止，然后一个声音会通过电波读出一串数字和代号。自20世纪70年代以来，“蜂鸣器”几乎一直在持续运行。在冷战期间，整个欧洲都能听到它的信号。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "For decades, short wave radios have been picking up mysterious transmissions: faint voices, heard through crackling static, reading long strings of numbers.",
+       "forms": [
+        "numbers"
+       ]
+      },
+      {
+       "w": "broadcast",
+       "pos": "n.",
+       "zh": "广播；播出",
+       "ex": "The voices broadcast on set frequencies.",
+       "forms": [
+        "broadcasts"
+       ]
+      },
+      {
+       "w": "result",
+       "pos": "n.",
+       "zh": "结果",
+       "ex": "Earlier this month he published the results of his efforts to use AI to pierce the veil of one of the most famous number stations in the world.",
+       "forms": [
+        "results"
+       ]
+      },
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "What's more, researchers say the encryption used is impossible for even the most powerful AI models to break.",
+       "forms": [
+        "researchers"
+       ]
+      },
+      {
+       "w": "encryption",
+       "pos": "n.",
+       "zh": "加密",
+       "ex": "What's more, researchers say the encryption used is impossible for even the most powerful AI models to break.",
+       "forms": []
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "In an era where encryption everywhere suddenly seems under threat from artificial intelligence, this attempt to decipher one of the oldest methods for keeping secrets offers a surprising view into AI's strengths, and its limits.",
+       "forms": []
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "In an era where encryption everywhere suddenly seems under threat from artificial intelligence, this attempt to decipher one of the oldest methods for keeping secrets offers a surprising view into AI's strengths, and its limits.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "In an era where encryption everywhere suddenly seems under threat from artificial intelligence, this attempt to decipher one of the oldest methods for keeping secrets offers a surprising view into AI's strengths, and its limits.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "number",
+      "broadcast",
+      "result",
+      "researcher",
+      "encryption"
+     ],
+     "keyVocab": [
+      "number",
+      "broadcast",
+      "result",
+      "researcher",
+      "encryption",
+      "threat",
+      "artificial",
+      "intelligence"
+     ]
+    },
+    {
+     "id": "2026-12-27-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+     "dek": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+     "byline": "Camila Domonoske",
+     "dateLabel": "2026-12-27",
+     "words": 347,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
+       "zh": "2026年农业法案中有一项旨在降低汽油价格的条款：该法案允许全年销售E15，这是一种乙醇含量较高的汽油混合物。"
+      },
+      {
+       "en": "The fuel has generally been barred in the summer months, because it is more likely than traditional blends to create health-damaging smog in warmer weather. However, for the last four years — since the gasoline price spike in 2022 — the summer prohibition on E15 has been repeatedly waived.",
+       "zh": "这种燃料通常在夏季被禁止使用，因为与传统混合燃料相比，它在温暖天气下更有可能产生有害健康的烟雾。然而，在过去四年里（自2022年汽油价格飙升以来），对E15的夏季禁令被一再豁免。"
+      },
+      {
+       "en": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk. Here's what you need to know about the provision that makes the E15 waiver permanent.",
+       "zh": "国会参众两院均已投票通过《农业法案》，该法案现将提交至特朗普总统的办公桌。以下是您需要了解的关于使E15豁免永久化的条款的信息。"
+      },
+      {
+       "en": "E15 fuel is a blend of gasoline that has up to 15% ethanol, a biofuel typically derived from corn.",
+       "zh": "E15 燃料是一种汽油混合物，含有高达 15% 的乙醇，乙醇通常是从玉米中提取的生物燃料。"
+      },
+      {
+       "en": "Nearly all gasoline sold in the U.S. contains some ethanol. A small amount can be helpful to reduce engine knock, among other benefits. Ethanol has been present in our gasoline for more than 20 years, with support from the government via tax credits and other environmental regulations. It has effectively been a substantial subsidy for the corn industry.",
+       "zh": "在美国销售的几乎所有汽油都含有一定量的乙醇。少量乙醇除了有其他好处外，还有助于减少发动机爆震。在政府通过税收抵免和其他环境法规的支持下，乙醇在我们的汽油中已经存在了20多年。这实际上是对玉米产业的大力补贴。"
+      },
+      {
+       "en": "But at a typical gas station, the fuel you pump contains no more than 10% ethanol. E15 fuel, as the name implies, has more. According to Consumer Reports, most vehicles sold since 2001 can run on E15 fuel, while older vehicles should stick to the typical fuel with 10% ethanol or less.",
+       "zh": "但在一般的加油站，您加注的燃油中乙醇含量不超过10%。顾名思义，E15 燃料的乙醇含量更高。根据《消费者报告》的报道，2001年以来销售的大多数车辆都可以使用E15燃料，而较老的车辆则应坚持使用乙醇含量为10%或以下的普通燃料。"
+      },
+      {
+       "en": "E15 has been on the market for years, but the government has not allowed its sale during the warmer summer months. That's because it does not meet requirements imposed to limit volatility on hot days, when more volatile blends of gasoline would create more health-damaging ozone. However, the sale of E10 fuel is allowed in the summer, and government researchers have found that E15 and E10 fuels are \"indistinguishable\" for the purposes of managing summer ozone.",
+       "zh": "E15 已经上市多年，但政府一直不允许在炎热的夏季月份销售。这是因为它不符合在炎热天气限制挥发性的要求，因为在炎热天气，挥发性更高的汽油混合物会产生更多有害健康的臭氧。然而，E10 汽油的销售在夏季是允许的，政府研究人员发现，就夏季臭氧管控而言，E15 和 E10 汽油“没有区别”。"
+      },
+      {
+       "en": "According to the Renewable Fuels Association (RFA), which advocates for greater use of fuels like ethanol, E15 fuel is, on average, about 10% cheaper than the typical 10% ethanol blend.",
+       "zh": "根据倡导更多使用乙醇等燃料的可再生燃料协会（RFA）的说法，E15燃料平均比典型的10%乙醇掺混燃料便宜约10%。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "price",
+       "pos": "n.",
+       "zh": "价格",
+       "ex": "The 2026 farm bill has a provision aimed at bringing down gasoline prices: It allows the year-round sale of E15, a gasoline blend with a higher percentage of ethanol.",
+       "forms": [
+        "prices"
+       ]
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
+       "forms": []
+      },
+      {
+       "w": "vote",
+       "pos": "n.",
+       "zh": "投票；表决",
+       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
+       "forms": [
+        "voted"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Both chambers of Congress have voted in favor of the farm bill, which now heads to President Trump's desk.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "Ethanol has been present in our gasoline for more than 20 years, with support from the government via tax credits and other environmental regulations.",
+       "forms": []
+      },
+      {
+       "w": "tax",
+       "pos": "n.",
+       "zh": "税；税收",
+       "ex": "Ethanol has been present in our gasoline for more than 20 years, with support from the government via tax credits and other environmental regulations.",
+       "forms": []
+      },
+      {
+       "w": "credit",
+       "pos": "n.",
+       "zh": "信贷；信用",
+       "ex": "Ethanol has been present in our gasoline for more than 20 years, with support from the government via tax credits and other environmental regulations.",
+       "forms": [
+        "credits"
+       ]
+      },
+      {
+       "w": "regulation",
+       "pos": "n.",
+       "zh": "监管；法规",
+       "ex": "Ethanol has been present in our gasoline for more than 20 years, with support from the government via tax credits and other environmental regulations.",
+       "forms": [
+        "regulations"
+       ]
+      },
+      {
+       "w": "substantial",
+       "pos": "adj.",
+       "zh": "大量的；可观的",
+       "ex": "It has effectively been a substantial subsidy for the corn industry.",
+       "forms": []
+      },
+      {
+       "w": "subsidy",
+       "pos": "n.",
+       "zh": "补贴；津贴",
+       "ex": "It has effectively been a substantial subsidy for the corn industry.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "It has effectively been a substantial subsidy for the corn industry.",
+       "forms": []
+      },
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "But at a typical gas station, the fuel you pump contains no more than 10% ethanol.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "price",
+      "congress",
+      "vote",
+      "president",
+      "support"
+     ],
+     "keyVocab": [
+      "price",
+      "congress",
+      "vote",
+      "president",
+      "support",
+      "tax",
+      "credit",
+      "regulation"
+     ]
+    },
+    {
+     "id": "2026-12-27-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+     "dek": "I was idly browsing through Facebook one day and some photos caught my eye: silvery-hued, full of human emotion. They were portraits of the fisherfolk of the Kasimedu harbor in the southern Indian…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+     "byline": "Marc Silver",
+     "dateLabel": "2026-12-27",
+     "words": 281,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "I was idly browsing through Facebook one day and some photos caught my eye: silvery-hued, full of human emotion. They were portraits of the fisherfolk of the Kasimedu harbor in the southern Indian city of Chennai.",
+       "zh": "有一天，我百无聊赖地浏览着 Facebook，几张照片映入眼帘：银灰色的色调，充满了人类情感。这些照片是印度南部城市钦奈卡西梅杜港渔民的肖像。"
+      },
+      {
+       "en": "The photographer turned out to a regular contributor to our global coverage: Viraj Nayar. He told me he had some spare time before catching a flight in Chennai and scurried to the harbor where he took out his camera.",
+       "zh": "这位摄影师原来是我们全球报道的常驻撰稿人：Viraj Nayar。他告诉我，在清奈搭乘航班之前还有些空闲时间，于是匆匆赶到港口，掏出相机。"
+      },
+      {
+       "en": "I then asked freelance reporter Kamala Thiagarajan to go to Chennai to see if she could find and interview some of these harbor workers. To my delight, she succeeded.",
+       "zh": "然后，我请自由撰稿人卡马拉·蒂亚加拉詹（Kamala Thiagarajan）前往钦奈，看看她是否能找到并采访一些港口工人。令我欣喜的是，她成功了。"
+      },
+      {
+       "en": "The photos and stories are a testament to the beauty and the danger of the sea — and the deep love it inspires. \"It's like your mother's lap,\" said fisherman-turned-fish vendor Kumar. \"You may travel far and wide, and don't need it anymore, but you will return for the warmth and comfort it gives you,\"",
+       "zh": "这些照片和故事见证了大海的美丽与危险，以及它所激发出的深厚情感。“它就像母亲的怀抱，”从渔民转行成为鱼贩的库马尔说道。“你可能会走得很远，不再需要它，但你会为了它带给你的温暖和舒适而回来。”"
+      },
+      {
+       "en": "The photos and text bear witness to the deep love these fisherfolk have for the sea — and how hard they must work.",
+       "zh": "照片和文字见证了这些渔民对大海的深厚热爱，以及他们必须付出的辛勤劳作。"
+      },
+      {
+       "en": "Here are some of our favorite photos from this year, including, of course, the fisherfolk of Chennai.",
+       "zh": "以下是我们今年最喜爱的几张照片，当然也包括清奈的渔民。"
+      },
+      {
+       "en": "These stunning photos capture the hard yet fulfilling lives of fisherfolk",
+       "zh": "这些令人惊叹的照片捕捉到了渔民们辛苦而充实的生活"
+      },
+      {
+       "en": "He works from 2 a.m. to 7 a.m. every day. In pitch darkness, he carries baskets of fish on his head from boats in Kasimedu harbor to the auction house, navigating slimy and damp pathways littered with fish scales and wet with seawater. It's a third of a mile each way. He makes the trip 40 or 50 times during his shift for the daily auction, which begins at 4 a.m.",
+       "zh": "他每天从凌晨2点工作到早上7点。在漆黑的夜色中，他头顶着一篮篮鱼，从卡西梅杜港的船上走到拍卖行，一路走在湿漉漉、黏糊糊的小路上，地上到处是鱼鳞，还沾满了海水。单程有三分之一英里。在每天凌晨4点开始的拍卖会期间，他一个班次要走40到50趟。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "global",
+       "pos": "adj.",
+       "zh": "全球的",
+       "ex": "The photographer turned out to a regular contributor to our global coverage: Viraj Nayar.",
+       "forms": []
+      },
+      {
+       "w": "interview",
+       "pos": "n.",
+       "zh": "采访；面试",
+       "ex": "I then asked freelance reporter Kamala Thiagarajan to go to Chennai to see if she could find and interview some of these harbor workers.",
+       "forms": []
+      },
+      {
+       "w": "worker",
+       "pos": "n.",
+       "zh": "工人；员工",
+       "ex": "I then asked freelance reporter Kamala Thiagarajan to go to Chennai to see if she could find and interview some of these harbor workers.",
+       "forms": [
+        "workers"
+       ]
+      },
+      {
+       "w": "shift",
+       "pos": "n.",
+       "zh": "转变；转移",
+       "ex": "He makes the trip 40 or 50 times during his shift for the daily auction, which begins at 4 a.m.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "global",
+      "interview",
+      "worker",
+      "shift"
+     ],
+     "keyVocab": [
+      "global",
+      "interview",
+      "worker",
+      "shift"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "articles": [
@@ -4685,756 +5407,6 @@ window.__MERIDIAN_DATA__ = {
       "fall",
       "deny",
       "announcement"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "articles": [
-    {
-     "id": "2026-12-20-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-     "dek": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-     "byline": "Michael Levitt",
-     "dateLabel": "2026-12-20",
-     "words": 440,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-       "zh": "NPR 的 Felix Contreras 与美联社记者 Sam Mednick 谈论她最近在苏丹达尔富尔地区的报道。"
-      },
-      {
-       "en": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported. Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country. The violence has been particularly intense in the western region of Darfur. In the city of El Fasher, the U.N. has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\"",
-       "zh": "在这一年中，冲突和人道主义危机日益增多，苏丹仍然是世界上最严重且经常被低估的国家之一。战争现已进入第四年，苏丹国家军队与准军事快速支援部队（RSF）之间为争夺国家控制权而展开战斗。暴力在西部达尔富尔地区尤为猛烈。在法舍尔市，联合国形容RSF犯下的暴行具有“种族灭绝的特征”。"
-      },
-      {
-       "en": "Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult. Last month, however, Associated Press correspondent Sam Mednick traveled to Darfur, where she secured a rare interview with the commander of the RSF. Welcome.",
-       "zh": "然而，国际记者进入该地区的机会极其有限，这使得来自现场的独立报道异常困难。然而，上个月，美联社记者萨姆·梅德尼克前往达尔富尔，并在那里获得了一次与快速支援部队指挥官的罕见采访。欢迎。"
-      },
-      {
-       "en": "CONTRERAS: You traveled to Darfur last month, where the war has been very brutal. What did you see?",
-       "zh": "CONTRERAS：你上个月去了达尔富尔，那里的战争非常残酷。你看到了什么？"
-      },
-      {
-       "en": "MEDNICK: Yeah, so we managed to get access, and we traveled through a lot of the territory, and you could just tell that there had been a lot of fighting, a lot of devastation. The biggest thing that we took away was speaking to people there who were just absolutely exasperated by the conflict, that they want the war to end, and there's a dire humanitarian situation going on.",
-       "zh": "梅德尼克：是的，所以我们设法获得了进入的机会，我们穿越了很多地区，你可以明显看出曾经有很多战斗，很多破坏。我们最大的感受是和那里的人民交谈时，他们对冲突感到极度疲惫，他们希望战争结束，并且那里的 гуманitarian 情况非常严峻。"
-      },
-      {
-       "en": "People have been displaced. They are going hungry. They're unable to feed their children, and the war is still continuing. While the crux of the fighting has moved from Darfur - it's a lot less than it has been in the last few years since the RSF has consolidated its control when it took El Fasher - there are still drones coming, and they come without warning. And they're hitting, in some cases, civilian areas. And so it is a very dire situation there. It was just very clear that people are just - they really want peace, and they want this to end.",
-       "zh": "人们已经流离失所。他们正在挨饿，无法养活自己的孩子，而战争仍在继续。虽然战斗的核心已经从达尔富尔转移——自从RSF在夺取埃尔法舍后巩固了控制权以来，那里比过去几年少得多——但无人机仍然出现，并且没有任何警告。有时它们甚至袭击平民区。所以那里的情况非常严峻。很明显，人们真的很希望和平，他们希望这一切结束。"
-      },
-      {
-       "en": "CONTRERAS: You reached El Fasher more than a year after the RSF captured it. U.N. investigators are using words like genocide. What did you see?",
-       "zh": "CONTRERAS：你在RSF占领埃尔法舍一年多后才到达那里。联合国调查人员使用了种族灭绝这样的词。你看到了什么？"
-      },
-      {
-       "en": "MEDNICK: When we got to El Fasher when we were with the RSF, they were escorting us pretty much throughout. But we did say that we wanted to go to certain areas where we knew there had been attacks and massacres, you know, documented by the United Nations and rights groups. And it was very clear that almost every building had bullet holes or shell marks in them. There was charred (ph) on the buildings.",
-       "zh": "梅德尼克：当我们和快速支援部队一起到达法舍尔时，他们几乎全程都在护送我们。但我们确实表示我们想去一些我们知道曾发生过袭击和屠杀的地区，你知道，这些都有联合国和人权组织的记录。很明显，几乎每一栋建筑都有弹孔或炮弹痕迹。建筑物上还有烧焦的痕迹。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-       "forms": [
-        "reporting"
-       ]
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-       "forms": []
-      },
-      {
-       "w": "dominate",
-       "pos": "v.",
-       "zh": "主导；支配",
-       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
-       "forms": [
-        "dominated"
-       ]
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
-       "forms": []
-      },
-      {
-       "w": "conflict",
-       "pos": "n.",
-       "zh": "冲突",
-       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
-       "forms": [
-        "conflicts"
-       ]
-      },
-      {
-       "w": "severe",
-       "pos": "adj.",
-       "zh": "严重的；严峻的",
-       "ex": "In a year dominated by a growing number of conflicts and humanitarian crises, Sudan remains one of the world's most severe and often underreported.",
-       "forms": []
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country.",
-       "forms": []
-      },
-      {
-       "w": "rapid",
-       "pos": "adj.",
-       "zh": "迅速的",
-       "ex": "Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "Now in its fourth year, the war is being fought between Sudan's national army and the paramilitary Rapid Support Forces, or RSF, in a struggle for control of the country.",
-       "forms": []
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\" Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult.",
-       "forms": [
-        "described"
-       ]
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\" Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult.",
-       "forms": []
-      },
-      {
-       "w": "journalist",
-       "pos": "n.",
-       "zh": "记者；新闻工作者",
-       "ex": "has described atrocities committed by the RSF as bearing, quote, \"the hallmarks of genocide.\" Yet international journalists have extremely limited access to the region, making independent reporting from the ground exceptionally difficult.",
-       "forms": [
-        "journalists"
-       ]
-      }
-     ],
-     "homeWords": [
-      "report",
-      "region",
-      "dominate",
-      "number",
-      "conflict"
-     ],
-     "keyVocab": [
-      "report",
-      "region",
-      "dominate",
-      "number",
-      "conflict",
-      "severe",
-      "national",
-      "rapid"
-     ]
-    },
-    {
-     "id": "2026-12-20-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
-     "dek": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
-     "byline": "Alina Selyukh",
-     "dateLabel": "2026-12-20",
-     "words": 322,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
-       "zh": "耐克曾经飞速发展，但现在已失去立足点。NPR的Alina Selyukh采访了Spurwink River的零售分析师Matt Powell，讨论这家运动鞋公司出了什么问题。"
-      },
-      {
-       "en": "Nike may be the biggest sports brand in the world, but it's been losing its footing for years. This week, the sneaker giant once again reported sales dropping. Its stock market value plummeted this year. Will Nike find its way again? Matt Powell is the founder of Spurwink River, a retail consulting and advisory firm, and he joins us now. Welcome to the program.",
-       "zh": "耐克可能是世界上最大的体育品牌，但多年来一直在失去立足点。本周，这家运动鞋巨头再次报告销售额下滑。今年其股市价值暴跌。耐克会重新找到自己的方向吗？Matt Powell 是 Spurwink River 的创始人，这是一家零售咨询和顾问公司，他现在加入我们节目。欢迎来到节目。"
-      },
-      {
-       "en": "SELYUKH: So big picture, what's gone wrong with Nike? Has it lost its cool?",
-       "zh": "SELYUKH：从整体来看，耐克哪里出了问题？它是不是已经失去酷感了？"
-      },
-      {
-       "en": "POWELL: Well, there were several major strategic errors made in the previous management team. The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
-       "zh": "鲍威尔：嗯，以前的管理团队犯了几个重大战略错误。第一个错误是他们真的相信耐克可以成为一个数字品牌，他们把大部分研发资金——以前用于产品创新的资金——用来让网站更快、更高效。"
-      },
-      {
-       "en": "Two, they really believed that they could shut out certain retailers in their portfolio, and all of that business would flow to nike.com. So they shut down retailers that were essentially the equivalent of about 10% of Nike sales, expecting to capture all of that, and that didn't happen.",
-       "zh": "第二，他们真的相信他们可以排除其组合中的某些零售商，而所有这些业务都会流向nike.com。因此，他们关闭了本质上相当于耐克大约10%销售额的零售商，期望能够获取全部这些销售，但并没有发生。"
-      },
-      {
-       "en": "Consequently, the business started to slow up, and in order to offset that slowing business, they made two more strategic errors. No. 1, they became much more promotional on nike.com. Nike.com previously had primarily been a full-price website, and you were now able to buy a lot of Nike product at deep discount.",
-       "zh": "因此，业务开始放缓，为了抵消这种业务放缓，他们犯了另外两个战略错误。第一，他们在nike.com上变得更加促销。之前，Nike.com主要是一个全价网站，现在你可以以大幅折扣购买大量Nike产品。"
-      },
-      {
-       "en": "And secondly, they took some of their most iconic products, which they had always really carefully controlled the distribution, and ramped up the amount of products they put in the marketplace. And the more products that were out there, the less the customer was interested.",
-       "zh": "其次，他们拿出了一些他们最具标志性的产品，这些产品他们一直非常仔细地控制分销，并且增加了投放市场的产品数量。而产品越多，顾客的兴趣就越低。"
-      },
-      {
-       "en": "SELYUKH: And when you say iconic products, you're talking Air Jordans. What else?",
-       "zh": "SELYUKH：当你说标志性产品时，你指的是 Air Jordans。还有什么？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "soar",
-       "pos": "v.",
-       "zh": "飙升；猛涨",
-       "ex": "Nike once soared but has now lost its footing.",
-       "forms": [
-        "soared"
-       ]
-      },
-      {
-       "w": "retail",
-       "pos": "n.",
-       "zh": "零售",
-       "ex": "NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "This week, the sneaker giant once again reported sales dropping.",
-       "forms": [
-        "reported"
-       ]
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "Its stock market value plummeted this year.",
-       "forms": []
-      },
-      {
-       "w": "plummet",
-       "pos": "v.",
-       "zh": "暴跌；骤降",
-       "ex": "Its stock market value plummeted this year.",
-       "forms": [
-        "plummeted"
-       ]
-      },
-      {
-       "w": "digital",
-       "pos": "adj.",
-       "zh": "数字的",
-       "ex": "The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
-       "forms": []
-      },
-      {
-       "w": "product",
-       "pos": "n.",
-       "zh": "产品",
-       "ex": "The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
-       "forms": [
-        "products"
-       ]
-      },
-      {
-       "w": "innovation",
-       "pos": "n.",
-       "zh": "创新",
-       "ex": "The first was that they really believed that Nike could become a digital brand, and they took most of their R&D dollars, which they had previously spent on product innovation, and used that money to make the website faster, more efficient.",
-       "forms": []
-      },
-      {
-       "w": "portfolio",
-       "pos": "n.",
-       "zh": "投资组合",
-       "ex": "Two, they really believed that they could shut out certain retailers in their portfolio, and all of that business would flow to nike.com.",
-       "forms": []
-      },
-      {
-       "w": "expect",
-       "pos": "v.",
-       "zh": "预期；期待",
-       "ex": "So they shut down retailers that were essentially the equivalent of about 10% of Nike sales, expecting to capture all of that, and that didn't happen.",
-       "forms": [
-        "expecting"
-       ]
-      },
-      {
-       "w": "customer",
-       "pos": "n.",
-       "zh": "顾客；客户",
-       "ex": "And the more products that were out there, the less the customer was interested.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "soar",
-      "retail",
-      "report",
-      "market",
-      "plummet"
-     ],
-     "keyVocab": [
-      "soar",
-      "retail",
-      "report",
-      "market",
-      "plummet",
-      "digital",
-      "product",
-      "innovation"
-     ]
-    },
-    {
-     "id": "2026-12-20-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-     "dek": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors,…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-     "byline": "Huo Jingnan",
-     "dateLabel": "2026-12-20",
-     "words": 479,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.",
-       "zh": "根据一名前Anthropic员工的说法，在2026年初新AI模型发布前大约八天，Anthropic放宽了其旨在防止模型被盗用和被不良行为者滥用的至少一个安全标准部分。"
-      },
-      {
-       "en": "Specifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models.",
-       "zh": "具体来说，公司放弃了防范来自“复杂”行为者威胁的承诺，只专注于与其 AI 模型被窃取相关的“基本”内部风险。"
-      },
-      {
-       "en": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\"",
-       "zh": "根据最近提交的法庭文件，Anthropic 首席执行官 Dario Amodei 在一份内部文件中写道，公司“勉强”满足了 Opus 4 发布的安全标准，并且安全“靠着回形针和胶带勉强维持”。他还写道，安全标准的解释是“朝着更容易满足的方向”。"
-      },
-      {
-       "en": "The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year. In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma.",
-       "zh": "降低标准的时间安排以及Amodei的沟通是在机器学习研究员Mrinank Sharma的声明中披露的，他今年早些时候从Anthropic辞职。在四位州检察长于十二月中旬对美国和中国主要AI公司提起的诉讼中，原告包括来自AI领域的十多位从业者和研究人员的宣誓声明，其中就包括Sharma。"
-      },
-      {
-       "en": "In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made. \"If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,\" he said in the statement. Sharma also brought up one instance in which he felt that Anthropic leadership determined that the model had met another part of the security standards based on \"vibes.\"",
-       "zh": "在他的声明中，沙尔马补充说，即使他参加了关于 Opus 4 部署的会议，他也不知道为什么要对安全标准进行更改。“如果一个安全承诺可以在生效前几天被重写，而没有理由和责任追究，那么它就不能作为一个承诺发挥作用，”他在声明中说。沙尔马还提到了一次事件，他觉得 Anthropic 的领导层是基于“直觉”判断模型已经满足了安全标准的另一部分。"
-      },
-      {
-       "en": "In the lawsuit, the state attorneys general accused the AI companies of focusing too much on beating their competition and not taking \"catastrophic risks\" seriously enough. The plaintiffs claim the technologies can drive cyberattacks and the creation of bioweapons. They also say AI agents, which are capable of navigating the internet without human supervision, could spin out of human control.",
-       "zh": "在诉讼中，各州总检察长指责人工智能公司过于专注于击败竞争对手，而没有足够重视“灾难性风险”。原告声称，这些技术可能推动网络攻击和生物武器的制造。他们还表示，能够在无人监督下浏览互联网的人工智能代理可能会脱离人类控制。"
-      },
-      {
-       "en": "The competitive pressure to launch ever more powerful models is often prioritized over safety concerns, according to the former employees. \"In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made,\" wrote Tomek Korbak, a former safety researcher at OpenAI. He said safety researchers were asked to frame evidence of GPT-5.6 Sol's failure to follow human intentions and evidence of GPT-6 Astra being harder for humans to monitor in a more positive light in public-facing reports.",
-       "zh": "根据前员工的说法，为了推出更强大的模型而产生的竞争压力往往被优先于安全问题。“根据我的经验，OpenAI的安全研究人员经常被要求在决策已经做出后，事后为这些发布决策辩护，”前OpenAI安全研究员Tomek Korbak写道。他表示，安全研究人员被要求在面向公众的报告中，以更积极的方式呈现GPT-5.6 Sol未能遵循人类意图的证据，以及GPT-6 Astra更难被人类监控的证据。"
-      },
-      {
-       "en": "The plaintiffs' filings contained statements from former employees who worked at major American AI companies. They addressed topics ranging from the company's culture and practice around risk. Although the statements are public with few redactions, the questions that the state asked the respondents are not public under Kentucky's Consumer Protection Act, said Kentucky Attorney General's office in a statement to NPR.",
-       "zh": "原告的文件包含了曾在美国主要人工智能公司工作的前雇员的陈述。陈述涉及从公司文化到风险管理的各类话题。尽管这些陈述是公开的，几乎没有删节，但肯塔基州向受访者提出的问题并不公开，根据肯塔基州总检察长办公室向NPR发表的一份声明。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.",
-       "forms": [
-        "actors"
-       ]
-      },
-      {
-       "w": "employee",
-       "pos": "n.",
-       "zh": "雇员",
-       "ex": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.",
-       "forms": [
-        "employees"
-       ]
-      },
-      {
-       "w": "threat",
-       "pos": "n.",
-       "zh": "威胁",
-       "ex": "Specifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models.",
-       "forms": [
-        "threats"
-       ]
-      },
-      {
-       "w": "risk",
-       "pos": "n.",
-       "zh": "风险",
-       "ex": "Specifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models.",
-       "forms": [
-        "risks"
-       ]
-      },
-      {
-       "w": "court",
-       "pos": "n.",
-       "zh": "法院；法庭",
-       "ex": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\" The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year.",
-       "forms": []
-      },
-      {
-       "w": "reveal",
-       "pos": "v.",
-       "zh": "揭示；透露",
-       "ex": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\" The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year.",
-       "forms": [
-        "revealed"
-       ]
-      },
-      {
-       "w": "researcher",
-       "pos": "n.",
-       "zh": "研究人员",
-       "ex": "According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\" The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year.",
-       "forms": [
-        "researchers"
-       ]
-      },
-      {
-       "w": "lawsuit",
-       "pos": "n.",
-       "zh": "诉讼",
-       "ex": "In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S.",
-       "forms": []
-      },
-      {
-       "w": "statement",
-       "pos": "n.",
-       "zh": "声明；陈述",
-       "ex": "In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made.",
-       "forms": [
-        "statements"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made.",
-       "forms": [
-        "changes"
-       ]
-      },
-      {
-       "w": "effect",
-       "pos": "n.",
-       "zh": "影响；效果",
-       "ex": "\"If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,\" he said in the statement.",
-       "forms": []
-      },
-      {
-       "w": "reason",
-       "pos": "n.",
-       "zh": "原因；理由",
-       "ex": "\"If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,\" he said in the statement.",
-       "forms": [
-        "reasons"
-       ]
-      }
-     ],
-     "homeWords": [
-      "actor",
-      "employee",
-      "threat",
-      "risk",
-      "court"
-     ],
-     "keyVocab": [
-      "actor",
-      "employee",
-      "threat",
-      "risk",
-      "court",
-      "reveal",
-      "researcher",
-      "lawsuit"
-     ]
-    },
-    {
-     "id": "2026-12-20-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
-     "dek": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
-     "byline": "Jason Fuller",
-     "dateLabel": "2026-12-20",
-     "words": 535,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
-       "zh": "NPR的艾尔莎·张（Ailsa Chang）与雅各布·马戈利斯（Jacob Margolis）讨论他为LAist和ProPublica进行的新调查，关于洛杉矶郊外莫哈维沙漠的非法倾倒行为。"
-      },
-      {
-       "en": "So an illegal trash dump the size of Dodger Stadium is smothering the desert just outside LA. Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air. These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents. But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist. Reporter Jacob Margolis spent two years digging into all of this and joins us now. Hi, Jacob.",
-       "zh": "所以一个非法垃圾场，其规模相当于道奇体育场，正在窒息洛杉矶郊外的沙漠。另一个附近的垃圾场，被昵称为阿多比山，堆高达30英尺。这些非法垃圾场正在破坏莫哈韦沙漠的自然土地，并让当地居民生病。但是，根据ProPublica与LAist合作进行的一项新调查，州和地方当局干预的速度一直很慢。记者雅各布·马戈利斯花了两年时间深入调查这一切，现在加入我们。你好，雅各布。"
-      },
-      {
-       "en": "CHANG: OK. So for people to better picture this in their minds, these dumps, they're, like, way, way out in the desert, right? Like, how did you first find out they were even there?",
-       "zh": "CHANG: 好的。为了让大家更好地在脑海中想象这些地方，这些垃圾场，它们真的就在沙漠里，远得很，对吧？你是怎么第一次发现它们存在的？"
-      },
-      {
-       "en": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here. There are these massive sites popping up. And eventually, we were able to go to the area of the Adobe Mountain site that you mentioned, as well as the Three Sisters site, which is the Dodger Stadium site. And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes. You know, there was a used catheter bag out there.",
-       "zh": "马戈利斯：哦，几年前，有一位社区成员名叫克里斯蒂娜·布朗来找我，她在那一带有房子，然后跟我说，嘿，提醒一下，这里有一个大问题。这些巨大的场地正在涌现。最终，我们得以去了你提到的阿多比山场地，以及三姐妹场地，也就是道奇体育场场地。通过无人机拍摄的画面，以及我们获取的调查照片，我们看到的只是成堆的木材、混凝土、医疗废物箱。你知道，那里甚至还有一个用过的导尿管袋。"
-      },
-      {
-       "en": "MARGOLIS: And, you know, used oil filters, what have you. It looks like there's a potential that there is hazardous waste at some of these sites as well, though that needs to be tested for and has not been. And then you have the sites that are catching on fire. And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
-       "zh": "马戈利斯：你知道的，使用过的机油滤清器，诸如此类的东西。看起来这些地点中也可能存在危险废物，但这需要进行检测，而目前还没有进行。然后还有那些着火的地点。当这些地点着火时，烟雾会升入空气，吹过羚羊谷，人们会吸入这些烟雾，并抱怨恶心、流鼻血、头痛以及各种健康问题。"
-      },
-      {
-       "en": "CHANG: OK. Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
-       "zh": "CHANG: 好的。嗯，根据你的报告，你的调查，谁应该为所有这些非法倾倒负责？"
-      },
-      {
-       "en": "MARGOLIS: We specifically looked at two sites. And one company came up repeatedly as being referenced in investigative notes again and again that we obtained from the county. And that company was called First Stop Recycling. Now, First Stop Recycling, I will say, did not respond to request for comment. They have since shut down. The ownership is in dispute. And no fines or charges have been issued by the county against them. But we do know that multiple truckers told sheriff's deputy that that's where they had come from. And the one trucker had been followed from the facility in LA city to the Adobe Mountain, the 30-foot wall of trash dump site. And, you know, nothing happened there.",
-       "zh": "MARGOLIS：我们特别查看了两个现场。其中一家公司在我们从县里获得的调查笔记中一次又一次被提到。那家公司叫 First Stop Recycling。现在，我要说明的是，First Stop Recycling 没有回应置评请求。他们后来已经关闭。所有权存在争议。县里也没有对他们开具任何罚款或指控。但我们确实知道，多名卡车司机告诉治安官助理，他们就是从那里来的。还有一名卡车司机曾被跟踪，从洛杉矶市的设施到了 Adobe Mountain，那座 30 英尺高的垃圾倾倒场。而且，你知道，那里什么事都没发生。"
-      },
-      {
-       "en": "CHANG: Well, yeah. You say in your piece, more broadly, that there have hardly ever been any penalties, fines or citations, imposed on any alleged dumper, even though law enforcement officers know this is happening. They've seen this happen. And there's been almost no enforcement of antidumping laws. Why is that?",
-       "zh": "CHANG：嗯，是的。你在文章里更广泛地提到，几乎从未对任何所谓的倾倒者处以任何处罚、罚款或传票，尽管执法人员知道这种情况正在发生。他们亲眼见过这种事情。而且几乎没有执行反倾倒法。为什么会这样？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "investigation",
-       "pos": "n.",
-       "zh": "调查",
-       "ex": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
-       "forms": []
-      },
-      {
-       "w": "soar",
-       "pos": "v.",
-       "zh": "飙升；猛涨",
-       "ex": "Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air.",
-       "forms": [
-        "soars"
-       ]
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
-       "forms": [
-        "lands"
-       ]
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
-       "forms": []
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
-       "forms": [
-        "residents"
-       ]
-      },
-      {
-       "w": "authority",
-       "pos": "n.",
-       "zh": "当局；权威机构",
-       "ex": "But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist.",
-       "forms": [
-        "authorities"
-       ]
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
-       "forms": []
-      },
-      {
-       "w": "drone",
-       "pos": "n.",
-       "zh": "无人机",
-       "ex": "And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes.",
-       "forms": []
-      },
-      {
-       "w": "oil",
-       "pos": "n.",
-       "zh": "石油",
-       "ex": "MARGOLIS: And, you know, used oil filters, what have you.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
-       "forms": [
-        "issued",
-        "issues"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
-       "forms": [
-        "reporting"
-       ]
-      }
-     ],
-     "homeWords": [
-      "investigation",
-      "soar",
-      "land",
-      "local",
-      "resident"
-     ],
-     "keyVocab": [
-      "investigation",
-      "soar",
-      "land",
-      "local",
-      "resident",
-      "authority",
-      "community",
-      "problem"
-     ]
-    },
-    {
-     "id": "2026-12-20-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
-     "dek": "It's been 50 years since Raffi's first album for children. The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen",
-     "byline": "Samantha Balaban",
-     "dateLabel": "2026-12-20",
-     "words": 402,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "It's been 50 years since Raffi's first album for children. The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
-       "zh": "自从拉菲的第一张儿童专辑以来已经过去50年了。这位标志性的艺人和音乐家在1976年发行了《非常幼小儿童的可唱歌曲》."
-      },
-      {
-       "en": "Now an original song from that album, \"I Wonder If I'm Growing,\" is a new picture book. It's illustrated by lifelong fan and Caldecott Medalist Jon Klassen.",
-       "zh": "现在这张专辑中的一首原创歌曲《我想知道我是否在成长》成为了一本新的图画书。它由终生粉丝、卡尔德科特奖得主乔恩·克拉森插图。"
-      },
-      {
-       "en": "\"There's, you know, some songs you just really love,\" says Klassen, \"and so you think, 'Wouldn't it be nice to make a book out of them?'\" Klassen says he was incredibly nervous when he first reached out with his idea. Luckily, Raffi was on board.",
-       "zh": "“有些歌曲，你知道的，就是你特别喜欢的，”Klassen说，“所以你会想，‘把它们做成一本书不是很好吗？’” Klassen说，当他第一次提出这个想法时，他非常紧张。幸运的是，Raffi支持这个想法。"
-      },
-      {
-       "en": "\"I was tickled pink,\" says Raffi. \"What a great way to celebrate the 50th anniversary of this song.\"",
-       "zh": "拉菲说：“我非常高兴。这是庆祝这首歌50周年的绝佳方式。”"
-      },
-      {
-       "en": "\"There's a line in it that says, 'My mom says eat your sandwich / It will make you grow up tall / But when I eat my sandwich / I'm hardly bigger at all,'\" says Klassen. It's the line that first convinced him this song could be a picture book. \"I thought that was such a funny idea for two pages — a kid sitting in front of a table looking at a sandwich and then his mom is offscreen being like, 'Eat it up, you'll be huge!' And then he eats it and he's like, 'Nothing.' Like, 'I was totally sold a bill of goods here.'\"",
-       "zh": "克拉森说：“里面有一句歌词是，‘我妈妈说吃掉你的三明治 / 它会让你长高 / 但当我吃了三明治 / 我几乎一点也没长大。’” 这句歌词最先让他相信这首歌可以变成一本图画书。“我觉得这是一个非常有趣的两页故事——一个孩子坐在桌子前看着三明治，而他的妈妈在画面外说：‘吃吧，你会变高大！’然后他吃了，结果却发现，‘没什么变化。’就像，‘我完全被骗了。’"
-      },
-      {
-       "en": "The main character in the book is a little boy who Klassen has illustrated in various moments throughout the day: waking up from bed, looking in the mirror in the bathroom, riding in the car and, yes, sitting at the table eating a sandwich.",
-       "zh": "书中的主要人物是一个小男孩，Klassen 在一天中的各种时刻都描绘了他：从床上醒来，在浴室里照镜子，坐车，以及，没错，坐在桌前吃三明治。"
-      },
-      {
-       "en": "\"All of these drawings are set up so that you're only ever seeing from his eyes upwards,\" explains Klassen. The boy spends the whole day looking over the edges of things. \"He's too short for the drawing,\" says Klassen. \"He's too short for the book.\"",
-       "zh": "“所有这些画作的设置都是让你只能从他的眼睛向上看，”克拉森解释道。男孩整天都在俯视东西的边缘。“他太矮，画不起来，”克拉森说。“他太矮，看不进这本书。”"
-      },
-      {
-       "en": "Raffi says the original lyrics came from a childhood memory. \"I remember being 4 and a half years old and wondering, when was I going to get to be 5? I was tired of being 4 and a half. I wanted to be 5 years old and that was the memory that inspired the song.\" It's one of the only songs he recorded using a nylon string guitar, \"which I think gave it a gentle warmth that I love.\" And for the instrumental break in the middle, Raffi used a wooden flute.",
-       "zh": "拉菲说，这首歌的原始歌词来自一个童年记忆。“我记得我四岁半的时候，总在想着，什么时候我才能五岁呢？我已经厌倦了四岁半的自己。我想要成为五岁的小孩，这就是激发这首歌的记忆。” 这是他唯一几首使用尼龙弦吉他录制的歌曲之一，“我觉得它赋予了歌曲一种我喜欢的温暖感。” 至于中间的器乐间奏，拉菲使用了木制长笛。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "album",
-       "pos": "n.",
-       "zh": "专辑；唱片",
-       "ex": "It's been 50 years since Raffi's first album for children.",
-       "forms": []
-      },
-      {
-       "w": "musician",
-       "pos": "n.",
-       "zh": "音乐家",
-       "ex": "The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
-       "forms": []
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "The iconic entertainer and musician released \"Singable Songs for the Very Young\" in 1976.",
-       "forms": []
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "\"All of these drawings are set up so that you're only ever seeing from his eyes upwards,\" explains Klassen.",
-       "forms": [
-        "explains"
-       ]
-      }
-     ],
-     "homeWords": [
-      "album",
-      "musician",
-      "young",
-      "explain"
-     ],
-     "keyVocab": [
-      "album",
-      "musician",
-      "young",
-      "explain"
      ]
     }
    ]
