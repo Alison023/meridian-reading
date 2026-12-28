@@ -1,6 +1,796 @@
 {
- "updated": "2026-12-27T06:15:26.966601+00:00",
+ "updated": "2026-12-28T07:06:51.418721+00:00",
  "days": [
+  {
+   "date": "2026-12-28",
+   "articles": [
+    {
+     "id": "2026-12-28-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "dek": "KUALA LUMPUR, Malaysia — Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-28",
+     "words": 301,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "KUALA LUMPUR, Malaysia — Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+       "zh": "马来西亚吉隆坡——位于美国涉及英伟达调查核心的Megaspeed International，于周一在新加坡因涉嫌欺诈购买和转移包含英伟达人工智能芯片的高价值服务器而被起诉。"
+      },
+      {
+       "en": "Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm, making it the seventh company to be charged. The servers were worth $161.8 million.",
+       "zh": "新加坡警方表示，这家云计算公司面临两项指控，指控其将包含英伟达先进芯片的576台服务器转移到另一家新加坡公司，使其成为第七家被起诉的公司。这些服务器价值1.618亿美元。"
+      },
+      {
+       "en": "The Singapore case, which has been adjourned to Feb. 22, adds to mounting legal scrutiny of Megaspeed. The company also has been named in a U.S. criminal investigation over allegations of circumventing export restrictions to route large quantities of the chips to Chinese companies.",
+       "zh": "新加坡案件已延期至2月22日，这增加了对Megaspeed日益增多的法律审查。该公司也因涉嫌规避出口限制，将大量芯片运送给中国公司，而被列入美国刑事调查。"
+      },
+      {
+       "en": "U.S. prosecutors earlier this month accused Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers. Megaspeed has not been charged in the U.S. case.",
+       "zh": "本月早些时候，美国检察官指控中国商人邵书伟及另外两人密谋将搭载英伟达（Nvidia）芯片的服务器转移到中国，指称邵书伟为Megaspeed及其客户的采购提供资金。Megaspeed在美国案件中尚未被起诉。"
+      },
+      {
+       "en": "Megaspeed was previously led by Alice Huang, a businessperson whose affair with Nvidia CEO Jensen Huang led to the tech CEO's resignation in November. U.S. officials have said they believe she was a Chinese intelligence asset. He was reinstated by the company's board less than two weeks later after intervention by U.S. President Donald Trump.",
+       "zh": "Megaspeed 之前由商人黄艾丽丝领导，她与英伟达首席执行官黄仁勋的婚外情导致这位科技首席执行官在十一月辞职。美国官员表示，他们认为她是中国情报人员。在美国总统唐纳德·特朗普的干预下，公司董事会不到两周就恢复了他的职位。"
+      },
+      {
+       "en": "The Singapore case does not involve violations of U.S. export controls. Singapore police allege Megaspeed conspired with another Singapore company, Aperia International, to illegally transfer 576 servers containing Nvidia chips to Superphi Pte. Ltd.",
+       "zh": "新加坡案件不涉及违反美国出口管制。新加坡警方声称，Megaspeed 与另一家新加坡公司 Aperia International 密谋，将包含 Nvidia 芯片的 576 台服务器非法转让给 Superphi Pte. Ltd。"
+      },
+      {
+       "en": "Aperia and its related company, Aperia Cloud Services (II) Pte. Ltd., were charged earlier this year with fraud by false representation concerning false declarations made during the purchase of the servers, the statement said.",
+       "zh": "声明称，Aperia及其关联公司Aperia Cloud Services (II) Pte. Ltd.今年早些时候因在购买服务器过程中作出的虚假声明而被控以虚假陈述的欺诈罪。"
+      },
+      {
+       "en": "Superphi, also based in Singapore, was separately charged last month over its alleged illegal acquisition of the servers from Aperia in 2024.",
+       "zh": "Superphi，同样总部设在新加坡，上个月因其涉嫌在2024年非法收购Aperia的服务器而被另行起诉。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "KUALA LUMPUR, Malaysia — Megaspeed International, which is at the center of a U.S.",
+       "forms": []
+      },
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+       "forms": []
+      },
+      {
+       "w": "charge",
+       "pos": "v.",
+       "zh": "指控；收费",
+       "ex": "investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+       "forms": [
+        "charged",
+        "charges"
+       ]
+      },
+      {
+       "w": "server",
+       "pos": "n.",
+       "zh": "服务器",
+       "ex": "investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+       "forms": [
+        "servers"
+       ]
+      },
+      {
+       "w": "artificial",
+       "pos": "adj.",
+       "zh": "人工的；人造的",
+       "ex": "investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+       "forms": []
+      },
+      {
+       "w": "intelligence",
+       "pos": "n.",
+       "zh": "情报；智能",
+       "ex": "investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+       "forms": []
+      },
+      {
+       "w": "chip",
+       "pos": "n.",
+       "zh": "芯片",
+       "ex": "investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+       "forms": [
+        "chips"
+       ]
+      },
+      {
+       "w": "police",
+       "pos": "n.",
+       "zh": "警察",
+       "ex": "Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm, making it the seventh company to be charged.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "The servers were worth $161.8 million.",
+       "forms": []
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "criminal investigation over allegations of circumventing export restrictions to route large quantities of the chips to Chinese companies.",
+       "forms": []
+      },
+      {
+       "w": "customer",
+       "pos": "n.",
+       "zh": "顾客；客户",
+       "ex": "prosecutors earlier this month accused Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers.",
+       "forms": [
+        "customers"
+       ]
+      },
+      {
+       "w": "resignation",
+       "pos": "n.",
+       "zh": "辞职",
+       "ex": "Megaspeed was previously led by Alice Huang, a businessperson whose affair with Nvidia CEO Jensen Huang led to the tech CEO's resignation in November.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "international",
+      "investigation",
+      "charge",
+      "server",
+      "artificial"
+     ],
+     "keyVocab": [
+      "international",
+      "investigation",
+      "charge",
+      "server",
+      "artificial",
+      "intelligence",
+      "chip",
+      "police"
+     ]
+    },
+    {
+     "id": "2026-12-28-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "U.S. and China agree to extend their trade truce for 6 months",
+     "dek": "WASHINGTON — China and the U.S. announced they are extending their trade truce by six months, until July, following President Donald Trump's meeting with Chinese leader Xi Jinping last week, as…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-28",
+     "words": 288,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "WASHINGTON — China and the U.S. announced they are extending their trade truce by six months, until July, following President Donald Trump's meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm the Asian country and undermine bilateral cooperation.",
+       "zh": "华盛顿——中国和美国宣布，他们将把贸易休战延长六个月，直到七月，此前唐纳德·特朗普总统上周会见了中国领导人习近平，北京方面表示希望华盛顿停止其认为损害亚洲国家并破坏双边合作的措施。"
+      },
+      {
+       "en": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "zh": "世界上两大经济体同意保持低关税率并放宽出口限制，例如对中国稀土元素的出口限制，这些稀土元素对制造从电动汽车到战斗机和导弹的产品至关重要。"
+      },
+      {
+       "en": "The truce, which will last until July 10, 2027, came after Trump waged a trade war with China in early 2025, pushing tariffs on Chinese imports as high as 145% in a cycle of tit-for-tat moves from both countries.",
+       "zh": "这项停火将持续到2027年7月10日，此前特朗普在2025年初对中国发动了贸易战，将中国进口商品的关税推高至145%，在两国之间展开了一系列针锋相对的行动。"
+      },
+      {
+       "en": "The one-year trade truce, agreed to by Trump and Xi in South Korea in late 2025, was set to expire on Jan. 10 after being extended.",
+       "zh": "由特朗普和习近平在2025年底于韩国达成的一年贸易休战，在延长后原定于1月10日到期。"
+      },
+      {
+       "en": "China's Ministry of Commerce confirmed the trade truce extension on Thursday after the Trump administration's announcement the day before.",
+       "zh": "中国商务部在周四确认了贸易休战的延长，此前一天特朗普政府刚刚宣布了这一消息。"
+      },
+      {
+       "en": "\"The two sides will continue to maintain constructive communication through the China-U.S. economic and trade consultation mechanism, and will work together toward promoting the stable development of bilateral economic and trade relations,\" the ministry said in a statement.",
+       "zh": "中华人民共和国商务部在一份声明中表示：“双方将继续通过中美经贸磋商机制保持建设性沟通，并将共同努力促进双边经贸关系的稳定发展。”"
+      },
+      {
+       "en": "Extending the truce again \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said in a statement.",
+       "zh": "财政部长斯科特·贝森特和美国贸易代表詹米森·格里尔在一份声明中表示，“再次延长休战可以避免对经济造成不必要的干扰，同时我们将加大努力恢复关键产业。”"
+      },
+      {
+       "en": "Chinese Foreign Ministry spokesperson Guo Jiakun said Thursday Beijing hopes Washington will work with China \"in the same direction\" and \"stop pursuing erroneous measures that seriously harm China's interests and cooperation between the two sides.\" He also called for stable economic and trade relations between the two countries.",
+       "zh": "中国外交部发言人郭佳坤周四表示，北京希望华盛顿与中国“同向而行”，并“停止采取严重损害中国利益及双方合作的错误措施”。他还呼吁两国保持稳定的经贸关系。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "announced they are extending their trade truce by six months, until July, following President Donald Trump's meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm the Asian country and undermine bilateral cooperation.",
+       "forms": [
+        "announced"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "announced they are extending their trade truce by six months, until July, following President Donald Trump's meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm the Asian country and undermine bilateral cooperation.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "announced they are extending their trade truce by six months, until July, following President Donald Trump's meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm the Asian country and undermine bilateral cooperation.",
+       "forms": []
+      },
+      {
+       "w": "undermine",
+       "pos": "v.",
+       "zh": "削弱；破坏",
+       "ex": "announced they are extending their trade truce by six months, until July, following President Donald Trump's meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm the Asian country and undermine bilateral cooperation.",
+       "forms": []
+      },
+      {
+       "w": "economy",
+       "pos": "n.",
+       "zh": "经济",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": [
+        "economies"
+       ]
+      },
+      {
+       "w": "tariff",
+       "pos": "n.",
+       "zh": "关税",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": [
+        "tariffs"
+       ]
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": [
+        "rates"
+       ]
+      },
+      {
+       "w": "export",
+       "pos": "n.",
+       "zh": "出口",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": []
+      },
+      {
+       "w": "essential",
+       "pos": "adj.",
+       "zh": "必不可少的",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": []
+      },
+      {
+       "w": "manufacturing",
+       "pos": "n.",
+       "zh": "制造业",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": []
+      },
+      {
+       "w": "product",
+       "pos": "n.",
+       "zh": "产品",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": [
+        "products"
+       ]
+      },
+      {
+       "w": "missile",
+       "pos": "n.",
+       "zh": "导弹",
+       "ex": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.",
+       "forms": [
+        "missiles"
+       ]
+      }
+     ],
+     "homeWords": [
+      "announce",
+      "president",
+      "leader",
+      "undermine",
+      "economy"
+     ],
+     "keyVocab": [
+      "announce",
+      "president",
+      "leader",
+      "undermine",
+      "economy",
+      "tariff",
+      "rate",
+      "export"
+     ]
+    },
+    {
+     "id": "2026-12-28-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "The president is now in charge of picking the head of the Copyright Office",
+     "dek": "Buried in that stopgap funding bill, which averted a government shutdown a few weeks back, was a small, but significant, tweak to the U.S. copyright system. The president will now directly pick…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+     "byline": "Andrew Limbong",
+     "dateLabel": "2026-12-28",
+     "words": 356,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Buried in that stopgap funding bill, which averted a government shutdown a few weeks back, was a small, but significant, tweak to the U.S. copyright system. The president will now directly pick who will lead the Copyright Office.",
+       "zh": "埋藏在几周前避免政府关闭的临时拨款法案中，有一个小但重要的美国版权制度调整。总统现在将直接选择谁来领导版权办公室。"
+      },
+      {
+       "en": "The change actually stems from a shift in the leadership of the Library of Congress, which houses the U.S. Copyright Office. Back in 2025, President Trump fired then-Librarian of Congress, Carla Hayden. The move worried members of Congress enough that now, the Librarian of Congress will be appointed by members of Congress. This means the Register of Copyrights, which performs some executive branch functions, such as registering copyright claims, is now directly tied to the president.",
+       "zh": "这种变化实际上源于美国国会图书馆领导层的变动，而国会图书馆下设有美国版权局。早在2025年，总统特朗普解雇了当时的国会图书馆馆长卡拉·海登。这一举动令国会成员感到担忧，因此现在，国会图书馆馆长将由国会成员任命。这意味着负责执行一些行政部门职能（如登记版权申报）的版权注册官，现在直接与总统相关联。"
+      },
+      {
+       "en": "An important bit of background – a few days after Trump fired Hayden, he also fired Shira Perlmutter, the Register of Copyrights. This happened on the heels of the office releasing a massive report on generative AI and Fair Use, which suggested that the way some generative AI training processes could constitute an infringement of copyrights. Perlmutter sued and got her job back, for now. This back-and-forth is why some copyright experts worry the change will alter the normally even-handed office.",
+       "zh": "一个重要的背景——特朗普解雇海登几天后，他还解雇了版权局局长希拉·珀尔穆特。这发生在该办公室发布了一份关于生成式人工智能和合理使用的大型报告之后，该报告指出一些生成式人工智能的训练过程可能构成对版权的侵害。珀尔穆特提起诉讼，并暂时拿回了她的工作。这种拉锯战是一些版权专家担心这一变化会改变通常公正办事的办公室的原因。"
+      },
+      {
+       "en": "There are a number of legal issues surrounding copyright and AI. One of the functions of the Copyright Office is to provide objective legal analysis on copyright law to lawmakers. \"Given the firing of the Librarian and the Register, the concern is that [the office] will be politicized and could lose its objectivity in the current administration,\" said copyright lawyer Eric Schwartz, who previously worked at the Copyright Office as acting general counsel.",
+       "zh": "围绕版权和人工智能存在许多法律问题。版权局的职能之一是向立法者提供关于版权法的客观法律分析。版权律师埃里克·施瓦茨（Eric Schwartz）曾在版权局担任代理总法律顾问，他说：“鉴于图书管理员和登记官被解雇，人们担心[该机构]会被政治化，可能在现任政府中失去客观性。”"
+      },
+      {
+       "en": "The position will have to be confirmed by the Senate, according to the Copyright Office. Keith Kupferschmid is the president and CEO of the Copyright Alliance, which represents copyright holders such as authors and music publishers. He said the Senate provides a check on who the president nominates for the position, and should calm any worries of a blatantly pro-AI insider taking over the office. \"If those checks and balances work as they should, that shouldn't happen,\" he said. \"Honestly, this is new territory for all of us.\"",
+       "zh": "根据版权局的说法，该职位必须得到参议院的确认。基思·库普弗施密德是版权联盟的总裁兼首席执行官，该联盟代表的版权持有者包括作者和音乐出版商。他表示，参议院对总统提名的职位有人进行制衡，这应当能缓解人们对明显亲人工智能的内部人士接管办公室的担忧。“如果这些制衡机制正常运作，那种情况不应该发生，”他说。“说实话，这对我们所有人来说都是新领域。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "fund",
+       "pos": "n.",
+       "zh": "基金；资金",
+       "ex": "Buried in that stopgap funding bill, which averted a government shutdown a few weeks back, was a small, but significant, tweak to the U.S.",
+       "forms": [
+        "funding"
+       ]
+      },
+      {
+       "w": "significant",
+       "pos": "adj.",
+       "zh": "显著的；重要的",
+       "ex": "Buried in that stopgap funding bill, which averted a government shutdown a few weeks back, was a small, but significant, tweak to the U.S.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "The president will now directly pick who will lead the Copyright Office.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "The change actually stems from a shift in the leadership of the Library of Congress, which houses the U.S.",
+       "forms": []
+      },
+      {
+       "w": "shift",
+       "pos": "n.",
+       "zh": "转变；转移",
+       "ex": "The change actually stems from a shift in the leadership of the Library of Congress, which houses the U.S.",
+       "forms": []
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "The change actually stems from a shift in the leadership of the Library of Congress, which houses the U.S.",
+       "forms": []
+      },
+      {
+       "w": "claim",
+       "pos": "v.",
+       "zh": "声称；主张",
+       "ex": "This means the Register of Copyrights, which performs some executive branch functions, such as registering copyright claims, is now directly tied to the president.",
+       "forms": [
+        "claims"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "This happened on the heels of the office releasing a massive report on generative AI and Fair Use, which suggested that the way some generative AI training processes could constitute an infringement of copyrights.",
+       "forms": []
+      },
+      {
+       "w": "suggest",
+       "pos": "v.",
+       "zh": "表明；建议",
+       "ex": "This happened on the heels of the office releasing a massive report on generative AI and Fair Use, which suggested that the way some generative AI training processes could constitute an infringement of copyrights.",
+       "forms": [
+        "suggested"
+       ]
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "There are a number of legal issues surrounding copyright and AI.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "There are a number of legal issues surrounding copyright and AI.",
+       "forms": [
+        "issues"
+       ]
+      },
+      {
+       "w": "analysis",
+       "pos": "n.",
+       "zh": "分析",
+       "ex": "One of the functions of the Copyright Office is to provide objective legal analysis on copyright law to lawmakers.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "fund",
+      "significant",
+      "president",
+      "change",
+      "shift"
+     ],
+     "keyVocab": [
+      "fund",
+      "significant",
+      "president",
+      "change",
+      "shift",
+      "congress",
+      "claim",
+      "report"
+     ]
+    },
+    {
+     "id": "2026-12-28-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "A fight over drinking water boils up in Massachusetts",
+     "dek": "A fight is brewing over a large reservoir in rural Massachusetts that provides drinking water for Boston. As water needs grow, people who live near the reservoir want more power and compensation.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
+     "byline": "Karen Brown",
+     "dateLabel": "2026-12-28",
+     "words": 308,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "A fight is brewing over a large reservoir in rural Massachusetts that provides drinking water for Boston. As water needs grow, people who live near the reservoir want more power and compensation.",
+       "zh": "马萨诸塞州乡村的一个大型水库正在引发争斗，该水库为波士顿提供饮用水。随着用水需求的增长，住在水库附近的人们希望获得更多的权力和补偿。"
+      },
+      {
+       "en": "Although the East Coast gets a lot more rain than most parts of the West, people there are still fighting over water. In Massachusetts, a large reservoir in a rural part of the state provides drinking water for Boston, around 100 miles away. And as water needs increase, the people who live near the reservoir are demanding more power and compensation. From New England Public Media, Karen Brown reports.",
+       "zh": "虽然东海岸的降雨量比西部大多数地区多得多，但那里的居民仍在为水资源争斗。在马萨诸塞州，该州一个偏远地区的大型水库为波士顿提供饮用水，距离约100英里。随着用水需求的增加，居住在水库附近的人们正在要求更多的权力和补偿。新英格兰公共媒体的凯伦·布朗报道。"
+      },
+      {
+       "en": "KAREN BROWN, BYLINE: Jane Peirce looks out over the Quabbin Reservoir from a dam at its southern tip, and she's in awe.",
+       "zh": "凯伦·布朗，署名：简·皮尔斯从水库南端的大坝上眺望夸宾水库，她感到敬畏。"
+      },
+      {
+       "en": "JANE PEIRCE: First of all, it's a magnificent engineering accomplishment.",
+       "zh": "简·皮尔斯：首先，这是一个宏伟的工程成就。"
+      },
+      {
+       "en": "BROWN: By damming up the Swift River almost 90 years ago, engineers created a basin able to hold about 400 billion gallons of water. They also flooded four western Massachusetts towns to make the reservoir, displacing thousands of people. Among them, Peirce's father.",
+       "zh": "布朗：大约90年前，通过在斯威夫特河筑坝，工程师们建造了一个能够容纳约4000亿加仑水的水库。他们还淹没了马萨诸塞州西部的四个城镇来建造这个水库，迫使数千人搬迁。其中就包括皮尔斯的父亲。"
+      },
+      {
+       "en": "PEIRCE: If 2,500 people had to move out with everything they owned, then we need to honor that and keep it unpopulated and undisturbed.",
+       "zh": "皮尔斯：如果有2,500人必须带着他们拥有的一切搬走，那么我们需要尊重这一点，并保持该地无人居住且不受干扰。"
+      },
+      {
+       "en": "BROWN: Peirce is part of a coalition called the Quabbin Watershed Stewards. They support the rules that keep the reservoir clean, which include protecting the land around it from development. That's because the surrounding forest filters the water. But it also means the towns lose out on much needed revenue.",
+       "zh": "布朗：皮尔斯是一个名为夸宾水道管理员联盟的联盟的一部分。他们支持保持水库清洁的规则，这些规则包括保护周围的土地不被开发。这是因为周围的森林可以过滤水质。但这也意味着城镇失去了急需的收入。"
+      },
+      {
+       "en": "PEIRCE: We are providing a very high-quality resource. And are we really being compensated for what it costs us to make that available for you?",
+       "zh": "皮尔斯：我们正在提供一个非常高质量的资源。那么，我们真的得到了相应的报酬来覆盖为你们提供这些资源的成本吗？"
+      },
+      {
+       "en": "BROWN: The communities around the reservoir don't even get to drink the water. They don't have the infrastructure to pipe it in. So they rely on wells, many that are old and crumbling.",
+       "zh": "BROWN：水库周围的社区甚至连水都喝不上。他们没有基础设施把水输送进去。所以他们依赖水井，许多水井都很旧，已经在破损中。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "A fight is brewing over a large reservoir in rural Massachusetts that provides drinking water for Boston.",
+       "forms": []
+      },
+      {
+       "w": "power",
+       "pos": "n.",
+       "zh": "权力；电力",
+       "ex": "As water needs grow, people who live near the reservoir want more power and compensation.",
+       "forms": []
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "And as water needs increase, the people who live near the reservoir are demanding more power and compensation.",
+       "forms": []
+      },
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "And as water needs increase, the people who live near the reservoir are demanding more power and compensation.",
+       "forms": [
+        "demanding"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "From New England Public Media, Karen Brown reports.",
+       "forms": []
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "From New England Public Media, Karen Brown reports.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "From New England Public Media, Karen Brown reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "BROWN: By damming up the Swift River almost 90 years ago, engineers created a basin able to hold about 400 billion gallons of water.",
+       "forms": []
+      },
+      {
+       "w": "flood",
+       "pos": "n.",
+       "zh": "洪水",
+       "ex": "They also flooded four western Massachusetts towns to make the reservoir, displacing thousands of people.",
+       "forms": [
+        "flooded"
+       ]
+      },
+      {
+       "w": "coalition",
+       "pos": "n.",
+       "zh": "联合政府；联盟",
+       "ex": "BROWN: Peirce is part of a coalition called the Quabbin Watershed Stewards.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "They support the rules that keep the reservoir clean, which include protecting the land around it from development.",
+       "forms": []
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "They support the rules that keep the reservoir clean, which include protecting the land around it from development.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "water",
+      "power",
+      "increase",
+      "demand",
+      "public"
+     ],
+     "keyVocab": [
+      "water",
+      "power",
+      "increase",
+      "demand",
+      "public",
+      "media",
+      "report",
+      "billion"
+     ]
+    },
+    {
+     "id": "2026-12-28-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "NPR's Scott Simon reflects on the year and thanks Weekend Edition listeners",
+     "dek": "NPR's Scott Simon has thoughts and a thank you for everyone who's listened this year to Weekend Edition.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6091218/nprs-scott-simon-reflects-on-the-year-and-thanks-weekend-edition-listeners",
+     "byline": "Scott Simon",
+     "dateLabel": "2026-12-28",
+     "words": 304,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "NPR's Scott Simon has thoughts and a thank you for everyone who's listened this year to Weekend Edition.",
+       "zh": "NPR的斯科特·西蒙对今年收听《周末版》的每一位听众都有一些想法和感谢。"
+      },
+      {
+       "en": "This is our last show of 2026. Over the last 52 weeks, we've reported on corruption, destruction, international conflicts, the environment, inflation, elections and AI. Of course, we also make time for sports. But as the year closes, I find myself thinking back to April 6, when the Orion spacecraft of the Artemis II mission went behind the far side of the moon. Astronauts Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen, more than 252,000 miles from Earth, farther than any humans have traveled before.",
+       "zh": "这是我们2026年的最后一场节目。在过去的52周里，我们报道了腐败、破坏、国际冲突、环境、通货膨胀、选举和人工智能。当然，我们也抽时间关注体育。但随着今年的结束，我不禁回想起4月6日，当时阿尔忒弥斯二号任务的猎户座飞船飞到月球背面。宇航员里德·怀斯曼、维克多·格洛弗、克里斯蒂娜·科赫和杰里米·汉森距离地球超过252,000英里，比任何人类以往的旅行都要远。"
+      },
+      {
+       "en": "But after Artemis II rounded the back of the moon, the crew beheld Earth, so small but blue and bright in a sky of stars and darkness. And Christina Koch, the mission specialist, told us earthlings, we do not leave Earth, but we choose it. And that is true. We will explore. We will build. We will build ships. We will visit again. We will construct science outposts. We will drive rovers. We will do radio astronomy. We will found companies. We will bolster industry. We will inspire. But ultimately, we will always choose Earth. We will always choose each other. The words of astronaut Christina Koch.",
+       "zh": "但是当阿尔忒弥斯二号绕过月球背面时，船员们看到了地球，它如此渺小，却在星辰与黑暗的天空中显得蓝而明亮。而任务专家克里斯蒂娜·科赫告诉我们地球人，我们不是离开地球，而是选择地球。这是事实。我们将探索。我们将建设。我们将建造飞船。我们将再次访问。我们将建立科学前哨站。我们将驾驶探测车。我们将进行射电天文学研究。我们将创办公司。我们将推动工业发展。我们将激励他人。但最终，我们将永远选择地球。我们将永远选择彼此。这是宇航员克里斯蒂娜·科赫的话。"
+      },
+      {
+       "en": "And we're so glad that you choose to spend some of these Saturday mornings with us.",
+       "zh": "我们非常高兴你选择在这些周六的早晨与我们共度时光。"
+      },
+      {
+       "en": "Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s programming is the audio record. Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
+       "zh": "NPR 节目的文字记录的准确性和可用性可能有所不同。文字记录也可能会被修改以纠正错误或与音频更新保持一致。音频可能会在原始播出或发布后进行编辑。NPR 节目的权威记录是音频记录。请注意，NPR 平台和产品还包含一些由第三方制作的节目；NPR 无法保证这些内容的文字记录完整，而且有些文字记录可能是使用自动化或其他工具生成的。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Over the last 52 weeks, we've reported on corruption, destruction, international conflicts, the environment, inflation, elections and AI.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "corruption",
+       "pos": "n.",
+       "zh": "腐败；贪污",
+       "ex": "Over the last 52 weeks, we've reported on corruption, destruction, international conflicts, the environment, inflation, elections and AI.",
+       "forms": []
+      },
+      {
+       "w": "international",
+       "pos": "adj.",
+       "zh": "国际的",
+       "ex": "Over the last 52 weeks, we've reported on corruption, destruction, international conflicts, the environment, inflation, elections and AI.",
+       "forms": []
+      },
+      {
+       "w": "conflict",
+       "pos": "n.",
+       "zh": "冲突",
+       "ex": "Over the last 52 weeks, we've reported on corruption, destruction, international conflicts, the environment, inflation, elections and AI.",
+       "forms": [
+        "conflicts"
+       ]
+      },
+      {
+       "w": "inflation",
+       "pos": "n.",
+       "zh": "通货膨胀",
+       "ex": "Over the last 52 weeks, we've reported on corruption, destruction, international conflicts, the environment, inflation, elections and AI.",
+       "forms": []
+      },
+      {
+       "w": "election",
+       "pos": "n.",
+       "zh": "选举",
+       "ex": "Over the last 52 weeks, we've reported on corruption, destruction, international conflicts, the environment, inflation, elections and AI.",
+       "forms": [
+        "elections"
+       ]
+      },
+      {
+       "w": "spacecraft",
+       "pos": "n.",
+       "zh": "航天器；宇宙飞船",
+       "ex": "But as the year closes, I find myself thinking back to April 6, when the Orion spacecraft of the Artemis II mission went behind the far side of the moon.",
+       "forms": []
+      },
+      {
+       "w": "bolster",
+       "pos": "v.",
+       "zh": "支撑；增强",
+       "ex": "We will bolster industry.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "We will bolster industry.",
+       "forms": []
+      },
+      {
+       "w": "broadcast",
+       "pos": "n.",
+       "zh": "广播；播出",
+       "ex": "Audio may be edited after its original broadcast or publication.",
+       "forms": []
+      },
+      {
+       "w": "platform",
+       "pos": "n.",
+       "zh": "平台",
+       "ex": "Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
+       "forms": [
+        "platforms"
+       ]
+      },
+      {
+       "w": "product",
+       "pos": "n.",
+       "zh": "产品",
+       "ex": "Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
+       "forms": [
+        "products"
+       ]
+      }
+     ],
+     "homeWords": [
+      "report",
+      "corruption",
+      "international",
+      "conflict",
+      "inflation"
+     ],
+     "keyVocab": [
+      "report",
+      "corruption",
+      "international",
+      "conflict",
+      "inflation",
+      "election",
+      "spacecraft",
+      "bolster"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "articles": [
@@ -4647,766 +5437,6 @@
       "family",
       "public",
       "report"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "articles": [
-    {
-     "id": "2026-12-21-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-     "dek": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-     "byline": "Jeffrey Pierre",
-     "dateLabel": "2026-12-21",
-     "words": 387,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-       "zh": "NPR 的 Felix Contreras 与国际救援委员会驻海地项目副主任 Allie Pasieka 交谈，她详细说明了在猖獗的帮派暴力中提供援助的困难。"
-      },
-      {
-       "en": "Over half the population of Haiti is going hungry, according to the U.N. Children in particular are suffering from malnutrition, and the situation is still getting worse. For years now, the Haitian capital of Port-au-Prince has been mostly under the control of criminal gangs. El Salvador sent a deployment of a couple of thousand troops in October, which some Haitians celebrated.",
-       "zh": "根据联合国的数据显示，超过一半的海地人口正面临饥饿问题。尤其是儿童正遭受营养不良，而且情况仍在恶化。多年来，海地首都太子港大部分时间都受到犯罪团伙的控制。萨尔瓦多在十月派遣了几千名部队，一些海地人对此表示庆祝。"
-      },
-      {
-       "en": "CONTRERAS: But violent instability continues. A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
-       "zh": "CONTRERAS：但是暴力的不稳定仍然存在。总统选举日期已定于明年七月，这带来了一些希望，因为自2016年以来还没有进行过投票——权威的缺失助长了该国本已面临的挑战。"
-      },
-      {
-       "en": "ALLIE PASIEKA: All civilians who are living in areas where the gang violence is operating are victims of that violence.",
-       "zh": "ALLIE PASIEKA：所有生活在帮派暴力活动区域的平民都是该暴力的受害者。"
-      },
-      {
-       "en": "CONTRERAS: That's Allie Pasieka. She's the deputy director of programs in Haiti for the International Rescue Committee, or IRC. She works to distribute aid from her base in Port-au-Prince.",
-       "zh": "CONTRERAS：那是阿莉·帕西卡。她是国际救援委员会（IRC）在海地的项目副主任。她在太子港的基地工作以分发援助。"
-      },
-      {
-       "en": "PASIEKA: A lot of the food that used to arrive in Port-au-Prince arrived from the southern part of the city, and then, when the gangs took over the control of that route, we went months without fresh fruit and vegetables, for example, and then that blows up the price of those that are available.",
-       "zh": "PASIEKA：以前送到太子港的很多食物是从城市南部运来的，然后，当帮派接管了那条路线的控制权时，例如，我们几个月都买不到新鲜水果和蔬菜，然后这又会推高现有食物的价格。"
-      },
-      {
-       "en": "CONTRERAS: I asked her what Haitians face just to get through each day.",
-       "zh": "CONTRERAS：我问她海地人每天只是为了度过一天要面对什么。"
-      },
-      {
-       "en": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food. So what we have seen is that because the gang violence is leading to roads being cut off, the cost of getting food to different parts of Haiti has absolutely blown up. And this is obviously worsened by a global rise in fuel prices, which means that families are increasingly unable to feed their households and have to make very difficult decisions about foregoing food to feed their children. And because a lot of people in Haiti actually live in quite rural settings, access to healthcare centers is harder. And as the state has less and less resources available to provide these services, the distance between people and the healthcare service that could support them is growing.",
-       "zh": "PASIEKA：人们面临的最大问题之一是失业和食品价格上涨。我们所看到的是，由于帮派暴力导致道路被切断，将食物运送到海地不同地区的成本已经大幅增加。显然，全球燃料价格上涨也使情况更糟，这意味着家庭越来越难以养活自己，不得不做出非常艰难的决定，在喂养孩子和满足自身需求之间取舍。由于海地很多人实际上生活在相当偏远的地区，医疗中心的可及性更难。而随着国家可用资源越来越少以提供这些服务，人们与能够支持他们的医疗服务之间的距离正在拉大。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-       "forms": []
-      },
-      {
-       "w": "troops",
-       "pos": "n.",
-       "zh": "部队；军队",
-       "ex": "El Salvador sent a deployment of a couple of thousand troops in October, which some Haitians celebrated.",
-       "forms": []
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
-       "forms": []
-      },
-      {
-       "w": "authority",
-       "pos": "n.",
-       "zh": "当局；权威机构",
-       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
-       "forms": []
-      },
-      {
-       "w": "challenge",
-       "pos": "n.",
-       "zh": "挑战",
-       "ex": "A presidential election date has been set for next July, giving some hope since there hasn't been a vote since 2016 - a lack of authority which has fueled the challenges that the country was already facing.",
-       "forms": [
-        "challenges"
-       ]
-      },
-      {
-       "w": "victim",
-       "pos": "n.",
-       "zh": "受害者",
-       "ex": "ALLIE PASIEKA: All civilians who are living in areas where the gang violence is operating are victims of that violence.",
-       "forms": [
-        "victims"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "PASIEKA: A lot of the food that used to arrive in Port-au-Prince arrived from the southern part of the city, and then, when the gangs took over the control of that route, we went months without fresh fruit and vegetables, for example, and then that blows up the price of those that are available.",
-       "forms": []
-      },
-      {
-       "w": "price",
-       "pos": "n.",
-       "zh": "价格",
-       "ex": "PASIEKA: A lot of the food that used to arrive in Port-au-Prince arrived from the southern part of the city, and then, when the gangs took over the control of that route, we went months without fresh fruit and vegetables, for example, and then that blows up the price of those that are available.",
-       "forms": [
-        "prices"
-       ]
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food.",
-       "forms": [
-        "issues"
-       ]
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food.",
-       "forms": []
-      },
-      {
-       "w": "cost",
-       "pos": "n.",
-       "zh": "成本；代价",
-       "ex": "PASIEKA: One of the biggest issues that people are facing is loss of employment and a rise in the cost of food.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "international",
-      "troops",
-      "election",
-      "vote",
-      "authority"
-     ],
-     "keyVocab": [
-      "international",
-      "troops",
-      "election",
-      "vote",
-      "authority",
-      "challenge",
-      "victim",
-      "food"
-     ]
-    },
-    {
-     "id": "2026-12-21-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "New York City Council passes rules restricting Amazon's use of third-party drivers",
-     "dek": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
-     "byline": "Ayesha Rascoe",
-     "dateLabel": "2026-12-21",
-     "words": 382,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-       "zh": "纽约市的新立法可能会颠覆包裹递送行业，但预计将为工人提供更强的保护。"
-      },
-      {
-       "en": "New York City has passed a bill restricting Amazon's use of third-party delivery drivers. The move potentially upends the retailer's business model in the city. It's the latest in a string of efforts by state and local lawmakers across the country to protect some of the contractors that Amazon relies on. WNYC's Walter Wuthmann has been following the story and joins us now. Good morning.",
-       "zh": "纽约市已经通过了一项限制亚马逊使用第三方送货司机的法案。这一举措可能颠覆该零售商在该市的商业模式。这是全国各地州和地方立法者为保护亚马逊所依赖的一些承包商而采取的一系列努力中的最新行动。WNYC的沃尔特·伍特曼一直在关注这件事，现在加入我们。早上好。"
-      },
-      {
-       "en": "RASCOE: So New York City Mayor Zohran Mamdani has promised to sign this bill into law. How does the new rule work?",
-       "zh": "RASCOE：所以纽约市长佐赫兰·曼达尼已经承诺将签署这项法案成为法律。新规则是如何运作的？"
-      },
-      {
-       "en": "WUTHMANN: The bill aims to disrupt Amazon's control over third-party contractors. So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners. The legislation would give Amazon a few options. They could either hire the delivery drivers directly, they could use common carriers like UPS or the Postal Service, or they could employ truly independent third-party companies.",
-       "zh": "WUTHMANN：这项法案旨在打破亚马逊对第三方承包商的控制。所以，即使你在街上看到所有那些穿着亚马逊背心送货的员工，实际上绝大多数人都是为被称为配送服务合作伙伴的公司工作。该立法将为亚马逊提供几种选择。他们可以直接雇佣送货司机，也可以使用像UPS或邮政服务这样的公共承运人，或者他们可以雇佣真正独立的第三方公司。"
-      },
-      {
-       "en": "RASCOE: What's the current issue with Amazon using third-party delivery drivers?",
-       "zh": "RASCOE：亚马逊使用第三方快递司机目前存在什么问题？"
-      },
-      {
-       "en": "WUTHMANN: Well, advocates say under Amazon's current model, the third-party companies that make deliveries are basically Amazon shell companies. Amazon sets the routes, monitors the drivers' locations, how many deliveries they're making and how quickly. They can recommend drivers be disciplined or terminated. So the advocates argue Amazon acts like an employer but doesn't have to pay workers fair wages and isn't on the hook legally when they get into crashes.",
-       "zh": "WUTHMANN：好吧，支持者表示，根据亚马逊目前的模式，进行配送的第三方公司基本上是亚马逊的空壳公司。亚马逊设定路线，监控司机的位置、他们完成的配送数量以及速度。他们可以建议对司机进行处罚或解雇。因此，支持者认为亚马逊的行为像雇主，但不必支付工人公平的工资，并且在他们发生交通事故时在法律上不承担责任。"
-      },
-      {
-       "en": "WUTHMANN: Mayor Zohran Mamdani, for one. A previous version of the Delivery Protection Act was filed last year, but it really picked up momentum after he came into office. He rallied on the steps of City Hall with delivery workers, and he's made videos calling on the City Council to pass it. It's also been a major priority for the International Brotherhood of Teamsters. Teamsters represent truck drivers and other delivery drivers across the country. They think this legislation will immediately provide new workplace protections for drivers and also make it easier for them to organize.",
-       "zh": "WUTHMANN：例如市长Zohran Mamdani。去年曾提交过《配送保护法案》的早期版本，但在他上任后，该法案真正获得了动力。他曾与配送员们一起在市政厅的台阶上集会，并制作视频呼吁市议会通过该法案。这也是国际卡车司机兄弟会（International Brotherhood of Teamsters）的主要优先事项之一。卡车司机兄弟会代表全国的卡车司机和其他配送司机。他们认为这项立法将立即为司机提供新的工作场所保护，并且也使他们更容易组织起来。"
-      },
-      {
-       "en": "Reginald Ellis is a driver who works for a third-party provider and operates out of an Amazon warehouse in Queens.",
-       "zh": "雷金纳德·埃利斯是一名司机，他为第三方供应商工作，并在皇后区的亚马逊仓库工作。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "legislation",
-       "pos": "n.",
-       "zh": "立法；法规",
-       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-       "forms": []
-      },
-      {
-       "w": "expect",
-       "pos": "v.",
-       "zh": "预期；期待",
-       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-       "forms": [
-        "expected"
-       ]
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
-       "forms": [
-        "workers"
-       ]
-      },
-      {
-       "w": "restrict",
-       "pos": "v.",
-       "zh": "限制",
-       "ex": "New York City has passed a bill restricting Amazon's use of third-party delivery drivers.",
-       "forms": [
-        "restricting"
-       ]
-      },
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "It's the latest in a string of efforts by state and local lawmakers across the country to protect some of the contractors that Amazon relies on.",
-       "forms": []
-      },
-      {
-       "w": "vast",
-       "pos": "adj.",
-       "zh": "巨大的；广阔的",
-       "ex": "So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners.",
-       "forms": []
-      },
-      {
-       "w": "majority",
-       "pos": "n.",
-       "zh": "多数；大多数",
-       "ex": "So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "So even though all those workers you see out on the street delivering Amazon packages wear Amazon vests, the vast majority actually work for these companies called delivery service partners.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "RASCOE: What's the current issue with Amazon using third-party delivery drivers?",
-       "forms": []
-      },
-      {
-       "w": "advocate",
-       "pos": "v.",
-       "zh": "倡导；拥护",
-       "ex": "WUTHMANN: Well, advocates say under Amazon's current model, the third-party companies that make deliveries are basically Amazon shell companies.",
-       "forms": [
-        "advocates"
-       ]
-      },
-      {
-       "w": "argue",
-       "pos": "v.",
-       "zh": "主张；争论",
-       "ex": "So the advocates argue Amazon acts like an employer but doesn't have to pay workers fair wages and isn't on the hook legally when they get into crashes.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "legislation",
-      "industry",
-      "expect",
-      "worker",
-      "restrict"
-     ],
-     "keyVocab": [
-      "legislation",
-      "industry",
-      "expect",
-      "worker",
-      "restrict",
-      "local",
-      "vast",
-      "majority"
-     ]
-    },
-    {
-     "id": "2026-12-21-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-     "dek": "On Saturday Night Live's Christmas episode on Saturday, guest host Timothéee Chalamet made a plea during the show's final moments.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-     "byline": "Jordan-Marie Smith",
-     "dateLabel": "2026-12-21",
-     "words": 296,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "On Saturday Night Live's Christmas episode on Saturday, guest host Timothéee Chalamet made a plea during the show's final moments.",
-       "zh": "在周六的《周六夜现场》圣诞特别节目中，嘉宾主持提莫西·查拉梅在节目最后时刻发表了呼吁。"
-      },
-      {
-       "en": "\"Hey, now I want to say one thing. I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight.",
-       "zh": "“嘿，现在我想说一件事。我并不是想扫大家的兴，但这是一个很大的平台，”查拉梅在《周六夜现场》的传统嘉宾主持告别时说道。"
-      },
-      {
-       "en": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
-       "zh": "SNL的收视率尼尔森数据要到本周晚些时候才会公布，但考虑到每个周六晚间的节目平均有超过400万观众观看，猜测Chalamet在那一刻确实有很大的曝光率是合理的，正如他继续表示的那样。"
-      },
-      {
-       "en": "\"I'm no expert on this subject. I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said. \"I'm no expert on this. I basically have no clue what I'm talking about. But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\"",
-       "zh": "“我不是这个领域的专家。我没有道德制高点，但那些人工智能方面的专家们说，我们需要安全防护措施，”他说。“我不是这方面的专家。我基本上对自己说的话一无所知。但那些真正掌握这件事的人，如果专家们说需要防护措施，请设立一些防护措施，因为我们可不想都他妈的死。”"
-      },
-      {
-       "en": "The Oscar-winning actor and lead in director Denis Villeneuve's Dune 3 used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.",
-       "zh": "这位奥斯卡获奖演员，也是导演丹尼斯·维伦纽瓦《沙丘3》的主演，利用一个瞬间和一次机会向数百万观众谈论他对人工智能的恐惧。"
-      },
-      {
-       "en": "In so many words, Chalamet said artificial intelligence could result in casualties. The scale? Unknown. The likelihood that a doomsday event may occur due to AI? Some experts and AI workers have said there's a 10% chance an artificial intelligence crisis could threaten aspects of modern-day livelihood.",
-       "zh": "用几句话来说，查拉梅特表示人工智能可能导致人员伤亡。规模？未知。一些专家和人工智能工作者表示，由于人工智能可能发生末日事件的可能性有多大？他们认为人工智能危机可能威胁现代生活方式的可能性有10%。"
-      },
-      {
-       "en": "Chalamet is not alone in believing something like this could happen.",
-       "zh": "查拉梅特并不是唯一一个认为这种事情可能发生的人。"
-      },
-      {
-       "en": "Jeff Klingner worked at Google for over a decade. He served as a senior software engineer on Google Translate models, a department he characterized as on the periphery of Google's AI projects. That was, until artificial intelligence spilled into his own work.",
-       "zh": "杰夫·克林格纳在谷歌工作了十多年。他曾担任谷歌翻译模型的高级软件工程师，他将该部门描述为谷歌人工智能项目的边缘。然而，直到人工智能渗入到他自己的工作中。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "platform",
-       "pos": "n.",
-       "zh": "平台",
-       "ex": "I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight.",
-       "forms": []
-      },
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
-       "forms": []
-      },
-      {
-       "w": "average",
-       "pos": "n.",
-       "zh": "平均值",
-       "ex": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.",
-       "forms": [
-        "millions"
-       ]
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said.",
-       "forms": []
-      },
-      {
-       "w": "power",
-       "pos": "n.",
-       "zh": "权力；电力",
-       "ex": "But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\" The Oscar-winning actor and lead in director Denis Villeneuve's Dune 3 used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.",
-       "forms": []
-      },
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\" The Oscar-winning actor and lead in director Denis Villeneuve's Dune 3 used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.",
-       "forms": []
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "In so many words, Chalamet said artificial intelligence could result in casualties.",
-       "forms": []
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "Some experts and AI workers have said there's a 10% chance an artificial intelligence crisis could threaten aspects of modern-day livelihood.",
-       "forms": [
-        "workers"
-       ]
-      },
-      {
-       "w": "software",
-       "pos": "n.",
-       "zh": "软件",
-       "ex": "He served as a senior software engineer on Google Translate models, a department he characterized as on the periphery of Google's AI projects.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "platform",
-      "data",
-      "average",
-      "million",
-      "artificial"
-     ],
-     "keyVocab": [
-      "platform",
-      "data",
-      "average",
-      "million",
-      "artificial",
-      "intelligence",
-      "power",
-      "actor"
-     ]
-    },
-    {
-     "id": "2026-12-21-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Engineers create revolutionary new sound technology that could transform music",
-     "dek": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an…",
-     "source": "ScienceDaily",
-     "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-     "byline": "",
-     "dateLabel": "2026-12-21",
-     "words": 349,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
-       "zh": "研究人员开发了一种革命性的扬声器技术，该技术通过操控空气中的声波来产生丰富、沉浸式的音效，而无需任何活动部件。这一创新可能为音乐制作和表演开辟一个全新的领域。"
-      },
-      {
-       "en": "Electronic engineers at the University of Nottingham have developed a new approach to creating musical sound effects by controlling how sound waves interact in the air. The technology could expand the creative possibilities available to musicians, performers, and music producers.",
-       "zh": "诺丁汉大学的电子工程师开发了一种通过控制声波在空气中相互作用来创造音乐音效的新方法。这项技术可能会扩展音乐家、表演者和音乐制作人可用的创作可能性。"
-      },
-      {
-       "en": "Developed within the university's Faculty of Engineering, the technique bridges the gap between traditional mechanical sound effects and modern electronic and digital audio processing. The research was published in the Journal of the Audio Engineering Society.",
-       "zh": "该技术在大学工程学院内开发，弥合了传统机械音效与现代电子和数字音频处理之间的差距。该研究发表在《音频工程学会杂志》上。"
-      },
-      {
-       "en": "The team drew inspiration from a classic electromechanical device (the Leslie speaker) to create a solid-state rotary speaker. Rather than relying on physically moving components, the new design consists of multiple speakers arranged in a circle.",
-       "zh": "团队从经典的机电设备（莱斯利音箱）中汲取灵感，创造了一种固态旋转音箱。新的设计不依赖于物理移动组件，而是由多个围成圆形排列的扬声器组成。"
-      },
-      {
-       "en": "By electronically shifting the audio signal around the array, the system recreates the effect of a moving sound source. Instead of altering the phase of an electronic signal before it reaches a single speaker, the technology manipulates the physical sound waves as they travel toward and around the listener. This approach produces a more natural sound with a greater sense of depth.",
-       "zh": "通过在阵列周围电子地移动音频信号，该系统重现了移动声源的效果。该技术不是在电子信号到达单个扬声器之前改变其相位，而是操纵声波在传播向听众及其周围时的物理行为。这种方法产生了更自然的声音，并具有更强的深度感。"
-      },
-      {
-       "en": "Originally developed in the 1930s for electric organs, the Leslie speaker, also known as a rotary speaker, generates its distinctive sound by using motors and belts to rotate horns and baffles, continuously altering the sound reaching the listener.",
-       "zh": "最初在1930年代为电子风琴开发的Leslie音箱，也被称为旋转音箱，通过使用电机和皮带旋转喇叭和挡板来产生其独特的声音，不断改变到达听众的声音。"
-      },
-      {
-       "en": "The invention profoundly influenced popular music, and its legacy lives on through numerous electronic and digital imitations, including software plugins and related effects (phasers, chorus, etc). However, the distinctive acoustic qualities produced by physically moving sound sources are widely regarded as superior to those of their electronic and digital alternatives.",
-       "zh": "这一发明深刻影响了流行音乐，其影响通过众多电子和数字仿制品延续至今，包括软件插件和相关效果（移相器、合唱等）。然而，由物理移动的声源产生的独特声学特性被普遍认为优于其电子和数字替代品。"
-      },
-      {
-       "en": "The Nottingham researchers describe their solid-state rotary speaker as the first attempt to capture the distinctive character of the original Leslie speaker while eliminating the practical limitations of its mechanical components. They regard the approach as the first major innovation in sound effects since digital modeling emerged in the 1990s.",
-       "zh": "诺丁汉的研究人员将他们的固态旋转扬声器描述为首次尝试在消除机械部件实际限制的同时捕捉原始莱斯利扬声器独特音色的产品。他们认为这种方法是自1990年代数字建模出现以来声音效果领域的第一次重大创新。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "researcher",
-       "pos": "n.",
-       "zh": "研究人员",
-       "ex": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts.",
-       "forms": [
-        "researchers"
-       ]
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts.",
-       "forms": []
-      },
-      {
-       "w": "effect",
-       "pos": "n.",
-       "zh": "影响；效果",
-       "ex": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts.",
-       "forms": [
-        "effects"
-       ]
-      },
-      {
-       "w": "innovation",
-       "pos": "n.",
-       "zh": "创新",
-       "ex": "The innovation could open up an entirely new frontier in music production and performance.",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "Electronic engineers at the University of Nottingham have developed a new approach to creating musical sound effects by controlling how sound waves interact in the air.",
-       "forms": []
-      },
-      {
-       "w": "expand",
-       "pos": "v.",
-       "zh": "扩大；扩张",
-       "ex": "The technology could expand the creative possibilities available to musicians, performers, and music producers.",
-       "forms": []
-      },
-      {
-       "w": "musician",
-       "pos": "n.",
-       "zh": "音乐家",
-       "ex": "The technology could expand the creative possibilities available to musicians, performers, and music producers.",
-       "forms": [
-        "musicians"
-       ]
-      },
-      {
-       "w": "digital",
-       "pos": "adj.",
-       "zh": "数字的",
-       "ex": "Developed within the university's Faculty of Engineering, the technique bridges the gap between traditional mechanical sound effects and modern electronic and digital audio processing.",
-       "forms": []
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "The research was published in the Journal of the Audio Engineering Society.",
-       "forms": []
-      },
-      {
-       "w": "device",
-       "pos": "n.",
-       "zh": "设备；装置",
-       "ex": "The team drew inspiration from a classic electromechanical device (the Leslie speaker) to create a solid-state rotary speaker.",
-       "forms": []
-      },
-      {
-       "w": "shift",
-       "pos": "n.",
-       "zh": "转变；转移",
-       "ex": "By electronically shifting the audio signal around the array, the system recreates the effect of a moving sound source.",
-       "forms": [
-        "shifting"
-       ]
-      },
-      {
-       "w": "software",
-       "pos": "n.",
-       "zh": "软件",
-       "ex": "The invention profoundly influenced popular music, and its legacy lives on through numerous electronic and digital imitations, including software plugins and related effects (phasers, chorus, etc).",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "researcher",
-      "technology",
-      "effect",
-      "innovation",
-      "university"
-     ],
-     "keyVocab": [
-      "researcher",
-      "technology",
-      "effect",
-      "innovation",
-      "university",
-      "expand",
-      "musician",
-      "digital"
-     ]
-    },
-    {
-     "id": "2026-12-21-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-     "dek": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-21",
-     "words": 245,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays might lead to lasting peace.",
-       "zh": "罗马——教皇利奥十四周日欢迎古巴在圣诞节赦免中释放数百名囚犯的决定，并希望宣布的俄罗斯在乌克兰假日期间的停火可能带来持久和平。"
-      },
-      {
-       "en": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-       "zh": "利奥是在他每周周日中午祈福的结束时发表这些评论的，这是他本周主持梵蒂冈盛大圣诞庆祝活动前的最后一次祈福。"
-      },
-      {
-       "en": "The American pope welcomed the pair of ceasefires over Christmas and New Year's in Ukraine that President Donald Trump announced following a call Friday with Russian President Vladimir Putin.",
-       "zh": "这位美国教皇对乌克兰在圣诞节和新年期间的两次停火表示欢迎，这些停火是唐纳德·特朗普总统在周五与俄罗斯总统弗拉基米尔·普京通话后宣布的。"
-      },
-      {
-       "en": "\"I hope that the commitments made will be honored so that the guns may truly fall silent,\" Leo said. \"May the people, exhausted by the war, find some peace, and may the faithful participate in liturgical celebrations without fear.",
-       "zh": "“我希望所做的承诺能够得到遵守，这样枪支才能真正沉默，”列奥说。“愿因战争而疲惫的百姓找到一些和平，愿信徒们能够无所畏惧地参与礼仪庆典。”"
-      },
-      {
-       "en": "\"I pray that this truce will pave the way for a permanent ceasefire and for dialogue leading to a just and lasting peace,\" he added.",
-       "zh": "他补充道：“我祈祷这次休战能为持久停火铺平道路，并为通向公正持久的和平的对话创造条件。”"
-      },
-      {
-       "en": "Leo also welcomed word that Cuba would grant pardons to 709 prisoners and said he hoped other countries would consider similar initiatives.",
-       "zh": "Leo 也对古巴将赦免 709 名囚犯的消息表示欢迎，并表示希望其他国家也能考虑类似的举措。"
-      },
-      {
-       "en": "Christmas, which commemorates the birth of Christ, \"reminds us that no one should be denied the chance for a new beginning, which invites everyone to move forward on the path of reconciliation and peace among nations,\" he said.",
-       "zh": "他说：“圣诞节纪念基督的诞生，提醒我们无人应被剥夺新的开始的机会，这邀请每个人在各国之间走向和解与和平的道路上前进。”"
-      },
-      {
-       "en": "In the past, Cuba has timed announcements of prisoner releases to coincide with important Vatican initiatives, such as a papal visit or a Jubilee year.",
-       "zh": "过去，古巴曾将囚犯释放的公告时机与重要的梵蒂冈举措相协调，例如教皇访问或禧年。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "announce",
-       "pos": "v.",
-       "zh": "宣布；公布",
-       "ex": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays might lead to lasting peace.",
-       "forms": [
-        "announced"
-       ]
-      },
-      {
-       "w": "ceasefire",
-       "pos": "n.",
-       "zh": "停火；停战",
-       "ex": "ROME — Pope Leo XIV on Sunday welcomed Cuba's decision to release hundreds of prisoners in a Christmas pardon and expressed hope that the announced Russian ceasefires in Ukraine over the holidays might lead to lasting peace.",
-       "forms": [
-        "ceasefires"
-       ]
-      },
-      {
-       "w": "comment",
-       "pos": "n.",
-       "zh": "评论；意见",
-       "ex": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-       "forms": [
-        "comments"
-       ]
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "The American pope welcomed the pair of ceasefires over Christmas and New Year's in Ukraine that President Donald Trump announced following a call Friday with Russian President Vladimir Putin.",
-       "forms": []
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "\"I hope that the commitments made will be honored so that the guns may truly fall silent,\" Leo said.",
-       "forms": []
-      },
-      {
-       "w": "deny",
-       "pos": "v.",
-       "zh": "否认",
-       "ex": "Christmas, which commemorates the birth of Christ, \"reminds us that no one should be denied the chance for a new beginning, which invites everyone to move forward on the path of reconciliation and peace among nations,\" he said.",
-       "forms": [
-        "denied"
-       ]
-      },
-      {
-       "w": "announcement",
-       "pos": "n.",
-       "zh": "公告；声明",
-       "ex": "In the past, Cuba has timed announcements of prisoner releases to coincide with important Vatican initiatives, such as a papal visit or a Jubilee year.",
-       "forms": [
-        "announcements"
-       ]
-      }
-     ],
-     "homeWords": [
-      "announce",
-      "ceasefire",
-      "comment",
-      "president",
-      "fall"
-     ],
-     "keyVocab": [
-      "announce",
-      "ceasefire",
-      "comment",
-      "president",
-      "fall",
-      "deny",
-      "announcement"
      ]
     }
    ]
