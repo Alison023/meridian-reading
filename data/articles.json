@@ -1,6 +1,773 @@
 {
- "updated": "2026-12-28T07:06:51.418721+00:00",
+ "updated": "2026-12-29T07:30:59.548944+00:00",
  "days": [
+  {
+   "date": "2026-12-29",
+   "articles": [
+    {
+     "id": "2026-12-29-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+     "dek": "Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-29",
+     "words": 257,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "DEIR AL-BALAH, Gaza Strip — The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+       "zh": "加沙地带迪尔巴拉——加沙卫生部周一表示，以色列与哈马斯的战争导致的巴勒斯坦死亡人数已达75,000人，尽管在脆弱的停火期间，以色列在新总理加迪·艾森科特领导下的以色列政府仍继续进行军事行动。"
+      },
+      {
+       "en": "Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks.",
+       "zh": "以色列表示，它正在针对哈马斯和其他构成威胁的武装分子，并对包括偶尔袭击在内的停火违反行为作出回应。"
+      },
+      {
+       "en": "The war began with the Hamas-led attack on southern Israel on Oct. 7, 2023, which killed around 1,200 people and in which 251 others were taken hostage. It was the deadliest attack inside Israel in the country's history.",
+       "zh": "这场战争始于2023年10月7日哈马斯发动的对以色列南部的袭击，袭击造成约1200人死亡，另外251人被劫为人质。这是以色列历史上最致命的内部袭击。"
+      },
+      {
+       "en": "A ceasefire took effect in October 2025, and 1,850 Palestinians have been killed in Gaza since then, according to the health ministry.",
+       "zh": "根据卫生部的数据，2025年10月停火生效，自那时以来，加沙已有1850名巴勒斯坦人丧生。"
+      },
+      {
+       "en": "The ministry, part of the Hamas-led government, is staffed by medical professionals and maintains detailed records viewed as generally reliable by United Nations agencies and independent experts. It doesn't distinguish between civilians and militants, but says women and children make up around half those killed.",
+       "zh": "该部委是哈马斯领导的政府的一部分，由医疗专业人员组成，并保存详细记录，这些记录被联合国机构和独立专家普遍认为是可靠的。它不区分平民和武装分子，但表示死亡者中女性和儿童约占一半。"
+      },
+      {
+       "en": "The 75,000th fatality of the war was a 43-year-old nurse at Rantisi Hospital named Anwar Abu Riala, who was shot on Monday in the northern part of Gaza City, according to the Health Ministry.",
+       "zh": "根据卫生部的消息，这场战争的第75,000名死亡者是一名43岁的护士，名叫安瓦尔·阿布·里阿拉，任职于兰蒂西医院，她于周一在加沙市北部被枪击身亡。"
+      },
+      {
+       "en": "Israeli troops operating in the northern Gaza Strip identified a suspect who crossed the so-called yellow line, the boundary to which Israeli troops withdrew under the ceasefire deal with Hamas, and was engaging in suspicious activity, Israel's military said.",
+       "zh": "以色列军方表示，在加沙地带北部行动的以色列部队发现一名越过所谓黄色线的可疑人员，该黄色线是以色列部队根据与哈马斯达成的停火协议撤出的边界，并且该人员正在进行可疑活动。"
+      },
+      {
+       "en": "Following the identification, the troops fired toward the suspect. The incident is under review, the military said.",
+       "zh": "鉴定之后，部队向嫌疑人开火。军事方面表示，此事件正在调查中。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "health",
+       "pos": "n.",
+       "zh": "健康；卫生",
+       "ex": "DEIR AL-BALAH, Gaza Strip — The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+       "forms": []
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "DEIR AL-BALAH, Gaza Strip — The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+       "forms": []
+      },
+      {
+       "w": "minister",
+       "pos": "n.",
+       "zh": "部长；大臣",
+       "ex": "DEIR AL-BALAH, Gaza Strip — The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+       "forms": []
+      },
+      {
+       "w": "fragile",
+       "pos": "adj.",
+       "zh": "脆弱的",
+       "ex": "DEIR AL-BALAH, Gaza Strip — The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+       "forms": []
+      },
+      {
+       "w": "ceasefire",
+       "pos": "n.",
+       "zh": "停火；停战",
+       "ex": "DEIR AL-BALAH, Gaza Strip — The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+       "forms": []
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks.",
+       "forms": []
+      },
+      {
+       "w": "history",
+       "pos": "n.",
+       "zh": "历史",
+       "ex": "It was the deadliest attack inside Israel in the country's history.",
+       "forms": []
+      },
+      {
+       "w": "effect",
+       "pos": "n.",
+       "zh": "影响；效果",
+       "ex": "A ceasefire took effect in October 2025, and 1,850 Palestinians have been killed in Gaza since then, according to the health ministry.",
+       "forms": []
+      },
+      {
+       "w": "agency",
+       "pos": "n.",
+       "zh": "机构；代理",
+       "ex": "The ministry, part of the Hamas-led government, is staffed by medical professionals and maintains detailed records viewed as generally reliable by United Nations agencies and independent experts.",
+       "forms": [
+        "agencies"
+       ]
+      },
+      {
+       "w": "hospital",
+       "pos": "n.",
+       "zh": "医院",
+       "ex": "The 75,000th fatality of the war was a 43-year-old nurse at Rantisi Hospital named Anwar Abu Riala, who was shot on Monday in the northern part of Gaza City, according to the Health Ministry.",
+       "forms": []
+      },
+      {
+       "w": "troops",
+       "pos": "n.",
+       "zh": "部队；军队",
+       "ex": "Israeli troops operating in the northern Gaza Strip identified a suspect who crossed the so-called yellow line, the boundary to which Israeli troops withdrew under the ceasefire deal with Hamas, and was engaging in suspicious activity, Israel's military said.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "health",
+      "military",
+      "minister",
+      "fragile",
+      "ceasefire"
+     ],
+     "keyVocab": [
+      "health",
+      "military",
+      "minister",
+      "fragile",
+      "ceasefire",
+      "threat",
+      "history",
+      "effect"
+     ]
+    },
+    {
+     "id": "2026-12-29-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+     "dek": "Storms could stall holiday travel. Here are the rights consumers have when delayed",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+     "byline": "Leila Fadel",
+     "dateLabel": "2026-12-29",
+     "words": 245,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Storms could stall holiday travel. Here are the rights consumers have when delayed",
+       "zh": "暴风雨可能会阻碍假期旅行。延误时消费者享有哪些权利"
+      },
+      {
+       "en": "The race to get home for Christmas could become a race for the last available rental car, train ticket or bus seat.",
+       "zh": "回家过圣诞节的竞赛可能会变成争夺最后一辆可租用的汽车、火车票或公交座位的竞赛。"
+      },
+      {
+       "en": "A major winter storm is sweeping across much of the U.S. during one of the busiest holiday travel weeks in decades. The storm will bring snow to parts of the central U.S. and the Great Lakes region, while thunderstorms and rain are expected across the Southeast and East Coast later this week.",
+       "zh": "一场强烈的冬季风暴正在横扫美国的大部分地区，正值数十年来最繁忙的假期旅行周之一。该风暴将给美国中部和五大湖地区的部分地区带来降雪，而本周晚些时候，东南部和东海岸预计将出现雷暴和降雨。"
+      },
+      {
+       "en": "Nearly 8 million people are expected to fly over the year-end holiday period, according to AAA. Airlines have offered travelers the option to change their flights for free to avoid the storm, but disruptions at major airline hubs could reverberate across the country.",
+       "zh": "根据美国汽车协会（AAA）的数据，预计在年终假期期间将有近八百万人乘飞机出行。航空公司为旅客提供了免费改签航班的选项以避开风暴，但主要航空枢纽的中断可能会在全国范围内产生连锁反应。"
+      },
+      {
+       "en": "For travelers worried about getting stranded, consumer travel journalist Scott Laird offered some advice on Morning Edition for how to start planning for a disruption before it happens.",
+       "zh": "对于担心被困的旅行者，消费者旅行记者斯科特·莱尔德在《早间新闻》中提供了一些建议，讲述如何在中断发生之前开始进行规划。"
+      },
+      {
+       "en": "Start looking for alternatives as soon as you hear about a delay",
+       "zh": "一旦你听说有延迟，就开始寻找替代方案"
+      },
+      {
+       "en": "As soon as you hear a delay announcement or get an alert on your phone, Laird suggested opening apps for rental car companies, Amtrak or Greyhound to see what's available and how much it costs.",
+       "zh": "Laird 建议，一旦你听到延误公告或在手机上收到提醒，就打开租车公司、Amtrak 或 Greyhound 的应用程序，看看有什么可用的服务以及费用多少。"
+      },
+      {
+       "en": "Once a flight is canceled or a lengthy delay is announced, those options can disappear quickly. Laird cautioned against spending too much time looking for a cheaper or better option when hundreds of other travelers are doing the same thing.",
+       "zh": "一旦航班被取消或宣布长时间延误，这些选项可能很快就会消失。莱尔德警告不要花太多时间寻找更便宜或更好的选项，因为有数百名其他旅客也在做同样的事情。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "consumer",
+       "pos": "n.",
+       "zh": "消费者",
+       "ex": "Here are the rights consumers have when delayed The race to get home for Christmas could become a race for the last available rental car, train ticket or bus seat.",
+       "forms": [
+        "consumers"
+       ]
+      },
+      {
+       "w": "region",
+       "pos": "n.",
+       "zh": "地区；区域",
+       "ex": "and the Great Lakes region, while thunderstorms and rain are expected across the Southeast and East Coast later this week.",
+       "forms": []
+      },
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "and the Great Lakes region, while thunderstorms and rain are expected across the Southeast and East Coast later this week.",
+       "forms": [
+        "expected"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Nearly 8 million people are expected to fly over the year-end holiday period, according to AAA.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "Airlines have offered travelers the option to change their flights for free to avoid the storm, but disruptions at major airline hubs could reverberate across the country.",
+       "forms": []
+      },
+      {
+       "w": "disruption",
+       "pos": "n.",
+       "zh": "颠覆；中断；扰乱",
+       "ex": "Airlines have offered travelers the option to change their flights for free to avoid the storm, but disruptions at major airline hubs could reverberate across the country.",
+       "forms": [
+        "disruptions"
+       ]
+      },
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "For travelers worried about getting stranded, consumer travel journalist Scott Laird offered some advice on Morning Edition for how to start planning for a disruption before it happens.",
+       "forms": []
+      },
+      {
+       "w": "announcement",
+       "pos": "n.",
+       "zh": "公告；声明",
+       "ex": "Start looking for alternatives as soon as you hear about a delay As soon as you hear a delay announcement or get an alert on your phone, Laird suggested opening apps for rental car companies, Amtrak or Greyhound to see what's available and how much it costs.",
+       "forms": []
+      },
+      {
+       "w": "suggest",
+       "pos": "v.",
+       "zh": "表明；建议",
+       "ex": "Start looking for alternatives as soon as you hear about a delay As soon as you hear a delay announcement or get an alert on your phone, Laird suggested opening apps for rental car companies, Amtrak or Greyhound to see what's available and how much it costs.",
+       "forms": [
+        "suggested"
+       ]
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "Start looking for alternatives as soon as you hear about a delay As soon as you hear a delay announcement or get an alert on your phone, Laird suggested opening apps for rental car companies, Amtrak or Greyhound to see what's available and how much it costs.",
+       "forms": [
+        "costs"
+       ]
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "Once a flight is canceled or a lengthy delay is announced, those options can disappear quickly.",
+       "forms": [
+        "announced"
+       ]
+      }
+     ],
+     "homeWords": [
+      "consumer",
+      "region",
+      "expect",
+      "million",
+      "change"
+     ],
+     "keyVocab": [
+      "consumer",
+      "region",
+      "expect",
+      "million",
+      "change",
+      "disruption",
+      "journalist",
+      "announcement"
+     ]
+    },
+    {
+     "id": "2026-12-29-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+     "dek": "Reports reveal how Anthropic uses AI and defends against rogue agents",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+     "byline": "Huo Jingnan",
+     "dateLabel": "2026-12-29",
+     "words": 286,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Reports reveal how Anthropic uses AI and defends against rogue agents",
+       "zh": "报告揭示了Anthropic如何使用人工智能并防御流氓代理"
+      },
+      {
+       "en": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+       "zh": "独立研究人员发现，Anthropic 内部的人工智能代理可能已经能够规避人类监督，并且模型有时会竭力掩盖说谎。"
+      },
+      {
+       "en": "There are new warnings about a danger inside one of the country's leading AI companies. Anthropic makes AI agents. Those are systems that can carry out tasks on their own. Two reports show how much Anthropic relies on these agents to do the company's work and how some could go rogue. NPR's Huo Jingnan is here to tell us more. Good morning.",
+       "zh": "关于该国领先的人工智能公司之一内部存在的危险，有了新的警告。Anthropic 制造人工智能代理。这些是可以自主执行任务的系统。两份报告显示了 Anthropic 在多大程度上依赖这些代理来完成公司的工作，以及一些代理可能会失控。NPR 的霍晶楠今天来为我们讲解更多情况。早上好。"
+      },
+      {
+       "en": "FADEL: So before we start, I'll note that Anthropic is a financial supporter of NPR. What did we learn about the company's use of agents?",
+       "zh": "FADEL：在我们开始之前，我想说明一下，Anthropic 是 NPR 的财务支持者。我们从公司对代理人使用中学到了什么？"
+      },
+      {
+       "en": "HUO: They use it a lot. We learned this from the reports from nonprofit METR, which stands for Model Evaluation and Threat Research. One of the lead authors, Ajeya Cotra, told me it was striking to find out just how much Anthropic relies on agents to get work done.",
+       "zh": "HUO：他们经常使用它。我们是从非营利组织METR的报告中了解到这一点，METR代表模型评估与威胁研究。首席作者之一Ajeya Cotra告诉我，发现Anthropic在完成工作时如此依赖代理人令人震惊。"
+      },
+      {
+       "en": "AJEYA COTRA: Anthropic has, you know, a few thousand staff. But you should instead be imagining it as if those few thousand staff are kind of the top layer. Hundreds of thousands of these AI systems are getting their orders from humans but also passing on orders to other AI systems.",
+       "zh": "AJEYA COTRA：Anthropic 有，你知道的，几千名员工。但你应该想象成这些几千名员工只是顶层。成千上万的这些 AI 系统正在接受人类的指令，同时也将指令传递给其他 AI 系统。"
+      },
+      {
+       "en": "HUO: It's really staggering. According to METR's estimate, these AI underlings post millions of messages a day on the message board Anthropic set up for them. That's a roughly similar scale as daily comments on Reddit. This raises the question of how effective human oversight over AI can be.",
+       "zh": "HUO：这真的令人震惊。根据METR的估计，这些人工智能下属每天在Anthropic为它们搭建的留言板上发布数百万条信息。这大致与Reddit上的每日评论数量相当。这引发了一个问题，即人类对人工智能的监督能有多有效。"
+      },
+      {
+       "en": "FADEL: So what kind of safety concerns did the evaluators find?",
+       "zh": "FADEL：那么评估人员发现了什么样的安全问题？"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Reports reveal how Anthropic uses AI and defends against rogue agents Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "reveal",
+       "pos": "v.",
+       "zh": "揭示；透露",
+       "ex": "Reports reveal how Anthropic uses AI and defends against rogue agents Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+       "forms": []
+      },
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "Reports reveal how Anthropic uses AI and defends against rogue agents Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+       "forms": [
+        "researchers"
+       ]
+      },
+      {
+       "w": "financial",
+       "pos": "adj.",
+       "zh": "金融的；财务的",
+       "ex": "FADEL: So before we start, I'll note that Anthropic is a financial supporter of NPR.",
+       "forms": []
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "We learned this from the reports from nonprofit METR, which stands for Model Evaluation and Threat Research.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "We learned this from the reports from nonprofit METR, which stands for Model Evaluation and Threat Research.",
+       "forms": []
+      },
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "One of the lead authors, Ajeya Cotra, told me it was striking to find out just how much Anthropic relies on agents to get work done.",
+       "forms": [
+        "striking"
+       ]
+      },
+      {
+       "w": "estimate",
+       "pos": "n.",
+       "zh": "估计；估算",
+       "ex": "According to METR's estimate, these AI underlings post millions of messages a day on the message board Anthropic set up for them.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "According to METR's estimate, these AI underlings post millions of messages a day on the message board Anthropic set up for them.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "comment",
+       "pos": "n.",
+       "zh": "评论；意见",
+       "ex": "That's a roughly similar scale as daily comments on Reddit.",
+       "forms": [
+        "comments"
+       ]
+      }
+     ],
+     "homeWords": [
+      "report",
+      "reveal",
+      "researcher",
+      "financial",
+      "threat"
+     ],
+     "keyVocab": [
+      "report",
+      "reveal",
+      "researcher",
+      "financial",
+      "threat",
+      "research",
+      "strike",
+      "estimate"
+     ]
+    },
+    {
+     "id": "2026-12-29-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
+     "dek": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
+     "byline": "Julie Grant",
+     "dateLabel": "2026-12-29",
+     "words": 426,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water. More are abandoned every month, at a rate faster than states can plug them.",
+       "zh": "宾夕法尼亚州大约有 27,000 口废弃的石油和天然气井，这些井可能会污染空气和水。每个月都有更多的井被废弃，其速度超过各州能够封闭它们的速度。"
+      },
+      {
+       "en": "When companies stop using oil and gas wells, they are supposed to plug them. But plugging can cost tens of thousands of dollars per well. So sometimes companies just walk away. Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane. As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
+       "zh": "当公司停止使用石油和天然气井时，他们应该把井封闭。但封闭每口井可能花费数万美元。因此，有时公司干脆离开。这些未封闭的油井会泄漏有害化学物质到空气和水中，以及像甲烷这样的导致地球变暖的温室气体。正如阿勒格尼前线的朱莉·格兰特报道的那样，每个月都有更多的油井被遗弃。"
+      },
+      {
+       "en": "JULIE GRANT, BYLINE: At a summer camp in western Pennsylvania, operations manager Jeff Hand walks past the cabins to where, until recently, there was an old, unplugged oil well.",
+       "zh": "朱莉·格兰特，署名：在宾夕法尼亚州西部的一个夏令营，运营经理杰夫·汉德走过小屋，走向直到最近还有一口旧的、未接通电源的油井的地方。"
+      },
+      {
+       "en": "GRANT: Hand didn't even know it was there, hidden in the woods for decades, until the Well Done Foundation, a nonprofit that plugs abandoned oil and gas wells nationwide, told them about it. The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
+       "zh": "格兰特：汉德甚至不知道它的存在，它在树林中隐藏了几十年，直到全国性封堵废弃油气井的非营利组织——Well Done Foundation告诉他们这件事。该基金会的柯蒂斯·沙克表示，宾夕法尼亚州的监管机构之所以发现这个油井，是因为它在湿地的高质量溪流附近泄漏天然气和井水。"
+      },
+      {
+       "en": "CURTIS SHUCK: It was an open well bore, so there was no well control at the top. And so it was just a hot mess.",
+       "zh": "柯蒂斯·沙克：那是一个开放式井眼，所以井口没有井控。结果就是一团乱麻。"
+      },
+      {
+       "en": "GRANT: To plug the well, Shuck's team cleared the woods and cleaned out the well bore - that's the hole where the oil is extracted from deep underground - and filled it with cement. With 27,000 documented abandoned wells, Pennsylvania has more than most states. Shuck says the number of abandoned wells nationwide is daunting. By some counts, there are millions of them. They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change. Shuck, who used to work in the oil and gas industry, started the Well Done Foundation in 2019 after seeing oil field trash on farms in northern Montana. He could smell gas from old wells and saw rods, tubing and pump jacks littering the ground.",
+       "zh": "授予：为了封井，Shuck的团队清理了林地并清理了井眼——也就是深地下提取石油的孔——并用水泥填充了它。宾夕法尼亚州有2.7万个有记录的废弃油井，比大多数州都多。Shuck说，全国废弃油井的数量令人望而生畏。据一些统计，可能有数百万口。它们可能向地下水和空气泄漏有毒化学物质，包括甲烷，这是一种强效的温室气体，会促成气候变化。Shuck曾在石油和天然气行业工作，他在2019年看到蒙大拿州北部农场上的油田垃圾后，创立了Well Done基金会。他能闻到旧油井的天然气味，还看到杆子、管道和抽油机散落在地面上。"
+      },
+      {
+       "en": "SHUCK: It was really like, this is an embarrassment for the industry. And I'm really surprised that nobody had, like, really taken these guys to task over it because it was such a wreck.",
+       "zh": "SHUCK：这真的就像，这是对整个行业的耻辱。我真的很惊讶居然没有人真的去追究这些家伙的责任，因为这实在是一团糟。"
+      },
+      {
+       "en": "GRANT: The federal government estimates that of the millions of abandoned oil and gas wells, there are as many as 800,000 with no known owner. Typically, those are called orphan wells. Taxpayers are on the hook for cleaning those up. During the Biden administration, Congress approved $4.7 billion to plug orphan wells through the bipartisan infrastructure law.",
+       "zh": "授予：联邦政府估计，在数百万废弃的油气井中，多达80万口油气井无人认领。通常，这些被称为孤井。清理这些油气井的费用由纳税人承担。在拜登政府期间，国会通过两党基础设施法批准了47亿美元用于封闭孤井。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": []
+      },
+      {
+       "w": "gas",
+       "pos": "n.",
+       "zh": "天然气；气体",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": [
+        "gases"
+       ]
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Pennsylvania has some 27,000 abandoned oil and gas wells, which can pollute the air and water.",
+       "forms": []
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "More are abandoned every month, at a rate faster than states can plug them.",
+       "forms": []
+      },
+      {
+       "w": "cost",
+       "pos": "n.",
+       "zh": "成本；代价",
+       "ex": "But plugging can cost tens of thousands of dollars per well.",
+       "forms": []
+      },
+      {
+       "w": "methane",
+       "pos": "n.",
+       "zh": "甲烷",
+       "ex": "Those unplugged wells can leak harmful chemicals into the air and water, along with planet-warming greenhouse gases like methane.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "As the Alleghany Front's Julie Grant reports, more wells are abandoned every month.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "regulator",
+       "pos": "n.",
+       "zh": "监管机构",
+       "ex": "The foundation's Curtis Shuck says Pennsylvania regulators identified the oil well because it was leaking gas and well water near a high-quality stream in wetland.",
+       "forms": [
+        "regulators"
+       ]
+      },
+      {
+       "w": "number",
+       "pos": "n.",
+       "zh": "数量；数字",
+       "ex": "Shuck says the number of abandoned wells nationwide is daunting.",
+       "forms": []
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "By some counts, there are millions of them.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "climate",
+       "pos": "n.",
+       "zh": "气候",
+       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
+       "forms": []
+      },
+      {
+       "w": "change",
+       "pos": "n.",
+       "zh": "变化；改变",
+       "ex": "They can leak toxic chemicals into the groundwater and the air, including methane, a potent greenhouse gas that contributes to climate change.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "oil",
+      "gas",
+      "water",
+      "rate",
+      "cost"
+     ],
+     "keyVocab": [
+      "oil",
+      "gas",
+      "water",
+      "rate",
+      "cost",
+      "methane",
+      "report",
+      "regulator"
+     ]
+    },
+    {
+     "id": "2026-12-29-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "10 mystery, thriller, and horror books from 2026 to keep your heart pounding",
+     "dek": "It won't be just the wintery air giving you the chills as 2026 draws to a close: This year's Books We Love offers more than 50 mysteries and thrillers to keep you reading late into the night. (For…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6044797/top-mystery-thriller-books-2026",
+     "byline": "Ella Mitchell",
+     "dateLabel": "2026-12-29",
+     "words": 593,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "It won't be just the wintery air giving you the chills as 2026 draws to a close: This year's Books We Love offers more than 50 mysteries and thrillers to keep you reading late into the night. (For an even creepier vibe, you can also browse picks from \"The Dark Side.\") Read on for titles that will transport you to a haunted resort, to a Salt Lake City séance, and behind the scenes of reality TV.",
+       "zh": "随着2026年接近尾声，让你感到寒意的不仅仅是冬日的空气：今年的《我们喜爱的书籍》提供了50多本悬疑和惊悚小说，让你夜晚读书到很晚。（如果想要更阴森的氛围，你也可以浏览《黑暗面》的精选书目。）继续阅读，了解这些书籍，将带你前往一个闹鬼的度假村、盐湖城的通灵活动，以及现实电视的幕后花絮。"
+      },
+      {
+       "en": "A trans spirit medium desperate for cash. A muckraking journalist with a gun. A polygamous wife who hates polygamy. All circling a séance in 1908 Salt Lake City. At once a deeply researched historical novel and a propulsive thriller, A Bad Deal in Mormon Land crashes through genre barriers with humor and nuance. Like their previous novels, T.I.M. Wirkus' latest focuses on fraud and faith, but it's told with the unhinged energy of a Coen brothers movie. You know the train is going off the rails, but you'll never guess every surprise along the way. — James Perkins Mastromarino, producer, Here & Now",
+       "zh": "一个急需钱财的跨性别灵媒。一个带枪调查丑闻的记者。一个讨厌一夫多妻制的一夫多妻妻子。所有这些人物围绕着1908年盐湖城的一次降神会纠缠在一起。《摩门土地上的一笔坏交易》既是一部经过深入研究的历史小说，又是一部紧张刺激的惊悚小说，以幽默和细腻冲破了类型界限。像他们之前的小说一样，T.I.M. Wirkus的最新作品聚焦于欺诈与信仰，但叙述充满了科恩兄弟电影所特有的疯狂能量。你知道火车会脱轨，但你永远猜不到沿途的每一个惊喜。——詹姆斯·帕金斯·马斯特罗马里诺，《Here & Now》制片人"
+      },
+      {
+       "en": "An outstanding debut that is as dark and gory as it is entertaining and playful, Caroline Glenn's Cruelty Free is a bloody thriller with a heart made of pure horror and revenge. The novel follows a famous woman who lost her daughter and then vanishes from the public eye for a few years before coming back with an idea for a beauty product company that will do things the right way – except the right way might entail murder. A fun, creepy read. — Gabino Iglesias, book critic and author of The Devil Takes You Home",
+       "zh": "这是一个出色的处女作，既黑暗血腥，又充满娱乐性和趣味性，Caroline Glenn 的《无残忍》是一部带有纯粹恐怖和复仇之心的血腥惊悚小说。小说讲述了一位著名女性失去了女儿后，消失在公众视野几年，之后以创办一家遵循正确方式的美容产品公司的想法回归——只是所谓的正确方式可能涉及谋杀。一本有趣又令人毛骨悚然的读物。—— Gabino Iglesias，书评人，《魔鬼带你回家》作者"
+      },
+      {
+       "en": "Riding the hype of Survivor's 50th season, former fan-favorite contestant Stephen Fishbach's debut novel dives deep into the dark side of reality TV. Informed by his own experience, what begins as a typical survival story quickly spirals into a psychological thriller, questioning what drives people to play these games and how much \"reality\" is actually just producer manipulation. If you enjoyed the series UnREAL, you will love this scary-believable peek behind the curtain at what happens when reality TV gets a little too real. Come for the Survivor fandom, stay for the deception and suspense! — Sam Levitz, product manager, Audience Revenue",
+       "zh": "乘着《幸存者》第50季的热度，前人气选手斯蒂芬·菲什巴赫（Stephen Fishbach）的处女小说深入探讨了真人秀的黑暗面。受自身经历启发，这个最初看似典型的生存故事很快演变成心理惊悚小说，质疑人们为什么要参与这些游戏，以及所谓的“现实”有多少实际上只是制作人的操控。如果你喜欢电视剧《UnREAL》，你一定会爱上这本令人毛骨悚然却又真实可信的幕后揭秘，当真人秀变得过于真实时会发生什么。来了是为了《幸存者》的粉丝情怀，留下来是为了欺骗和悬念！——桑姆·莱维茨（Sam Levitz），受众收入产品经理"
+      },
+      {
+       "en": "2026. Lee flees from NYC to his father's house in Japan after blacking out and becoming a murderer. Maybe. 1877. Sen and her family hide after the failed samurai rebellion. The pair discover a door between their times. Maybe. Kylie Lee Baker has given us an unforgettable addition to the haunted house subgenre with the house behind the sword ferns. One of the chief pleasures of reading Japanese Gothic is how unreliable the narrators are. There's some brutal stuff here about perception and familial expectation and self-determination, and Baker is a deft hand with dread. I was kept guessing until the very end, at which point the protagonists were in my heart. Haunting. — Jessica P. Wick, writer and book critic",
+       "zh": "2026年。李在昏迷并成为谋杀犯后，从纽约逃到他父亲在日本的家。也许是这样。1877年。Sen和她的家人在武士叛乱失败后躲藏起来。这对人发现了连接他们时代的一扇门。也许是这样。Kylie Lee Baker 为鬼屋子题材带来了令人难忘的新作——《剑蕨后的房子》。阅读日本哥特小说的主要乐趣之一就是叙述者的不可靠性。书中涉及了一些关于感知、家庭期望和自我决定的残酷内容，而Baker在营造恐惧感方面手法娴熟。我一直猜测剧情发展，直到最后一刻，主人公们才进入了我的心中。令人难忘。—— Jessica P. Wick，作家与书评人"
+      },
+      {
+       "en": "Mazelle Washington found fame and fortune in the early days of Hollywood, then transitioned to running Mazywood, a profitable resort in Northern California catering to Black celebrities. Decades later, Mazy's grandson, Johnny, is a frustrated horror writer and director who brings his pregnant wife and two teen daughters to Mazywood for one last hurrah. But they aren't the only ones occupying the property. Something terrible stalks them in the snowy woods, and it's not just the racism and generational trauma. Yet another hit for the Queen of Horror! — Alex Brown, book critic and librarian",
+       "zh": "马泽尔·华盛顿在好莱坞的早期日子里获得了名声和财富，后来转而经营Mazywood，这是北加州一个盈利的度假胜地，主要接待黑人名人。几十年后，马泽的孙子约翰尼是一名挫败的恐怖小说作家和导演，他带着怀孕的妻子和两个十几岁的女儿来到Mazywood进行最后一次狂欢。但他们并不是唯一占据这片土地的人。某种可怕的东西在雪地森林中潜伏，这不只是种族主义和代际创伤所引起的。又一部恐怖女王的杰作！——亚历克斯·布朗，书评人兼图书管理员"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "journalist",
+       "pos": "n.",
+       "zh": "记者；新闻工作者",
+       "ex": "A muckraking journalist with a gun.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "At once a deeply researched historical novel and a propulsive thriller, A Bad Deal in Mormon Land crashes through genre barriers with humor and nuance.",
+       "forms": [
+        "researched"
+       ]
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "At once a deeply researched historical novel and a propulsive thriller, A Bad Deal in Mormon Land crashes through genre barriers with humor and nuance.",
+       "forms": []
+      },
+      {
+       "w": "crash",
+       "pos": "n.",
+       "zh": "崩盘；暴跌",
+       "ex": "At once a deeply researched historical novel and a propulsive thriller, A Bad Deal in Mormon Land crashes through genre barriers with humor and nuance.",
+       "forms": [
+        "crashes"
+       ]
+      },
+      {
+       "w": "genre",
+       "pos": "n.",
+       "zh": "类型；流派",
+       "ex": "At once a deeply researched historical novel and a propulsive thriller, A Bad Deal in Mormon Land crashes through genre barriers with humor and nuance.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "Wirkus' latest focuses on fraud and faith, but it's told with the unhinged energy of a Coen brothers movie.",
+       "forms": []
+      },
+      {
+       "w": "vanish",
+       "pos": "v.",
+       "zh": "消失",
+       "ex": "The novel follows a famous woman who lost her daughter and then vanishes from the public eye for a few years before coming back with an idea for a beauty product company that will do things the right way – except the right way might entail murder.",
+       "forms": [
+        "vanishes"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "The novel follows a famous woman who lost her daughter and then vanishes from the public eye for a few years before coming back with an idea for a beauty product company that will do things the right way – except the right way might entail murder.",
+       "forms": []
+      },
+      {
+       "w": "product",
+       "pos": "n.",
+       "zh": "产品",
+       "ex": "The novel follows a famous woman who lost her daughter and then vanishes from the public eye for a few years before coming back with an idea for a beauty product company that will do things the right way – except the right way might entail murder.",
+       "forms": []
+      },
+      {
+       "w": "critic",
+       "pos": "n.",
+       "zh": "评论家；批评家",
+       "ex": "— Gabino Iglesias, book critic and author of The Devil Takes You Home Riding the hype of Survivor's 50th season, former fan-favorite contestant Stephen Fishbach's debut novel dives deep into the dark side of reality TV.",
+       "forms": []
+      },
+      {
+       "w": "audience",
+       "pos": "n.",
+       "zh": "观众；受众",
+       "ex": "— Sam Levitz, product manager, Audience Revenue 2026.",
+       "forms": []
+      },
+      {
+       "w": "revenue",
+       "pos": "n.",
+       "zh": "收入；营收",
+       "ex": "— Sam Levitz, product manager, Audience Revenue 2026.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "journalist",
+      "research",
+      "land",
+      "crash",
+      "genre"
+     ],
+     "keyVocab": [
+      "journalist",
+      "research",
+      "land",
+      "crash",
+      "genre",
+      "energy",
+      "vanish",
+      "public"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "articles": [
@@ -4632,811 +5399,6 @@
       "film",
       "explain",
       "change"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "articles": [
-    {
-     "id": "2026-12-22-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-     "dek": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-     "byline": "Carrie Kahn",
-     "dateLabel": "2026-12-22",
-     "words": 395,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-       "zh": "在东太平洋和加勒比海对小船的最新美国军事打击中，有三人幸存。特朗普政府表示，类似的袭击已造成至少260名“毒品恐怖分子”死亡。"
-      },
-      {
-       "en": "It's easy to miss with all the other news, but the United States continues striking boats in the Caribbean and the Eastern Pacific. Over the past week, the U.S. military has killed seven people in three different strikes. The administration campaign against drug trafficking has killed at least 260 people over more than a year. One attack on Friday left three survivors. NPR's Carrie Kahn reports.",
-       "zh": "在其他新闻的掩盖下，这件事很容易被忽视，但美国仍在加勒比海和东太平洋对船只进行打击。过去一周，美国军方在三次不同的打击行动中已造成七人死亡。政府针对毒品贩运的行动在一年多的时间里至少已造成260人死亡。周五的一次袭击有三人幸存。NPR的Carrie Kahn报道。"
-      },
-      {
-       "en": "CARRIE KAHN, BYLINE: U.S. SOUTHCOM said the survivors of last week's strike were rescued by the U.S. Coast Guard, who turned them over to Colombian authorities.",
-       "zh": "卡丽·卡恩，署名：美国南方司令部表示，上周袭击的幸存者被美国海岸警卫队救出，并交给了哥伦比亚当局。"
-      },
-      {
-       "en": "KAHN: However, late yesterday, Colombia's navy posted a video to social media. The official says the three had been shipwrecked at sea. There was no mention of drug trafficking or U.S. military strikes. In another Colombian navy video, one of the rescued men, who is unidentified, describes their boat being hit by a big wave.",
-       "zh": "卡恩：然而，就在昨天晚些时候，哥伦比亚海军在社交媒体上发布了一段视频。官方表示，这三人在海上遇难。视频中没有提到贩毒或美国的军事打击。在另一段哥伦比亚海军的视频中，一名获救男子（身份不明）描述了他们的船被一大波浪击中。"
-      },
-      {
-       "en": "KAHN: \"On Thursday, we encountered some bad weather and were shipwrecked.\"",
-       "zh": "卡恩：“星期四，我们遇到了一些恶劣天气，被迫遇难。”"
-      },
-      {
-       "en": "Their boat sank, and a passing merchant vessel found them and called the Coast Guard. Only one of the men was injured, with a small abrasion on his arm. None of the men were handcuffed, and all three appeared to be released to a local clinic. Colombian officials did not return requests for comment, nor did the U.S. military when asked about the discrepancies in the two countries' accounts.",
-       "zh": "他们的船沉没了，一艘经过的商船发现了他们并通知了海岸警卫队。只有一个人受伤，手臂上有一个小擦伤。没有人被戴上手铐，三个人似乎都被送往当地诊所。哥伦比亚官员没有回应评论请求，美国军方在被问及两国说法差异时也没有回应。"
-      },
-      {
-       "en": "The Trump administration, however, has come under heavy criticism for the boat-strike campaign. Security analysts like Adam Isacson of the Washington Office on Latin America, an advocacy group, says the strikes are illegal and aren't working to curb drug trafficking.",
-       "zh": "然而，特朗普政府因船只打击行动受到严厉批评。像拉美华盛顿办公室的亚当·伊萨克森这样的安全分析人士表示，这些打击是非法的，并且无法遏制毒品贩运。"
-      },
-      {
-       "en": "ADAM ISACSON: All the data that we've seen on the price and purity of cocaine sold on U.S. streets shows no change in cocaine supplies.",
-       "zh": "亚当·伊萨克森：我们所看到的关于美国街头出售的可卡因价格和纯度的所有数据都显示，可卡因供应没有变化。"
-      },
-      {
-       "en": "KAHN: Meanwhile, a group of 17 Ecuadorian fishermen is suing the U.S. Their attorney, Dan Kovalik, says the men were attacked at sea by an aerial drone earlier this year. They were taken aboard a U.S.-flagged ship, handcuffed, hooded and handed over to Salvadoran officials. None was ever prosecuted. Kovalik is suing for damages and wants a federal judge to compel the U.S. to present evidence it uses to justify all the boat strikes.",
-       "zh": "卡恩：同时，一群由17名厄瓜多尔渔民组成的团体正在起诉美国。他们的律师丹·科瓦利克表示，今年早些时候，这些人在海上遭到一架无人机的袭击。他们被带上了一艘挂美国旗帜的船，戴上手铐，蒙上头罩，然后交给萨尔瓦多官员。没有人被起诉。科瓦利克正在起诉索赔，并希望联邦法官强制美国出示用来证明所有船只打击的证据。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "military strike on small boats in the Eastern Pacific and Caribbean.",
-       "forms": []
-      },
-      {
-       "w": "strike",
-       "pos": "n.",
-       "zh": "罢工；打击",
-       "ex": "military strike on small boats in the Eastern Pacific and Caribbean.",
-       "forms": [
-        "strikes",
-        "striking"
-       ]
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\" It's easy to miss with all the other news, but the United States continues striking boats in the Caribbean and the Eastern Pacific.",
-       "forms": []
-      },
-      {
-       "w": "news",
-       "pos": "n.",
-       "zh": "新闻",
-       "ex": "The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\" It's easy to miss with all the other news, but the United States continues striking boats in the Caribbean and the Eastern Pacific.",
-       "forms": []
-      },
-      {
-       "w": "campaign",
-       "pos": "n.",
-       "zh": "竞选；运动",
-       "ex": "The administration campaign against drug trafficking has killed at least 260 people over more than a year.",
-       "forms": []
-      },
-      {
-       "w": "drug",
-       "pos": "n.",
-       "zh": "药物；毒品",
-       "ex": "The administration campaign against drug trafficking has killed at least 260 people over more than a year.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "NPR's Carrie Kahn reports.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "authority",
-       "pos": "n.",
-       "zh": "当局；权威机构",
-       "ex": "Coast Guard, who turned them over to Colombian authorities.",
-       "forms": [
-        "authorities"
-       ]
-      },
-      {
-       "w": "social",
-       "pos": "adj.",
-       "zh": "社会的；社交的",
-       "ex": "KAHN: However, late yesterday, Colombia's navy posted a video to social media.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "KAHN: However, late yesterday, Colombia's navy posted a video to social media.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "The official says the three had been shipwrecked at sea.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "In another Colombian navy video, one of the rescued men, who is unidentified, describes their boat being hit by a big wave.",
-       "forms": [
-        "describes"
-       ]
-      }
-     ],
-     "homeWords": [
-      "military",
-      "strike",
-      "administration",
-      "news",
-      "campaign"
-     ],
-     "keyVocab": [
-      "military",
-      "strike",
-      "administration",
-      "news",
-      "campaign",
-      "drug",
-      "report",
-      "authority"
-     ]
-    },
-    {
-     "id": "2026-12-22-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
-     "dek": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
-     "byline": "Leoneda Inge",
-     "dateLabel": "2026-12-22",
-     "words": 361,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
-       "zh": "最近的一次合并创造了全国最大的黑人拥有的银行。官员们表示，它仍将服务小型企业和服务不足的社区。"
-      },
-      {
-       "en": "Two historic Black-owned banks, one in North Carolina, one in South Carolina, have officially merged, creating the largest Black-owned bank in the United States. Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
-       "zh": "位于北卡罗来纳州和南卡罗来纳州的两家历史悠久的黑人拥有银行已正式合并，形成了美国最大的黑人拥有银行。WUNC 成员站的莱奥ネ达·英格报道，这次合并预计将对小企业产生影响。"
-      },
-      {
-       "en": "LEONEDA INGE, BYLINE: This merger includes one of the oldest Black-owned banks in the country, Mechanics and Farmers Bank, known as M&F, based in Durham, North Carolina. It was founded in 1907, during Jim Crow, when commercial banks refused to serve Blacks. Andre Vann is a historian at North Carolina Central University. He says small M&F loans offered to Black residents changed lives for generations.",
-       "zh": "LEONEDA INGE，署名：这次合并包括该国最古老的黑人拥有银行之一，位于北卡罗来纳州达勒姆的Mechanics and Farmers Bank，即M&F。它成立于1907年，处于吉姆·克劳时期，当时商业银行拒绝为黑人提供服务。安德烈·范（Andre Vann）是北卡罗来纳中央大学的历史学家。他说，小额M&F贷款提供给黑人居民，改变了几代人的生活。"
-      },
-      {
-       "en": "ANDRE VANN: To have a chance to pool their money, pool their resources to help prepare their children for the next generation and to understand what freedom and equality meant.",
-       "zh": "安德烈·范恩：有机会汇集他们的资金，整合他们的资源，以帮助为子女的下一代做准备，并理解自由和平等的意义。"
-      },
-      {
-       "en": "INGE: On this very breezy day in downtown Durham, Vann stands in front of M&F. His parents encouraged him to get an account there when he was a college freshman.",
-       "zh": "INGE：在这个风很大的达勒姆市中心，Vann 站在 M&F 前面。他父母在他大一时就鼓励他在那里开一个账户。"
-      },
-      {
-       "en": "VANN: And as a result of that, it gave me an investment in our community, an investment in a bank. And I've had the chance to be a shareholder since 1995, and I'm only 56 years old, by the way.",
-       "zh": "VANN：因此，这让我对我们的社区进行了投资，也对一家银行进行了投资。我自1995年以来就有机会成为股东，顺便说一下，我现在只有56岁。"
-      },
-      {
-       "en": "INGE: In a couple of years, the name of his bank will change. Durham's M&F merged with Optus Financial of Columbia, South Carolina. The deal was announced December 1. It can now claim the title of largest Black-owned bank in the country, with $1.3 billion in assets. President and CEO James Sills III will lead the combined bank, called Optus. He says it will continue to focus on its prime customers - small- to medium-sized businesses, nonprofits and Black churches.",
-       "zh": "INGE：再过几年，他的银行名称将会更改。达勒姆的M&F与南卡罗来纳州哥伦比亚的Optus Financial合并。该交易于12月1日宣布。现在，它可以声称自己是全国最大的黑人拥有的银行，资产达13亿美元。总裁兼首席执行官James Sills III将领导合并后的银行，名为Optus。他表示，银行将继续专注于其主要客户——中小型企业、非盈利组织和黑人教会。"
-      },
-      {
-       "en": "JAMES SILLS III: We will be able to do loans up to $20 million to any one borrower. Prior to that - prior to the merger, it would be approximately $10 million. So that gives us more scale. That makes us more competitive with some of the major institutions that are here.",
-       "zh": "詹姆斯·西尔斯三世：我们将能够向任何一位借款人提供高达2000万美元的贷款。在此之前——在合并之前，大约是1000万美元。所以这给了我们更大的规模。也使我们在竞争中更加具有优势，可以与这里的一些大型机构竞争。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "merger",
-       "pos": "n.",
-       "zh": "合并；并购",
-       "ex": "A recent merger created the largest Black-owned bank in the country.",
-       "forms": []
-      },
-      {
-       "w": "official",
-       "pos": "n.",
-       "zh": "官员；adj. 官方的",
-       "ex": "Officials say it will still serve small businesses and underserved communities.",
-       "forms": [
-        "officials"
-       ]
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "Officials say it will still serve small businesses and underserved communities.",
-       "forms": [
-        "communities"
-       ]
-      },
-      {
-       "w": "merge",
-       "pos": "v.",
-       "zh": "合并",
-       "ex": "Two historic Black-owned banks, one in North Carolina, one in South Carolina, have officially merged, creating the largest Black-owned bank in the United States.",
-       "forms": [
-        "merged"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "expect",
-       "pos": "v.",
-       "zh": "预期；期待",
-       "ex": "Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
-       "forms": [
-        "expected"
-       ]
-      },
-      {
-       "w": "impact",
-       "pos": "n.",
-       "zh": "影响；冲击",
-       "ex": "Leoneda Inge from member station WUNC reports the merger is expected to have an impact on small businesses.",
-       "forms": []
-      },
-      {
-       "w": "refuse",
-       "pos": "v.",
-       "zh": "拒绝",
-       "ex": "It was founded in 1907, during Jim Crow, when commercial banks refused to serve Blacks.",
-       "forms": [
-        "refused"
-       ]
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "Andre Vann is a historian at North Carolina Central University.",
-       "forms": []
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "He says small M&F loans offered to Black residents changed lives for generations.",
-       "forms": [
-        "residents"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "He says small M&F loans offered to Black residents changed lives for generations.",
-       "forms": [
-        "changed"
-       ]
-      },
-      {
-       "w": "generation",
-       "pos": "n.",
-       "zh": "一代人；世代",
-       "ex": "He says small M&F loans offered to Black residents changed lives for generations.",
-       "forms": [
-        "generations"
-       ]
-      }
-     ],
-     "homeWords": [
-      "merger",
-      "official",
-      "community",
-      "merge",
-      "report"
-     ],
-     "keyVocab": [
-      "merger",
-      "official",
-      "community",
-      "merge",
-      "report",
-      "expect",
-      "impact",
-      "refuse"
-     ]
-    },
-    {
-     "id": "2026-12-22-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-     "dek": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-     "byline": "Maham Javaid",
-     "dateLabel": "2026-12-22",
-     "words": 295,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
-       "zh": "国会已采取其首次具体行动，以应对涉及人工智能芯片制造商英伟达日益严重的丑闻，通过收紧控制敏感技术共享的规则。"
-      },
-      {
-       "en": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "zh": "在周末参议院进行投票后，众议院周一一致投票，决定限制销售给国际客户的芯片数量和类型，为这些芯片添加跟踪器，并对出口先进芯片制造设备施加限制。"
-      },
-      {
-       "en": "Sen. Elizabeth Warren, D-Mass. said the bills making up this package have been circulating for a year and a half. She told NPR in an interview that lawmakers were close to approving them when \"Jensen Huang and Nvidia came to Washington and somehow managed with their lobbying to kill the bills,\" referring to the company's past efforts to influence policy and regulation in Washington D.C.",
-       "zh": "马萨诸塞州民主党参议员伊丽莎白·沃伦表示，这个方案中的法案已经流传了一年半。她在接受NPR采访时说，立法者当时快要批准这些法案时，‘黄仁勋和英伟达来到华盛顿，并以某种方式通过游说成功地扼杀了这些法案，’她指的是该公司过去在华盛顿特区影响政策和监管的努力。"
-      },
-      {
-       "en": "But the effort to put strong controls on exports of advanced AI chips only regained momentum after Huang owned up to multiple affairs, including one with a woman suspected of having links with a Chinese intelligence agency, and admitted to Congress that some of Nvidia's most advanced chips were being diverted to China.",
-       "zh": "但是，在黄承认多次婚外情（包括与一名被怀疑与中国情报机构有联系的女性的关系）并向国会承认一些英伟达最先进的芯片被转移到中国之后，对先进人工智能芯片出口实行严格管控的努力才重新获得动力。"
-      },
-      {
-       "en": "\"The Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,\" Sen. Jim Banks, R-Ind., posted on X on Sunday.",
-       "zh": "印第安纳州共和党参议员吉姆·班克斯周日在X上发帖称：“参议院通过了史上最严格的出口管制方案，其中包括我的《守望法案》，该法案将阻止我们的最佳芯片流向中国。”"
-      },
-      {
-       "en": "The bills were initially added to the annual defense authorization bill. After that legislation was voted down three times this month, lawmakers split the export controls bills into a separate measure known as the Export Controls Modernization Act.",
-       "zh": "这些法案最初被加入年度国防授权法案中。在本月这项立法三次被否决之后，立法者将出口管制法案拆分为一个单独的措施，称为《出口管制现代化法案》。"
-      },
-      {
-       "en": "Nvidia did not immediately respond to a request for comment about congressional passage of the new export control bill.",
-       "zh": "对于国会通过新的出口管制法案，英伟达尚未立即对此置评。"
-      },
-      {
-       "en": "Here's what you need to know about the different elements of the package:",
-       "zh": "关于包裹的不同元素，你需要了解以下内容："
-      }
-     ],
-     "vocab": [
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
-       "forms": []
-      },
-      {
-       "w": "scandal",
-       "pos": "n.",
-       "zh": "丑闻",
-       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
-       "forms": []
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
-       "forms": []
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "Congress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.",
-       "forms": []
-      },
-      {
-       "w": "vote",
-       "pos": "n.",
-       "zh": "投票；表决",
-       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "forms": [
-        "voted"
-       ]
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "forms": []
-      },
-      {
-       "w": "number",
-       "pos": "n.",
-       "zh": "数量；数字",
-       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "forms": []
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "forms": []
-      },
-      {
-       "w": "customer",
-       "pos": "n.",
-       "zh": "顾客；客户",
-       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "forms": [
-        "customers"
-       ]
-      },
-      {
-       "w": "export",
-       "pos": "n.",
-       "zh": "出口",
-       "ex": "After a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.",
-       "forms": [
-        "exporting",
-        "exports"
-       ]
-      }
-     ],
-     "homeWords": [
-      "congress",
-      "scandal",
-      "artificial",
-      "intelligence",
-      "technology"
-     ],
-     "keyVocab": [
-      "congress",
-      "scandal",
-      "artificial",
-      "intelligence",
-      "technology",
-      "vote",
-      "senate",
-      "number"
-     ]
-    },
-    {
-     "id": "2026-12-22-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "A new law promises speedy construction — but will it harm endangered species?",
-     "dek": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
-     "byline": "Sacha Pfeiffer",
-     "dateLabel": "2026-12-22",
-     "words": 383,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "zh": "我们与一位环境律师核实，新的《两党美国可负担性与就业法案》将对濒危物种产生什么影响。"
-      },
-      {
-       "en": "Cut all the red tape, build more and build faster - that's the goal of the recently passed Bipartisan American Affordability and Jobs Act, known as BAAJA. It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "zh": "削减所有繁文缛节，多建并更快建设——这就是最近通过的两党支持的《美国可负担性与就业法案》（BAAJA）的目标。它旨在打破建设各种基础设施和能源项目的障碍。"
-      },
-      {
-       "en": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction. That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
-       "zh": "但是为了简化新建工程的许可审批，该法案正在削减环境保护措施，例如《濒危物种法》，这是保护濒临灭绝的鱼类、野生动物和植物最重要的法律之一。该法案于1973年由理查德·尼克松总统签署成为法律，而今天，共和党人通常认为它是一种负担。"
-      },
-      {
-       "en": "How would the Endangered Species Act be affected by this permit reform bill? We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line. Professor Sivas, thanks for making time for us.",
-       "zh": "濒危物种法将如何受到这项许可改革法案的影响？我们将把这个问题交给斯坦福大学环境法教授黛博拉·西瓦斯，她现在在线。西瓦斯教授，感谢您抽出时间接受我们的采访。"
-      },
-      {
-       "en": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act. But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
-       "zh": "PFEIFFER：我假设作为一名环境法律专家，您通常支持《濒危物种法》。但您能向我们解释一下，它是如何因所施加的繁文缛节而被认为有些麻烦的吗？"
-      },
-      {
-       "en": "SIVAS: So the first thing to say is the statute only applies to a species that gets listed as endangered or threatened, so that's the first threshold. And if you're a species on that list and there's a project that's being proposed - a federal project, could be a state project - the first thing that you need to do as a developer is figure out, do you have endangered species on your property that could be affected by that project?",
-       "zh": "SIVAS：首先要说的是，该法规只适用于被列为濒危或受威胁的物种，这是第一个门槛。如果你的物种在该名单上，并且有一个项目正在提议——可能是联邦项目，也可能是州项目——作为开发者，你首先需要做的就是弄清楚，你的物业上是否有可能受到该项目影响的濒危物种？"
-      },
-      {
-       "en": "And if the answer to that is yes, then you have to go to a federal agency - generally, the U.S. Fish and Wildlife Service - to get consultation with that agency to determine whether your project is going to have adverse impacts on the species. And I think that's where it gets its reputation as slowing things down.",
-       "zh": "如果答案是肯定的，那么你就必须去联邦机构——通常是美国鱼类和野生动物管理局——与该机构进行磋商，以确定你的项目是否会对该物种产生不利影响。我认为这就是它被认为会拖慢进程的原因。"
-      },
-      {
-       "en": "PFEIFFER: Well, we've all heard the uncharitable view - some little salamander ends up throwing off or slowing down a big project. But what is your view of the good that it does despite that slowing down?",
-       "zh": "PFEIFFER：嗯，我们都听过那种不太友善的看法——某只小蜥蜴最终会打乱或拖慢一个大项目。但你怎么看它即便拖慢了进度仍带来的好处呢？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "impact",
-       "pos": "n.",
-       "zh": "影响；冲击",
-       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "forms": [
-        "impacts"
-       ]
-      },
-      {
-       "w": "species",
-       "pos": "n.",
-       "zh": "物种",
-       "ex": "We check in with an environmental lawyer about what impact will the new Bipartisan American Affordability and Jobs Act have on endangered species.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "It's aimed at knocking down obstacles to building all kinds of infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "wildlife",
-       "pos": "n.",
-       "zh": "野生动物",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": []
-      },
-      {
-       "w": "plant",
-       "pos": "n.",
-       "zh": "工厂；植物",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": [
-        "plants"
-       ]
-      },
-      {
-       "w": "extinction",
-       "pos": "n.",
-       "zh": "灭绝",
-       "ex": "But in order to streamline permitting approval for new construction, the bill is scaling back environmental protections, like the Endangered Species Act, one of the most important laws for protecting fish, wildlife and plants threatened with extinction.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "That act was signed into law in 1973 by President Richard Nixon, and today, Republicans generally think of it as a burden.",
-       "forms": []
-      },
-      {
-       "w": "reform",
-       "pos": "n.",
-       "zh": "改革",
-       "ex": "How would the Endangered Species Act be affected by this permit reform bill?",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "We're going to put that question to Stanford University environmental law professor Deborah Sivas who's on the line.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "PFEIFFER: I am assuming that as an environmental law specialist, you are generally in support of the Endangered Species Act.",
-       "forms": []
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "But could you explain to us how it got its reputation for being sort of burdensome in the red tape that it imposes?",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "impact",
-      "species",
-      "infrastructure",
-      "energy",
-      "wildlife"
-     ],
-     "keyVocab": [
-      "impact",
-      "species",
-      "infrastructure",
-      "energy",
-      "wildlife",
-      "plant",
-      "extinction",
-      "president"
-     ]
-    },
-    {
-     "id": "2026-12-22-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Abuelitas pass on the holiday tradition of tamale making to San Antonio schoolkids",
-     "dek": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6062193/abuelitas-pass-on-the-holiday-tradition-of-tamale-making-to-san-antonio-schoolkids",
-     "byline": "Diego Medel",
-     "dateLabel": "2026-12-22",
-     "words": 327,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
-       "zh": "在圣安东尼奥，当地的祖母们正在教小学生制作玉米粉蒸肉卷的艺术，将受珍爱的节日传统及其背后的故事传递给新一代。"
-      },
-      {
-       "en": "For many Latino families, the holidays mean making tamales together. It is a tradition often passed down from one generation to the next. In San Antonio, a group of educators and grandmothers is finding a new way to keep that tradition alive. As Texas Public Radio's Diego Medel reports, they are hoping to pass down more than just a recipe.",
-       "zh": "对于许多拉美裔家庭来说，节日期间意味着一起制作玉米粉蒸肉。 这通常是一代代传下来的传统。在圣安东尼奥，一群教育工作者和祖母正在寻找一种保持这一传统的新方式。正如德克萨斯公共广播电台的迭戈·梅德尔报道的那样，他们希望传承的不仅仅是一份食谱。"
-      },
-      {
-       "en": "CANTÚ: Oh, I think we can do (ph) better than that. Buenos días.",
-       "zh": "坎图：哦，我觉得我们可以做得比那更好。早上好。"
-      },
-      {
-       "en": "DIEGO MEDEL, BYLINE: Dozens of elementary school children sit on the floor at Trinity University in San Antonio. They're here to make tamales. But before they get their hands dirty, Trinity professor and folklorist Norma Cantú gives them a history lesson on how tamales were traditionally made, starting with how people turn corn into masa, a dough made from corn.",
-       "zh": "迭戈·梅德尔，署名：数十名小学孩子坐在圣安东尼奥三一大学的地板上。他们来这里是为了制作玉米粽子。但是在动手之前，三一大学的教授兼民俗学家诺玛·坎图给他们上了一堂历史课，讲述玉米粽子传统的制作方式，从人们如何把玉米制成玉米面团开始。"
-      },
-      {
-       "en": "CANTÚ: This is a metate. It's heavy. And a metate is what was used to grind the corn. Remember, this is before we had blenders.",
-       "zh": "CANTÚ：这是一个石磨。它很沉。石磨是用来磨玉米的。记住，这在我们有搅拌机之前。"
-      },
-      {
-       "en": "MEDEL: Once the masa is ready, it's spread onto a corn husk, topped with a filling like seasoned pork, chicken or beans, then folded and steamed. It's a time-consuming process. So families often get together and divide up the work. Katherine Espinoza, one of the tamalada's organizers, remembers climbing her way up the tamale ladder as a little girl in San Antonio.",
-       "zh": "MEDEL：一旦玉米面团准备好了，就会被摊在玉米叶上，顶部放上如调味猪肉、鸡肉或豆类的馅料，然后折起蒸熟。这是一个耗时的过程。因此，家庭成员通常会聚在一起分工合作。tamalada 活动的组织者之一凯瑟琳·埃斯皮诺萨记得，小时候在圣安东尼奥，她就是这样一步步学会制作玉米粽的。"
-      },
-      {
-       "en": "KATHERINE ESPINOZA: You get your first job, which is spreading the masa, and that's probably the most laborsome (ph) part, is spreading the masa on all of the hojas, on all of the husks. And then from there, you kind of get your little promotion as you get older, right? Then you become the meat spreader and then the person who rolls them.",
-       "zh": "凯瑟琳·埃斯皮诺萨：你得到的第一份工作是抹玉米糊，那可能是最辛苦的部分，就是把玉米糊抹在所有的玉米叶上，抹在所有的玉米壳上。然后随着年龄增长，你会得到一点小提升，对吧？然后你就会成为抹肉的人，然后是卷玉米饼的人。"
-      },
-      {
-       "en": "MEDEL: The 41-year-old former dual-language teacher recruited local abuelitas to help teach younger generations.",
-       "zh": "MEDEL：这位41岁的前双语教师招募了当地的奶奶们来帮助教授年轻一代。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "local",
-       "pos": "adj.",
-       "zh": "当地的",
-       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
-       "forms": []
-      },
-      {
-       "w": "school",
-       "pos": "n.",
-       "zh": "学校",
-       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
-       "forms": []
-      },
-      {
-       "w": "student",
-       "pos": "n.",
-       "zh": "学生",
-       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
-       "forms": [
-        "students"
-       ]
-      },
-      {
-       "w": "tradition",
-       "pos": "n.",
-       "zh": "传统",
-       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
-       "forms": []
-      },
-      {
-       "w": "generation",
-       "pos": "n.",
-       "zh": "一代人；世代",
-       "ex": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
-       "forms": [
-        "generations"
-       ]
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "For many Latino families, the holidays mean making tamales together.",
-       "forms": [
-        "families"
-       ]
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "As Texas Public Radio's Diego Medel reports, they are hoping to pass down more than just a recipe.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "As Texas Public Radio's Diego Medel reports, they are hoping to pass down more than just a recipe.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "DIEGO MEDEL, BYLINE: Dozens of elementary school children sit on the floor at Trinity University in San Antonio.",
-       "forms": []
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "But before they get their hands dirty, Trinity professor and folklorist Norma Cantú gives them a history lesson on how tamales were traditionally made, starting with how people turn corn into masa, a dough made from corn.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "local",
-      "school",
-      "student",
-      "tradition",
-      "generation"
-     ],
-     "keyVocab": [
-      "local",
-      "school",
-      "student",
-      "tradition",
-      "generation",
-      "family",
-      "public",
-      "report"
      ]
     }
    ]
