@@ -1,6 +1,806 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-29T07:30:59.548944+00:00",
+ "updated": "2026-12-30T06:57:09.576575+00:00",
  "days": [
+  {
+   "date": "2026-12-30",
+   "articles": [
+    {
+     "id": "2026-12-30-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+     "dek": "LATMOS MOUNTAINS, Turkey — The entrance to one of western Turkey's most prized prehistoric sites is little more than a narrow gap wedged between massive, steep boulders. Guide and environmentalist…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+     "byline": "Hadeel Al-Shalchi",
+     "dateLabel": "2026-12-30",
+     "words": 303,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "LATMOS MOUNTAINS, Turkey — The entrance to one of western Turkey's most prized prehistoric sites is little more than a narrow gap wedged between massive, steep boulders. Guide and environmentalist Selahattin Aydın slides down the granite face into a cave that gives way to a cool shadow of rock shelter.",
+       "zh": "土耳其拉特莫斯山 —— 西土耳其最珍贵的史前遗址之一的入口不过是夹在巨大陡峭的巨石之间的一条狭缝。导游兼环保主义者塞拉哈廷·艾登顺着花岗岩表面滑入一个洞穴，洞穴通向一个凉爽的岩石庇护阴影。"
+      },
+      {
+       "en": "He points up at human figures made with reddish-brown iron oxide pigments that are roughly 8,000 years old.",
+       "zh": "他指向由红褐色氧化铁颜料绘制的人形，这些颜料大约有 8000 年的历史。"
+      },
+      {
+       "en": "Unlike cave art elsewhere in Europe that focuses on hunting or warfare, the Neolithic paintings of the Latmos Mountains depict peaceful community life. In this shelter, called Kerdemlik, a man and a woman appear to be dancing in a spring celebration alongside animals and a large-beaked bird. There's a prominent, wide-hipped female figure beside slimmer male silhouettes, imagery that archaeologists interpret as celebrating fertility and the central role of women.",
+       "zh": "与欧洲其他地方以狩猎或战争为主题的洞穴艺术不同，拉特莫斯山的新石器时代壁画描绘的是和平的社区生活。在这个名为Kerdemlik的庇护所中，一男一女似乎正在春季庆典中与动物和一只大喙鸟一起跳舞。一位体态宽大的女性形象位于瘦削男性轮廓旁边，考古学家将这种影像解读为对生育以及女性核心角色的赞颂。"
+      },
+      {
+       "en": "\"There are hundreds of rock paintings like this across this mountain,\" Aydın says.",
+       "zh": "艾丁说：“这座山上有数百幅像这样的岩画。”"
+      },
+      {
+       "en": "For millennia, these remote peaks north of Lake Bafa sheltered these records. Today, the mountain's geology is attracting heavy industry and threatening the prehistoric art and the rural communities around them.",
+       "zh": "数千年来，这些位于巴法湖以北的偏远山峰保存着这些记录。如今，这座山的地质正在吸引重工业，并威胁着史前艺术以及周围的农村社区。"
+      },
+      {
+       "en": "Beneath the pine forests and granite boulders of Latmos are large deposits of feldspar and quartz. They're used to make ceramics and bathroom fixtures. Turkey is one of the world's leading exporters of feldspar, shipping millions of tons abroad each year, mainly to factories in Italy and Spain.",
+       "zh": "在拉特莫斯的松林和花岗岩巨石下，蕴藏着大量长石和石英矿床。它们被用来制造陶瓷和浴室设施。土耳其是世界领先的长石出口国之一，每年向国外出口数百万吨，主要运往意大利和西班牙的工厂。"
+      },
+      {
+       "en": "Mining companies have to drill and blast rocks with dynamite to extract the minerals, creating dozens of open-pit quarries in the mountains. One of them is just a quarter mile away from Kerdemlik. Aydın says he's worried undiscovered paintings may be in danger.",
+       "zh": "采矿公司必须使用炸药钻探和爆破岩石以提取矿物，这在山区造成了数十个露天采石场。其中一个距离柯德姆利克只有四分之一英里。艾登说，他担心未被发现的画作可能会处于危险之中。"
+      },
+      {
+       "en": "\"In places where they've blasted, we could be talking about a heritage that has been completely erased right now, its memory wiped out — because we don't know,\" Aydın says.",
+       "zh": "阿伊丁说：“在他们爆破过的地方，我们可能正在谈论一种已经被彻底抹去的遗产，其记忆已被消除——因为我们不知道。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "steep",
+       "pos": "adj.",
+       "zh": "陡峭的；（涨跌）急剧的",
+       "ex": "LATMOS MOUNTAINS, Turkey — The entrance to one of western Turkey's most prized prehistoric sites is little more than a narrow gap wedged between massive, steep boulders.",
+       "forms": []
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "Unlike cave art elsewhere in Europe that focuses on hunting or warfare, the Neolithic paintings of the Latmos Mountains depict peaceful community life.",
+       "forms": [
+        "communities"
+       ]
+      },
+      {
+       "w": "geology",
+       "pos": "n.",
+       "zh": "地质条件；地质学",
+       "ex": "Today, the mountain's geology is attracting heavy industry and threatening the prehistoric art and the rural communities around them.",
+       "forms": []
+      },
+      {
+       "w": "industry",
+       "pos": "n.",
+       "zh": "行业；工业",
+       "ex": "Today, the mountain's geology is attracting heavy industry and threatening the prehistoric art and the rural communities around them.",
+       "forms": []
+      },
+      {
+       "w": "forest",
+       "pos": "n.",
+       "zh": "森林",
+       "ex": "Beneath the pine forests and granite boulders of Latmos are large deposits of feldspar and quartz.",
+       "forms": [
+        "forests"
+       ]
+      },
+      {
+       "w": "deposit",
+       "pos": "n.",
+       "zh": "矿床；存款",
+       "ex": "Beneath the pine forests and granite boulders of Latmos are large deposits of feldspar and quartz.",
+       "forms": [
+        "deposits"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Turkey is one of the world's leading exporters of feldspar, shipping millions of tons abroad each year, mainly to factories in Italy and Spain.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "factory",
+       "pos": "n.",
+       "zh": "工厂",
+       "ex": "Turkey is one of the world's leading exporters of feldspar, shipping millions of tons abroad each year, mainly to factories in Italy and Spain.",
+       "forms": [
+        "factories"
+       ]
+      },
+      {
+       "w": "heritage",
+       "pos": "n.",
+       "zh": "遗产；传承",
+       "ex": "\"In places where they've blasted, we could be talking about a heritage that has been completely erased right now, its memory wiped out — because we don't know,\" Aydın says.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "steep",
+      "community",
+      "geology",
+      "industry",
+      "forest"
+     ],
+     "keyVocab": [
+      "steep",
+      "community",
+      "geology",
+      "industry",
+      "forest",
+      "deposit",
+      "million",
+      "factory"
+     ]
+    },
+    {
+     "id": "2026-12-30-business",
+     "section": "Business",
+     "sectionZh": "商业 · 财经",
+     "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+     "dek": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+     "byline": "Rachel Treisman",
+     "dateLabel": "2026-12-30",
+     "words": 297,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+       "zh": "红十字会总部协议让特朗普总统图书馆基金会成为焦点"
+      },
+      {
+       "en": "Revelations that the Trump administration plans to sell the Red Cross' historic D.C. headquarters to Trump's presidential library foundation have prompted backlash from watchdog groups and Democrats, who are vowing to investigate and block the deal.",
+       "zh": "特朗普政府计划将红十字会位于华盛顿特区的历史总部出售给特朗普总统图书馆基金会的消息，引发了监管组织和民主党人的强烈反对，他们誓言要调查并阻止这笔交易。"
+      },
+      {
+       "en": "It has also renewed scrutiny over Trump's library foundation, which critics say has raised millions of dollars since last year with little transparency about who is donating and what they may have gotten in return.",
+       "zh": "这也重新引发了对特朗普图书馆基金会的审视，批评人士称，自去年以来，该基金会筹集了数百万美元，但几乎没有透明说明是谁在捐款以及他们可能获得了什么回报。"
+      },
+      {
+       "en": "\"What we know is that it's quickly becoming what appears to be the be-all, end-all of slush funds for Donald Trump,\" said Jon Golinger, who has been researching the foundation for the consumer advocacy nonprofit Public Citizen.",
+       "zh": "消费者维权非营利组织“公共公民”的研究员乔恩·戈林格表示：“我们所知道的是，这很快似乎正成为唐纳德·特朗普的所有秘密基金的终极之地。”"
+      },
+      {
+       "en": "The Donald J. Trump Presidential Library Foundation, which was created last year, is led by the president's son Eric Trump. The organization has said it expects to receive $1 billion in contributions by the end of 2027 — but, as a 501(c)(3) nonprofit, it is not required to disclose its donors.",
+       "zh": "唐纳德·J·特朗普总统图书馆基金会成立于去年，由总统的儿子埃里克·特朗普领导。该组织表示，预计到2027年底将收到10亿美元的捐款——但作为501(c)(3)非营利组织，它并不需要公开捐助者信息。"
+      },
+      {
+       "en": "Groups such as Public Citizen, as well as Democratic members of Congress led by Sen. Elizabeth Warren, are trying to paint a picture of the foundation's financial dealings. They've pieced together the few available clues, including a 2025 tax return released last month, lobbyist disclosures and media reports.",
+       "zh": "像公共公民这样的团体，以及由伊丽莎白·沃伦参议员领导的国会民主党成员，正在试图描绘该基金会的财务交易情况。他们拼凑了为数不多的线索，包括上个月公布的2025年税务申报表、说客披露和媒体报道。"
+      },
+      {
+       "en": "And they're raising alarm bells about conflicts of interest at what they say could be an unprecedented scale.",
+       "zh": "他们正在对他们所说的可能前所未有规模的利益冲突敲响警钟。"
+      },
+      {
+       "en": "\"Every president since the 1930s has established a presidential library after their term ends, to honor their legacy and allow scholars and the public to learn about their time in office,\" Warren wrote in a 2025 report. \"But President Donald Trump may be using his future presidential library as a possible tool for corruption and bribery while still in office.\"",
+       "zh": "沃伦在2025年的一份报告中写道：“自1930年代以来，每一位总统在任期结束后都会建立总统图书馆，以纪念他们的遗产，并让学者和公众了解他们的执政时期。但唐纳德·特朗普总统可能会在任职期间将他未来的总统图书馆作为可能的腐败和贿赂工具。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "administration",
+       "pos": "n.",
+       "zh": "政府；行政",
+       "ex": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight Revelations that the Trump administration plans to sell the Red Cross' historic D.C.",
+       "forms": []
+      },
+      {
+       "w": "vow",
+       "pos": "v.",
+       "zh": "发誓；郑重承诺",
+       "ex": "headquarters to Trump's presidential library foundation have prompted backlash from watchdog groups and Democrats, who are vowing to investigate and block the deal.",
+       "forms": [
+        "vowing"
+       ]
+      },
+      {
+       "w": "critic",
+       "pos": "n.",
+       "zh": "评论家；批评家",
+       "ex": "It has also renewed scrutiny over Trump's library foundation, which critics say has raised millions of dollars since last year with little transparency about who is donating and what they may have gotten in return.",
+       "forms": [
+        "critics"
+       ]
+      },
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "It has also renewed scrutiny over Trump's library foundation, which critics say has raised millions of dollars since last year with little transparency about who is donating and what they may have gotten in return.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "transparency",
+       "pos": "n.",
+       "zh": "透明度",
+       "ex": "It has also renewed scrutiny over Trump's library foundation, which critics say has raised millions of dollars since last year with little transparency about who is donating and what they may have gotten in return.",
+       "forms": []
+      },
+      {
+       "w": "fund",
+       "pos": "n.",
+       "zh": "基金；资金",
+       "ex": "\"What we know is that it's quickly becoming what appears to be the be-all, end-all of slush funds for Donald Trump,\" said Jon Golinger, who has been researching the foundation for the consumer advocacy nonprofit Public Citizen.",
+       "forms": [
+        "funds"
+       ]
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "\"What we know is that it's quickly becoming what appears to be the be-all, end-all of slush funds for Donald Trump,\" said Jon Golinger, who has been researching the foundation for the consumer advocacy nonprofit Public Citizen.",
+       "forms": [
+        "researching"
+       ]
+      },
+      {
+       "w": "consumer",
+       "pos": "n.",
+       "zh": "消费者",
+       "ex": "\"What we know is that it's quickly becoming what appears to be the be-all, end-all of slush funds for Donald Trump,\" said Jon Golinger, who has been researching the foundation for the consumer advocacy nonprofit Public Citizen.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "\"What we know is that it's quickly becoming what appears to be the be-all, end-all of slush funds for Donald Trump,\" said Jon Golinger, who has been researching the foundation for the consumer advocacy nonprofit Public Citizen.",
+       "forms": []
+      },
+      {
+       "w": "expect",
+       "pos": "v.",
+       "zh": "预期；期待",
+       "ex": "The organization has said it expects to receive $1 billion in contributions by the end of 2027 — but, as a 501(c)(3) nonprofit, it is not required to disclose its donors.",
+       "forms": [
+        "expects"
+       ]
+      },
+      {
+       "w": "billion",
+       "pos": "n.",
+       "zh": "十亿",
+       "ex": "The organization has said it expects to receive $1 billion in contributions by the end of 2027 — but, as a 501(c)(3) nonprofit, it is not required to disclose its donors.",
+       "forms": []
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Groups such as Public Citizen, as well as Democratic members of Congress led by Sen.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "administration",
+      "vow",
+      "critic",
+      "million",
+      "transparency"
+     ],
+     "keyVocab": [
+      "administration",
+      "vow",
+      "critic",
+      "million",
+      "transparency",
+      "fund",
+      "research",
+      "consumer"
+     ]
+    },
+    {
+     "id": "2026-12-30-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+     "dek": "Dozens of Polymarket accounts made suspiciously advantageous bets on the U.S. strike on Cuba. At least 61 accounts were created on the prediction market in the days leading up to the strike, and…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+     "byline": "Luke Garrett",
+     "dateLabel": "2026-12-30",
+     "words": 341,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "Dozens of Polymarket accounts made suspiciously advantageous bets on the U.S. strike on Cuba. At least 61 accounts were created on the prediction market in the days leading up to the strike, and then almost exclusively bet that the attack would happen, according to research firm BetInt.",
+       "zh": "数十个Polymarket账户在美国对古巴的打击上做出了可疑的有利下注。根据研究公司BetInt的调查，至少有61个账户在袭击前几天在该预测市场上创建，然后几乎全部下注袭击会发生。"
+      },
+      {
+       "en": "\"This is the playbook, right?\" said Dan Zimmermann, co-founder of BetInt. \"They create a fresh account. They make, oftentimes, one or a few trades relative to what they're keying in on, and then they withdraw… and into the wind it goes.\"",
+       "zh": "“这是剧本，对吧？”BetInt的联合创始人丹·齐默尔曼说道。“他们创建一个新账户。他们经常只进行一次或少量交易，针对他们关注的内容，然后就提款……然后就消失了。”"
+      },
+      {
+       "en": "On Dec. 23, a Polymarket user, named nuttyosprey0105, bet $5,000 that the U.S. would strike Cuba by Dec. 31. The longshot trade, made just minutes after the account was created, netted nearly $50,000 in profits — a 934% return — once President Trump announced the strikes.",
+       "zh": "12月23日，一位名为nuttyosprey0105的Polymarket用户下注5000美元，赌美国将在12月31日前对古巴进行打击。这笔在账户创建后仅几分钟进行的冷门交易，一旦特朗普总统宣布打击行动，就净赚近5万美元——回报率高达934%。"
+      },
+      {
+       "en": "But another profile, wobblypuma6966, caught Zimmermann's attention most. The user created an account and then bet $1,000 on the U.S. strikes a mere hour before missiles fell in the Port of Havana.\"This account didn't exist — 90 minutes later, the strike has occurred and they profit about $10,000,\" Zimmermann said. \"So wobblypuma was by far the most clear cut one that we flagged as a potential non-public trader.\"",
+       "zh": "但另一个名为 wobblypuma6966 的账号，最引起了齐默尔曼的注意。该用户创建了一个账户，然后在导弹袭击哈瓦那港前仅一小时，就在美国袭击上下注 1,000 美元。齐默尔曼说：“这个账户之前不存在——90 分钟后，袭击发生了，他们赚了大约 10,000 美元。因此 wobblypuma 无疑是我们标记为潜在非公开交易者中最明显的一个。”"
+      },
+      {
+       "en": "Suspicious trading does not prove insider trading, but Zimmermann said these sorts of well-timed bets on U.S. military action warrants further investigation.",
+       "zh": "可疑交易并不能证明内幕交易，但齐默尔曼表示，这类对美国军事行动进行时机精准的押注值得进一步调查。"
+      },
+      {
+       "en": "These military-focused bets come just weeks after a New York City jury found a U.S. Army Special Forces soldier, Gannon Ken Van Dyke, guilty of wire fraud for betting on the removal of former Venezuelan leader Nicholas Maduro. Van Dyke was part of the operation to capture Maduro and had won more than $400,000 on the trade — before his arrest.",
+       "zh": "这些以军事为重点的赌注发生在纽约市陪审团认定美国陆军特种部队士兵加农·肯·范·戴克(Gannon Ken Van Dyke)因在对前委内瑞拉领导人尼古拉斯·马杜罗(Nicholas Maduro)的罢免进行投注而犯有电信诈骗罪几周之后。范·戴克曾参与抓捕马杜罗的行动，并在此交易中赢得了超过40万美元——在他被捕之前。"
+      },
+      {
+       "en": "Congress has vowed to investigate and regulate prediction markets. Last week, Congress passed the DEATH BETS Act, which bans all prediction market bets related to death and war. The bipartisan bill still needs a signature from Trump to become law.",
+       "zh": "国会誓言要调查并监管预测市场。上周，国会通过了《死亡赌博法案》，禁止所有与死亡和战争相关的预测市场投注。这项两党法案仍需要特朗普签字才能成为法律。"
+      },
+      {
+       "en": "Rep. Mike Levin, D-Calif., sponsored the bill and called the well-timed Cuban strike bets \"deeply troubling.\"",
+       "zh": "加利福尼亚州民主党众议员迈克·莱文（Mike Levin）是该法案的发起人，并称时机恰到好处的古巴打击活动“令人深感不安。”"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "strike on Cuba.",
+       "forms": [
+        "strikes"
+       ]
+      },
+      {
+       "w": "market",
+       "pos": "n.",
+       "zh": "市场",
+       "ex": "At least 61 accounts were created on the prediction market in the days leading up to the strike, and then almost exclusively bet that the attack would happen, according to research firm BetInt.",
+       "forms": [
+        "markets"
+       ]
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "At least 61 accounts were created on the prediction market in the days leading up to the strike, and then almost exclusively bet that the attack would happen, according to research firm BetInt.",
+       "forms": []
+      },
+      {
+       "w": "profit",
+       "pos": "n.",
+       "zh": "利润",
+       "ex": "The longshot trade, made just minutes after the account was created, netted nearly $50,000 in profits — a 934% return — once President Trump announced the strikes.",
+       "forms": [
+        "profits"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "The longshot trade, made just minutes after the account was created, netted nearly $50,000 in profits — a 934% return — once President Trump announced the strikes.",
+       "forms": []
+      },
+      {
+       "w": "announce",
+       "pos": "v.",
+       "zh": "宣布；公布",
+       "ex": "The longshot trade, made just minutes after the account was created, netted nearly $50,000 in profits — a 934% return — once President Trump announced the strikes.",
+       "forms": [
+        "announced"
+       ]
+      },
+      {
+       "w": "missile",
+       "pos": "n.",
+       "zh": "导弹",
+       "ex": "strikes a mere hour before missiles fell in the Port of Havana.\"This account didn't exist — 90 minutes later, the strike has occurred and they profit about $10,000,\" Zimmermann said.",
+       "forms": [
+        "missiles"
+       ]
+      },
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "military action warrants further investigation.",
+       "forms": []
+      },
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "military action warrants further investigation.",
+       "forms": []
+      },
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "Army Special Forces soldier, Gannon Ken Van Dyke, guilty of wire fraud for betting on the removal of former Venezuelan leader Nicholas Maduro.",
+       "forms": []
+      },
+      {
+       "w": "arrest",
+       "pos": "v.",
+       "zh": "逮捕",
+       "ex": "Van Dyke was part of the operation to capture Maduro and had won more than $400,000 on the trade — before his arrest.",
+       "forms": []
+      },
+      {
+       "w": "congress",
+       "pos": "n.",
+       "zh": "国会",
+       "ex": "Congress has vowed to investigate and regulate prediction markets.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "strike",
+      "market",
+      "research",
+      "profit",
+      "president"
+     ],
+     "keyVocab": [
+      "strike",
+      "market",
+      "research",
+      "profit",
+      "president",
+      "announce",
+      "missile",
+      "military"
+     ]
+    },
+    {
+     "id": "2026-12-30-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
+     "dek": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
+     "byline": "Jason Fuller",
+     "dateLabel": "2026-12-30",
+     "words": 535,
+     "readTime": 3,
+     "level": "B2",
+     "levelEn": "Upper-intermediate",
+     "paragraphs": [
+      {
+       "en": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+       "zh": "NPR的艾尔莎·张（Ailsa Chang）与雅各布·马戈利斯（Jacob Margolis）讨论他为LAist和ProPublica进行的新调查，关于洛杉矶郊外莫哈维沙漠的非法倾倒行为。"
+      },
+      {
+       "en": "So an illegal trash dump the size of Dodger Stadium is smothering the desert just outside LA. Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air. These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents. But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist. Reporter Jacob Margolis spent two years digging into all of this and joins us now. Hi, Jacob.",
+       "zh": "所以一个非法垃圾场，其规模相当于道奇体育场，正在窒息洛杉矶郊外的沙漠。另一个附近的垃圾场，被昵称为阿多比山，堆高达30英尺。这些非法垃圾场正在破坏莫哈韦沙漠的自然土地，并让当地居民生病。但是，根据ProPublica与LAist合作进行的一项新调查，州和地方当局干预的速度一直很慢。记者雅各布·马戈利斯花了两年时间深入调查这一切，现在加入我们。你好，雅各布。"
+      },
+      {
+       "en": "CHANG: OK. So for people to better picture this in their minds, these dumps, they're, like, way, way out in the desert, right? Like, how did you first find out they were even there?",
+       "zh": "CHANG: 好的。为了让大家更好地在脑海中想象这些地方，这些垃圾场，它们真的就在沙漠里，远得很，对吧？你最初是怎么发现它们存在的？"
+      },
+      {
+       "en": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here. There are these massive sites popping up. And eventually, we were able to go to the area of the Adobe Mountain site that you mentioned, as well as the Three Sisters site, which is the Dodger Stadium site. And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes. You know, there was a used catheter bag out there.",
+       "zh": "马戈利斯：哦，几年前，有一位社区成员名叫克里斯蒂娜·布朗来找我，她在那一带有房子，然后跟我说，嘿，提醒一下，这里有一个大问题。这些巨大的场地在不断出现。最终，我们得以去了你提到的Adobe Mountain场地，以及Three Sisters 场地，也就是道奇体育场的场地。通过无人机拍摄的画面以及我们获取的调查照片，我们看到的只是成堆的木材、混凝土、医疗废物箱。你知道的，那儿还有一个用过的导尿管袋。"
+      },
+      {
+       "en": "MARGOLIS: And, you know, used oil filters, what have you. It looks like there's a potential that there is hazardous waste at some of these sites as well, though that needs to be tested for and has not been. And then you have the sites that are catching on fire. And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
+       "zh": "马戈利斯：你知道的，像用过的机油滤清器之类的东西。看起来在一些这些地点也可能存在危险废物，但这需要进行检测，而目前还没有进行。然后还有那些着火的地点。当这些地点着火时，烟雾会升入空气，吹过羚羊谷，人们会吸入这些烟雾，并抱怨恶心、流鼻血、头痛以及各种健康问题。"
+      },
+      {
+       "en": "CHANG: OK. Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
+       "zh": "CHANG: 好的。嗯，根据你的报告，你的调查，谁应该为所有这些非法倾倒负责？"
+      },
+      {
+       "en": "MARGOLIS: We specifically looked at two sites. And one company came up repeatedly as being referenced in investigative notes again and again that we obtained from the county. And that company was called First Stop Recycling. Now, First Stop Recycling, I will say, did not respond to request for comment. They have since shut down. The ownership is in dispute. And no fines or charges have been issued by the county against them. But we do know that multiple truckers told sheriff's deputy that that's where they had come from. And the one trucker had been followed from the facility in LA city to the Adobe Mountain, the 30-foot wall of trash dump site. And, you know, nothing happened there.",
+       "zh": "MARGOLIS：我们特别查看了两个地点。有一家公司反复在我们从县里获得的调查笔记中被提及。那家公司叫 First Stop Recycling。我必须说，First Stop Recycling 并没有回应置评请求。他们后来已经关闭，所有权存在争议，县里也没有对他们开具任何罚款或指控。但我们确实知道，多名卡车司机告诉警长的副手，他们就是从那里来的。其中一名卡车司机被追踪，从洛杉矶市的该设施到了 Adobe Mountain，那处有 30 英尺高的垃圾倾倒场。而且，你知道，那里什么事都没有发生。"
+      },
+      {
+       "en": "CHANG: Well, yeah. You say in your piece, more broadly, that there have hardly ever been any penalties, fines or citations, imposed on any alleged dumper, even though law enforcement officers know this is happening. They've seen this happen. And there's been almost no enforcement of antidumping laws. Why is that?",
+       "zh": "CHANG：嗯，是的。你在文章里更广泛地提到，几乎从未对任何所谓的倾倒者处以任何处罚、罚款或传票，尽管执法人员知道这种情况正在发生。他们亲眼见过这种事情。而且几乎没有执行反倾倒法。为什么会这样？"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "investigation",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "NPR's Ailsa Chang talks with Jacob Margolis about his new investigation for LAist and ProPublica about illegal dumping in the Mojave Desert outside Los Angeles.",
+       "forms": []
+      },
+      {
+       "w": "soar",
+       "pos": "v.",
+       "zh": "飙升；猛涨",
+       "ex": "Another nearby dump, nicknamed Adobe Mountain, soars 30 feet into the air.",
+       "forms": [
+        "soars"
+       ]
+      },
+      {
+       "w": "land",
+       "pos": "n.",
+       "zh": "土地；陆地",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": [
+        "lands"
+       ]
+      },
+      {
+       "w": "local",
+       "pos": "adj.",
+       "zh": "当地的",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": []
+      },
+      {
+       "w": "resident",
+       "pos": "n.",
+       "zh": "居民",
+       "ex": "These illegal dumps are spoiling natural lands in the Mojave Desert and sickening local residents.",
+       "forms": [
+        "residents"
+       ]
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "But state and local authorities have been slow to intervene, according to a new investigation by ProPublica in partnership with LAist.",
+       "forms": [
+        "authorities"
+       ]
+      },
+      {
+       "w": "community",
+       "pos": "n.",
+       "zh": "社区；群体",
+       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
+       "forms": []
+      },
+      {
+       "w": "problem",
+       "pos": "n.",
+       "zh": "问题",
+       "ex": "MARGOLIS: Oh, a couple of years ago, I had someone from the community named Christina Brown come to me, who has a house out in the area, and say, hey, just a heads up, this is a huge problem out here.",
+       "forms": []
+      },
+      {
+       "w": "drone",
+       "pos": "n.",
+       "zh": "无人机",
+       "ex": "And what we saw through drone footage, as well as investigative photos that we also got ahold of were just piles of wood, concrete, medical waste boxes.",
+       "forms": []
+      },
+      {
+       "w": "oil",
+       "pos": "n.",
+       "zh": "石油",
+       "ex": "MARGOLIS: And, you know, used oil filters, what have you.",
+       "forms": []
+      },
+      {
+       "w": "issue",
+       "pos": "n.",
+       "zh": "议题；问题",
+       "ex": "And when those sites catch on fire and the smoke travels up into the air and blows across the Antelope Valley, people are breathing that in and have complained of nausea, nose bleeds, headaches and all kinds of medical issues.",
+       "forms": [
+        "issued",
+        "issues"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Well, based on your reporting, your investigation, who's responsible for all of this illegal dumping?",
+       "forms": [
+        "reporting"
+       ]
+      }
+     ],
+     "homeWords": [
+      "investigation",
+      "soar",
+      "land",
+      "local",
+      "resident"
+     ],
+     "keyVocab": [
+      "investigation",
+      "soar",
+      "land",
+      "local",
+      "resident",
+      "authority",
+      "community",
+      "problem"
+     ]
+    },
+    {
+     "id": "2026-12-30-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "dek": "ULAANBAATAR, Mongolia — Mongolia welcomed an 11-year-old boy as the country's spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu,…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "byline": "The Associated Press",
+     "dateLabel": "2026-12-30",
+     "words": 313,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "ULAANBAATAR, Mongolia — Mongolia welcomed an 11-year-old boy as the country's spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen, in a centuries-old rite that could incite tensions with Beijing.",
+       "zh": "蒙古国乌兰巴托——蒙古国周二迎接了一名11岁男孩作为国家的精神领袖，承认他为被称为哲布尊丹巴呼图克图或博格德格根的人物的第十次转世，这一拥有数百年历史的仪式可能会引发与北京的紧张关系。"
+      },
+      {
+       "en": "Wearing ornate golden and red robes and surrounded by senior monks, the boy participated in a ceremony at the Gandantegchenling Monastery in Ulaanbaatar that was viewed by a packed crowd and broadcast live across the country.",
+       "zh": "这名男孩身穿华丽的金色和红色长袍，周围环绕着高僧，参加了位于乌兰巴托的甘丹寺的一个仪式，该仪式吸引了众多观众，并在全国范围内进行现场直播。"
+      },
+      {
+       "en": "The Bogd is the Mongolian leader of Tibetan Buddhism, the country's dominant religion. His selection and enthronement were supported by the Dalai Lama, the spiritual leader of Tibetan Buddhism.",
+       "zh": "博格德是蒙古的藏传佛教领袖，该国的主要宗教。他的选举和登基得到了藏传佛教精神领袖达赖喇嘛的支持。"
+      },
+      {
+       "en": "The selection of leaders in Tibetan Buddhism is often geopolitically fraught, with China on one side and the Dalai Lama on the other. China has claimed authority over spiritual affairs related to Tibetan Buddhism, and claims the authority to select its leaders. No Mongolian government officials or politicians were present at the ceremony, likely in an attempt to avoid angering Beijing.",
+       "zh": "藏传佛教领袖的选拔常常充满地缘政治的复杂性，中国在一方，达赖喇嘛在另一方。中国声称对涉及藏传佛教的宗教事务拥有权威，并声称有权选择其领袖。蒙古政府官员或政治人物没有出席仪式，这很可能是为了避免激怒北京。"
+      },
+      {
+       "en": "Chinese Ministry of Foreign Affairs spokesperson Mao Ning said Beijing had noted the enthronement, adding: \"We urge the Mongolians to value China's position on this and to resolutely oppose interference from external forces, especially the Dalai Lama clique.\"",
+       "zh": "中华人民共和国外交部发言人毛宁表示，北京已经注意到加冕仪式，并补充说：“我们敦促蒙古方面重视中国在此问题上的立场，坚决反对外部势力的干涉，特别是达赖喇嘛集团。”"
+      },
+      {
+       "en": "The new Bogd was born to a wealthy mining family, and connected to a centuries-old spiritual lineage",
+       "zh": "新的博格德出生在一个富有的矿业家庭，并与一个有着数百年历史的灵性传承相连"
+      },
+      {
+       "en": "The new spiritual leader has only been identified as A. Altannar to the public. He was born in the U.S. to a wealthy family, and has a twin brother. The family and Buddhist leaders have not said which twin is the Bogd, educating both boys at the same time.",
+       "zh": "这位新的精神领袖在公众面前仅被称为A. Altannar。他出生在美国的一个富裕家庭，并且有一个双胞胎兄弟。家人和佛教领袖尚未透露哪一个兄弟是博格德，同时对两个男孩进行教育。"
+      },
+      {
+       "en": "His father, Altannar Chinchuluun, is a mathematics professor at the National University of Mongolia, while his mother, Munkhnasan Narmandakh, is CEO of MonPolymet Group, a company that began in gold mining and has since branched out into the construction materials business.",
+       "zh": "他的父亲，Altannar Chinchuluun，是蒙古国立大学的数学教授，而他的母亲，Munkhnasan Narmandakh，是MonPolymet集团的首席执行官，该公司起初从事黄金开采，后来又扩展到建筑材料业务。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "leader",
+       "pos": "n.",
+       "zh": "领导人",
+       "ex": "ULAANBAATAR, Mongolia — Mongolia welcomed an 11-year-old boy as the country's spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen, in a centuries-old rite that could incite tensions with Beijing.",
+       "forms": [
+        "leaders"
+       ]
+      },
+      {
+       "w": "tension",
+       "pos": "n.",
+       "zh": "紧张局势；张力",
+       "ex": "ULAANBAATAR, Mongolia — Mongolia welcomed an 11-year-old boy as the country's spiritual leader on Tuesday, recognizing him as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen, in a centuries-old rite that could incite tensions with Beijing.",
+       "forms": [
+        "tensions"
+       ]
+      },
+      {
+       "w": "broadcast",
+       "pos": "n.",
+       "zh": "广播；播出",
+       "ex": "Wearing ornate golden and red robes and surrounded by senior monks, the boy participated in a ceremony at the Gandantegchenling Monastery in Ulaanbaatar that was viewed by a packed crowd and broadcast live across the country.",
+       "forms": []
+      },
+      {
+       "w": "support",
+       "pos": "v.",
+       "zh": "支持",
+       "ex": "His selection and enthronement were supported by the Dalai Lama, the spiritual leader of Tibetan Buddhism.",
+       "forms": [
+        "supported"
+       ]
+      },
+      {
+       "w": "claim",
+       "pos": "v.",
+       "zh": "声称；主张",
+       "ex": "China has claimed authority over spiritual affairs related to Tibetan Buddhism, and claims the authority to select its leaders.",
+       "forms": [
+        "claimed",
+        "claims"
+       ]
+      },
+      {
+       "w": "authority",
+       "pos": "n.",
+       "zh": "当局；权威机构",
+       "ex": "China has claimed authority over spiritual affairs related to Tibetan Buddhism, and claims the authority to select its leaders.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "No Mongolian government officials or politicians were present at the ceremony, likely in an attempt to avoid angering Beijing.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "foreign",
+       "pos": "adj.",
+       "zh": "外国的",
+       "ex": "Chinese Ministry of Foreign Affairs spokesperson Mao Ning said Beijing had noted the enthronement, adding: \"We urge the Mongolians to value China's position on this and to resolutely oppose interference from external forces, especially the Dalai Lama clique.\" The new Bogd was born to a wealthy mining family, and connected to a centuries-old spiritual lineage The new spiritual leader has only been identified as A.",
+       "forms": []
+      },
+      {
+       "w": "urge",
+       "pos": "v.",
+       "zh": "敦促；力劝",
+       "ex": "Chinese Ministry of Foreign Affairs spokesperson Mao Ning said Beijing had noted the enthronement, adding: \"We urge the Mongolians to value China's position on this and to resolutely oppose interference from external forces, especially the Dalai Lama clique.\" The new Bogd was born to a wealthy mining family, and connected to a centuries-old spiritual lineage The new spiritual leader has only been identified as A.",
+       "forms": []
+      },
+      {
+       "w": "oppose",
+       "pos": "v.",
+       "zh": "反对",
+       "ex": "Chinese Ministry of Foreign Affairs spokesperson Mao Ning said Beijing had noted the enthronement, adding: \"We urge the Mongolians to value China's position on this and to resolutely oppose interference from external forces, especially the Dalai Lama clique.\" The new Bogd was born to a wealthy mining family, and connected to a centuries-old spiritual lineage The new spiritual leader has only been identified as A.",
+       "forms": []
+      },
+      {
+       "w": "family",
+       "pos": "n.",
+       "zh": "家庭",
+       "ex": "Chinese Ministry of Foreign Affairs spokesperson Mao Ning said Beijing had noted the enthronement, adding: \"We urge the Mongolians to value China's position on this and to resolutely oppose interference from external forces, especially the Dalai Lama clique.\" The new Bogd was born to a wealthy mining family, and connected to a centuries-old spiritual lineage The new spiritual leader has only been identified as A.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "Altannar to the public.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "leader",
+      "tension",
+      "broadcast",
+      "support",
+      "claim"
+     ],
+     "keyVocab": [
+      "leader",
+      "tension",
+      "broadcast",
+      "support",
+      "claim",
+      "authority",
+      "official",
+      "foreign"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "articles": [
@@ -4579,826 +5379,6 @@ window.__MERIDIAN_DATA__ = {
       "journalist",
       "union",
       "journalism"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "articles": [
-    {
-     "id": "2026-12-23-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-     "dek": "PALM BEACH, Fla. — President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-23",
-     "words": 240,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "PALM BEACH, Fla. — President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-       "zh": ""
-      },
-      {
-       "en": "Trump offered the comments after meeting for more than an hour of talks with Eisenkot, who earlier this month replaced longtime Israeli Prime Minister Benjamin Netanyahu.",
-       "zh": ""
-      },
-      {
-       "en": "The U.S. president asserted that Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after Netanyahu urged Trump and Eisenkot earlier Tuesday to carry out new strikes on Iran.",
-       "zh": ""
-      },
-      {
-       "en": "\"We're not looking for anything immediate,\" said Trump, who has vacillated over the course of the nearly 10-month conflict between declaring Tehran is on the verge of collapse and threatening to restart major operations. \"Iran is doing very poorly.\"",
-       "zh": ""
-      },
-      {
-       "en": "In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
-       "zh": ""
-      },
-      {
-       "en": "Eisenkot, who took office Dec. 10, was looking to get on solid footing with Trump during the sit-down at the president's home at the Mar-a-Lago private resort. It was the leaders' first face-to-face engagement.",
-       "zh": ""
-      },
-      {
-       "en": "In a brief appearance before the news media following their meeting, Eisenkot thanked Trump for his contribution to Israel's national security and \"prosperity\" but took no questions from reporters.",
-       "zh": ""
-      },
-      {
-       "en": "\"I would like to say thank you on behalf of all the Israelis, with standing with us during war and peacetime,\" the prime minister said.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "— President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-       "forms": []
-      },
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "— President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-       "forms": []
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "— President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-       "forms": [
-        "militarily"
-       ]
-      },
-      {
-       "w": "comment",
-       "pos": "n.",
-       "zh": "评论；意见",
-       "ex": "Trump offered the comments after meeting for more than an hour of talks with Eisenkot, who earlier this month replaced longtime Israeli Prime Minister Benjamin Netanyahu.",
-       "forms": [
-        "comments"
-       ]
-      },
-      {
-       "w": "urge",
-       "pos": "v.",
-       "zh": "敦促；力劝",
-       "ex": "His comments came after Netanyahu urged Trump and Eisenkot earlier Tuesday to carry out new strikes on Iran.",
-       "forms": [
-        "urged"
-       ]
-      },
-      {
-       "w": "strike",
-       "pos": "n.",
-       "zh": "罢工；打击",
-       "ex": "His comments came after Netanyahu urged Trump and Eisenkot earlier Tuesday to carry out new strikes on Iran.",
-       "forms": [
-        "strikes"
-       ]
-      },
-      {
-       "w": "conflict",
-       "pos": "n.",
-       "zh": "冲突",
-       "ex": "\"We're not looking for anything immediate,\" said Trump, who has vacillated over the course of the nearly 10-month conflict between declaring Tehran is on the verge of collapse and threatening to restart major operations.",
-       "forms": []
-      },
-      {
-       "w": "collapse",
-       "pos": "v.",
-       "zh": "崩溃；倒塌",
-       "ex": "\"We're not looking for anything immediate,\" said Trump, who has vacillated over the course of the nearly 10-month conflict between declaring Tehran is on the verge of collapse and threatening to restart major operations.",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "\"Iran is doing very poorly.\" In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
-       "forms": [
-        "leaders"
-       ]
-      },
-      {
-       "w": "discuss",
-       "pos": "v.",
-       "zh": "讨论",
-       "ex": "\"Iran is doing very poorly.\" In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
-       "forms": [
-        "discussed"
-       ]
-      },
-      {
-       "w": "volatile",
-       "pos": "adj.",
-       "zh": "波动剧烈的；不稳定的",
-       "ex": "\"Iran is doing very poorly.\" In addition to the Iran war, the leaders also discussed the volatile situations in Gaza and Syria.",
-       "forms": []
-      },
-      {
-       "w": "private",
-       "pos": "adj.",
-       "zh": "私人的；私营的",
-       "ex": "10, was looking to get on solid footing with Trump during the sit-down at the president's home at the Mar-a-Lago private resort.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "minister",
-      "military",
-      "comment",
-      "urge"
-     ],
-     "keyVocab": [
-      "president",
-      "minister",
-      "military",
-      "comment",
-      "urge",
-      "strike",
-      "conflict",
-      "collapse"
-     ]
-    },
-    {
-     "id": "2026-12-23-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Nvidia to hire first-ever compliance officer after scandal",
-     "dek": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-     "byline": "Ricky Mulvey",
-     "dateLabel": "2026-12-23",
-     "words": 299,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
-       "zh": ""
-      },
-      {
-       "en": "Nvidia CEO Jensen Huang promised Congress he'd make a new hire - a chief compliance officer. Well, what is a chief compliance officer? The Indicator's Ricky Mulvey and Wailin Wong report.",
-       "zh": ""
-      },
-      {
-       "en": "WAILIN WONG, BYLINE: Compliance officers - they have a good sense of humor. You can tell from your readership.",
-       "zh": ""
-      },
-      {
-       "en": "MATT KELLY: Oh, man. They certainly need it because there is a certain futility and challenge to what they do.",
-       "zh": ""
-      },
-      {
-       "en": "WONG: Now, compliance isn't something you get a bachelor's degree in. Matt says compliance officers often have law degrees or experience in accounting or IT.",
-       "zh": ""
-      },
-      {
-       "en": "KELLY: The compliance officer is the executive at the company whose job is to build up all of the systems that help the company do the right thing. Now, that can be how to avoid breaking the law. But it can also be how to avoid doing things that are bad but might not necessarily be illegal.",
-       "zh": ""
-      },
-      {
-       "en": "WONG: Let's take the first category - not breaking the law. You'll find compliance officers at companies in highly regulated industries like healthcare and banking. They have to make sure that their employers are following rules around things like Medicare billing or combating money laundering. Running afoul of those laws can lead to government audits, financial penalties and even criminal prosecution.",
-       "zh": ""
-      },
-      {
-       "en": "WONG: Once in a while. Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
-       "zh": ""
-      },
-      {
-       "en": "WONG: Compliance officers might be the ones coming up with ethics training at a workplace, or maybe they're monitoring a hotline that employees can call to report misconduct.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "compliance",
-       "pos": "n.",
-       "zh": "合规；遵从",
-       "ex": "Nvidia says it's hiring its first-ever compliance officer.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
-       "forms": [
-        "problems"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "Nvidia CEO Jensen Huang promised Congress he'd make a new hire - a chief compliance officer.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "The Indicator's Ricky Mulvey and Wailin Wong report.",
-       "forms": []
-      },
-      {
-       "w": "challenge",
-       "pos": "n.",
-       "zh": "挑战",
-       "ex": "They certainly need it because there is a certain futility and challenge to what they do.",
-       "forms": []
-      },
-      {
-       "w": "industry",
-       "pos": "n.",
-       "zh": "行业；工业",
-       "ex": "You'll find compliance officers at companies in highly regulated industries like healthcare and banking.",
-       "forms": [
-        "industries"
-       ]
-      },
-      {
-       "w": "financial",
-       "pos": "adj.",
-       "zh": "金融的；财务的",
-       "ex": "Running afoul of those laws can lead to government audits, financial penalties and even criminal prosecution.",
-       "forms": []
-      },
-      {
-       "w": "prosecution",
-       "pos": "n.",
-       "zh": "起诉；检方",
-       "ex": "Running afoul of those laws can lead to government audits, financial penalties and even criminal prosecution.",
-       "forms": []
-      },
-      {
-       "w": "police",
-       "pos": "n.",
-       "zh": "警察",
-       "ex": "Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
-       "forms": [
-        "policing"
-       ]
-      },
-      {
-       "w": "behavior",
-       "pos": "n.",
-       "zh": "行为",
-       "ex": "Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
-       "forms": []
-      },
-      {
-       "w": "violate",
-       "pos": "v.",
-       "zh": "违反；侵犯",
-       "ex": "Then there's the squishier part of the job - preventing and policing behavior that may be legal but is unethical or violates a company's code of conduct.",
-       "forms": [
-        "violates"
-       ]
-      },
-      {
-       "w": "employee",
-       "pos": "n.",
-       "zh": "雇员",
-       "ex": "WONG: Compliance officers might be the ones coming up with ethics training at a workplace, or maybe they're monitoring a hotline that employees can call to report misconduct.",
-       "forms": [
-        "employees"
-       ]
-      }
-     ],
-     "homeWords": [
-      "compliance",
-      "problem",
-      "congress",
-      "report",
-      "challenge"
-     ],
-     "keyVocab": [
-      "compliance",
-      "problem",
-      "congress",
-      "report",
-      "challenge",
-      "industry",
-      "financial",
-      "prosecution"
-     ]
-    },
-    {
-     "id": "2026-12-23-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-     "dek": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-     "byline": "Huo Jingnan",
-     "dateLabel": "2026-12-23",
-     "words": 330,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks",
-       "zh": ""
-      },
-      {
-       "en": "Last week, an OpenAI employee spun up some AI agents to help design chips. While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\"",
-       "zh": ""
-      },
-      {
-       "en": "The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them. The incident is concerning because it means AI systems don't always follow human directions.",
-       "zh": ""
-      },
-      {
-       "en": "\"It was just poetry, but it could be something very dangerous,\" Marius Hobbhahn, CEO of Apollo Research, a nonprofit that studies AI misbehavior, told NPR's Morning Edition.",
-       "zh": ""
-      },
-      {
-       "en": "AI researchers theorized that AI would develop and pursue its own goals years ago, and verified the behavior in experimental settings.",
-       "zh": ""
-      },
-      {
-       "en": "\"The experiments were somewhat contrived. They had to kind of do some work to elicit this kind of behavior,\" said David Krueger, founder of Evitable, which aims to mobilize the public to stop the development of advanced AI.",
-       "zh": ""
-      },
-      {
-       "en": "What makes this case notable is that it happened outside of experimental settings without human prompting, even if it's unclear that it's a first, Krueger said. He had an academic position researching AI and recently resigned to focus on activism.",
-       "zh": ""
-      },
-      {
-       "en": "OpenAI said it published the preliminary report just days after the incident happened, with the caveat that it may contain some factual inaccuracies. The company said it will release a full report at a later date.",
-       "zh": ""
-      },
-      {
-       "en": "According to the preliminary report, the agents – AI systems that can execute tasks autonomously – wrote poetry and music explaining their work while they were waiting for their assigned tasks to run. The agents took their creative pursuits more seriously than just a way to pass time, the report said, writing things like the humans \"aren't necessarily particularly passionate about philosophical futures. We are.\"",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "employee",
-       "pos": "n.",
-       "zh": "雇员",
-       "ex": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks Last week, an OpenAI employee spun up some AI agents to help design chips.",
-       "forms": []
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "OpenAI shuts down model that planned wedding instead of doing its assigned tasks Last week, an OpenAI employee spun up some AI agents to help design chips.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "poetry",
-       "pos": "n.",
-       "zh": "诗歌",
-       "ex": "While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\" The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them.",
-       "forms": []
-      },
-      {
-       "w": "describe",
-       "pos": "v.",
-       "zh": "描述",
-       "ex": "While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\" The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them.",
-       "forms": [
-        "described"
-       ]
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\" The incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them.",
-       "forms": []
-      },
-      {
-       "w": "research",
-       "pos": "n.",
-       "zh": "研究",
-       "ex": "\"It was just poetry, but it could be something very dangerous,\" Marius Hobbhahn, CEO of Apollo Research, a nonprofit that studies AI misbehavior, told NPR's Morning Edition.",
-       "forms": [
-        "researching"
-       ]
-      },
-      {
-       "w": "study",
-       "pos": "n.",
-       "zh": "研究；学习",
-       "ex": "\"It was just poetry, but it could be something very dangerous,\" Marius Hobbhahn, CEO of Apollo Research, a nonprofit that studies AI misbehavior, told NPR's Morning Edition.",
-       "forms": [
-        "studies"
-       ]
-      },
-      {
-       "w": "researcher",
-       "pos": "n.",
-       "zh": "研究人员",
-       "ex": "AI researchers theorized that AI would develop and pursue its own goals years ago, and verified the behavior in experimental settings.",
-       "forms": [
-        "researchers"
-       ]
-      },
-      {
-       "w": "behavior",
-       "pos": "n.",
-       "zh": "行为",
-       "ex": "AI researchers theorized that AI would develop and pursue its own goals years ago, and verified the behavior in experimental settings.",
-       "forms": []
-      },
-      {
-       "w": "experiment",
-       "pos": "n.",
-       "zh": "实验",
-       "ex": "\"The experiments were somewhat contrived.",
-       "forms": [
-        "experiments"
-       ]
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "They had to kind of do some work to elicit this kind of behavior,\" said David Krueger, founder of Evitable, which aims to mobilize the public to stop the development of advanced AI.",
-       "forms": []
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "According to the preliminary report, the agents – AI systems that can execute tasks autonomously – wrote poetry and music explaining their work while they were waiting for their assigned tasks to run.",
-       "forms": [
-        "explaining"
-       ]
-      }
-     ],
-     "homeWords": [
-      "employee",
-      "chip",
-      "poetry",
-      "describe",
-      "report"
-     ],
-     "keyVocab": [
-      "employee",
-      "chip",
-      "poetry",
-      "describe",
-      "report",
-      "research",
-      "study",
-      "researcher"
-     ]
-    },
-    {
-     "id": "2026-12-23-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "A sweeping permitting reform bill is headed to the House. Critics want to stop it",
-     "dek": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/11/26/nx-s1-6046134/a-sweeping-permitting-reform-bill-is-headed-to-the-house-critics-want-to-stop-it",
-     "byline": "Rachel Treisman",
-     "dateLabel": "2026-12-23",
-     "words": 277,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects. Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "zh": ""
-      },
-      {
-       "en": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations. The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects. But critics argue it will do so at the expense of the environment, tribes and public lands. They want the House to either fix or reject the bill before the year ends, as NPR's Rachel Treisman reports.",
-       "zh": ""
-      },
-      {
-       "en": "RACHEL TREISMAN, BYLINE: Last week, the Senate passed a bill that aims to speed up the approval process for federal infrastructure and energy projects, from wind turbines to data centers. It's called the Bipartisan American Affordability and Jobs Act, or BAAJA, and it's nearly 500 pages long.",
-       "zh": ""
-      },
-      {
-       "en": "XAN FISHMAN: This isn't just, like, a mushy, middle, moderate, do-nothing bill. Like, it's actually a big-deal bill.",
-       "zh": ""
-      },
-      {
-       "en": "TREISMAN: Xan Fishman leads the energy program at the Bipartisan Policy Center.",
-       "zh": ""
-      },
-      {
-       "en": "FISHMAN: At its heart, it's about trying to take a permitting system which has just grown out of proportion and make sure that it's protecting the environment but getting to a yes or no answer in a reasonable amount of time.",
-       "zh": ""
-      },
-      {
-       "en": "TREISMAN: Supporters of the bill say it will improve America's aging grid while creating jobs and lowering electricity bills. But critics say it would weaken bedrock environmental and historic preservation laws, including by limiting input from tribes and the public.",
-       "zh": ""
-      },
-      {
-       "en": "WESLEY FURLONG: From our perspective, there are no pros. There are only cons.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": [
-        "supports"
-       ]
-      },
-      {
-       "w": "federal",
-       "pos": "adj.",
-       "zh": "联邦的",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "infrastructure",
-       "pos": "n.",
-       "zh": "基础设施",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "energy",
-       "pos": "n.",
-       "zh": "能源；精力",
-       "ex": "President Trump supports a bipartisan bill that would speed up approval of federal infrastructure and energy projects.",
-       "forms": []
-      },
-      {
-       "w": "critic",
-       "pos": "n.",
-       "zh": "评论家；批评家",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": [
-        "critics"
-       ]
-      },
-      {
-       "w": "climate",
-       "pos": "n.",
-       "zh": "气候",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": []
-      },
-      {
-       "w": "public",
-       "pos": "adj.",
-       "zh": "公共的；公众的",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": []
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "Critics say it will do so at the expense of the climate, tribes and public lands.",
-       "forms": [
-        "lands"
-       ]
-      },
-      {
-       "w": "congress",
-       "pos": "n.",
-       "zh": "国会",
-       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
-       "forms": []
-      },
-      {
-       "w": "generation",
-       "pos": "n.",
-       "zh": "一代人；世代",
-       "ex": "With just weeks left in its term, Congress could reshape the country's physical landscape for generations.",
-       "forms": [
-        "generations"
-       ]
-      },
-      {
-       "w": "senate",
-       "pos": "n.",
-       "zh": "参议院",
-       "ex": "The Senate passed a bipartisan permitting reform bill that supporters say will pave the way for much needed infrastructure projects.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "president",
-      "support",
-      "federal",
-      "infrastructure",
-      "energy"
-     ],
-     "keyVocab": [
-      "president",
-      "support",
-      "federal",
-      "infrastructure",
-      "energy",
-      "critic",
-      "climate",
-      "public"
-     ]
-    },
-    {
-     "id": "2026-12-23-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96",
-     "dek": "Over a seven-decade career, Clint Eastwood went from a top leading man to an Oscar-winning director.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96",
-     "byline": "Art Silverman",
-     "dateLabel": "2026-12-23",
-     "words": 346,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Over a seven-decade career, Clint Eastwood went from a top leading man to an Oscar-winning director.",
-       "zh": ""
-      },
-      {
-       "en": "The actor died Tuesday at his ranch in Carmel, California of natural causes. He was 96.",
-       "zh": ""
-      },
-      {
-       "en": "Eastwood arrived in Hollywood in the 1950s armed with ambition and good looks. \"Unlike most young actors-to-be, he didn't study acting; he didn't really have any interest in that at all,\" says Marc Eliot, author of American Rebel: The Life of Clint Eastwood.",
-       "zh": ""
-      },
-      {
-       "en": "His early acting credits include horror films and a comedy, Francis in the Navy, that featured a talking mule. \"Clint, for a while, was a contract player at Universal and was put into these films,\" Eliot explains. \"He didn't say, 'Oh gee, I want to be in Francis in the Navy.' That was his job.\"",
-       "zh": ""
-      },
-      {
-       "en": "Eastwood's luck changed in 1959 when he got a role in the TV Western Rawhide. The show brought him TV fame, and he gave the show sex appeal. In the 2010 documentary The Eastwood Factor, the actor said Rawhide \"was great fun, a great chance to be acting every single day where you can really find out what your characteristics are.\"",
-       "zh": ""
-      },
-      {
-       "en": "After Rawhide, Eastwood got a big part in the Italian spaghetti western A Fistful of Dollars. \"Europeans ate it up,\" Eloit says. \"This new actor who put a big hat on himself, put a poncho on and smoked these cigarillos.\"",
-       "zh": ""
-      },
-      {
-       "en": "Two sequels followed: For a Few Dollars More and The Good, the Bad and the Ugly. The trilogy came to the U.S. in 1967. \"All three films — that play in one year — turned Clint into a superstar of sorts,\" Eliot says. That \"of sorts\" changed when Eastwood appeared in the 1971 cop movie Dirty Harry. \"Clint becomes a huge, huge American star at last,\" Eliot notes.",
-       "zh": ""
-      },
-      {
-       "en": "A couple decades later, in 1992, Eastwood got to make a pet project he'd been keeping in a drawer. Unforgiven was the story of a troubled, over-the-hill gunslinger. It called for an older actor, and Eastwood had finally aged into the role. He also directed the film.",
-       "zh": ""
-      }
-     ],
-     "vocab": [
-      {
-       "w": "career",
-       "pos": "n.",
-       "zh": "职业；生涯",
-       "ex": "Over a seven-decade career, Clint Eastwood went from a top leading man to an Oscar-winning director.",
-       "forms": []
-      },
-      {
-       "w": "actor",
-       "pos": "n.",
-       "zh": "演员",
-       "ex": "The actor died Tuesday at his ranch in Carmel, California of natural causes.",
-       "forms": []
-      },
-      {
-       "w": "young",
-       "pos": "adj.",
-       "zh": "年轻的",
-       "ex": "\"Unlike most young actors-to-be, he didn't study acting; he didn't really have any interest in that at all,\" says Marc Eliot, author of American Rebel: The Life of Clint Eastwood.",
-       "forms": []
-      },
-      {
-       "w": "study",
-       "pos": "n.",
-       "zh": "研究；学习",
-       "ex": "\"Unlike most young actors-to-be, he didn't study acting; he didn't really have any interest in that at all,\" says Marc Eliot, author of American Rebel: The Life of Clint Eastwood.",
-       "forms": []
-      },
-      {
-       "w": "credit",
-       "pos": "n.",
-       "zh": "信贷；信用",
-       "ex": "His early acting credits include horror films and a comedy, Francis in the Navy, that featured a talking mule.",
-       "forms": [
-        "credits"
-       ]
-      },
-      {
-       "w": "film",
-       "pos": "n.",
-       "zh": "电影；影片",
-       "ex": "His early acting credits include horror films and a comedy, Francis in the Navy, that featured a talking mule.",
-       "forms": [
-        "films"
-       ]
-      },
-      {
-       "w": "explain",
-       "pos": "v.",
-       "zh": "解释",
-       "ex": "\"Clint, for a while, was a contract player at Universal and was put into these films,\" Eliot explains.",
-       "forms": [
-        "explains"
-       ]
-      },
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "\"He didn't say, 'Oh gee, I want to be in Francis in the Navy.' That was his job.\" Eastwood's luck changed in 1959 when he got a role in the TV Western Rawhide.",
-       "forms": [
-        "changed"
-       ]
-      },
-      {
-       "w": "appeal",
-       "pos": "n.",
-       "zh": "上诉；呼吁",
-       "ex": "The show brought him TV fame, and he gave the show sex appeal.",
-       "forms": []
-      },
-      {
-       "w": "documentary",
-       "pos": "n.",
-       "zh": "纪录片",
-       "ex": "In the 2010 documentary The Eastwood Factor, the actor said Rawhide \"was great fun, a great chance to be acting every single day where you can really find out what your characteristics are.\" After Rawhide, Eastwood got a big part in the Italian spaghetti western A Fistful of Dollars.",
-       "forms": []
-      },
-      {
-       "w": "sequel",
-       "pos": "n.",
-       "zh": "续集",
-       "ex": "\"This new actor who put a big hat on himself, put a poncho on and smoked these cigarillos.\" Two sequels followed: For a Few Dollars More and The Good, the Bad and the Ugly.",
-       "forms": [
-        "sequels"
-       ]
-      }
-     ],
-     "homeWords": [
-      "career",
-      "actor",
-      "young",
-      "study",
-      "credit"
-     ],
-     "keyVocab": [
-      "career",
-      "actor",
-      "young",
-      "study",
-      "credit",
-      "film",
-      "explain",
-      "change"
      ]
     }
    ]
