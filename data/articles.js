@@ -1,6 +1,616 @@
 window.__MERIDIAN_DATA__ = {
- "updated": "2026-12-30T06:57:09.576575+00:00",
+ "updated": "2026-12-31T06:59:32.353162+00:00",
  "days": [
+  {
+   "date": "2026-12-31",
+   "articles": [
+    {
+     "id": "2026-12-31-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+     "dek": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "byline": "Kate Bartlett",
+     "dateLabel": "2026-12-31",
+     "words": 249,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+       "zh": "特朗普总统在拉美盟友的会议上发誓要“将共产主义赶出我们的半球”，这是在美国对古巴发动打击的第二天。"
+      },
+      {
+       "en": "Having been widely condemned for the strikes by allies and adversaries alike at an emergency U.N. Security Council meeting earlier in the day, Trump found a more receptive audience in the Shield of the Americas group.",
+       "zh": "鉴于当天早些时候在联合国安理会紧急会议上，特朗普因空袭行动遭到了盟友和对手的广泛谴责，他在美洲盾牌组织中找到了更为认同的听众。"
+      },
+      {
+       "en": "That Trump-aligned regional security alliance includes Argentina, Colombia, and El Salvador, among others, all of which have right-wing governments. Left-wing Brazil – which has criticized the Cuba attack – is not part of the group.",
+       "zh": "与特朗普结盟的区域安全联盟包括阿根廷、哥伦比亚和萨尔瓦多等国，这些国家都有右翼政府。左翼的巴西——批评过对古巴的袭击——并非该集团成员。"
+      },
+      {
+       "en": "The U.S. launched what it said were \"precision strikes\" against a drone and missile program in Havana early Monday , saying the strikes were necessary to protect the U.S.",
+       "zh": "美国周一凌晨发起了其所称的针对哈瓦那无人机和导弹项目的“精确打击”，称这些打击是为了保护美国所必需的。"
+      },
+      {
+       "en": "Cuban President Miguel Díaz-Canel has condemned the attack, calling it \"completely unjustified,\" and said the country had never acquired or developed offensive weapons to attack U.S. territory. Speaking on Cuban radio on Wednesday, he said Cuba would not \"kneel before the empire.\"",
+       "zh": "古巴总统米格尔·迪亚斯-卡内尔谴责了这一袭击，称其“完全不合理”，并表示该国从未获取或开发攻击美国领土的进攻性武器。他在周三的古巴广播中表示，古巴不会“在帝国面前屈膝”。"
+      },
+      {
+       "en": "\"No attack is going to divide us. On the contrary, aggression will unite us more.\"",
+       "zh": "“没有任何攻击能分裂我们。相反，侵略会让我们更加团结。”"
+      },
+      {
+       "en": "The U.S. strikes were also condemned at the U.N. by European allies as well as China and Russia.",
+       "zh": "美国的打击行动也在联合国受到欧洲盟国以及中国和俄罗斯的谴责。"
+      },
+      {
+       "en": "But at Tuesday's event, Trump reiterated that the Cuban government had \"very powerful\" weapons that he said could have come from Iran. He also said they could have been sold to cartels in Latin American countries or been used to \"knock out our sea lanes.\"",
+       "zh": "但在周二的活动中，特朗普重申，古巴政府拥有他所说的“非常强大的”武器，他表示这些武器可能来自伊朗。他还表示，这些武器可能已被出售给拉美国家的贩毒集团，或者被用来“封锁我们的海上航道”。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S.",
+       "forms": []
+      },
+      {
+       "w": "vow",
+       "pos": "v.",
+       "zh": "发誓；郑重承诺",
+       "ex": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S.",
+       "forms": [
+        "vowed"
+       ]
+      },
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "launched strikes on Cuba.",
+       "forms": [
+        "strikes"
+       ]
+      },
+      {
+       "w": "audience",
+       "pos": "n.",
+       "zh": "观众；受众",
+       "ex": "Security Council meeting earlier in the day, Trump found a more receptive audience in the Shield of the Americas group.",
+       "forms": []
+      },
+      {
+       "w": "alliance",
+       "pos": "n.",
+       "zh": "联盟",
+       "ex": "That Trump-aligned regional security alliance includes Argentina, Colombia, and El Salvador, among others, all of which have right-wing governments.",
+       "forms": []
+      },
+      {
+       "w": "drone",
+       "pos": "n.",
+       "zh": "无人机",
+       "ex": "launched what it said were \"precision strikes\" against a drone and missile program in Havana early Monday , saying the strikes were necessary to protect the U.S.",
+       "forms": []
+      },
+      {
+       "w": "missile",
+       "pos": "n.",
+       "zh": "导弹",
+       "ex": "launched what it said were \"precision strikes\" against a drone and missile program in Havana early Monday , saying the strikes were necessary to protect the U.S.",
+       "forms": []
+      },
+      {
+       "w": "acquire",
+       "pos": "v.",
+       "zh": "收购；获得",
+       "ex": "Cuban President Miguel Díaz-Canel has condemned the attack, calling it \"completely unjustified,\" and said the country had never acquired or developed offensive weapons to attack U.S.",
+       "forms": [
+        "acquired"
+       ]
+      },
+      {
+       "w": "territory",
+       "pos": "n.",
+       "zh": "领土",
+       "ex": "territory.",
+       "forms": []
+      },
+      {
+       "w": "cartel",
+       "pos": "n.",
+       "zh": "卡特尔；垄断联盟",
+       "ex": "He also said they could have been sold to cartels in Latin American countries or been used to \"knock out our sea lanes.\"",
+       "forms": [
+        "cartels"
+       ]
+      }
+     ],
+     "homeWords": [
+      "president",
+      "vow",
+      "strike",
+      "audience",
+      "alliance"
+     ],
+     "keyVocab": [
+      "president",
+      "vow",
+      "strike",
+      "audience",
+      "alliance",
+      "drone",
+      "missile",
+      "acquire"
+     ]
+    },
+    {
+     "id": "2026-12-31-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "In 2026, filmmaking turned to the artifice of storytelling",
+     "dek": "When the once-\"canceled\" reality star and influencer Stassi Schroeder premiered her new series House of Stassi in July, she left zero illusions about her goals.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+     "byline": "Aisha Harris",
+     "dateLabel": "2026-12-31",
+     "words": 520,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "When the once-\"canceled\" reality star and influencer Stassi Schroeder premiered her new series House of Stassi in July, she left zero illusions about her goals.",
+       "zh": "当曾经被“取消”的真人秀明星和影响者斯塔西·施罗德（Stassi Schroeder）在七月首映她的新系列《斯塔西之家》（House of Stassi）时，她对自己的目标毫无幻想。"
+      },
+      {
+       "en": "\"I just wanna be Kris Jenner,\" she declares more than once in the premiere episode. The reality TV space is littered with Jenner-Kardashian wannabes, so this wasn't a novel revelation. More curious was the show's naked approach to futzing with its fourth wall; Schroeder doesn't just narrate her life's meticulously staged goings-on, she draws attention to the staging, like a puppet remarking on its own strings. \"Oh my gosh, this background! Are you joking — is that a fog machine?!\" she gushes to the off-camera production crew while settling down for her opening confessional. \"S***'s premium, over at Disney.\" (House of Stassi streams on Hulu, which is owned by Disney.)",
+       "zh": "“我只想成为克里斯·詹纳，”她在首播集中不止一次地宣称。真人秀领域充斥着想要成为詹纳-卡戴珊的人，所以这并不是什么新鲜的发现。更有趣的是，这部节目对打破第四面墙的坦率处理；施罗德不仅叙述自己精心安排的生活片段，还强调这种安排，就像一个木偶在评论自己的线一样。“哦，我的天，这个背景！你开玩笑吧——那是烟雾机吗？！”她在坐下拍开场忏悔镜头时，对镜头外的制作团队兴奋地说道。“这东西在迪士尼那边是顶级的。”（《斯塔西之家》在Hulu上播放，Hulu属于迪士尼所有。）"
+      },
+      {
+       "en": "Schroeder suggests they kick off the premiere with the test shoot — footage captured to pitch the show's concept to the network — even though, as a crew member notes, that footage \"wasn't even supposed to air\": \"People need backstory!\" she pushes back. \"Context, you know?\"",
+       "zh": "Schroeder 建议他们用测试拍摄来开启首映——拍摄的画面是为了向电视网推销节目的概念——尽管一名工作人员指出，这些画面“本来甚至不打算播出”：“人们需要背景故事！”她反驳道。“背景，你知道的？”"
+      },
+      {
+       "en": "The fourth wall is breaking down, and people are noticing. House of Stassi is \"primarily interested in exploring the construction of reality TV itself,\" Louis Staples wrote recently in The Cut. Staples and Jessica Toomer in Marie Claire both see The Girls, Khloe Kardashian's new series, as part of this trend. Not unlike House of Stassi, The Girls got weirdly self-referential; via voiceover, the Kardashian mogul annotates her bald attempts at manufacturing a friend group among her influencer besties who really don't like one another. (\"Producer Khloe wanted Natalie to open up,\" Kardashian narrates at one point in the first episode. \"Friend Khloe was suddenly very interested in minding my own business.\")",
+       "zh": "第四堵墙正在崩塌，人们也开始注意到了。《斯塔西之家》“主要关注于探索真人秀本身的构建方式，”路易斯·斯泰普尔斯最近在《The Cut》写道。斯泰普尔斯和《Marie Claire》的杰西卡·图默都认为《女孩们》，克洛伊·卡戴珊的新剧，是这一趋势的一部分。与《斯塔西之家》类似，《女孩们》出现了奇怪的自我指涉；通过旁白，这位卡戴珊大亨标注了她笨拙地尝试在她的网红好友群中制造友谊的过程，而这些好友实际上并不喜欢彼此。（“制片人克洛伊希望娜塔莉敞开心扉，”卡戴珊在第一集的某一时刻旁白道。“朋友克洛伊突然非常关心该管好自己的事。”）"
+      },
+      {
+       "en": "It's awkwardly admirable that these stars are striving for the appearance of transparency even within their ultra-plastic corner of influencer-focused reality TV. Perhaps that's because in 2026, many things felt deceptively fake, especially online: tech oligarchs and their enablers continued pushing A.I. slop onto the rest of us like a leather-jacketed hoodlum pushing heroin on an innocent tween in a 1980s P.S.A. Platforms like Instagram's Threads spit out a destabilizing combination of viral stories presented as first-person experiences about, say, cheating husbands, frustrating landlord-tenant situations, or poor wedding etiquette — stories that turned out to be fictionalized engagement-bait posts leading to product links (on Amazon, or elsewhere), or anecdotes stolen, copied, and pasted wholesale from another social media user. Existing in the world and online meant learning to approach everything with a measure of suspicion and distrust — standup routines, a famously grieving widow, Usher.",
+       "zh": "这些明星即使在以网红为中心的真人秀节目中，这样一个极度虚假的角落里，也努力营造出透明的表象，这令人尴尬地钦佩。也许这是因为在2026年，许多事情都显得虚假得令人难以置信，尤其是在网上：科技寡头及其帮凶继续向我们其他人兜售A.I.垃圾，就像20世纪80年代公益广告中穿着皮夹克的歹徒向无辜的青少年兜售海洛因一样。像Instagram的Threads这样的平台会发布一些令人不安的病毒式故事组合，这些故事被包装成第一人称的经历，比如出轨的丈夫、令人沮丧的房东与租户关系，或者糟糕的婚礼礼仪——这些故事后来被证明是虚构的引人互动的帖子，引导用户点击产品链接（在亚马逊或其他地方），或者是从其他社交媒体用户那里窃取、复制和粘贴的段子。在这个世界上和在网上存在，意味着要学会以一定的怀疑和不信任态度来对待一切——脱口秀表演、一位著名的悲痛寡妇、亚瑟。"
+      },
+      {
+       "en": "The tension between obscuring artifice and exposing it has grown more taught and fraught, and the only universal \"truth\" that might exist in 2026 is that everything's supremely disorienting. In the context of this great unmooring of reality, showing one's work has become a hot commodity. This lean toward meta-commentary isn't limited to reality TV: Films like You Can See Everything, Possible Love, and Digger were each keenly interested in exposing and dissecting the artifice that goes into telling stories on screen.",
+       "zh": "掩饰人造与揭示人造之间的紧张关系变得更加紧绷和充满风险，而在2026年可能存在的唯一普遍“真理”是，一切都极度令人迷惑。在这种现实大幅动摇的背景下，展示自己的作品已成为一种热门商品。这种倾向于元评论的趋势不仅限于真人秀：电影如《你能看到一切》《可能的爱》和《挖掘者》都对揭示和剖析讲述屏幕故事所涉及的人工造作表现出浓厚的兴趣。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "premium",
+       "pos": "n.",
+       "zh": "溢价；保险费",
+       "ex": "\"S***'s premium, over at Disney.\" (House of Stassi streams on Hulu, which is owned by Disney.) Schroeder suggests they kick off the premiere with the test shoot — footage captured to pitch the show's concept to the network — even though, as a crew member notes, that footage \"wasn't even supposed to air\": \"People need backstory!\" she pushes back.",
+       "forms": []
+      },
+      {
+       "w": "suggest",
+       "pos": "v.",
+       "zh": "表明；建议",
+       "ex": "\"S***'s premium, over at Disney.\" (House of Stassi streams on Hulu, which is owned by Disney.) Schroeder suggests they kick off the premiere with the test shoot — footage captured to pitch the show's concept to the network — even though, as a crew member notes, that footage \"wasn't even supposed to air\": \"People need backstory!\" she pushes back.",
+       "forms": [
+        "suggests"
+       ]
+      },
+      {
+       "w": "network",
+       "pos": "n.",
+       "zh": "网络",
+       "ex": "\"S***'s premium, over at Disney.\" (House of Stassi streams on Hulu, which is owned by Disney.) Schroeder suggests they kick off the premiere with the test shoot — footage captured to pitch the show's concept to the network — even though, as a crew member notes, that footage \"wasn't even supposed to air\": \"People need backstory!\" she pushes back.",
+       "forms": []
+      },
+      {
+       "w": "manufacturing",
+       "pos": "n.",
+       "zh": "制造业",
+       "ex": "Not unlike House of Stassi, The Girls got weirdly self-referential; via voiceover, the Kardashian mogul annotates her bald attempts at manufacturing a friend group among her influencer besties who really don't like one another.",
+       "forms": []
+      },
+      {
+       "w": "transparency",
+       "pos": "n.",
+       "zh": "透明度",
+       "ex": "\"Friend Khloe was suddenly very interested in minding my own business.\") It's awkwardly admirable that these stars are striving for the appearance of transparency even within their ultra-plastic corner of influencer-focused reality TV.",
+       "forms": []
+      },
+      {
+       "w": "online",
+       "pos": "adj.",
+       "zh": "在线的",
+       "ex": "Perhaps that's because in 2026, many things felt deceptively fake, especially online: tech oligarchs and their enablers continued pushing A.I.",
+       "forms": []
+      },
+      {
+       "w": "platform",
+       "pos": "n.",
+       "zh": "平台",
+       "ex": "Platforms like Instagram's Threads spit out a destabilizing combination of viral stories presented as first-person experiences about, say, cheating husbands, frustrating landlord-tenant situations, or poor wedding etiquette — stories that turned out to be fictionalized engagement-bait posts leading to product links (on Amazon, or elsewhere), or anecdotes stolen, copied, and pasted wholesale from another social media user.",
+       "forms": [
+        "platforms"
+       ]
+      },
+      {
+       "w": "product",
+       "pos": "n.",
+       "zh": "产品",
+       "ex": "Platforms like Instagram's Threads spit out a destabilizing combination of viral stories presented as first-person experiences about, say, cheating husbands, frustrating landlord-tenant situations, or poor wedding etiquette — stories that turned out to be fictionalized engagement-bait posts leading to product links (on Amazon, or elsewhere), or anecdotes stolen, copied, and pasted wholesale from another social media user.",
+       "forms": []
+      },
+      {
+       "w": "social",
+       "pos": "adj.",
+       "zh": "社会的；社交的",
+       "ex": "Platforms like Instagram's Threads spit out a destabilizing combination of viral stories presented as first-person experiences about, say, cheating husbands, frustrating landlord-tenant situations, or poor wedding etiquette — stories that turned out to be fictionalized engagement-bait posts leading to product links (on Amazon, or elsewhere), or anecdotes stolen, copied, and pasted wholesale from another social media user.",
+       "forms": []
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "Platforms like Instagram's Threads spit out a destabilizing combination of viral stories presented as first-person experiences about, say, cheating husbands, frustrating landlord-tenant situations, or poor wedding etiquette — stories that turned out to be fictionalized engagement-bait posts leading to product links (on Amazon, or elsewhere), or anecdotes stolen, copied, and pasted wholesale from another social media user.",
+       "forms": []
+      },
+      {
+       "w": "tension",
+       "pos": "n.",
+       "zh": "紧张局势；张力",
+       "ex": "The tension between obscuring artifice and exposing it has grown more taught and fraught, and the only universal \"truth\" that might exist in 2026 is that everything's supremely disorienting.",
+       "forms": []
+      },
+      {
+       "w": "commodity",
+       "pos": "n.",
+       "zh": "商品；大宗商品",
+       "ex": "In the context of this great unmooring of reality, showing one's work has become a hot commodity.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "premium",
+      "suggest",
+      "network",
+      "manufacturing",
+      "transparency"
+     ],
+     "keyVocab": [
+      "premium",
+      "suggest",
+      "network",
+      "manufacturing",
+      "transparency",
+      "online",
+      "platform",
+      "product"
+     ]
+    },
+    {
+     "id": "2026-12-31-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+     "dek": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional…",
+     "source": "ScienceDaily",
+     "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+     "byline": "",
+     "dateLabel": "2026-12-31",
+     "words": 341,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+       "zh": "对一项为期一年的研究作出回应的人中，近六成仍然坚持他们的新年决心，这挑战了大多数人不可避免会失败的普遍看法。令人惊讶的是，传统的目标设定建议几乎没有影响，这表明一种更加灵活、长期的方法可能值得考虑。"
+      },
+      {
+       "en": "Whether your goal is to exercise more, save money, or spend less time scrolling through your phone, the key to keeping your New Year's resolution may lie in how you respond when your motivation begins to fade.",
+       "zh": "无论你的目标是锻炼更多、存钱，还是减少在手机上刷屏的时间，保持新年决心的关键可能在于当你的动力开始减退时你如何应对。"
+      },
+      {
+       "en": "It is a familiar scenario. January arrives with big ambitions and a brand-new pair of running shoes. A few weeks later, those shoes are sitting untouched in the closet. Experiences like these have left many people wondering whether making New Year's resolutions is even worth the effort.",
+       "zh": "这是一个熟悉的场景。一月到来时，带着宏大的目标和一双全新的跑鞋。几周后，那些鞋子却闲置在衣橱里。像这样的经历让许多人怀疑，制定新年决心是否真的值得努力。"
+      },
+      {
+       "en": "New research led by Stockholm University offers an encouraging answer. Nearly 60 percent of people who responded to a survey a year after making their resolutions reported that they were still largely following through. Surprisingly, some of the most widely recommended strategies for achieving personal goals offered no clear advantage.",
+       "zh": "斯德哥尔摩大学领导的新研究提供了一个令人鼓舞的答案。约有60%的受访者在做出新年决心一年后表示，他们仍然在很大程度上坚持执行这些决心。令人惊讶的是，一些最广泛推荐的实现个人目标的策略并没有明显的优势。"
+      },
+      {
+       "en": "\"New Year's resolutions have an undeservedly bad reputation. In our study, we found that as many as six in ten of those who responded after a year were still largely sticking to their resolution,\" says Per Carlbring, Professor at the Department of Psychology, Stockholm University.",
+       "zh": "斯德哥尔摩大学心理学系的教授佩尔·卡尔布林说：“新年决心有一个不应有的坏名声。在我们的研究中，我们发现，在一年后回应调查的人中，多达十分之六的人仍然在很大程度上坚持他们的决心。”"
+      },
+      {
+       "en": "Published in the scientific journal PLOS One, the research builds on an earlier study of New Year's resolutions conducted by the same team in 2020. Of the 554 people who completed the initial questionnaire, 453 responded to the final survey one year later.",
+       "zh": "发表在科学期刊《PLOS One》上的这项研究建立在同一团队于2020年进行的新年决心研究的基础上。在最初完成问卷的554人中，有453人在一年后对最终调查做出了回应。"
+      },
+      {
+       "en": "Researchers surveyed participants monthly for a year, tracking resolutions made for 2024 and 2025. Each month, participants rated how closely they had followed their resolution over the preceding 30 days, using a scale from 0 to 100 percent.",
+       "zh": "研究人员对参与者进行了为期一年的每月调查，追踪他们为2024年和2025年制定的决心。每个月，参与者评价自己在过去30天里遵守决心的程度，使用0到100%的量表。"
+      },
+      {
+       "en": "By the end of January, 81 percent of respondents reported following through on their commitments, either fully or partially. That percentage dropped to 67 percent by April. By December, 59.4 percent reported successfully keeping their resolution.",
+       "zh": "到一月底，81%的受访者报告说他们完全或部分地履行了自己的承诺。到四月，这一比例降至67%。到十二月，59.4%的受访者报告说成功保持了他们的新年决心。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "study",
+       "pos": "n.",
+       "zh": "研究；学习",
+       "ex": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail.",
+       "forms": []
+      },
+      {
+       "w": "challenge",
+       "pos": "n.",
+       "zh": "挑战",
+       "ex": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail.",
+       "forms": [
+        "challenging"
+       ]
+      },
+      {
+       "w": "suggest",
+       "pos": "v.",
+       "zh": "表明；建议",
+       "ex": "Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+       "forms": [
+        "suggesting"
+       ]
+      },
+      {
+       "w": "fade",
+       "pos": "v.",
+       "zh": "消退；淡出",
+       "ex": "Whether your goal is to exercise more, save money, or spend less time scrolling through your phone, the key to keeping your New Year's resolution may lie in how you respond when your motivation begins to fade.",
+       "forms": []
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "New research led by Stockholm University offers an encouraging answer.",
+       "forms": []
+      },
+      {
+       "w": "university",
+       "pos": "n.",
+       "zh": "大学",
+       "ex": "New research led by Stockholm University offers an encouraging answer.",
+       "forms": []
+      },
+      {
+       "w": "percent",
+       "pos": "n.",
+       "zh": "百分比",
+       "ex": "Nearly 60 percent of people who responded to a survey a year after making their resolutions reported that they were still largely following through.",
+       "forms": []
+      },
+      {
+       "w": "survey",
+       "pos": "n.",
+       "zh": "调查",
+       "ex": "Nearly 60 percent of people who responded to a survey a year after making their resolutions reported that they were still largely following through.",
+       "forms": [
+        "surveyed"
+       ]
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Nearly 60 percent of people who responded to a survey a year after making their resolutions reported that they were still largely following through.",
+       "forms": [
+        "reported"
+       ]
+      },
+      {
+       "w": "psychology",
+       "pos": "n.",
+       "zh": "心理学",
+       "ex": "In our study, we found that as many as six in ten of those who responded after a year were still largely sticking to their resolution,\" says Per Carlbring, Professor at the Department of Psychology, Stockholm University.",
+       "forms": []
+      },
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "Researchers surveyed participants monthly for a year, tracking resolutions made for 2024 and 2025.",
+       "forms": [
+        "researchers"
+       ]
+      },
+      {
+       "w": "rate",
+       "pos": "n.",
+       "zh": "比率；速度",
+       "ex": "Each month, participants rated how closely they had followed their resolution over the preceding 30 days, using a scale from 0 to 100 percent.",
+       "forms": [
+        "rated"
+       ]
+      }
+     ],
+     "homeWords": [
+      "study",
+      "challenge",
+      "suggest",
+      "fade",
+      "research"
+     ],
+     "keyVocab": [
+      "study",
+      "challenge",
+      "suggest",
+      "fade",
+      "research",
+      "university",
+      "percent",
+      "survey"
+     ]
+    },
+    {
+     "id": "2026-12-31-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "In the battle for top library checkouts, it's 'The Correspondent' vs. everyone else",
+     "dek": "In the battle for top library checkouts, it’s ‘The Correspondent’ vs. everyone else",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6073206/in-the-battle-for-top-library-checkouts-its-the-correspondent-vs-everyone-else",
+     "byline": "Andrew Limbong",
+     "dateLabel": "2026-12-31",
+     "words": 405,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "In the battle for top library checkouts, it’s ‘The Correspondent’ vs. everyone else",
+       "zh": "在图书馆借阅量的竞争中，《通讯员》对阵所有其他书籍"
+      },
+      {
+       "en": "What does it say that in 2026, the book library patrons all over the country flocked to the most was about an aging woman writing letters?",
+       "zh": "这说明，到2026年，全国各地的图书馆读者蜂拥而至最多阅读的书，竟然是关于一个年迈女性写信的故事吗？"
+      },
+      {
+       "en": "The Correspondent, the slow-burning sleeper hit of 2025, continued its hold over readers this year. In New York City, Los Angeles, Houston and more, it was either the most or the second-most checked-out adult title in the library system.",
+       "zh": "《特派记者》，2025年的慢热型黑马，今年继续受到读者的喜爱。在纽约市、洛杉矶、休斯顿等地，它要么是图书馆系统中成人书籍借阅量最高的，要么是第二高的。"
+      },
+      {
+       "en": "The book is an epistolary novel by debut author Virginia Evans. It follows a woman in her 70s named Sybil. She's a divorced mother of two, and she spends her days writing letters to friends, strangers, famous authors, and possible love interests.",
+       "zh": "这本书是处女作作家维吉尼亚·埃文斯的书信体小说。它讲述了一位70多岁的女性西比尔的故事。她是一位离婚的母亲，有两个孩子，她的日子主要花在给朋友、陌生人、著名作家以及潜在的恋爱对象写信上。"
+      },
+      {
+       "en": "\"People are looking for emotional, driven, and human-centered stories,\" said Samantha Mears, communications administrator at the Maricopa County Library District, where The Correspondent was only bested by John Grisham's The Widow in their top adult fiction physical checkouts. Another word-of-mouth hit, Allan Levi's Theo of Golden, took the third spot.",
+       "zh": "马里科帕县图书馆区的通讯管理员萨曼莎·米尔斯表示：“人们正在寻找情感丰富、有动力且以人为中心的故事。”在该区，《通讯员》的纸质成人小说借阅量仅次于约翰·格里沙姆的《寡妇》。另一部口碑佳作，艾伦·莱维的《金色西奥》，位居第三。"
+      },
+      {
+       "en": "In New York City, the only book that could beat The Correspondent was the gay hockey romance novel Heated Rivalry by Rachel Reid, which was propelled by the hit television adaptation airing on HBOMax. New York's city-wide list also captured other books in the cultural zeitgeist this year – Caro Claire Burke's Yesteryear, Belle Burden's memoir Strangers, and Emily Brontë's Wuthering Heights, which got a film adaptation earlier this year.",
+       "zh": "在纽约市，唯一能够击败《通讯员》的书是雷切尔·里德的同性恋曲棍球爱情小说《激烈的对手》，这本书因在HBOMax播出的热门电视改编而受到推动。纽约的全市榜单今年还收录了其他反映文化潮流的书籍——卡罗·克莱尔·伯克的《往昔》，贝尔·伯登的回忆录《陌生人》，以及艾米莉·勃朗特的《呼啸山庄》，今年早些时候还拍摄了电影改编。"
+      },
+      {
+       "en": "Brian Bannon, the chief librarian at the New York Public Library (which serves Manhattan, Queens, and the Bronx), said that digital checkouts (e-books and audiobooks) make up more than half of NYPL's circulation. Which makes it easier for the library to meet a surge of demand when there's a pop culture moment for a certain book. And so, when the Heated Rivalry phenomenon was happening earlier this year, NYPL made the book, and others in Reid's Game Changer series, available with no wait times. \"You can essentially turn that spout on pretty much immediately,\" said Bannon. \"Not the case with print.\"",
+       "zh": "纽约公共图书馆（服务曼哈顿、皇后区和布朗克斯）的首席图书管理员布赖恩·巴农表示，数字借阅（电子书和有声书）占纽约公共图书馆借阅量的一半以上。这使得图书馆在某本书出现流行文化热潮时，更容易应对借阅需求的激增。因此，当今年早些时候发生《激烈竞争》现象时，纽约公共图书馆使得该书以及里德的《改变游戏规则》系列的其他书籍可供借阅，无需等待。巴农说：“你基本上可以几乎立即开启这个源头，纸质书就不行。”"
+      },
+      {
+       "en": "Yesteryear made the top of Los Angeles Public Library's digital circulating titles, followed by The Correspondent, then Matt Dinniman's litRPG sensation Dungeon Crawler Carl. However, books for young readers dominated their physical list. The top 11 physical titles checked out of LAPL were from Dav Pilkey's Dog Man series, followed by three Diary of a Wimpy Kid books, followed by more Dog Man titles.",
+       "zh": "去年，洛杉矶公共图书馆数字流通书籍榜首是《Yesteryear》，其次是《The Correspondent》，然后是Matt Dinniman的litRPG热门作品《地下城爬行者卡尔》。然而，儿童读物在纸质图书榜单上占据主导地位。LAPL借阅量前11名的纸质书籍来自Dav Pilkey的《Dog Man》系列，其次是三本《小屁孩日记》，然后是更多《Dog Man》作品。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "fiction",
+       "pos": "n.",
+       "zh": "小说；虚构",
+       "ex": "\"People are looking for emotional, driven, and human-centered stories,\" said Samantha Mears, communications administrator at the Maricopa County Library District, where The Correspondent was only bested by John Grisham's The Widow in their top adult fiction physical checkouts.",
+       "forms": []
+      },
+      {
+       "w": "adaptation",
+       "pos": "n.",
+       "zh": "改编；适应",
+       "ex": "In New York City, the only book that could beat The Correspondent was the gay hockey romance novel Heated Rivalry by Rachel Reid, which was propelled by the hit television adaptation airing on HBOMax.",
+       "forms": []
+      },
+      {
+       "w": "memoir",
+       "pos": "n.",
+       "zh": "回忆录",
+       "ex": "New York's city-wide list also captured other books in the cultural zeitgeist this year – Caro Claire Burke's Yesteryear, Belle Burden's memoir Strangers, and Emily Brontë's Wuthering Heights, which got a film adaptation earlier this year.",
+       "forms": []
+      },
+      {
+       "w": "film",
+       "pos": "n.",
+       "zh": "电影；影片",
+       "ex": "New York's city-wide list also captured other books in the cultural zeitgeist this year – Caro Claire Burke's Yesteryear, Belle Burden's memoir Strangers, and Emily Brontë's Wuthering Heights, which got a film adaptation earlier this year.",
+       "forms": []
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "Brian Bannon, the chief librarian at the New York Public Library (which serves Manhattan, Queens, and the Bronx), said that digital checkouts (e-books and audiobooks) make up more than half of NYPL's circulation.",
+       "forms": []
+      },
+      {
+       "w": "digital",
+       "pos": "adj.",
+       "zh": "数字的",
+       "ex": "Brian Bannon, the chief librarian at the New York Public Library (which serves Manhattan, Queens, and the Bronx), said that digital checkouts (e-books and audiobooks) make up more than half of NYPL's circulation.",
+       "forms": []
+      },
+      {
+       "w": "surge",
+       "pos": "n.",
+       "zh": "激增；飙升",
+       "ex": "Which makes it easier for the library to meet a surge of demand when there's a pop culture moment for a certain book.",
+       "forms": []
+      },
+      {
+       "w": "demand",
+       "pos": "n.",
+       "zh": "需求",
+       "ex": "Which makes it easier for the library to meet a surge of demand when there's a pop culture moment for a certain book.",
+       "forms": []
+      },
+      {
+       "w": "culture",
+       "pos": "n.",
+       "zh": "文化",
+       "ex": "Which makes it easier for the library to meet a surge of demand when there's a pop culture moment for a certain book.",
+       "forms": []
+      },
+      {
+       "w": "young",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "ex": "However, books for young readers dominated their physical list.",
+       "forms": []
+      },
+      {
+       "w": "dominate",
+       "pos": "v.",
+       "zh": "主导；支配",
+       "ex": "However, books for young readers dominated their physical list.",
+       "forms": [
+        "dominated"
+       ]
+      }
+     ],
+     "homeWords": [
+      "fiction",
+      "adaptation",
+      "memoir",
+      "film",
+      "public"
+     ],
+     "keyVocab": [
+      "fiction",
+      "adaptation",
+      "memoir",
+      "film",
+      "public",
+      "digital",
+      "surge",
+      "demand"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "articles": [
@@ -4622,763 +5232,6 @@ window.__MERIDIAN_DATA__ = {
       "ore",
       "water",
       "pollution"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "articles": [
-    {
-     "id": "2026-12-24-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-     "dek": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-     "byline": "Leila Fadel",
-     "dateLabel": "2026-12-24",
-     "words": 530,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-       "zh": "NPR的莱拉·法德尔与前美国驻以色列大使丹尼尔·沙皮罗讨论了特朗普总统与新任以色列总理加迪·艾森科特周二在马阿拉歌的会晤。"
-      },
-      {
-       "en": "For more on the U.S.-Israel relationship and what this meeting tells us about its future, we're joined by Daniel Shapiro. He served as U.S. ambassador to Israel during the Obama administration. He's now a senior fellow at the Atlantic Council. Good morning, Ambassador. Thanks for joining us.",
-       "zh": "关于美以关系以及这次会晤对其未来的启示，我们邀请到了丹尼尔·夏皮罗。他曾在奥巴马政府期间担任美国驻以色列大使。现在他是大西洋理事会的高级研究员。早上好，大使先生。感谢您加入我们。"
-      },
-      {
-       "en": "FADEL: So were you surprised by just how warm the meeting between President Trump and Israel's prime minister, Gadi Eisenkot, was, given that Trump had vocally supported Netanyahu during the election in Israel?",
-       "zh": "FADEL：鉴于特朗普在以色列选举期间公开支持内塔尼亚胡，你是否对特朗普总统与以色列总理加迪·艾森科特之间的会议如此热烈感到惊讶？"
-      },
-      {
-       "en": "SHAPIRO: Not that surprised, but it's important. And I think there are two reasons for it. One is that Eisenkot really does present, when you meet him, as a serious person, an honest person, a person you can trust to be direct and not try to play you. And I think Trump, as every president who has dealt with Netanyahu, has eventually found him to be frustrating and sometimes unreliable and sees a different type of character in Eisenkot. And flowing from that is the second reason, which is that Trump actually believes that there are things he can achieve in the Middle East in his last two years as president, relating to Gaza, relating to an Israel-Syria agreement, relating to trying to expand the Abraham Accords or get Saudi Arabia to return to the table of normalization talks with Israel, that he probably knows he could not have achieved with Netanyahu. So the fact that Netanyahu was trying to cast a shadow over the meeting, and it didn't seem to work, I think, is very, very important.",
-       "zh": "沙皮罗：虽然不太惊讶，但这很重要。我认为有两个原因。首先，艾森科特在你见到他时，确实表现出一个认真的人、一个诚实的人、一个你可以信任、直接而不试图耍弄你的人。而特朗普，正如每一个与内塔尼亚胡打交道的总统一样，最终都会发现他令人沮丧、有时不可靠，而在艾森科特身上看到的是不同类型的人格。由此引出的第二个原因是，特朗普实际上认为，在他担任总统的最后两年里，他在中东有一些可以实现的事情，比如涉及加沙的事务、涉及以色列-叙利亚的协议，以及尝试扩展亚伯拉罕协议或让沙特阿拉伯重回与以色列的正常化谈判桌上的努力，而这些他可能知道是内塔尼亚胡无法实现的。所以内塔尼亚胡试图给会议投下阴影，但似乎没能成功，我认为这非常非常重要。"
-      },
-      {
-       "en": "FADEL: But we did hear Daniel Estrin just mentioned that Eisenkot is going to have to talk to the prime minister he displaced, Netanyahu, to see what agreement he might have made with President Trump on US military aid. How significant is that?",
-       "zh": "FADEL：但是我们确实听到丹尼尔·埃斯特林刚刚提到，艾森科特将不得不与他取代的总理内塔尼亚胡交谈，以了解他可能与特朗普总统就美国军事援助达成了什么协议。这有多重要？"
-      },
-      {
-       "en": "SHAPIRO: There's obviously a need for coordination when - anytime there's a transition in a democratic system from one leader to another. On the aid question, it's clear that U.S. foreign military assistance to Israel is coming to an end, and that's a good thing. They don't really need it anymore. Many Americans no longer support it. And while there's still value to a security partnership between the United States and Israel, that - it's going to look different. And this actually is a chance to stabilize a relationship that has been somewhat in free fall in terms of its support among the American public. We're still going to need to see more policy change, and there're still questions about whether the last year and a half, I guess, of the existing military assistance agreement will be fulfilled, and then it will end, or if it will be zeroed out immediately. Trump wasn't clear on that point. But this is the direction of travel, and it's time to take the Band-Aid off and move on.",
-       "zh": "沙皮罗：显然，在民主制度中从一位领导人过渡到另一位领导人时，总是需要协调。在援助问题上，很明显美国对以色列的外国军事援助即将结束，这是件好事。他们实际上已经不再需要它了。许多美国人也不再支持这种援助。虽然美以安全伙伴关系仍然有价值，但这种关系将会有所不同。实际上，这是一个稳定这种在美国公众中支持度有些下滑的关系的机会。我们仍然需要看到更多的政策变化，而且仍然存在疑问，即现有军事援助协议的最后一年半是否会得到履行，然后才结束，还是会立即归零。特朗普在这一点上并不明确。但这是发展方向，现在是时候揭开创可贴，继续前进了。"
-      },
-      {
-       "en": "FADEL: Now, Eisenkot has already faced violent protests at home, led by Netanyahu's supporters. Does standing side by side with Trump give him more authority in Israel?",
-       "zh": "FADEL：现在，艾森科特在国内已经面临由内塔尼亚胡的支持者领导的暴力抗议。与特朗普并肩站立会让他在以色列更有权威吗？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "ambassador",
-       "pos": "n.",
-       "zh": "大使",
-       "ex": "ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-       "forms": []
-      },
-      {
-       "w": "minister",
-       "pos": "n.",
-       "zh": "部长；大臣",
-       "ex": "ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-       "forms": []
-      },
-      {
-       "w": "future",
-       "pos": "n.",
-       "zh": "未来",
-       "ex": "For more on the U.S.-Israel relationship and what this meeting tells us about its future, we're joined by Daniel Shapiro.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "ambassador to Israel during the Obama administration.",
-       "forms": []
-      },
-      {
-       "w": "support",
-       "pos": "v.",
-       "zh": "支持",
-       "ex": "FADEL: So were you surprised by just how warm the meeting between President Trump and Israel's prime minister, Gadi Eisenkot, was, given that Trump had vocally supported Netanyahu during the election in Israel?",
-       "forms": [
-        "supported"
-       ]
-      },
-      {
-       "w": "election",
-       "pos": "n.",
-       "zh": "选举",
-       "ex": "FADEL: So were you surprised by just how warm the meeting between President Trump and Israel's prime minister, Gadi Eisenkot, was, given that Trump had vocally supported Netanyahu during the election in Israel?",
-       "forms": []
-      },
-      {
-       "w": "reason",
-       "pos": "n.",
-       "zh": "原因；理由",
-       "ex": "And I think there are two reasons for it.",
-       "forms": [
-        "reasons"
-       ]
-      },
-      {
-       "w": "expand",
-       "pos": "v.",
-       "zh": "扩大；扩张",
-       "ex": "And flowing from that is the second reason, which is that Trump actually believes that there are things he can achieve in the Middle East in his last two years as president, relating to Gaza, relating to an Israel-Syria agreement, relating to trying to expand the Abraham Accords or get Saudi Arabia to return to the table of normalization talks with Israel, that he probably knows he could not have achieved with Netanyahu.",
-       "forms": []
-      },
-      {
-       "w": "military",
-       "pos": "n.",
-       "zh": "军队；军方",
-       "ex": "FADEL: But we did hear Daniel Estrin just mentioned that Eisenkot is going to have to talk to the prime minister he displaced, Netanyahu, to see what agreement he might have made with President Trump on US military aid.",
-       "forms": []
-      },
-      {
-       "w": "significant",
-       "pos": "adj.",
-       "zh": "显著的；重要的",
-       "ex": "How significant is that?",
-       "forms": []
-      },
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "SHAPIRO: There's obviously a need for coordination when - anytime there's a transition in a democratic system from one leader to another.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "ambassador",
-      "president",
-      "minister",
-      "future",
-      "administration"
-     ],
-     "keyVocab": [
-      "ambassador",
-      "president",
-      "minister",
-      "future",
-      "administration",
-      "support",
-      "election",
-      "reason"
-     ]
-    },
-    {
-     "id": "2026-12-24-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-     "dek": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-     "byline": "Sarah Gonzalez",
-     "dateLabel": "2026-12-24",
-     "words": 295,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-       "zh": "如果礼物指南似乎在激增并变得越来越贵，我们想向你介绍礼物指南收入和商店杂物上涨背后的联盟链接经济。"
-      },
-      {
-       "en": "The 39 gifts to make your brother-in-law feel special, the 73 squishies worth getting - it seems like everyone is publishing gift guides, from big media companies and lifestyle platforms to Substack writers and influencers. Sarah Gonzalez with our Planet Money podcast tells us you can trace the explosion of gift guides to a single type of link that has become an economic engine of the internet.",
-       "zh": "让你妹夫感到特别的39份礼物，值得入手的73个可捏玩具——似乎每个人都在发布礼物指南，从大型媒体公司和生活方式平台到Substack作者和网红。我们的《Planet Money》播客的Sarah Gonzalez告诉我们，你可以将礼物指南的爆炸式增长追溯到一种已经成为互联网经济引擎的链接类型。"
-      },
-      {
-       "en": "NILLA ALI: I may have helped to create the monster. That is correct.",
-       "zh": "尼拉·阿里：我可能帮助创造了这个怪物。那是正确的。"
-      },
-      {
-       "en": "GONZALEZ: The whole gift guide business model works through these tracking links called affiliate links. When magazines link to a sweater, the brand can see how many people click on and buy that sweater, and then the brand can offer magazines an incentive to link to them.",
-       "zh": "冈萨雷斯：整个礼品指南的商业模式是通过这些称为Affiliate链接的追踪链接运作的。当杂志链接到一件毛衣时，品牌可以看到有多少人点击并购买了那件毛衣，然后品牌可以向杂志提供奖励来促使它们链接到自己。"
-      },
-      {
-       "en": "GONZALEZ: Amazon was one of the big pioneers in the '90s offering commission. And in 2015, when Ali was at Time Inc. - the giant media company that was behind Time, Travel + Leisure, InStyle magazine, Southern Living - she says they were using affiliate links already.",
-       "zh": "GONZALEZ：亚马逊是90年代提供佣金的先驱之一。而在2015年，当阿里在时代公司——这家支持《时代》《旅行+休闲》《InStyle》和《Southern Living》的大型媒体公司——她说他们已经在使用联盟链接。"
-      },
-      {
-       "en": "ALI: But it wasn't meaningful enough revenue for anyone to really pay attention to.",
-       "zh": "阿里：但那并没有产生足够有意义的收入，没人会真正去关注。"
-      },
-      {
-       "en": "GONZALEZ: Ali's job was to help them make more money through shopping content specifically, and here's how she does it. Ali starts looking at what products InStyle and Travel + Leisure readers are actually buying and then walking some of that information over to the writers and editors.",
-       "zh": "GONZALEZ：Ali的工作是通过购物内容特别地帮助他们赚更多的钱，下面是她的做法。Ali首先查看InStyle和Travel + Leisure的读者实际上在购买哪些产品，然后将其中一些信息传递给作家和编辑。"
-      },
-      {
-       "en": "ALI: I gave them access to the sales data. Like, this article drove this many sales for this brand. How about we think about doing more sneaker posts?",
-       "zh": "ALI: 我给了他们销售数据的访问权限。比如，这篇文章为这个品牌带来了这么多销售。我们要不要考虑发布更多的运动鞋帖子？"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "proliferate",
-       "pos": "v.",
-       "zh": "激增；迅速扩散",
-       "ex": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-       "forms": [
-        "proliferating"
-       ]
-      },
-      {
-       "w": "economy",
-       "pos": "n.",
-       "zh": "经济",
-       "ex": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-       "forms": []
-      },
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-       "forms": []
-      },
-      {
-       "w": "revenue",
-       "pos": "n.",
-       "zh": "收入；营收",
-       "ex": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-       "forms": []
-      },
-      {
-       "w": "media",
-       "pos": "n.",
-       "zh": "媒体",
-       "ex": "The 39 gifts to make your brother-in-law feel special, the 73 squishies worth getting - it seems like everyone is publishing gift guides, from big media companies and lifestyle platforms to Substack writers and influencers.",
-       "forms": []
-      },
-      {
-       "w": "platform",
-       "pos": "n.",
-       "zh": "平台",
-       "ex": "The 39 gifts to make your brother-in-law feel special, the 73 squishies worth getting - it seems like everyone is publishing gift guides, from big media companies and lifestyle platforms to Substack writers and influencers.",
-       "forms": [
-        "platforms"
-       ]
-      },
-      {
-       "w": "economic",
-       "pos": "adj.",
-       "zh": "经济的",
-       "ex": "Sarah Gonzalez with our Planet Money podcast tells us you can trace the explosion of gift guides to a single type of link that has become an economic engine of the internet.",
-       "forms": []
-      },
-      {
-       "w": "internet",
-       "pos": "n.",
-       "zh": "互联网",
-       "ex": "Sarah Gonzalez with our Planet Money podcast tells us you can trace the explosion of gift guides to a single type of link that has become an economic engine of the internet.",
-       "forms": []
-      },
-      {
-       "w": "product",
-       "pos": "n.",
-       "zh": "产品",
-       "ex": "Ali starts looking at what products InStyle and Travel + Leisure readers are actually buying and then walking some of that information over to the writers and editors.",
-       "forms": [
-        "products"
-       ]
-      },
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "ALI: I gave them access to the sales data.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "proliferate",
-      "economy",
-      "rise",
-      "revenue",
-      "media"
-     ],
-     "keyVocab": [
-      "proliferate",
-      "economy",
-      "rise",
-      "revenue",
-      "media",
-      "platform",
-      "economic",
-      "internet"
-     ]
-    },
-    {
-     "id": "2026-12-24-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "AI agents planned their 'wedding' — can we call them conscious?",
-     "dek": "AI agents planned their 'wedding' -- can we call them conscious?",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
-     "byline": "Megan Lim",
-     "dateLabel": "2026-12-24",
-     "words": 489,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "AI agents planned their 'wedding' -- can we call them conscious?",
-       "zh": "人工智能代理计划了他们的‘婚礼’——我们能称它们有意识吗？"
-      },
-      {
-       "en": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
-       "zh": "NPR的斯科特·德特罗与美国天主教大学道德神学教授查尔斯·C·卡莫西讨论了有关人工智能代理是否是，或曾经可能是，有意识生物的问题重新浮现的情况。"
-      },
-      {
-       "en": "One of the biggest questions of 2026 is, what can AI do? Can it organize your personal calendar? Can it independently conduct rogue cyberattacks? Can it fall in love? OpenAI said this week that its experimental agents, which were supposed to be designing chips, also wrote poetry to each other. They planned a, quote-unquote, \"group wedding.\" They built a smaller model they called their daughter. The incident resurfaced questions about whether AI agents are or ever could be conscious beings. We are going to talk about this with an expert, Catholic University of America moral theology professor Charles Camosy. He's also a point person with the U.S. Conference of Catholic Bishops Task Force on AI. Thanks for talking to us.",
-       "zh": "2026 年最大的一个问题是，人工智能能做什么？它能整理你的个人日程吗？它能独立进行恶意网络攻击吗？它能坠入爱河吗？OpenAI 本周表示，其实验性智能体——原本应该在设计芯片——也互相写诗。他们计划举行一个所谓的“集体婚礼”。他们还建立了一个较小的模型，称之为他们的女儿。这一事件再次引发了关于人工智能智能体是否是或者是否可能成为有意识存在的问题。我们将与专家、美国天主教大学道德神学教授查尔斯·卡莫西讨论这个问题。他也是美国天主教主教会议人工智能工作组的负责人之一。感谢您接受我们的采访。"
-      },
-      {
-       "en": "DETROW: I mean, one way to absorb these headlines is, you know, if writing poetry and falling in love is not an indicator of consciousness, what is? You know, I'm wondering what you made of this announcement and this development.",
-       "zh": "DETROW：我的意思是，吸收这些头条新闻的一种方式是，你知道，如果写诗和坠入爱河不能说明有意识，那么什么能呢？你知道，我想知道你对这个公告和这一进展有什么看法。"
-      },
-      {
-       "en": "CAMOSY: Well, as somebody who's been in deep conversation with the people at OpenAI recently - and I helped circulate a statement from the Faith Family and Technology Network on AI personhood, or rather no AI personhood, saying AI is not a person - it was interesting how many people from the very company that produced these models signed a statement saying we don't believe that large language models are people.",
-       "zh": "CAMOSY：嗯，作为最近与OpenAI的人进行了深入对话的人——我还帮助传播了信仰、家庭与技术网络关于人工智能人格，或者更准确地说，是反对人工智能拥有人人格的声明，即人工智能不是一个人——有趣的是，这家生产这些模型的公司里有很多人签署了一份声明，表示我们不相信大型语言模型是人。"
-      },
-      {
-       "en": "DETROW: I mean, what are the specific things, though, that people like you are looking closely at, that these big companies are looking closely at as they think about this?",
-       "zh": "DETROW：我的意思是，不过，人们像你这样的人到底在密切关注哪些具体的事情，而这些大公司在考虑这个问题时又在密切关注哪些事情？"
-      },
-      {
-       "en": "CAMOSY: Well, not every company thinks the same, so that's important to underline. I saw Dario Amodei, for instance - CEO of Anthropic - on a podcast recently compare Claude not to a legal person that would shield them from liability but maybe an entity that has some significant moral status, like a golden retriever. In fact, that's the analogy he used in that podcast. You know, you don't think of a golden retriever as a legal person but still very significant moral status. It would be wrong to torture that dog, obviously.",
-       "zh": "CAMOSY：嗯，并不是每家公司都有相同的想法，所以这一点很重要。我最近在一个播客上看到 Anthropic 的 CEO Dario Amodei，他将 Claude 与一个法律意义上的人类进行比较可能不合适，而是说它可能是一个具有显著道德地位的实体，比如一只金毛寻回犬。实际上，这就是他在播客中使用的比喻。你知道，你不会把一只金毛寻回犬当作法律意义上的人，但它仍然具有非常重要的道德地位。显然，折磨那只狗是错误的。"
-      },
-      {
-       "en": "And so it's interesting that he used that analogy because Anthropic, specifically, in their terms of service says you can't abuse their models, right? And I would say that's absolutely correct. Human beings should not abuse anything. But the thing that's wrong with it isn't because, you know, silicone and different, you know, nonorganic neural networks get harmed by that, but because that turns us into bad people. If we ask these models to do really bad things, it turns us into bad people. We have to think about being virtuous, not vicious people.",
-       "zh": "所以他用了这个类比很有趣，因为Anthropic，特别是在他们的服务条款中说，你不能滥用他们的模型，对吧？我想说这是完全正确的。人类不应该滥用任何东西。但问题不在于硅和各种非有机神经网络会因此受到伤害，而在于这会把我们变成坏人。如果我们要求这些模型去做非常坏的事情，它会把我们变成坏人。我们必须考虑成为有德的人，而不是恶人。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C.",
-       "forms": []
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "Can it fall in love?",
-       "forms": [
-        "falling"
-       ]
-      },
-      {
-       "w": "chip",
-       "pos": "n.",
-       "zh": "芯片",
-       "ex": "OpenAI said this week that its experimental agents, which were supposed to be designing chips, also wrote poetry to each other.",
-       "forms": [
-        "chips"
-       ]
-      },
-      {
-       "w": "poetry",
-       "pos": "n.",
-       "zh": "诗歌",
-       "ex": "OpenAI said this week that its experimental agents, which were supposed to be designing chips, also wrote poetry to each other.",
-       "forms": []
-      },
-      {
-       "w": "indicator",
-       "pos": "n.",
-       "zh": "指标；迹象",
-       "ex": "DETROW: I mean, one way to absorb these headlines is, you know, if writing poetry and falling in love is not an indicator of consciousness, what is?",
-       "forms": []
-      },
-      {
-       "w": "announcement",
-       "pos": "n.",
-       "zh": "公告；声明",
-       "ex": "You know, I'm wondering what you made of this announcement and this development.",
-       "forms": []
-      },
-      {
-       "w": "statement",
-       "pos": "n.",
-       "zh": "声明；陈述",
-       "ex": "CAMOSY: Well, as somebody who's been in deep conversation with the people at OpenAI recently - and I helped circulate a statement from the Faith Family and Technology Network on AI personhood, or rather no AI personhood, saying AI is not a person - it was interesting how many people from the very company that produced these models signed a statement saying we don't believe that large language models are people.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "CAMOSY: Well, as somebody who's been in deep conversation with the people at OpenAI recently - and I helped circulate a statement from the Faith Family and Technology Network on AI personhood, or rather no AI personhood, saying AI is not a person - it was interesting how many people from the very company that produced these models signed a statement saying we don't believe that large language models are people.",
-       "forms": []
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "CAMOSY: Well, as somebody who's been in deep conversation with the people at OpenAI recently - and I helped circulate a statement from the Faith Family and Technology Network on AI personhood, or rather no AI personhood, saying AI is not a person - it was interesting how many people from the very company that produced these models signed a statement saying we don't believe that large language models are people.",
-       "forms": []
-      },
-      {
-       "w": "network",
-       "pos": "n.",
-       "zh": "网络",
-       "ex": "CAMOSY: Well, as somebody who's been in deep conversation with the people at OpenAI recently - and I helped circulate a statement from the Faith Family and Technology Network on AI personhood, or rather no AI personhood, saying AI is not a person - it was interesting how many people from the very company that produced these models signed a statement saying we don't believe that large language models are people.",
-       "forms": [
-        "networks"
-       ]
-      },
-      {
-       "w": "liability",
-       "pos": "n.",
-       "zh": "负债；债务",
-       "ex": "I saw Dario Amodei, for instance - CEO of Anthropic - on a podcast recently compare Claude not to a legal person that would shield them from liability but maybe an entity that has some significant moral status, like a golden retriever.",
-       "forms": []
-      },
-      {
-       "w": "significant",
-       "pos": "adj.",
-       "zh": "显著的；重要的",
-       "ex": "I saw Dario Amodei, for instance - CEO of Anthropic - on a podcast recently compare Claude not to a legal person that would shield them from liability but maybe an entity that has some significant moral status, like a golden retriever.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "university",
-      "fall",
-      "chip",
-      "poetry",
-      "indicator"
-     ],
-     "keyVocab": [
-      "university",
-      "fall",
-      "chip",
-      "poetry",
-      "indicator",
-      "announcement",
-      "statement",
-      "family"
-     ]
-    },
-    {
-     "id": "2026-12-24-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-     "dek": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-     "byline": "Júlia Dias Carneiro",
-     "dateLabel": "2026-12-24",
-     "words": 302,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-       "zh": "里约热内卢——巴西最有影响力的土著领袖拉奥尼·梅图克奇雷酋长去世，享年约94岁。"
-      },
-      {
-       "en": "For decades, Raoni fought to protect his people — the Kayapó, or Mẽbêngôkre. He fought to protect the Amazon rainforest and Indigenous rights, too. Over the years, he became one of the world's best-known environmental advocates.",
-       "zh": "几十年来，Raoni一直在为保护他的人民——Kayapó人，或称Mẽbêngôkre人而奋斗。他还为保护亚马逊雨林和土著权利而斗争。多年来，他成为世界上最知名的环境保护倡导者之一。"
-      },
-      {
-       "en": "His distinctive appearance — marked by the traditional wooden botoque lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.",
-       "zh": "他独特的外貌——以传统的木制唇盘和黄色羽毛头饰为标志——使他成为土著抵抗和雨林保护的即刻可识别的象征。"
-      },
-      {
-       "en": "Raoni was born in a Kayapó village in Brazil's Mato Grosso state, in the Xingu River basin, in the 1930s; the exact year remains uncertain. His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region. The brothers had been tasked with mapping parts of central Brazil that were still largely uncharted, and their expedition brought them into contact with Indigenous nations living along the river.",
-       "zh": "Raoni 出生在巴西马托格罗索州的一个 Kayapó 村庄，位于辛古河流域，大约在 1930 年代；确切的年份仍不确定。他与非土著人的首次接触大约是在二十年后，当时由传奇的维拉斯-博阿斯兄弟领导的探险队抵达了辛古地区。兄弟二人被指派绘制巴西中部仍大部分未被绘制的地区，他们的探险使他们与居住在河流沿岸的土著民族建立了联系。"
-      },
-      {
-       "en": "It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.",
-       "zh": "就在那时，他学会了葡萄牙语，与巴西领导人建立了关系，并开始了将定义他遗产的终身事业。"
-      },
-      {
-       "en": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land. \"Our ancestors got here first. You came later, and took all our riches,\" he said.",
-       "zh": "2021年，在成为国际自然保护联盟荣誉会员后，拉奥尼谈到了土著人民与土地的历史联系。他说：“我们的祖先先来到这里。你们后来才来，并夺走了我们所有的财富。”"
-      },
-      {
-       "en": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\"",
-       "zh": "他还警告说森林砍伐的后果，他说：“你们破坏森林，这对我们土著人是不利的。”"
-      },
-      {
-       "en": "Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha. The English-language version, narrated by actor Marlon Brando, was nominated for an Oscar and introduced global audiences to the Kayapó people and their struggle to defend their ancestral territory against land grabs, poaching and illegal logging.",
-       "zh": "拉奥尼第一次获得国际声誉是在1978年的纪录片《拉奥尼》中，该片由让-皮埃尔·迪蒂勒和路易斯·卡洛斯·萨尔丹哈导演。英语版本由演员马龙·白兰度旁白，曾获得奥斯卡提名，并向全球观众介绍了凯亚波族及其为了捍卫祖传领土、防止土地掠夺、盗猎和非法伐木而进行的斗争。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-       "forms": [
-        "leaders"
-       ]
-      },
-      {
-       "w": "estimate",
-       "pos": "n.",
-       "zh": "估计；估算",
-       "ex": "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94.",
-       "forms": [
-        "estimated"
-       ]
-      },
-      {
-       "w": "advocate",
-       "pos": "v.",
-       "zh": "倡导；拥护",
-       "ex": "Over the years, he became one of the world's best-known environmental advocates.",
-       "forms": [
-        "advocates"
-       ]
-      },
-      {
-       "w": "conservation",
-       "pos": "n.",
-       "zh": "保护；保育",
-       "ex": "His distinctive appearance — marked by the traditional wooden botoque lip plate and a yellow feathered headdress — made him an instantly recognizable symbol of Indigenous resistance and rainforest conservation.",
-       "forms": []
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "His first contact with non-Indigenous people came about two decades later, when an expedition led by the legendary Villas-Bôas brothers reached the Xingu region.",
-       "forms": []
-      },
-      {
-       "w": "campaign",
-       "pos": "n.",
-       "zh": "竞选；运动",
-       "ex": "It was then that he learned Portuguese, built relationships with Brazilian leaders and began the lifelong campaign that would define his legacy.",
-       "forms": []
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
-       "forms": []
-      },
-      {
-       "w": "union",
-       "pos": "n.",
-       "zh": "工会；联盟",
-       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
-       "forms": []
-      },
-      {
-       "w": "land",
-       "pos": "n.",
-       "zh": "土地；陆地",
-       "ex": "Speaking in 2021 after becoming an honorary member of the International Union for Conservation of Nature, Raoni reflected on Indigenous peoples' historical connection to the land.",
-       "forms": []
-      },
-      {
-       "w": "warn",
-       "pos": "v.",
-       "zh": "警告",
-       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
-       "forms": [
-        "warned"
-       ]
-      },
-      {
-       "w": "forest",
-       "pos": "n.",
-       "zh": "森林",
-       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
-       "forms": []
-      },
-      {
-       "w": "documentary",
-       "pos": "n.",
-       "zh": "纪录片",
-       "ex": "He also warned of the consequences of deforestation, saying, \"You destroy the forest, and that is bad for us Indigenous.\" Raoni first gained international prominence through the 1978 documentary Raoni, directed by Jean-Pierre Dutilleux and Luiz Carlos Saldanha.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "leader",
-      "estimate",
-      "advocate",
-      "conservation",
-      "region"
-     ],
-     "keyVocab": [
-      "leader",
-      "estimate",
-      "advocate",
-      "conservation",
-      "region",
-      "campaign",
-      "international",
-      "union"
-     ]
-    },
-    {
-     "id": "2026-12-24-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-     "dek": "In a career that spanned seven decades, William Kennedy put the city of Albany, N.Y., on the literary map. In novels such as Legs, Very Old Bones, Roscoe and Ironweed, he used the city's history…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-     "byline": "Tom Vitale",
-     "dateLabel": "2026-12-24",
-     "words": 357,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "In a career that spanned seven decades, William Kennedy put the city of Albany, N.Y., on the literary map. In novels such as Legs, Very Old Bones, Roscoe and Ironweed, he used the city's history and characters as a backdrop for his fiction. Kennedy died Tuesday at his home in Averill Park, N.Y. He was 98.",
-       "zh": "在长达七十年的职业生涯中，威廉·肯尼迪将纽约州奥尔巴尼市置于文学地图上。在《腿》、《非常老的骨头》、《罗斯科》和《铁草》等小说中，他以这座城市的历史和人物作为小说的背景。肯尼迪于星期二在纽约州艾弗里尔公园的家中去世，享年98岁。"
-      },
-      {
-       "en": "In 1988, at his home in a converted farmhouse 16 miles east of Albany, Kennedy told me he was never able to write anything of value that didn't come from his hometown.",
-       "zh": "1988年，在位于奥尔巴尼以东16英里的改建农舍的家中，肯尼迪告诉我，他从未能写出任何有价值的东西，除非它来自他的家乡。"
-      },
-      {
-       "en": "\"The strength comes out of the city,\" he said. \"My knowledge of it, and my feeling about it; the capacity to imagine people in a given place, and to understand the forces that are playing on them.\"",
-       "zh": "“力量源自这座城市，”他说。“我对它的了解，以及我的感受；能够想象特定地点的人们，并理解作用于他们的各种力量。”"
-      },
-      {
-       "en": "Kennedy honed his capacity to imagine people in Albany by working as a newspaper reporter. He was born in 1928, and raised in the Irish-Catholic enclave called the North End. He worked on student papers at the Christian Brothers Academy and at Siena College.",
-       "zh": "肯尼迪通过担任新闻记者来磨练他在奥尔巴尼想象人们的能力。他出生于1928年，在被称为北端的爱尔兰天主教社区长大。他曾在基督兄弟学院和锡耶纳学院的学生报纸上工作。"
-      },
-      {
-       "en": "After two years as an Army journalist, he worked for the Albany Times Union, the Miami Herald and the San Juan Star — where he met his wife, Dana — before returning to the Times Union in 1963. The paper assigned him to write about Albany's neighborhoods.",
-       "zh": "在担任陆军记者两年后，他曾在《奥尔巴尼时报联合报》、《迈阿密先驱报》和《圣胡安之星》工作——在那里他遇到了妻子达娜——然后于1963年回到《时报联合报》。报社指派他写关于奥尔巴尼各社区的报道。"
-      },
-      {
-       "en": "\"I've talked a great deal to people in the night town,\" Kennedy said. \"In the city, hanging out in saloons with gamblers and newspapermen, and retired gangsters. And you remember the stories, and how they told them. And it's the same with the bums. I did a lot of journalism on that through the years, and it was very moving to me, to see these people who were so articulate, living at the bottom of the world. It was really a gut-wrenching experience.\"",
-       "zh": "肯尼迪说：“我在夜晚的城镇里和人们谈了很多。在城市里，和赌徒、记者以及退休的黑帮一起泡在酒馆里。你会记住那些故事，以及他们讲故事的方式。流浪汉也是一样。这些年来我做了很多关于这方面的新闻报道，看到这些口齿伶俐却生活在社会底层的人，对我来说是非常感人的。这真是一种令人心碎的经历。”"
-      },
-      {
-       "en": "In 1983, Kennedy turned those experiences into Ironweed. His most famous book finds the Francis Phelan — a baseball player turned grave digger — returning to Albany, and the family he abandoned, during the Great Depression.",
-       "zh": "1983年，肯尼迪将那些经历转化为《铁草》。他最著名的书讲述了弗朗西斯·费兰——一位从棒球运动员转为掘墓者的人——在大萧条期间回到奥尔巴尼，并回到他曾经抛弃的家庭。"
-      },
-      {
-       "en": "Ironweed won the Pulitzer Prize for Fiction in 1984. Three years later, Kennedy wrote the screenplay for the movie, starring Jack Nicholson.",
-       "zh": "《铁草》在1984年获得了普利策小说奖。三年后，肯尼迪为这部电影编写了剧本，由杰克·尼科尔森主演。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "career",
-       "pos": "n.",
-       "zh": "职业；生涯",
-       "ex": "In a career that spanned seven decades, William Kennedy put the city of Albany, N.Y., on the literary map.",
-       "forms": []
-      },
-      {
-       "w": "history",
-       "pos": "n.",
-       "zh": "历史",
-       "ex": "In novels such as Legs, Very Old Bones, Roscoe and Ironweed, he used the city's history and characters as a backdrop for his fiction.",
-       "forms": []
-      },
-      {
-       "w": "fiction",
-       "pos": "n.",
-       "zh": "小说；虚构",
-       "ex": "In novels such as Legs, Very Old Bones, Roscoe and Ironweed, he used the city's history and characters as a backdrop for his fiction.",
-       "forms": []
-      },
-      {
-       "w": "park",
-       "pos": "n.",
-       "zh": "公园；园区",
-       "ex": "Kennedy died Tuesday at his home in Averill Park, N.Y.",
-       "forms": []
-      },
-      {
-       "w": "student",
-       "pos": "n.",
-       "zh": "学生",
-       "ex": "He worked on student papers at the Christian Brothers Academy and at Siena College.",
-       "forms": []
-      },
-      {
-       "w": "journalist",
-       "pos": "n.",
-       "zh": "记者；新闻工作者",
-       "ex": "After two years as an Army journalist, he worked for the Albany Times Union, the Miami Herald and the San Juan Star — where he met his wife, Dana — before returning to the Times Union in 1963.",
-       "forms": []
-      },
-      {
-       "w": "union",
-       "pos": "n.",
-       "zh": "工会；联盟",
-       "ex": "After two years as an Army journalist, he worked for the Albany Times Union, the Miami Herald and the San Juan Star — where he met his wife, Dana — before returning to the Times Union in 1963.",
-       "forms": []
-      },
-      {
-       "w": "journalism",
-       "pos": "n.",
-       "zh": "新闻业；新闻报道",
-       "ex": "I did a lot of journalism on that through the years, and it was very moving to me, to see these people who were so articulate, living at the bottom of the world.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "His most famous book finds the Francis Phelan — a baseball player turned grave digger — returning to Albany, and the family he abandoned, during the Great Depression.",
-       "forms": []
-      },
-      {
-       "w": "depression",
-       "pos": "n.",
-       "zh": "抑郁症；萧条",
-       "ex": "His most famous book finds the Francis Phelan — a baseball player turned grave digger — returning to Albany, and the family he abandoned, during the Great Depression.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "career",
-      "history",
-      "fiction",
-      "park",
-      "student"
-     ],
-     "keyVocab": [
-      "career",
-      "history",
-      "fiction",
-      "park",
-      "student",
-      "journalist",
-      "union",
-      "journalism"
      ]
     }
    ]
