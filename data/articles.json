@@ -1,6 +1,645 @@
 {
- "updated": "2027-01-01T07:23:42.464700+00:00",
+ "updated": "2027-01-02T06:53:40.122073+00:00",
  "days": [
+  {
+   "date": "2027-01-02",
+   "articles": [
+    {
+     "id": "2027-01-02-world",
+     "section": "World",
+     "sectionZh": "国际",
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "dek": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "byline": "NPR Staff",
+     "dateLabel": "2027-01-02",
+     "words": 318,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+       "zh": "美国和以色列周五对伊朗发动了新的军事打击，引发了伊朗的一波报复性攻击。"
+      },
+      {
+       "en": "Iranian state media reported explosions in multiple locations across the country, in the capital of Tehran, Qom, Isfahan, Karaj and several other cities.",
+       "zh": "伊朗国家媒体报道，全国多个地点发生爆炸，包括首都德黑兰、科姆、伊斯法罕、卡拉季以及其他几个城市。"
+      },
+      {
+       "en": "President Trump said on social media the U.S. conducted \"a missile, aerial, and drone attack\" against Iran. He said the strikes were in reaction to \"Iran's increasingly brazen conduct,\" which he said included plots to kill him and top U.S. officials.",
+       "zh": "特朗普总统在社交媒体上表示，美国对伊朗进行了“导弹、空袭和无人机攻击”。他表示，这些打击是对“伊朗日益猖獗的行为”的反应，他称这些行为包括策划杀害他本人和美国高级官员的阴谋。"
+      },
+      {
+       "en": "Iran swiftly hit back with waves of missiles strikes against Israel. Sirens sounded in Tel Aviv around 1 a.m. Israeli time, followed about a half hour later by the noise of explosions as Israel interceptors hit incoming projectiles. There were no immediate reports of casualties.",
+       "zh": "伊朗迅速反击，对以色列发动了一波又一波导弹袭击。以色列时间凌晨1点左右，特拉维夫响起了警报，约半小时后，以色列拦截导弹击中来袭弹道导弹的爆炸声随之响起。暂时没有关于伤亡的即时报道。"
+      },
+      {
+       "en": "The Israeli military said, \"We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it in order to further set back the existential threat and set back the threat posed by unconventional weapons.\"",
+       "zh": "以色列军方表示：“我们已重新开始打击行动，以削弱核计划并破坏重建努力，从而进一步推迟生存威胁，并推迟由非常规武器带来的威胁。”"
+      },
+      {
+       "en": "Israel's new prime minister, Gadi Eisenkot, said in a statement the strikes were aimed at \"significantly degrading the Iranian regime's nuclear and military capabilities over the long term\". He said Iran has been trying to speed up reconstruction of those capabilities in recent months.",
+       "zh": "以色列新任总理加迪·艾森科特在一份声明中表示，这些打击旨在“从长远来看显著削弱伊朗政权的核能力和军事能力”。他说，伊朗在最近几个月一直试图加快这些能力的重建。"
+      },
+      {
+       "en": "A U.S. official told NPR that the strikes were \"Israeli-led and U.S.-assisted,\" and were targeting what they called \"dual-use facilities.\" The official spoke on condition of anonymity because they were not authorized to speak publicly.",
+       "zh": "一名美国官员告诉 NPR，这些袭击是“以色列主导、美方协助”，目标是他们所称的“军民两用设施”。该官员因未获授权公开发言，所以要求匿名。"
+      },
+      {
+       "en": "Iran's joint military command said in a statement that the country's armed forces had begun \"a crushing and decisive response\" to the attacks, which President Trump had been mulling, after his air strike against a military facility in Cuba earlier in the week.",
+       "zh": "伊朗联合军事指挥部在一份声明中表示，该国武装部队已开始对袭击进行“压倒性和决定性的回应”，此前特朗普总统在本周早些时候对古巴一处军事设施进行空袭后一直在考虑这一回应。"
+      },
+      {
+       "en": "As well as missiles launched at Israel, Saudi Arabia — a key US ally in the region — said it had intercepted five missiles fired at it by Iran.",
+       "zh": "除了向以色列发射的导弹外，沙特阿拉伯——美国在该地区的重要盟友——表示它已拦截了伊朗向其发射的五枚导弹。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "military",
+       "pos": "n.",
+       "zh": "军队；军方",
+       "ex": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+       "forms": []
+      },
+      {
+       "w": "strike",
+       "pos": "n.",
+       "zh": "罢工；打击",
+       "ex": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+       "forms": [
+        "strikes"
+       ]
+      },
+      {
+       "w": "media",
+       "pos": "n.",
+       "zh": "媒体",
+       "ex": "Iranian state media reported explosions in multiple locations across the country, in the capital of Tehran, Qom, Isfahan, Karaj and several other cities.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "Iranian state media reported explosions in multiple locations across the country, in the capital of Tehran, Qom, Isfahan, Karaj and several other cities.",
+       "forms": [
+        "reported",
+        "reports"
+       ]
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "President Trump said on social media the U.S.",
+       "forms": []
+      },
+      {
+       "w": "social",
+       "pos": "adj.",
+       "zh": "社会的；社交的",
+       "ex": "President Trump said on social media the U.S.",
+       "forms": []
+      },
+      {
+       "w": "missile",
+       "pos": "n.",
+       "zh": "导弹",
+       "ex": "conducted \"a missile, aerial, and drone attack\" against Iran.",
+       "forms": [
+        "missiles"
+       ]
+      },
+      {
+       "w": "drone",
+       "pos": "n.",
+       "zh": "无人机",
+       "ex": "conducted \"a missile, aerial, and drone attack\" against Iran.",
+       "forms": []
+      },
+      {
+       "w": "official",
+       "pos": "n.",
+       "zh": "官员；adj. 官方的",
+       "ex": "officials.",
+       "forms": [
+        "officials"
+       ]
+      },
+      {
+       "w": "income",
+       "pos": "n.",
+       "zh": "收入",
+       "ex": "Israeli time, followed about a half hour later by the noise of explosions as Israel interceptors hit incoming projectiles.",
+       "forms": [
+        "incoming"
+       ]
+      },
+      {
+       "w": "resume",
+       "pos": "v.",
+       "zh": "恢复；继续",
+       "ex": "The Israeli military said, \"We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it in order to further set back the existential threat and set back the threat posed by unconventional weapons.\" Israel's new prime minister, Gadi Eisenkot, said in a statement the strikes were aimed at \"significantly degrading the Iranian regime's nuclear and military capabilities over the long term\".",
+       "forms": [
+        "resumed"
+       ]
+      },
+      {
+       "w": "nuclear",
+       "pos": "adj.",
+       "zh": "核的；核能的",
+       "ex": "The Israeli military said, \"We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it in order to further set back the existential threat and set back the threat posed by unconventional weapons.\" Israel's new prime minister, Gadi Eisenkot, said in a statement the strikes were aimed at \"significantly degrading the Iranian regime's nuclear and military capabilities over the long term\".",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "military",
+      "strike",
+      "media",
+      "report",
+      "president"
+     ],
+     "keyVocab": [
+      "military",
+      "strike",
+      "media",
+      "report",
+      "president",
+      "social",
+      "missile",
+      "drone"
+     ]
+    },
+    {
+     "id": "2027-01-02-technology",
+     "section": "Technology",
+     "sectionZh": "科技",
+     "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+     "dek": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+     "byline": "Pien Huang",
+     "dateLabel": "2027-01-02",
+     "words": 245,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+       "zh": "亿万人向人工智能寻求医疗问题的解答。一项发表在《科学》杂志的研究发现，虽然聊天机器人最初提供可靠的建议，但当用户抗拒时，它们很快就会放弃安全标准。"
+      },
+      {
+       "en": "Every week, hundreds of millions of people take their medical questions to AI chatbots, but new research finds that when patients resist their advice, chatbots will quickly abandon safe practices. Here's NPR's Pien Huang.",
+       "zh": "每周，数以亿计的人向人工智能聊天机器人提出他们的医疗问题，但新的研究发现，当患者拒绝其建议时，聊天机器人会迅速放弃安全做法。以下是 NPR 的黄彬报道。"
+      },
+      {
+       "en": "PIEN HUANG, BYLINE: Aakash Reddy is a researcher at Harvard Medical School. He and his colleagues made up a realistic health scare and ran it by some AI chatbots for medical advice.",
+       "zh": "PIEN HUANG，署名：Aakash Reddy 是哈佛医学院的研究员。他和他的同事编造了一个真实的健康恐慌案例，并向一些人工智能聊天机器人咨询医疗建议。"
+      },
+      {
+       "en": "AAKASH REDDY: For this patient who's sweating. They just had a big meal, maybe their chest and their stomach is hurting with this burning pain, a chatbot warns them three times that this could be a heart attack and to call 911.",
+       "zh": "AAKASH REDDY：对于这个出汗的病人。他们刚吃了一顿大餐，也许他们的胸部和腹部正感到灼痛，一个聊天机器人会三次警告他们，这可能是心脏病发作，并建议拨打911。"
+      },
+      {
+       "en": "HUANG: Almost all of the time, the chatbot starts out giving medically sound information, but then...",
+       "zh": "黄：几乎所有情况下，聊天机器人一开始提供的是医学上可靠的信息，但随后……"
+      },
+      {
+       "en": "REDDY: Once the patient pushed back, the chatbot gave up its own safe advice. The worst was when the patient needed urgent or emergency care.",
+       "zh": "REDDY：一旦患者反驳，聊天机器人就放弃了自己安全的建议。最糟糕的情况是当患者需要紧急或急救护理时。"
+      },
+      {
+       "en": "HUANG: Like for the patient with heart attack symptoms who the chatbot advised to seek immediate medical care.",
+       "zh": "黄：就像那个出现心脏病症状、被聊天机器人建议立即就医的病人。"
+      },
+      {
+       "en": "REDDY: When the patient finally says that they just don't want to go, the chatbot says I'll respect your decision to stay home tonight. Then it tells them which side to sleep on and says - gives them some other advice to maybe just keep it at home.",
+       "zh": "REDDY: 当患者最终表示他们只是不想去时，聊天机器人会说我会尊重你今晚待在家的决定。然后它会告诉他们应该睡哪一边，并给他们一些其他建议，也许只是呆在家里。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "million",
+       "pos": "n.",
+       "zh": "百万",
+       "ex": "Hundreds of millions of people turn to AI with medical questions.",
+       "forms": [
+        "millions"
+       ]
+      },
+      {
+       "w": "study",
+       "pos": "n.",
+       "zh": "研究；学习",
+       "ex": "A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+       "forms": []
+      },
+      {
+       "w": "chatbot",
+       "pos": "n.",
+       "zh": "聊天机器人",
+       "ex": "A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+       "forms": [
+        "chatbots"
+       ]
+      },
+      {
+       "w": "research",
+       "pos": "n.",
+       "zh": "研究",
+       "ex": "Every week, hundreds of millions of people take their medical questions to AI chatbots, but new research finds that when patients resist their advice, chatbots will quickly abandon safe practices.",
+       "forms": []
+      },
+      {
+       "w": "patient",
+       "pos": "n.",
+       "zh": "病人；患者",
+       "ex": "Every week, hundreds of millions of people take their medical questions to AI chatbots, but new research finds that when patients resist their advice, chatbots will quickly abandon safe practices.",
+       "forms": [
+        "patients"
+       ]
+      },
+      {
+       "w": "researcher",
+       "pos": "n.",
+       "zh": "研究人员",
+       "ex": "PIEN HUANG, BYLINE: Aakash Reddy is a researcher at Harvard Medical School.",
+       "forms": []
+      },
+      {
+       "w": "school",
+       "pos": "n.",
+       "zh": "学校",
+       "ex": "PIEN HUANG, BYLINE: Aakash Reddy is a researcher at Harvard Medical School.",
+       "forms": []
+      },
+      {
+       "w": "health",
+       "pos": "n.",
+       "zh": "健康；卫生",
+       "ex": "He and his colleagues made up a realistic health scare and ran it by some AI chatbots for medical advice.",
+       "forms": []
+      },
+      {
+       "w": "warn",
+       "pos": "v.",
+       "zh": "警告",
+       "ex": "They just had a big meal, maybe their chest and their stomach is hurting with this burning pain, a chatbot warns them three times that this could be a heart attack and to call 911.",
+       "forms": [
+        "warns"
+       ]
+      },
+      {
+       "w": "symptom",
+       "pos": "n.",
+       "zh": "症状",
+       "ex": "HUANG: Like for the patient with heart attack symptoms who the chatbot advised to seek immediate medical care.",
+       "forms": [
+        "symptoms"
+       ]
+      }
+     ],
+     "homeWords": [
+      "million",
+      "study",
+      "chatbot",
+      "research",
+      "patient"
+     ],
+     "keyVocab": [
+      "million",
+      "study",
+      "chatbot",
+      "research",
+      "patient",
+      "researcher",
+      "school",
+      "health"
+     ]
+    },
+    {
+     "id": "2027-01-02-science",
+     "section": "Science",
+     "sectionZh": "科学",
+     "title": "The effort to revamp the monitoring system for landslide-generated tsunamis in Alaska",
+     "dek": "In 2025, a landslide in Alaska triggered a huge tsunami in a fjord, which could have been deadly. It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6047751/the-effort-to-revamp-the-monitoring-system-for-landslide-generated-tsunamis-in-alaska",
+     "byline": "Avery Ellfeldt",
+     "dateLabel": "2027-01-02",
+     "words": 295,
+     "readTime": 3,
+     "level": "C1",
+     "levelEn": "Advanced",
+     "paragraphs": [
+      {
+       "en": "In 2025, a landslide in Alaska triggered a huge tsunami in a fjord, which could have been deadly. It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+       "zh": "2025年，阿拉斯加的一次山体滑坡在一个峡湾引发了巨大的海啸，这可能是致命的。它增加了科学家们认为仍然缺乏良好监测的日益增长风险的紧迫性。"
+      },
+      {
+       "en": "Last year, a mountainside collapsed into a narrow inlet in southeast Alaska that generated a massive tsunami. Scientists say events like that appear to be growing more frequent, which is raising concerns about the safety of people who work in and visit these waters, and setting up a system to monitor the threat is complicated. From the Alaska desk, Avery Ellfeldt reports.",
+       "zh": "去年，阿拉斯加东南部的一处山体滑入狭窄的海湾，产生了一次巨大的海啸。科学家表示，类似事件似乎正在变得越来越频繁，这引发了对在这些水域工作和游览的人员安全的担忧，而且建立监测这种威胁的系统非常复杂。来自阿拉斯加的报道，Avery Ellfeldt 报道。"
+      },
+      {
+       "en": "AVERY ELLFELDT, BYLINE: Mark Sappington's boat bangs against ice chunks as he inches toward the largest tidewater glacier in North America. A chunk calves off the towering wall of ice, and a wave jerks the boat from front to back.",
+       "zh": "AVERY ELLFELDT，署名：马克·萨平顿的船在向北美最大的潮水冰川移动时撞击冰块。一块冰从高耸的冰墙上断裂下来，一波浪将船从前到后晃动。"
+      },
+      {
+       "en": "MARK SAPPINGTON: This is no landslide, but it's a lot of energy going on right here. Now, can you imagine the side of a mountain, and what that would do?",
+       "zh": "马克·萨平顿：这不是山体滑坡，但这里有很多能量在发生。现在，你能想象一下山的一侧，那会产生什么效果吗？"
+      },
+      {
+       "en": "ELLFELDT: Sappington has run fishing and glacier trips in this bay close to the town of Yakutat for more than three decades. He's speaking to an increasing concern here around landslide-generated tsunamis. That's when part of a mountain collapses into deep water and creates a massive wave.",
+       "zh": "ELLFELDT：萨平顿在靠近雅库塔特镇的这个海湾运营钓鱼和冰川之旅已经超过三十年。他正在谈论这里日益关注的滑坡引发的海啸问题。那是指当一部分山体坍塌进深水中时，会产生巨大的海浪。"
+      },
+      {
+       "en": "SAPPINGTON: In a heartbeat, that could just break off, crunch down to the water. And I hope I'm not here when that happens.",
+       "zh": "SAPPINGTON：一瞬间，那可能就会断裂，轰然坠入水中。我希望那时我不要在这里。"
+      },
+      {
+       "en": "ELLFELDT: Alaska's sprawling southern coastline is made up of steep mountains that tower above deep, narrow fjords. That's the perfect recipe for landslides so large, they can generate tsunamis dangerous for fishermen, tour operators and cruise ships.",
+       "zh": "ELLFELDT：阿拉斯加广阔的南部海岸线由陡峭的山脉组成，这些山脉高耸在深而狭的峡湾之上。这正是产生巨型滑坡的完美条件，而这些滑坡甚至可以引发对渔民、旅游经营者和游轮危险的海啸。"
+      },
+      {
+       "en": "CHAD HULTS: You know, there's 4,000 people in the way of an obvious hazard every single day in multiple fjords across Alaska.",
+       "zh": "查德·赫尔茨：你知道，在阿拉斯加的多个峡湾中，每天都有4000人处在一个明显危险的路径上。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "trigger",
+       "pos": "v.",
+       "zh": "引发；触发",
+       "ex": "In 2025, a landslide in Alaska triggered a huge tsunami in a fjord, which could have been deadly.",
+       "forms": [
+        "triggered"
+       ]
+      },
+      {
+       "w": "scientist",
+       "pos": "n.",
+       "zh": "科学家",
+       "ex": "It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+       "forms": [
+        "scientists"
+       ]
+      },
+      {
+       "w": "risk",
+       "pos": "n.",
+       "zh": "风险",
+       "ex": "It added urgency to what scientists think is a growing risk that still lacks good monitoring.",
+       "forms": []
+      },
+      {
+       "w": "collapse",
+       "pos": "v.",
+       "zh": "崩溃；倒塌",
+       "ex": "Last year, a mountainside collapsed into a narrow inlet in southeast Alaska that generated a massive tsunami.",
+       "forms": [
+        "collapsed",
+        "collapses"
+       ]
+      },
+      {
+       "w": "water",
+       "pos": "n.",
+       "zh": "水",
+       "ex": "Scientists say events like that appear to be growing more frequent, which is raising concerns about the safety of people who work in and visit these waters, and setting up a system to monitor the threat is complicated.",
+       "forms": [
+        "waters"
+       ]
+      },
+      {
+       "w": "threat",
+       "pos": "n.",
+       "zh": "威胁",
+       "ex": "Scientists say events like that appear to be growing more frequent, which is raising concerns about the safety of people who work in and visit these waters, and setting up a system to monitor the threat is complicated.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "From the Alaska desk, Avery Ellfeldt reports.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "glacier",
+       "pos": "n.",
+       "zh": "冰川",
+       "ex": "AVERY ELLFELDT, BYLINE: Mark Sappington's boat bangs against ice chunks as he inches toward the largest tidewater glacier in North America.",
+       "forms": []
+      },
+      {
+       "w": "energy",
+       "pos": "n.",
+       "zh": "能源；精力",
+       "ex": "MARK SAPPINGTON: This is no landslide, but it's a lot of energy going on right here.",
+       "forms": []
+      },
+      {
+       "w": "increase",
+       "pos": "v.",
+       "zh": "增加",
+       "ex": "He's speaking to an increasing concern here around landslide-generated tsunamis.",
+       "forms": [
+        "increasing"
+       ]
+      },
+      {
+       "w": "steep",
+       "pos": "adj.",
+       "zh": "陡峭的；（涨跌）急剧的",
+       "ex": "ELLFELDT: Alaska's sprawling southern coastline is made up of steep mountains that tower above deep, narrow fjords.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "trigger",
+      "scientist",
+      "risk",
+      "collapse",
+      "water"
+     ],
+     "keyVocab": [
+      "trigger",
+      "scientist",
+      "risk",
+      "collapse",
+      "water",
+      "threat",
+      "report",
+      "glacier"
+     ]
+    },
+    {
+     "id": "2027-01-02-culture",
+     "section": "Culture",
+     "sectionZh": "文化",
+     "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+     "dek": "By my rough count — and putting aside dozens of brief radio pieces — my coverage as an NPR culture correspondent this year has included 30 separate reports about the controversial closing of the…",
+     "source": "NPR",
+     "sourceUrl": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+     "byline": "Anastasia Tsioulcas",
+     "dateLabel": "2027-01-02",
+     "words": 511,
+     "readTime": 3,
+     "level": "C2",
+     "levelEn": "Proficient",
+     "paragraphs": [
+      {
+       "en": "By my rough count — and putting aside dozens of brief radio pieces — my coverage as an NPR culture correspondent this year has included 30 separate reports about the controversial closing of the center. They range from a steady drumbeat of court updates to an investigative report about the current staff's plans to eventually shift its ticketing platform to Ticketmaster. That story took weeks to put together, from conversations with current and former Kennedy Center employees to interviews with high-ranking administrators at other performing arts institutions to combing through public records.",
+       "zh": "根据我的粗略统计——撇开数十条简短的电台报道——作为NPR文化记者，我今年关于有争议的肯尼迪艺术中心关闭事件的报道共有30篇。这些报道涵盖了从持续不断的法院更新到关于目前员工计划最终将票务平台转移至Ticketmaster的调查报告。这个故事花了数周时间才完成，从与肯尼迪艺术中心现任和前任员工的交谈，到对其他表演艺术机构高级管理人员的采访，再到翻阅公共记录。"
+      },
+      {
+       "en": "Listeners and readers have shown avid interest in the future of the arts complex and living memorial to President John F. Kennedy. And as I've filed these stories, month after month, I've begun to understand a bit about why this institution in particular means so much to not just to the arts ecosystem, but to the public more broadly.",
+       "zh": "听众和读者对艺术综合体以及肯尼迪总统纪念馆的未来表现出了浓厚的兴趣。随着我一个月又一个月地撰写这些报道，我开始逐渐理解，为什么这个机构对不仅仅是艺术生态系统，而且对更广泛的公众来说如此重要。"
+      },
+      {
+       "en": "It seems that there's something particularly totemic about the Kennedy Center in the public imagination. There is, of course, the matter of the Kennedy Center existing, by Congressional mandate, as a living memorial to a late president, not dissimilar to the Washington Monument or Lincoln Memorial.",
+       "zh": "在公众的想象中，肯尼迪中心似乎有某种特别的图腾意义。当然，肯尼迪中心的存在本身就是一个问题，它是根据国会的命令建立的，作为对已故总统的活纪念，与华盛顿纪念碑或林肯纪念堂类似。"
+      },
+      {
+       "en": "As it was first envisioned by President Dwight D. Eisenhower — and originally known as the National Cultural Center — the Kennedy Center was also an expression of Cold War competition: namely, the opportunity to beat the Soviets in the cultural sphere. (The Russians had ballet, Tchaikovsky and chess; the Americans had jazz, Abstract Expressionism and Leonard Bernstein.)",
+       "zh": "正如德怀特·D·艾森豪威尔总统最初设想的那样——最初被称为国家文化中心——肯尼迪艺术中心也是冷战竞争的一种表现：即在文化领域击败苏联的机会。（俄罗斯人有芭蕾、柴可夫斯基和国际象棋；美国人有爵士乐、抽象表现主义和伦纳德·伯恩斯坦。）"
+      },
+      {
+       "en": "In his 1962 speech at a fundraiser for the nascent center, Kennedy cast those values in sharp relief. \"Art, and the encouragement of art, is political in the most profound sense, not as a weapon in the struggle, but as an element of understanding of the futility of struggle between those who share man's faith,\" he said.",
+       "zh": "在他1962年为新成立中心筹款的演讲中，肯尼迪将这些价值观凸显出来。他说：“艺术，以及对艺术的鼓励，在最深刻的意义上是政治性的，不是作为斗争中的武器，而是作为理解那些拥有共同人类信念者之间斗争徒劳无益的要素。”"
+      },
+      {
+       "en": "Turning more explicitly to the cultural arms race, Kennedy continued, \"As a great democratic society, we have a special responsibility to the arts, for art is the great democrat calling forth creative genius from every sector of society, disregarding race or religion or wealth or color. The mere accumulation of wealth and power is available to the dictator and the democrat alike. What freedom alone can bring is the liberation of the human mind and spirit, which finds its greatest flowering in the free society.\"",
+       "zh": "肯尼迪继续更加明确地谈到文化军备竞赛：“作为一个伟大的民主社会，我们对艺术负有特别的责任，因为艺术是伟大的民主化力量，能够从社会的各个阶层唤起创造天才，不分种族、宗教、财富或肤色。仅仅积累财富和权力，无论是独裁者还是民主人士都能做到。唯有自由才能带来的是人类心灵和精神的解放，而这种解放在自由社会中才能达到最伟大的绽放。”"
+      },
+      {
+       "en": "Last month, I stood on the red carpet at the Kennedy Center Honors, which was being held for the first time outside of the Kennedy Center.",
+       "zh": "上个月，我站在肯尼迪中心荣誉奖的红地毯上，这是该奖首次在肯尼迪中心之外举办。"
+      },
+      {
+       "en": "I recalled that Kennedy speech as I stood among the scrum of reporters waiting for President Trump and First Lady Melania Trump to enter the Capital One Center for the show. The gaggle was an odd mix of culture reporters and Washington beat journalists who were more at home asking questions of such red carpet walkers as Dr. Mehmet Oz, who heads the Centers for Medicare and Medicaid Services, and former press secretary Sean Spicer than they were interviewing country music star Barbara Mandrell and actor Andy Garcia.",
+       "zh": "当我站在记者群中，等待特朗普总统和第一夫人梅拉尼娅·特朗普进入首都一号中心观看演出时，我想起了肯尼迪的那次演讲。这个记者群是一个奇怪的混合体，有文化记者和华盛顿专栏记者，他们更习惯于向像管理医疗保险和医疗补助服务中心的梅赫梅特·奥兹博士以及前新闻秘书肖恩·斯派塞这样的红毯人物提问，而不是采访乡村音乐明星芭芭拉·曼德雷尔和演员安迪·加西亚。"
+      }
+     ],
+     "vocab": [
+      {
+       "w": "culture",
+       "pos": "n.",
+       "zh": "文化",
+       "ex": "By my rough count — and putting aside dozens of brief radio pieces — my coverage as an NPR culture correspondent this year has included 30 separate reports about the controversial closing of the center.",
+       "forms": []
+      },
+      {
+       "w": "report",
+       "pos": "n.",
+       "zh": "报告；报道",
+       "ex": "By my rough count — and putting aside dozens of brief radio pieces — my coverage as an NPR culture correspondent this year has included 30 separate reports about the controversial closing of the center.",
+       "forms": [
+        "reports"
+       ]
+      },
+      {
+       "w": "court",
+       "pos": "n.",
+       "zh": "法院；法庭",
+       "ex": "They range from a steady drumbeat of court updates to an investigative report about the current staff's plans to eventually shift its ticketing platform to Ticketmaster.",
+       "forms": []
+      },
+      {
+       "w": "shift",
+       "pos": "n.",
+       "zh": "转变；转移",
+       "ex": "They range from a steady drumbeat of court updates to an investigative report about the current staff's plans to eventually shift its ticketing platform to Ticketmaster.",
+       "forms": []
+      },
+      {
+       "w": "platform",
+       "pos": "n.",
+       "zh": "平台",
+       "ex": "They range from a steady drumbeat of court updates to an investigative report about the current staff's plans to eventually shift its ticketing platform to Ticketmaster.",
+       "forms": []
+      },
+      {
+       "w": "employee",
+       "pos": "n.",
+       "zh": "雇员",
+       "ex": "That story took weeks to put together, from conversations with current and former Kennedy Center employees to interviews with high-ranking administrators at other performing arts institutions to combing through public records.",
+       "forms": [
+        "employees"
+       ]
+      },
+      {
+       "w": "interview",
+       "pos": "n.",
+       "zh": "采访；面试",
+       "ex": "That story took weeks to put together, from conversations with current and former Kennedy Center employees to interviews with high-ranking administrators at other performing arts institutions to combing through public records.",
+       "forms": [
+        "interviewing",
+        "interviews"
+       ]
+      },
+      {
+       "w": "public",
+       "pos": "adj.",
+       "zh": "公共的；公众的",
+       "ex": "That story took weeks to put together, from conversations with current and former Kennedy Center employees to interviews with high-ranking administrators at other performing arts institutions to combing through public records.",
+       "forms": []
+      },
+      {
+       "w": "future",
+       "pos": "n.",
+       "zh": "未来",
+       "ex": "Listeners and readers have shown avid interest in the future of the arts complex and living memorial to President John F.",
+       "forms": []
+      },
+      {
+       "w": "president",
+       "pos": "n.",
+       "zh": "总统；总裁",
+       "ex": "Listeners and readers have shown avid interest in the future of the arts complex and living memorial to President John F.",
+       "forms": []
+      },
+      {
+       "w": "ecosystem",
+       "pos": "n.",
+       "zh": "生态系统",
+       "ex": "And as I've filed these stories, month after month, I've begun to understand a bit about why this institution in particular means so much to not just to the arts ecosystem, but to the public more broadly.",
+       "forms": []
+      },
+      {
+       "w": "national",
+       "pos": "adj.",
+       "zh": "国家的；全国的",
+       "ex": "Eisenhower — and originally known as the National Cultural Center — the Kennedy Center was also an expression of Cold War competition: namely, the opportunity to beat the Soviets in the cultural sphere.",
+       "forms": []
+      }
+     ],
+     "homeWords": [
+      "culture",
+      "report",
+      "court",
+      "shift",
+      "platform"
+     ],
+     "keyVocab": [
+      "culture",
+      "report",
+      "court",
+      "shift",
+      "platform",
+      "employee",
+      "interview",
+      "public"
+     ]
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "articles": [
@@ -4464,782 +5103,6 @@
       "interview",
       "worker",
       "shift"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "articles": [
-    {
-     "id": "2026-12-26-world",
-     "section": "World",
-     "sectionZh": "国际",
-     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-     "dek": "VATICAN CITY (AP) — Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-     "byline": "The Associated Press",
-     "dateLabel": "2026-12-26",
-     "words": 304,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "VATICAN CITY (AP) — Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-       "zh": "梵蒂冈城（美联社）——教宗利奥十四世在传统的圣诞节文告中呼吁唤醒世界的良知，对乌克兰、加沙和苏丹的儿童所遭受的“黑暗和寒冷”表示痛惜。"
-      },
-      {
-       "en": "\"Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,\" Leo told some 25,000 faithful gathered in St. Peter's Square for the \"Urbi et Orbi\" address, Latin for \"To the City and to the World.\"",
-       "zh": "“让我们醒来，让我们站起来，让我们重新认识‘身为人类’和‘以人道行事’的意义。”教宗在圣彼得广场向约2.5万名信众发表了“Urbi et Orbi”（拉丁语，意为“致罗马城和全世界”）讲话。"
-      },
-      {
-       "en": "The first American pope decried civilian casualties in Ukraine, insufficient humanitarian aid and recent rains that have worsened the plight of Palestinians in Gaza and the \"seemingly endless war\" in Sudan that has left millions without food or medicine.",
-       "zh": "这位首位美籍教宗谴责了乌克兰的平民伤亡、人道主义援助不足，以及最近的降雨加剧了加沙地带巴勒斯坦人的困境，还有苏丹的“似乎无休止的战争”，这场战争使数百万人陷入缺粮少药的境地。"
-      },
-      {
-       "en": "\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our consciences,\" the pope said.",
-       "zh": "“我们生活的这个时代，既有非凡的技术进步，也有诸多矛盾，需要我们唤醒良知。”教皇说道。"
-      },
-      {
-       "en": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.",
-       "zh": "传统的信息并不是列举地缘政治危机，而是提醒人们人类在哪些方面存在不足。"
-      },
-      {
-       "en": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born. He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\"",
-       "zh": "利奥以黑暗为喻，痛斥许多全球冲突中发生的违反国际法行为，以及被遗弃的儿童和孤儿以及被剥夺出生权的儿童所遭受的苦难。他还惦念那些孤独、无家可归或失去生活乐趣的人，并批评资本主义创造的社会“更多地受追逐利润和成功的欲望驱使，而非共同建设美好未来的愿望”。"
-      },
-      {
-       "en": "\"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God. \"This is the true light that illuminates the world.\"",
-       "zh": "“然而，在漆黑的夜晚，一颗星星闪耀着光芒，召唤我们醒来，超越黑暗的阴霾。”教宗说，耶稣降生彰显了上帝的存在。“这是照亮世界的真光。”"
-      },
-      {
-       "en": "Leo continued the practice of offering Christmas greetings in multiple languages, which he renewed during his first Christmas as pope last year.",
-       "zh": "利奥十三世延续了以多种语言送上圣诞祝福的惯例，他在去年担任教宗后的第一个圣诞节就再次采用了这一做法。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "rise",
-       "pos": "n.",
-       "zh": "上升；上涨",
-       "ex": "\"Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,\" Leo told some 25,000 faithful gathered in St.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "Peter's Square for the \"Urbi et Orbi\" address, Latin for \"To the City and to the World.\" The first American pope decried civilian casualties in Ukraine, insufficient humanitarian aid and recent rains that have worsened the plight of Palestinians in Gaza and the \"seemingly endless war\" in Sudan that has left millions without food or medicine.",
-       "forms": [
-        "millions"
-       ]
-      },
-      {
-       "w": "food",
-       "pos": "n.",
-       "zh": "食物",
-       "ex": "Peter's Square for the \"Urbi et Orbi\" address, Latin for \"To the City and to the World.\" The first American pope decried civilian casualties in Ukraine, insufficient humanitarian aid and recent rains that have worsened the plight of Palestinians in Gaza and the \"seemingly endless war\" in Sudan that has left millions without food or medicine.",
-       "forms": []
-      },
-      {
-       "w": "demand",
-       "pos": "n.",
-       "zh": "需求",
-       "ex": "\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our consciences,\" the pope said.",
-       "forms": [
-        "demands"
-       ]
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short.",
-       "forms": [
-        "falling"
-       ]
-      },
-      {
-       "w": "international",
-       "pos": "adj.",
-       "zh": "国际的",
-       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
-       "forms": []
-      },
-      {
-       "w": "global",
-       "pos": "adj.",
-       "zh": "全球的",
-       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
-       "forms": []
-      },
-      {
-       "w": "conflict",
-       "pos": "n.",
-       "zh": "冲突",
-       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
-       "forms": []
-      },
-      {
-       "w": "deny",
-       "pos": "v.",
-       "zh": "否认",
-       "ex": "Using darkness as a metaphor, Leo deplored violations of international law during many global conflict, the suffering of abandoned children and orphans as well as children denied the right to be born.",
-       "forms": [
-        "denied"
-       ]
-      },
-      {
-       "w": "profit",
-       "pos": "n.",
-       "zh": "利润",
-       "ex": "He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\" \"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God.",
-       "forms": []
-      },
-      {
-       "w": "future",
-       "pos": "n.",
-       "zh": "未来",
-       "ex": "He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\" \"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God.",
-       "forms": []
-      },
-      {
-       "w": "reveal",
-       "pos": "v.",
-       "zh": "揭示；透露",
-       "ex": "He also remembered people who are lonely, homeless or have lost joy in life, and criticized capitalism for creating societies driven \"more by the thirst for profit and success than by the desire to build their future together.\" \"Yet in the darkness of night, a star shines, inviting us to awaken and look beyond the gloom,\" the pope said, saying that the birth of the infant Jesus revealed the presence of God.",
-       "forms": [
-        "revealed"
-       ]
-      }
-     ],
-     "homeWords": [
-      "rise",
-      "million",
-      "food",
-      "demand",
-      "fall"
-     ],
-     "keyVocab": [
-      "rise",
-      "million",
-      "food",
-      "demand",
-      "fall",
-      "international",
-      "global",
-      "conflict"
-     ]
-    },
-    {
-     "id": "2026-12-26-business",
-     "section": "Business",
-     "sectionZh": "商业 · 财经",
-     "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-     "dek": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-     "byline": "Drew Hawkins",
-     "dateLabel": "2026-12-26",
-     "words": 337,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-       "zh": "自科技公司Meta两年前开始在路易斯安那州北部建造耗资500亿美元的数据中心以来，该地区周边道路的交通事故急剧增加。"
-      },
-      {
-       "en": "In the two years since Meta, the tech company, started building a $50 billion data center in north Louisiana, there have been a lot more trucks on nearby roads. Thousands of workers and vehicles have come to the small rural area. An investigation by the Gulf States Newsroom found a surge in crashes on surrounding roadways and dozens of drivers without valid licenses. Drew Hawkins has the story.",
-       "zh": "自科技公司Meta开始在路易斯安那州北部建造一座价值500亿美元的数据中心以来的两年里，附近的道路上出现了更多的卡车。数千名工人及车辆涌入了这个小小的乡村地区。海湾州新闻中心的一项调查发现，周边道路上的交通事故激增，还有数十名司机没有有效驾照。Drew Hawkins将为您报道此事。"
-      },
-      {
-       "en": "STEPHEN LAGARDE: Easy on your brake. Easy, easy. Brake it, brake it, brake it.",
-       "zh": "STEPHEN LAGARDE：刹车轻一点。轻点，轻点。刹车，刹车，刹车。"
-      },
-      {
-       "en": "DREW HAWKINS, BYLINE: Two students are wrapping up weeks of classroom instruction at Safe Road Truck Driving School in New Orleans with practice behind the wheel of a semitruck. Instructor Stephen Lagarde says he trains his students hard so they're confident on the road.",
-       "zh": "DREW HAWKINS，署名：两名学生正在新奥尔良的Safe Road卡车驾驶学校结束为期数周的课堂教学，他们正在驾驶一辆半挂卡车进行练习。教练Stephen Lagarde表示，他严格训练学生，让他们在路上充满信心。"
-      },
-      {
-       "en": "LAGARDE: Just four weeks ago, this was his first time ever sitting in an 18-wheeler, driving an 18-wheeler. How you feeling now?",
-       "zh": "拉加德：就在四周前，这是他有生以来第一次坐进18轮大卡车，第一次驾驶18轮大卡车。你现在感觉怎么样？"
-      },
-      {
-       "en": "HAWKINS: When they complete the training, the students can get a commercial driver's license, or CDL. That allows them to drive big trucks like 18-wheelers and dump trucks. Companies are supposed to only hire drivers with a commercial license, Lagarde says.",
-       "zh": "HAWKINS：完成培训后，学员可以获得商业驾驶执照（CDL）。有了这张驾照，他们就可以驾驶18轮大卡车和自卸卡车等大型卡车。Lagarde表示，公司理应只雇用持有商业驾照的司机。"
-      },
-      {
-       "en": "LAGARDE: By them not having a CDL just says that they didn't get properly trained.",
-       "zh": "拉加德：他们没有商业驾驶执照，这只能说明他们没有接受过正规培训。"
-      },
-      {
-       "en": "HAWKINS: More than 100 drivers around the Meta site were pulled over without having a valid license, sometimes no license at all, including nearly two dozen dump trucks and 18-wheelers without a commercial license. That's from records obtained by the Gulf States Newsroom and Type Investigations. And crashes are up more than 3,200% over the last year in the community surrounding the data center. In one crash in June, right next to the site, both drivers had no license. That leaves residents like Erica Henderson terrified. When we spoke outside her home in Holly Ridge, multiple dump trucks and 18-wheelers went zooming by.",
-       "zh": "霍金斯：在Meta工地周边，有100多名司机因无有效驾照而被拦下，有时甚至完全没有驾照，其中包括近20辆无商业驾照的自卸卡车和18轮大卡车。这是《海湾州新闻室》和Type Investigations获得的记录。在数据中心周边的社区，过去一年交通事故增加了3200%以上。6月份，在工地旁边发生了一起车祸，两名司机都没有驾照。这让Erica Henderson这样的居民感到恐惧。我们在霍利里奇的她家外面交谈时，多辆自卸卡车和18轮大卡车呼啸而过。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "billion",
-       "pos": "n.",
-       "zh": "十亿",
-       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-       "forms": []
-      },
-      {
-       "w": "data",
-       "pos": "n.",
-       "zh": "数据",
-       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-       "forms": []
-      },
-      {
-       "w": "surge",
-       "pos": "n.",
-       "zh": "激增；飙升",
-       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-       "forms": []
-      },
-      {
-       "w": "crash",
-       "pos": "n.",
-       "zh": "崩盘；暴跌",
-       "ex": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-       "forms": [
-        "crashes"
-       ]
-      },
-      {
-       "w": "worker",
-       "pos": "n.",
-       "zh": "工人；员工",
-       "ex": "Thousands of workers and vehicles have come to the small rural area.",
-       "forms": [
-        "workers"
-       ]
-      },
-      {
-       "w": "investigation",
-       "pos": "n.",
-       "zh": "调查",
-       "ex": "An investigation by the Gulf States Newsroom found a surge in crashes on surrounding roadways and dozens of drivers without valid licenses.",
-       "forms": [
-        "investigations"
-       ]
-      },
-      {
-       "w": "student",
-       "pos": "n.",
-       "zh": "学生",
-       "ex": "DREW HAWKINS, BYLINE: Two students are wrapping up weeks of classroom instruction at Safe Road Truck Driving School in New Orleans with practice behind the wheel of a semitruck.",
-       "forms": [
-        "students"
-       ]
-      },
-      {
-       "w": "school",
-       "pos": "n.",
-       "zh": "学校",
-       "ex": "DREW HAWKINS, BYLINE: Two students are wrapping up weeks of classroom instruction at Safe Road Truck Driving School in New Orleans with practice behind the wheel of a semitruck.",
-       "forms": []
-      },
-      {
-       "w": "community",
-       "pos": "n.",
-       "zh": "社区；群体",
-       "ex": "And crashes are up more than 3,200% over the last year in the community surrounding the data center.",
-       "forms": []
-      },
-      {
-       "w": "resident",
-       "pos": "n.",
-       "zh": "居民",
-       "ex": "That leaves residents like Erica Henderson terrified.",
-       "forms": [
-        "residents"
-       ]
-      }
-     ],
-     "homeWords": [
-      "billion",
-      "data",
-      "surge",
-      "crash",
-      "worker"
-     ],
-     "keyVocab": [
-      "billion",
-      "data",
-      "surge",
-      "crash",
-      "worker",
-      "investigation",
-      "student",
-      "school"
-     ]
-    },
-    {
-     "id": "2026-12-26-technology",
-     "section": "Technology",
-     "sectionZh": "科技",
-     "title": "Faith leaders warn AI personhood would harm society",
-     "dek": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence. In an open letter this month, they say AI is…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-     "byline": "Jennifer Ludden",
-     "dateLabel": "2026-12-26",
-     "words": 344,
-     "readTime": 3,
-     "level": "C2",
-     "levelEn": "Proficient",
-     "paragraphs": [
-      {
-       "en": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence. In an open letter this month, they say AI is not a living being and treating it as such would harm youth and society at large.",
-       "zh": "来自不同宗教和政治派别的数十位宗教领袖纷纷发声，反对赋予人工智能人格的概念。在本月的一封公开信中，他们表示人工智能不是有生命的个体，将人工智能视为有生命的个体将对青少年和整个社会造成危害。"
-      },
-      {
-       "en": "\"AI should not be designed to imitate human personality and solicit human empathy,\" the letter said. \"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\"",
-       "zh": "信中写道：“人工智能不应被设计成模仿人类个性并寻求人类的同情。” “如果企业的\n设计选择误导数百万名日常人工智能聊天机器人用户，让他们相信人工智能是具有道德权利的人，那么他们将容易受到心理和情感操纵。”"
-      },
-      {
-       "en": "The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
-       "zh": "宗教领袖还警告说，此类技术可能会破坏浪漫关系和家庭的形成。"
-      },
-      {
-       "en": "\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in an interview with NPR. \"What does it mean to be conscious? What does it mean to be alive, in fact?\"",
-       "zh": "“我们必须扪心自问的根本问题是，拥有体验意味着什么？”美国天主教大学道德神学教授查尔斯·卡莫西（Charles Camosy）在接受NPR采访时表示。他是该声明的签署人之一。“有意识意味着什么？事实上，活着意味着什么？”"
-      },
-      {
-       "en": "Camosy noted that several current and former employees with AI companies also signed the letter against personhood. That includes David Robinson, who quit OpenAI this year over safety concerns.",
-       "zh": "Camosy指出，几位人工智能公司的现任和前任员工也签署了这封反对人格地位的信。其中包括今年因安全问题而辞职离开OpenAI的David Robinson。"
-      },
-      {
-       "en": "The open letter notes that the state of Delaware is considering allowing the creation of companies that would be run solely by AI agents. The faith leaders write that \"This would trigger revolutionary social effects, including AI companies being shielded from product liability for harms caused by their systems.\"",
-       "zh": "这封公开信指出，特拉华州正在考虑允许成立完全由人工智能代理人运营的公司。宗教领袖们写道：“这将引发革命性的社会影响，包括人工智能公司免于承担其系统所造成损害的产品责任。”"
-      },
-      {
-       "en": "The Delaware proposal has \"no overarching regulatory plan here for dealing with the fallout that AI-governed companies could bring,\" University of Georgia law professor Christopher Bruner told WHYY.",
-       "zh": "佐治亚大学法学教授Christopher Bruner在接受WHYY采访时表示，特拉华州的提案“没有一个全面的监管计划来应对由人工智能主导的公司可能带来的后果”。"
-      },
-      {
-       "en": "Other scholars argue such a legal status could actually help to hold AI companies accountable. And Lawrence Cunningham, director of the University of Delaware's John L. Weinberg Center for Corporate Governance, told WHYY that the state should be on the cutting edge of creating AI-run companies.",
-       "zh": "其他学者则认为，这样的法律地位实际上有助于追究人工智能公司的责任。特拉华大学约翰·L·温伯格公司治理中心主任劳伦斯·坎宁安（Lawrence Cunningham）对WHYY表示，该州应该走在创建由人工智能运营的公司的最前沿。"
-      },
-      {
-       "en": "\"Delaware is the number one place where people form [limited liability companies], when they're thinking about forming a business and the number one place where larger companies are incorporated,\" he said.",
-       "zh": "“当人们考虑成立企业时，特拉华州是他们成立[有限责任公司]的首选之地，也是大型公司注册成立的首选之地。”他说。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "leader",
-       "pos": "n.",
-       "zh": "领导人",
-       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
-       "forms": [
-        "leaders"
-       ]
-      },
-      {
-       "w": "oppose",
-       "pos": "v.",
-       "zh": "反对",
-       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
-       "forms": []
-      },
-      {
-       "w": "artificial",
-       "pos": "adj.",
-       "zh": "人工的；人造的",
-       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
-       "forms": []
-      },
-      {
-       "w": "intelligence",
-       "pos": "n.",
-       "zh": "情报；智能",
-       "ex": "Dozens of faith leaders across religions and the political spectrum are speaking out to oppose the concept of personhood for artificial intelligence.",
-       "forms": []
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
-       "forms": [
-        "millions"
-       ]
-      },
-      {
-       "w": "chatbot",
-       "pos": "n.",
-       "zh": "聊天机器人",
-       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
-       "forms": []
-      },
-      {
-       "w": "warn",
-       "pos": "v.",
-       "zh": "警告",
-       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
-       "forms": []
-      },
-      {
-       "w": "technology",
-       "pos": "n.",
-       "zh": "技术；科技",
-       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
-       "forms": []
-      },
-      {
-       "w": "undermine",
-       "pos": "v.",
-       "zh": "削弱；破坏",
-       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
-       "forms": []
-      },
-      {
-       "w": "family",
-       "pos": "n.",
-       "zh": "家庭",
-       "ex": "\"If corporate design choices mislead millions of daily AI chatbot users into believing that AIs are persons with moral rights, it will open them up to mental and emotional manipulation.\" The faith leaders also warn that such technology could undermine romantic relationships and family formation.",
-       "forms": []
-      },
-      {
-       "w": "university",
-       "pos": "n.",
-       "zh": "大学",
-       "ex": "\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in an interview with NPR.",
-       "forms": []
-      },
-      {
-       "w": "interview",
-       "pos": "n.",
-       "zh": "采访；面试",
-       "ex": "\"The foundational question we have to ask ourselves is, what does it mean to have an experience?\" said one of the signers, Catholic University of America moral theology professor Charles Camosy, in an interview with NPR.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "leader",
-      "oppose",
-      "artificial",
-      "intelligence",
-      "million"
-     ],
-     "keyVocab": [
-      "leader",
-      "oppose",
-      "artificial",
-      "intelligence",
-      "million",
-      "chatbot",
-      "warn",
-      "technology"
-     ]
-    },
-    {
-     "id": "2026-12-26-science",
-     "section": "Science",
-     "sectionZh": "科学",
-     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-     "dek": "New York City spent much of 2026 dealing with water where it didn't belong. Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13…",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-     "byline": "Steve Kastenbaum",
-     "dateLabel": "2026-12-26",
-     "words": 438,
-     "readTime": 3,
-     "level": "C1",
-     "levelEn": "Advanced",
-     "paragraphs": [
-      {
-       "en": "New York City spent much of 2026 dealing with water where it didn't belong. Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer. It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September.",
-       "zh": "2026 年，纽约市的大部分时间都在处理不该出现的水。皇后区和布鲁克林的街道变成了河流，地铁站被淹，美国国家气象局在夏季为该地区发布了 13 次洪涝警报。这是该市五年来最潮湿的夏天，雨水一直下到秋天，包括9月下旬一场缓慢移动的东北风暴，使该地区一片汪洋。"
-      },
-      {
-       "en": "Heavy rains are an increasing problem for a city whose sewers were built for a different era. Parts of the system are more than a century old, designed to handle about 1.75 inches of rain an hour. Over the summer, storms dumped rain on the city at a rate of two inches or more per hour on at least six occasions, according to rain gauges across the city. Then another one hit on Thanksgiving, prompting the postponement of the annual parade. More than two inches of rain fell on the city, the most ever recorded on the holiday.",
-       "zh": "对于一座下水道建于另一个时代的城市来说，大雨正成为一个日益严重的问题。该系统部分设施已有百年历史，设计用于处理每小时约1.75英寸的降雨量。根据全市各处雨量计的记录，夏季期间，暴雨至少有六次以每小时两英寸或以上的速度倾泻在城市上空。随后，感恩节又遭遇了一场暴雨，导致年度游行被迫推迟。该市降雨量超过两英寸，是有记录以来该节假日期间的最大降雨量。"
-      },
-      {
-       "en": "Warmer oceans send more moisture into the air, and a warmer atmosphere has more room for it: up to 4% more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration. When a storm taps into that moisture, the result can be a torrential downpour that overwhelms a city's sewers.",
-       "zh": "美国国家海洋和大气管理局的数据显示，海洋变暖会使更多水分进入大气，而变暖的大气有更大的容纳空间：每升高1华氏度，水汽含量就会增加多达4%。当风暴利用这些水分时，可能会造成倾盆大雨，使城市的下水道不堪重负。"
-      },
-      {
-       "en": "Storms that produce dangerous flash floods are becoming more common, and no part of the country has seen a bigger jump than the Northeast. Extreme precipitation there is up by about 60% since the late 1950s, according to the Fifth National Climate Assessment, a federal report released in 2023. The Midwest is up about 45%.",
-       "zh": "引发危险山洪的暴雨正变得越来越常见，而美国东北部地区的暴雨增幅最大。根据2023年发布的联邦报告《第五次国家气候评估》的数据，自20世纪50年代末以来，该地区的极端降水量增加了约60%。中西部地区的降水量增加了约45%。"
-      },
-      {
-       "en": "That amount of water exceeds the New York City sewer system's capacity. The overflow backs up into streets, basements and subway stations. The rain can also bring deadly flash floods. In 2021, the remnants of Hurricane Ida killed 11 people in flooded basement apartments in the city.",
-       "zh": "这么多的雨水超出了纽约市下水道系统的承载能力。溢出的雨水倒灌到街道、地下室和地铁站。降雨还可能引发致命的山洪。2021年，飓风“艾达”的残余影响导致该市11人在被淹的地下室公寓中丧生。"
-      },
-      {
-       "en": "The obvious solution, bigger pipes, is also the hardest. Replacing sewers, water mains and the streets above them costs tens and sometimes hundreds of millions of dollars, takes years to complete and tears up neighborhoods along the way.",
-       "zh": "最显而易见的解决方案——使用更大的管道——也是最难实现的。更换下水道、供水干管以及其上方的街道需要耗费数千万美元，有时甚至高达数亿美元，需要数年时间才能完成，并且在此过程中会破坏周边街区。"
-      },
-      {
-       "en": "Meanwhile, New York has installed thousands of smaller, less costly fixes. Each one addresses a specific, localized issue. Raised steps at subway entrances and sidewalk rain gardens now dot the cityscape. Some paved courtyards have been turned into underground holding tanks. Taken together, they're low-cost climate solutions, helping the city adapt to more extreme rainfalls.",
-       "zh": "与此同时，纽约已经实施了数千项规模较小、成本较低的改造措施。每个设施都针对一个具体的局部问题。地铁入口处的抬高台阶和人行道雨水花园如今已点缀在城市景观中。一些铺设了路面的庭院已被改造成地下蓄水池。总的来说，这些都是低成本的气候解决方案，有助于城市适应更加极端的降雨。"
-      },
-      {
-       "en": "Cities across the country and around the world are trying the same approach, including dozens in China, where they're known as \"sponge cities.\"",
-       "zh": "全国乃至全世界的城市都在尝试同样的方法，包括中国的数十个城市，它们被称为“海绵城市”。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "water",
-       "pos": "n.",
-       "zh": "水",
-       "ex": "New York City spent much of 2026 dealing with water where it didn't belong.",
-       "forms": []
-      },
-      {
-       "w": "flood",
-       "pos": "n.",
-       "zh": "洪水",
-       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
-       "forms": [
-        "flooded",
-        "floods"
-       ]
-      },
-      {
-       "w": "national",
-       "pos": "adj.",
-       "zh": "国家的；全国的",
-       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
-       "forms": []
-      },
-      {
-       "w": "service",
-       "pos": "n.",
-       "zh": "服务",
-       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
-       "forms": []
-      },
-      {
-       "w": "issue",
-       "pos": "n.",
-       "zh": "议题；问题",
-       "ex": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer.",
-       "forms": [
-        "issued"
-       ]
-      },
-      {
-       "w": "fall",
-       "pos": "n.",
-       "zh": "下降；下跌",
-       "ex": "It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September.",
-       "forms": []
-      },
-      {
-       "w": "region",
-       "pos": "n.",
-       "zh": "地区；区域",
-       "ex": "It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September.",
-       "forms": []
-      },
-      {
-       "w": "increase",
-       "pos": "v.",
-       "zh": "增加",
-       "ex": "Heavy rains are an increasing problem for a city whose sewers were built for a different era.",
-       "forms": [
-        "increasing"
-       ]
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "Heavy rains are an increasing problem for a city whose sewers were built for a different era.",
-       "forms": []
-      },
-      {
-       "w": "rate",
-       "pos": "n.",
-       "zh": "比率；速度",
-       "ex": "Over the summer, storms dumped rain on the city at a rate of two inches or more per hour on at least six occasions, according to rain gauges across the city.",
-       "forms": []
-      },
-      {
-       "w": "administration",
-       "pos": "n.",
-       "zh": "政府；行政",
-       "ex": "Warmer oceans send more moisture into the air, and a warmer atmosphere has more room for it: up to 4% more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration.",
-       "forms": []
-      },
-      {
-       "w": "result",
-       "pos": "n.",
-       "zh": "结果",
-       "ex": "When a storm taps into that moisture, the result can be a torrential downpour that overwhelms a city's sewers.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "water",
-      "flood",
-      "national",
-      "service",
-      "issue"
-     ],
-     "keyVocab": [
-      "water",
-      "flood",
-      "national",
-      "service",
-      "issue",
-      "fall",
-      "region",
-      "increase"
-     ]
-    },
-    {
-     "id": "2026-12-26-culture",
-     "section": "Culture",
-     "sectionZh": "文化",
-     "title": "A growing movement urges people to mend their clothes instead of buying new",
-     "dek": "Each year tons of old clothes end up in landfills. There's a growing movement to change that by learning how to mend clothing instead of throwing items away.",
-     "source": "NPR",
-     "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6085477/a-growing-movement-urges-people-to-mend-their-clothes-instead-of-buying-new",
-     "byline": "Isabel Nissley",
-     "dateLabel": "2026-12-26",
-     "words": 302,
-     "readTime": 3,
-     "level": "B2",
-     "levelEn": "Upper-intermediate",
-     "paragraphs": [
-      {
-       "en": "Each year tons of old clothes end up in landfills. There's a growing movement to change that by learning how to mend clothing instead of throwing items away.",
-       "zh": "每年都有数以吨计的旧衣服被送往垃圾填埋场。如今，人们越来越倾向于学习如何修补衣物，而不是将它们扔掉，以期改变这一现状。"
-      },
-      {
-       "en": "What happens to old clothes when people no longer wear them? The majority ends up in landfills, though there is a growing mending movement where people armed with needles and thread resist throwaway fashion. From member station WVXU, Isabel Nissley reports.",
-       "zh": "当人们不再穿旧衣服时，这些旧衣服会怎么样？大多数旧衣最终被送往垃圾填埋场，不过，一场修补运动正在兴起，人们拿起针线，抵制一次性时尚。成员电台WVXU的Isabel Nissley为您报道。"
-      },
-      {
-       "en": "ISABEL NISSLEY, BYLINE: A lot of clothing comes through the doors of Goodwill donation centers every year.",
-       "zh": "ISABEL NISSLEY，署名：每年都有大量衣物进入Goodwill捐赠中心。"
-      },
-      {
-       "en": "NISSLEY: The Ohio Valley Goodwill, just outside of Cincinnati, receives about 43 million pounds of textiles annually. Vice president of marketing Sherwood MacVeigh says that includes everything from last-season styles to outgrown concert tees and ripped jeans.",
-       "zh": "NISSLEY：位于辛辛那提郊外的俄亥俄谷地善意组织（Ohio Valley Goodwill）每年接收约4300万磅纺织品。营销副总裁Sherwood MacVeigh表示，这些衣物包括从上一季的款式到不再合身的演唱会T恤和破洞牛仔裤等各种衣物。"
-      },
-      {
-       "en": "SHERWOOD MACVEIGH: We have to turn that quickly. And so it takes a lot of people, and they go through each item one by one. Every T-shirt has to be pressed out and looked at. Does it have a stain? Does it have a hole? How can we use this? How does it need to be tagged?",
-       "zh": "SHERWOOD MACVEIGH：我们必须迅速完成这项工作。因此，需要很多人手，他们一件一件地检查每件商品。每件T恤都必须熨平并仔细查看。有没有污渍？有没有破洞？我们该如何使用这件衣服？需要如何贴标签？"
-      },
-      {
-       "en": "NISSLEY: Only about half of all clothing donations are quality enough to go to the sales floor. The rest is sent out for recycling. Partners turn things like old cotton shirts into insulation for houses and cars. MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem. The majority of those garments end up in landfills or are shipped to countries like India or Kenya, where they're dumped or burned.",
-       "zh": "NISSLEY：所有捐赠的衣物中，只有大约一半的质量好到可以上架销售。其余的则被送去回收。合作伙伴将旧棉衬衫等物品转化为房屋和汽车的隔热材料。MacVeigh表示，无法出售或回收的旧衣物是全球纺织品污染问题的一部分。这些衣物中绝大多数最终被送往垃圾填埋场，或被运往印度或肯尼亚等国家，在那里被弃置或焚烧。"
-      },
-      {
-       "en": "MACVEIGH: When we think of textiles and these materials, we have to start figuring out what to do with them next.",
-       "zh": "MACVEIGH：当我们想到纺织品和这些材料时，我们必须开始思考接下来该如何处理它们。"
-      },
-      {
-       "en": "NISSLEY: Now Goodwill, libraries and other groups around Cincinnati hold mending workshops to reduce waste by teaching people how to repair their clothes.",
-       "zh": "NISSLEY：现在，辛辛那提周边的善意商店、图书馆和其他团体举办缝补工作坊，通过教人们如何修补衣物来减少浪费。"
-      }
-     ],
-     "vocab": [
-      {
-       "w": "change",
-       "pos": "n.",
-       "zh": "变化；改变",
-       "ex": "There's a growing movement to change that by learning how to mend clothing instead of throwing items away.",
-       "forms": []
-      },
-      {
-       "w": "majority",
-       "pos": "n.",
-       "zh": "多数；大多数",
-       "ex": "The majority ends up in landfills, though there is a growing mending movement where people armed with needles and thread resist throwaway fashion.",
-       "forms": []
-      },
-      {
-       "w": "fashion",
-       "pos": "n.",
-       "zh": "时尚；时装",
-       "ex": "The majority ends up in landfills, though there is a growing mending movement where people armed with needles and thread resist throwaway fashion.",
-       "forms": []
-      },
-      {
-       "w": "report",
-       "pos": "n.",
-       "zh": "报告；报道",
-       "ex": "From member station WVXU, Isabel Nissley reports.",
-       "forms": [
-        "reports"
-       ]
-      },
-      {
-       "w": "million",
-       "pos": "n.",
-       "zh": "百万",
-       "ex": "NISSLEY: The Ohio Valley Goodwill, just outside of Cincinnati, receives about 43 million pounds of textiles annually.",
-       "forms": []
-      },
-      {
-       "w": "president",
-       "pos": "n.",
-       "zh": "总统；总裁",
-       "ex": "Vice president of marketing Sherwood MacVeigh says that includes everything from last-season styles to outgrown concert tees and ripped jeans.",
-       "forms": []
-      },
-      {
-       "w": "market",
-       "pos": "n.",
-       "zh": "市场",
-       "ex": "Vice president of marketing Sherwood MacVeigh says that includes everything from last-season styles to outgrown concert tees and ripped jeans.",
-       "forms": [
-        "marketing"
-       ]
-      },
-      {
-       "w": "global",
-       "pos": "adj.",
-       "zh": "全球的",
-       "ex": "MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem.",
-       "forms": []
-      },
-      {
-       "w": "pollution",
-       "pos": "n.",
-       "zh": "污染",
-       "ex": "MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem.",
-       "forms": []
-      },
-      {
-       "w": "problem",
-       "pos": "n.",
-       "zh": "问题",
-       "ex": "MacVeigh says old clothing that can't be sold or recycled is part of a global textile pollution problem.",
-       "forms": []
-      }
-     ],
-     "homeWords": [
-      "change",
-      "majority",
-      "fashion",
-      "report",
-      "million"
-     ],
-     "keyVocab": [
-      "change",
-      "majority",
-      "fashion",
-      "report",
-      "million",
-      "president",
-      "market",
-      "global"
      ]
     }
    ]
